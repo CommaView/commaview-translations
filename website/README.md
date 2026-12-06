@@ -24,7 +24,7 @@ English is the source: `en.json` and the `en/` folders. A change is to a transla
 ## What each file is
 
 - `words/<lang>.json`: the words the site's own pages draw: the header and footer, the home page, the guides'
-  and the blog's chrome, Supported forks, What's new, the team page and Browser View's car pages. Each key's value is
+  and the blog's chrome, Supported forks, What's new and Browser View's car pages. Each key's value is
   the text; `{name}` in braces is filled by the site (a title, a version, a count) and stays exactly as English writes
   it. Translate only the values: keys stay as they are, and a key English hasn't can't be added.
 - `guides/<lang>/<slug>.md`: a guide (commaview.com/guides/<slug>). Its front matter, between the `---` lines, holds

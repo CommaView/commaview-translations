@@ -1,18 +1,18 @@
 ---
-title: "Navegar com sua própria chave do Stadia Maps"
-description: "Adicione sua chave do Stadia Maps, busque um lugar no Início, escolha uma rota e siga o cartão de manobras e a orientação por voz no Live View. Envie o lugar ao seu comma também."
+title: "Navegar com o CommaView"
+description: "Calcule rotas com sua própria chave do Stadia Maps ou do Mapbox, siga o cartão de manobras, a voz e as setas na sua faixa no Live View, e envie o lugar à navegação do seu comma."
 topic: navigation
 order: 1
 kind: walkthrough
-lede: "A **Navegação** guia você até um lugar no Live View. Busque o lugar no Início com **Para onde?**, escolha uma rota, toque em **Iniciar** e siga o cartão de manobras e a orientação por voz. As rotas vêm do Stadia Maps com a sua própria chave, que fica protegida no seu celular. A orientação é só visual e nunca controla o carro."
+lede: "A **Navegação** guia você até um lugar no Live View. Busque o lugar no Início com **Para onde?**, ou compartilhe do Google Maps ou do Apple Maps, escolha uma rota e toque em **Iniciar**. Depois siga o cartão de manobras, a orientação por voz no seu idioma e as setas que o CommaView pinta na sua faixa, com o mapa no canto do vídeo. As rotas vêm do Stadia Maps, ou do Mapbox com trânsito ao vivo, com a sua própria chave, protegida no seu celular. **Enviar ao comma** passa o lugar para a própria navegação do seu fork. A orientação é só visual e nunca controla o carro."
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-27
+updated: 2026-11-28
 needs:
   - title: "Conta conectada"
     text: "CommaView 0.0.167 ou posterior, com a conta da beta conectada. A navegação não aparece fora da conta."
-  - title: "Uma chave do Stadia Maps"
-    text: "Uma chave de API da sua própria conta do Stadia Maps. As rotas são pedidas na sua conta e sob os termos dela."
+  - title: "Uma chave do Stadia Maps ou um token do Mapbox"
+    text: "Da sua própria conta do Stadia Maps ou do Mapbox. As rotas são pedidas na sua conta e sob os termos dela. O plano gratuito do Mapbox cobre cerca de 100.000 rotas por mês."
   - title: "Localização do veículo ativada"
     text: "A orientação segue o GPS do seu comma. Ative **Localização do veículo** para o seu comma no Início."
   - title: "Internet no celular"
@@ -21,10 +21,10 @@ howItWorks:
   - title: "Para onde?"
     text: "Encontra lugares perto do seu comma, com os dados do OpenStreetMap (Photon)."
     edge: "sua chave"
-  - title: "Stadia Maps"
-    text: "Planeja as rotas, pedidas pelo seu celular com a sua chave. Nada passa pelo CommaView."
+  - title: "Stadia Maps ou Mapbox"
+    text: "Planeja as rotas, pedidas pelo seu celular com a sua chave: as do Mapbox com trânsito ao vivo. Nada passa pelo CommaView."
   - title: "Live View"
-    text: "Guia você a partir da posição do seu comma: o cartão de manobras, o mapa e a orientação por voz."
+    text: "Guia você a partir da posição do seu comma: o cartão de manobras, as setas na sua faixa, o mapa e a orientação por voz."
 steps:
   - id: open
     title: "Abra Mapas e navegação"
@@ -35,36 +35,55 @@ steps:
       - target: maps-row
         text: "**Mapas e navegação**."
   - id: get-key
-    title: "Obtenha uma chave no Stadia Maps"
+    title: "Escolha o Stadia Maps ou o Mapbox e obtenha uma chave"
     body: |
-      Em **Sua chave do Stadia Maps**, **Chave de API** mostra **Não adicionada**. Toque em **Obter uma chave no Stadia Maps**: abre o cadastro do Stadia no navegador. Cadastre-se e copie sua chave de API do painel do Stadia Maps.
-    screen: settings-maps-navigation
-    pins:
-      - target: own-key-panel
-        text: "**Sua chave do Stadia Maps**: “As rotas precisam da sua própria chave do Stadia Maps…”"
-      - target: get-key
-        text: "**Obter uma chave no Stadia Maps** abre o cadastro do Stadia."
-      - target: add-key
-        text: "**Adicionar**, depois de copiar sua chave."
-    note: "O site do Stadia não aparece na imagem: é deles. O painel mostra o uso, o plano e os limites da sua chave."
+      Em **Rotas**, **Rotas de** escolhe quem planeja suas rotas: **Stadia Maps** (“Rotas do OpenStreetMap, como antes”) ou **Mapbox** (“Trânsito ao vivo, com seu próprio token do Mapbox”). Os dois usam uma chave da sua própria conta.
+    tabs:
+      - label: "Stadia Maps"
+        body: |
+          Em **Sua chave do Stadia Maps**, **Chave de API** mostra **Não adicionada**. Toque em **Obter uma chave no Stadia Maps**: abre o cadastro do Stadia no navegador. Cadastre-se e copie sua chave de API do painel do Stadia Maps.
+        screen: settings-maps-navigation
+        pins:
+          - target: own-key-panel
+            text: "**Sua chave do Stadia Maps**: “As rotas precisam da sua própria chave do Stadia Maps…”"
+          - target: get-key
+            text: "**Obter uma chave no Stadia Maps** abre o cadastro do Stadia."
+          - target: add-key
+            text: "**Adicionar**, depois de copiar sua chave."
+        note: "O site do Stadia não aparece na imagem: é deles. O painel mostra o uso, o plano e os limites da sua chave."
+      - label: "Mapbox"
+        body: |
+          Escolha **Mapbox** em **Rotas de**. Toque em **Obter um token do Mapbox**: cadastre-se em mapbox.com e copie um token da sua conta Mapbox. Um **Token público (pk.)** serve para as rotas daqui e para a navegação do openpilot e do carrot no seu comma. Um **Token secreto (sk.)** serve para a navegação do StarPilot no seu comma. Os escopos dele precisam incluir Directions.
+        screen: settings-maps-navigation-mapbox
+        note: "Até você adicionar um token do Mapbox, as rotas vêm do Stadia Maps. **Sua conta Mapbox** abre account.mapbox.com, para tokens, uso e cobrança."
   - id: add-key
     title: "Cole e toque em Verificar e salvar"
     body: |
-      De volta ao CommaView, toque em **Adicionar**. Toque em **Colar** para pôr sua chave no campo e depois em **Verificar e salvar**. Para verificar a chave, o CommaView pede ao Stadia Maps uma rota curta entre dois pontos fixos, nada seu: **Verificando com o Stadia Maps…**. Depois de aceita, **Chave de API** a mostra mascarada, como **•••• e1f0**.
-    screen: stadia-key-dialog
-    clip: stadia-key
-    pins:
-      - target: key-field
-        text: "**Sua chave de API do Stadia Maps**, mascarada."
-      - target: paste
-        text: "**Colar** da área de transferência."
-      - target: check-and-save
-        text: "**Verificar e salvar**."
-    note: "“Guardada só neste celular, protegida. Verificada com uma rota curta no Stadia Maps antes de ser guardada.” Ela nunca vai em um pacote de suporte nem em um relatório de falhas."
+      De volta ao CommaView, toque em **Adicionar**. Toque em **Colar** para pôr sua chave no campo e depois em **Verificar e salvar**. Para verificar a chave, o CommaView pede uma rota curta entre dois pontos fixos, nada seu. Depois de aceita, ela aparece mascarada, como **•••• e1f0**.
+    tabs:
+      - label: "Stadia Maps"
+        body: |
+          **Verificando com o Stadia Maps…** e depois **Chave de API** mostra sua chave mascarada.
+        screen: stadia-key-dialog
+        clip: stadia-key
+        pins:
+          - target: key-field
+            text: "**Sua chave de API do Stadia Maps**, mascarada."
+          - target: paste
+            text: "**Colar** da área de transferência."
+          - target: check-and-save
+            text: "**Verificar e salvar**."
+      - label: "Mapbox"
+        body: |
+          Toque em **Adicionar** ao lado de **Token público (pk.)** ou **Token secreto (sk.)**, cole e verifique: “O Mapbox aceitou sua chave.” Um token público colado no campo do secreto, ou o contrário, é recusado antes de qualquer envio.
+        screen: mapbox-token-dialog
+    note: "“Guardada só neste celular, protegida. Verificada com uma rota curta antes de ser guardada.” Suas chaves nunca vão em um pacote de suporte nem em um relatório de falhas, e nunca vão para o CommaView."
   - id: where-to
     title: "Toque em Para onde? no Início"
     body: |
-      Estacionado, toque em **Para onde?** no Início, abaixo do cartão do seu comma. Digite um lugar ou endereço, ou toque no microfone para falar. Depois de salvos, **Casa** e **Trabalho** ficam a um toque no cartão.
+      Estacionado, toque em **Para onde?** no Início, abaixo do cartão do seu comma. Digite um lugar ou endereço, ou toque no microfone para falar, no idioma do app: “me leve ao trabalho” funciona, e “take me to work” também. Depois de salvos, **Casa** e **Trabalho** ficam a um toque no cartão.
+
+      Já encontrou no Google Maps ou no Apple Maps? Compartilhe e escolha **Navegar com o CommaView**: a prévia da rota abre no Início.
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -102,10 +121,23 @@ steps:
   - id: follow
     title: "Siga no Live View"
     body: |
-      O cartão de manobras mostra a próxima manobra: a seta, a distância, a instrução e o passo seguinte, e quando você vai chegar. Um aviso por voz vem cerca de 20 segundos antes de cada manobra, outro logo antes, e um na chegada. Na tela de condução do próprio CommaView, setas são pintadas na sua faixa e na saída da manobra.
+      O cartão de manobras mostra a próxima manobra: a seta, a distância, a instrução e o passo seguinte, e quando você vai chegar. Um aviso por voz vem cerca de 20 segundos antes de cada manobra, outro logo antes, e um na chegada, no idioma do app e nas suas unidades de distância.
+
+      Na tela de condução do próprio CommaView, a rota é desenhada na própria via: setas pintadas na sua faixa e na saída da manobra, com o mapa mesclado no canto do vídeo.
 
       Se você perder uma manobra, uma nova rota chega em segundos. A viagem termina sozinha quando você chega e desliga o carro.
     tabs:
+      - label: "Tela do CommaView"
+        body: |
+          Com **Tela de condução** na do próprio CommaView, as setas mostram o caminho na sua faixa e na saída, e com **Mapa do Live View** em **No canto**, o mapa fica no canto do vídeo, e a via mantém toda a largura.
+        screen: car-live-view-navigation-corner
+        pins:
+          - target: chevrons
+            text: "Setas na sua faixa e na saída da manobra."
+          - target: map-corner
+            text: "O mapa, mesclado no canto do vídeo."
+          - target: turn-card
+            text: "O cartão de manobras."
       - label: "Celular"
         body: |
           Na vertical, o cartão de manobras e o mapa ficam abaixo do vídeo.
@@ -137,14 +169,16 @@ steps:
       Abaixo de **Iniciar**, a prévia da rota tem **Enviar ao comma** para os forks cuja própria navegação aceita um destino: StarPilot, carrotpilot e a navegação (alfa) do openpilot, com a do sunnypilot baseada nela. Outros forks não mostram essa opção.
 
       Toque nela. O CommaView pergunta antes e diz o que o fork faz na condução com as configurações atuais dele, como reduzir a velocidade nas curvas. Toque em **Enviar**: “Enviado ao seu comma. O StarPilot planeja a própria rota lá.” O fork calcula a rota com o próprio serviço, então ela pode ser diferente da do CommaView. **Apagar do comma** tira o destino de novo, e encerrar a viagem também o apaga.
+
+      Quando o fork ainda não tem com o que calcular rotas, **Enviar sua chave do Mapbox** coloca seu próprio token do Mapbox no comma, onde o fork lê um: o token secreto (sk.) para o StarPilot, o público (pk.) para a navegação do openpilot e do carrot. Ele fica no comma até você apagá-lo. Quando a navegação (alfa) do openpilot está desligada, **Ligar a navegação (alfa)** a liga.
     screen: send-to-comma-dialog
     pins:
       - target: send
         text: "**Enviar**."
     note: "**Enviar cada viagem a este comma**, abaixo de Enviar ao comma, envia cada viagem quando você toca em Iniciar. Ele pausa sozinho se as configurações de condução do fork mudarem, até você concordar de novo."
-check: "Em **Mapas e navegação**, **Chave de API** mostra sua chave mascarada, e a prévia da rota diz **Rotas por Stadia Maps · A orientação é só visual e nunca controla o carro.**"
+check: "Em **Mapas e navegação**, sua chave aparece mascarada, e a prévia da rota diz **Rotas por Stadia Maps** ou **Rotas do Mapbox**, e depois **A orientação é só visual e nunca controla o carro.**"
 fixes:
-  - q: "“Adicione sua própria chave do Stadia Maps para obter rotas: Configurações › Mapas e navegação.”"
+  - q: "“Adicione sua própria chave do Stadia Maps ou do Mapbox para obter rotas: Configurações › Mapas e navegação.”"
     a: "Ainda não há chave guardada. Toque em **Adicionar sua chave** na prévia da rota, ou siga [os passos 2 e 3](#step-get-key). Para onde?, a busca e os lugares funcionam sem ela."
   - q: "“O Stadia Maps não aceitou esta chave (401). Verifique se ela foi copiada inteira do seu painel.”"
     a: "Copie a chave de novo do painel do Stadia Maps, inteira, e cole mais uma vez."
@@ -156,6 +190,16 @@ fixes:
     a: "Os créditos deste mês acabaram, ou ela fez pedidos demais agora há pouco. Verifique no painel do Stadia Maps. O app não a usa de novo por cinco minutos."
   - q: "“Não foi possível acessar o Stadia Maps para verificar a chave. Verifique a conexão com a internet deste celular e tente de novo.”"
     a: "Seu celular está sem internet agora. Tente de novo com dados móveis ou um Wi-Fi com internet."
+  - q: "“O Mapbox não aceitou esta chave (401). Verifique se ela foi copiada inteira da sua conta Mapbox e se os escopos incluem Directions.”"
+    a: "Copie o token de novo em account.mapbox.com, inteiro, e verifique se os escopos incluem Directions."
+  - q: "“Isso não é um token de acesso do Mapbox.”"
+    a: "Os tokens do Mapbox começam com pk. (público) ou sk. (secreto). Copie um da sua conta Mapbox."
+  - q: "“Sua chave do Mapbox passou do limite (429)”"
+    a: "Ela fez pedidos demais, ou o uso da conta acabou. Verifique em account.mapbox.com."
+  - q: "“O StarPilot precisa de um token secreto do Mapbox (sk.).”"
+    a: "A navegação do StarPilot lê um token secreto. Adicione um em **Token secreto (sk.)**, em Configurações › Mapas e navegação, e toque em **Enviar sua chave do Mapbox** de novo."
+  - q: "“Sua chave do Mapbox está no seu comma. Reinicie o comma para usá-la.”"
+    a: "O fork lê a chave quando inicia. Reinicie o comma, estacionado, e envie o lugar de novo."
   - q: "Não há **Para onde?** no Início"
     a: "A navegação é para membros com a conta conectada a partir do CommaView 0.0.167. Fora da conta, ou com um passe que não é validado, ela não aparece. Ela não está disponível na China continental."
   - q: "O cartão de manobras diz “Localização do veículo desativada”"
@@ -179,24 +223,26 @@ related: [live-view, car-screens, overlays]
 
 - **Layout**: **Automático** (ao lado do vídeo onde há espaço, senão no canto), **Ao lado do vídeo** ou **No canto**. As telas comma 3X, comma four, StarPilot e Surround sempre mostram o mapa ao lado do vídeo.
 - **Largura ao lado do vídeo** é ajustada arrastando o divisor no Live View. **Redefinir** volta ao padrão.
+- **No canto**, na tela de condução do próprio CommaView, mescla o mapa no canto do vídeo, ao lado das setas na sua faixa.
 - **Tema do mapa**: **Igual ao app** (o padrão: claro enquanto o CommaView está claro, escuro enquanto está escuro), **Auto** (claro do nascer ao pôr do sol onde seu comma está), **Igual ao celular**, **Claro** ou **Escuro**. Vale para todos os mapas: o do Live View, o cartão de localização do Início, **Localização do veículo** e a prévia da rota.
 
 ## Orientação por voz e seus lugares
 
 - **Orientação por voz** liga e desliga os avisos falados. O alto-falante do cartão de manobras, **Silenciar voz da orientação**, é a mesma configuração.
+- **No seu idioma**: o cartão de manobras e a voz seguem o idioma do app, em alemão, espanhol, francês, japonês, coreano, português, turco, ucraniano ou chinês simplificado. Os serviços de rotas ainda não têm tailandês nem chinês tradicional, então nesses idiomas a orientação fica em inglês. Um celular sem voz de conversão de texto em voz para o idioma fala com a voz em inglês; a página explica como adicionar uma.
 - **Seus lugares**: **Casa** e **Trabalho**, e **Lugares recentes**, guardados neste celular. **Limpar** apaga os recentes.
 
 ## Um lugar de outro app
 
-No Google Maps ou em outro app de mapas, compartilhe um lugar e escolha **Navegar com o CommaView**. A prévia da rota abre no Início, como a de um lugar salvo.
+No Google Maps ou no Apple Maps, compartilhe um lugar e escolha **Navegar com o CommaView**. A prévia da rota abre no Início, no cartão do seu comma; um endereço sem posição abre a busca com ele já digitado. Links curtos (maps.app.goo.gl) são seguidos até o lugar primeiro.
 
 ## Mapbox
 
-Se a sua conta oferecer, Configurações › Mapas e navegação pode calcular rotas com seu próprio token do Mapbox em vez do Stadia Maps.
+**Rotas de › Mapbox** planeja rotas com trânsito ao vivo na sua própria conta Mapbox. Seus tokens ficam protegidos no seu celular e vão só para o Mapbox e para a navegação do seu próprio comma, nunca para o CommaView. O uso deles conta na sua conta Mapbox, sob os termos do Mapbox. Apagar um token o remove do celular; um token que você enviou ao seu comma fica lá até você apagá-lo do comma.
 
 ## Privacidade
 
-Sua chave do Stadia Maps fica só neste celular, protegida, e nunca é registrada em logs nem vai em um pacote de suporte. As rotas vão do seu celular ao Stadia Maps com ela; nada vai para o serviço de contas do CommaView. As buscas vão ao Photon, perto da posição do seu comma. Apagar sua chave, ou sair da conta, a remove do celular.
+Sua chave do Stadia Maps e seus tokens do Mapbox ficam só neste celular, protegidos, e nunca são registrados em logs nem vão em um pacote de suporte. As rotas vão do seu celular ao Stadia Maps ou ao Mapbox com eles; nada vai para o serviço de contas do CommaView. As buscas vão ao Photon, perto da posição do seu comma. Apagar sua chave, ou sair da conta, a remove do celular.
 
 ## Segurança
 

@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Live View** показує дорожню камеру вашого comma наживо з намальованим поверх екраном водіння: comma four, comma 3X або власним CommaView. Зображення йде напряму з comma через вашу власну мережу, а не інтернет."
 parked: true
-updated: 2026-11-27
+updated: 2026-11-28
 needs:
   - title: "CommaView налаштовано"
     text: "CommaView на Android-телефоні, сполучений із вашим comma. Ще ні? [Налаштуйте CommaView](/uk/guides/setup)."
@@ -119,8 +119,12 @@ fixes:
     a: "Уже секунду не надійшло жодного нового кадру. Live View пише про це поруч із зображенням і підключається сам, якщо відео не повернеться."
   - q: "«Не вдається відтворити відео цього comma»"
     a: "Жоден відеодекодер телефона не зміг його відтворити. CommaView продовжує спроби. Надішліть звіт для підтримки з налаштувань, щоб CommaView міг розібратися: дивіться [Надішліть звіт для підтримки](/uk/guides/support-bundle)."
-related: [overlays, record, browser-view, car-screens]
+related: [navigation, overlays, record, browser-view, car-screens]
 ---
+
+## Навігація в Live View
+
+Почніть поїздку з **Куди їдемо?** на Головній, і Live View поведе вас: картка поворотів, голосові підказки вашою мовою, а на власному екрані водіння CommaView — шеврони у вашій смузі й карта, вбудована в кут відео. Маршрути надходять за вашим власним ключем Stadia Maps або Mapbox. Кожен крок описано в [Навігація з CommaView](/uk/guides/navigation).
 
 ## Безпека
 
