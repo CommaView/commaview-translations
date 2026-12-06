@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Live View** แสดงกล้องหน้าของ comma แบบสด พร้อมหน้าจอขณะขับวาดทับ: ของ comma four ของ comma 3X หรือของ CommaView เอง ภาพมาจาก comma โดยตรงผ่านเครือข่ายของคุณเอง ไม่ผ่านอินเทอร์เน็ต"
 parked: true
-updated: 2026-11-27
+updated: 2026-11-28
 needs:
   - title: "ตั้งค่า CommaView แล้ว"
     text: "CommaView บนโทรศัพท์ Android ที่จับคู่กับ comma แล้ว ยังไม่ได้ทำใช่ไหม? [ตั้งค่า CommaView](/th/guides/setup)"
@@ -119,8 +119,12 @@ fixes:
     a: "ไม่มีเฟรมใหม่มาหนึ่งวินาทีแล้ว Live View แจ้งไว้ข้างภาพ และจะเชื่อมต่อใหม่เองถ้าวิดีโอไม่กลับมา"
   - q: "“เล่นวิดีโอของ comma นี้ไม่ได้”"
     a: "ตัวถอดรหัสวิดีโอของโทรศัพท์ไม่มีตัวใดเล่นได้ CommaView จะพยายามต่อไป ส่งรายงานถึงฝ่ายสนับสนุนจากการตั้งค่า เพื่อให้ CommaView ตรวจสอบ: ดู[ส่งรายงานถึงฝ่ายสนับสนุน](/th/guides/support-bundle)"
-related: [overlays, record, browser-view, car-screens]
+related: [navigation, overlays, record, browser-view, car-screens]
 ---
+
+## การนำทางใน Live View
+
+เริ่มการเดินทางจาก **ไปที่ไหน?** ที่หน้าแรก แล้ว Live View จะนำทางคุณ: การ์ดเลี้ยว คำแนะนำด้วยเสียงในภาษาของคุณ และบนหน้าจอขณะขับของ CommaView เอง บั้งที่วาดในเลนของคุณ โดยมีแผนที่ผสานอยู่ที่มุมของวิดีโอ เส้นทางมาจากคีย์ Stadia Maps หรือ Mapbox ของคุณเอง ดูทุกขั้นตอนได้ที่[นำทางด้วย CommaView](/th/guides/navigation)
 
 ## ความปลอดภัย
 

@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Live View** zeigt die Straßenkamera Ihres comma live, mit der Fahransicht darüber: der des comma four, des comma 3X oder der eigenen von CommaView. Das Bild kommt direkt vom comma über Ihr eigenes Netzwerk, nicht über das Internet."
 parked: true
-updated: 2026-11-27
+updated: 2026-11-28
 needs:
   - title: "CommaView ist eingerichtet"
     text: "CommaView auf einem Android-Handy, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
@@ -119,8 +119,12 @@ fixes:
     a: "Seit einer Sekunde ist kein neues Bild angekommen. Live View zeigt das neben dem Bild an und verbindet sich von selbst neu, wenn das Video nicht zurückkommt."
   - q: "„Video dieses comma nicht abspielbar“"
     a: "Keiner der Videodecoder des Handys konnte es abspielen. CommaView versucht es weiter. Senden Sie einen Support-Bericht aus den Einstellungen, damit CommaView sich das ansehen kann: siehe [Einen Support-Bericht senden](/de/guides/support-bundle)."
-related: [overlays, record, browser-view, car-screens]
+related: [navigation, overlays, record, browser-view, car-screens]
 ---
+
+## Navigation in Live View
+
+Starten Sie eine Fahrt mit **Wohin?** auf der Startseite, und Live View führt Sie: die Abbiegekarte, Sprachansagen in Ihrer Sprache und, in der eigenen Fahransicht von CommaView, Winkel auf Ihrer Spur mit der Karte in der Ecke des Videos. Routen kommen mit Ihrem eigenen Schlüssel für Stadia Maps oder Mapbox. [Mit CommaView navigieren](/de/guides/navigation) zeigt jeden Schritt.
 
 ## Sicherheit
 

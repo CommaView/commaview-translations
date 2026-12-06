@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Live View** 會即時顯示您 comma 的道路鏡頭畫面，並在上面畫出行車畫面：comma four 的、comma 3X 的，或 CommaView 自己的。畫面透過您自己的網路直接從 comma 傳來，不經過網際網路。"
 parked: true
-updated: 2026-11-27
+updated: 2026-11-28
 needs:
   - title: "已設定好 CommaView"
     text: "Android 手機上的 CommaView 已與您的 comma 配對。還沒有嗎？[設定 CommaView](/zh-tw/guides/setup)。"
@@ -119,8 +119,12 @@ fixes:
     a: "已經一秒沒有收到新的影格。Live View 會在畫面旁提示，如果影像沒有恢復，它會自行重新連線。"
   - q: "「無法播放這台 comma 的影像」"
     a: "手機上沒有任何影像解碼器能播放它。CommaView 會繼續嘗試。請從「設定」傳送支援回報，讓 CommaView 調查：請看[傳送支援回報](/zh-tw/guides/support-bundle)。"
-related: [overlays, record, browser-view, car-screens]
+related: [navigation, overlays, record, browser-view, car-screens]
 ---
+
+## Live View 中的導航
+
+在首頁從 **要去哪裡？** 開始行程，Live View 就會為您導航：轉彎卡片、以您的語言播報的語音提示，以及在 CommaView 自己的行車畫面中畫在您車道上的箭頭，地圖則融入影像的角落。路線來自您自己的 Stadia Maps 或 Mapbox 金鑰。每一步請看[使用 CommaView 導航](/zh-tw/guides/navigation)。
 
 ## 安全
 

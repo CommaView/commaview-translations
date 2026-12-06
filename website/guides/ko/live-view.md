@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Live View**는 comma의 도로 카메라를 실시간으로, 주행 화면(comma four, comma 3X 또는 CommaView 자체 화면)을 겹쳐서 보여 줍니다. 영상은 인터넷이 아니라 내 네트워크를 통해 comma에서 바로 옵니다."
 parked: true
-updated: 2026-11-27
+updated: 2026-11-28
 needs:
   - title: "CommaView 설정 완료"
     text: "Android 휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
@@ -119,8 +119,12 @@ fixes:
     a: "1초 동안 새 프레임이 오지 않았습니다. Live View가 화면 옆에 이를 표시하고, 영상이 돌아오지 않으면 알아서 다시 연결합니다."
   - q: "“이 comma의 영상을 재생할 수 없습니다”"
     a: "휴대폰의 어떤 비디오 디코더로도 재생할 수 없었습니다. CommaView는 계속 시도합니다. CommaView가 살펴볼 수 있도록 설정에서 지원 신고를 보내 주세요: [지원 신고 보내기](/ko/guides/support-bundle)를 보세요."
-related: [overlays, record, browser-view, car-screens]
+related: [navigation, overlays, record, browser-view, car-screens]
 ---
+
+## Live View의 내비게이션
+
+홈의 **어디로 갈까요?**에서 경로를 시작하면 Live View가 안내합니다. 회전 카드, 내 언어로 나오는 음성 안내, 그리고 CommaView 자체 주행 화면에서는 차선에 그려지는 화살표와 영상 모서리에 겹쳐지는 지도입니다. 경로는 내 Stadia Maps 또는 Mapbox 키로 받습니다. 단계별 안내는 [CommaView로 길 안내 받기](/ko/guides/navigation)를 보세요.
 
 ## 안전
 

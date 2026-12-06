@@ -1,18 +1,18 @@
 ---
-title: "Navigate with your own Stadia Maps key"
-description: "Add your Stadia Maps key, search for a place on Home, pick a route and follow its turn card and spoken prompts in Live View. Send the place to your comma, too."
+title: "Navigate with CommaView"
+description: "Route on your own Stadia Maps or Mapbox key, follow the turn card, spoken prompts and lane chevrons in Live View, and send the place to your comma’s own navigation."
 topic: navigation
 order: 1
 kind: walkthrough
-lede: "**Navigation** guides you to a place in Live View. Search for it on Home with **Where to?**, pick a route, tap **Start**, then follow the turn card and spoken prompts. Routes come from Stadia Maps on your own key, which stays sealed on your phone. Guidance is display only and never controls the car."
+lede: "**Navigation** guides you to a place in Live View. Search for it on Home with **Where to?**, or share it from Google Maps or Apple Maps, pick a route and tap **Start**. Then follow the turn card, the spoken prompts in your language, and the chevrons CommaView paints in your lane, with the map in the video’s corner. Routes come from Stadia Maps, or Mapbox with live traffic, on your own key, sealed on your phone. **Send to comma** hands the place to your fork’s own navigation. Guidance is display only and never controls the car."
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-27
+updated: 2026-11-28
 needs:
   - title: "Signed in"
     text: "CommaView 0.0.167 or later, signed in with your beta account. Navigation isn’t offered signed out."
-  - title: "A Stadia Maps key"
-    text: "An API key from your own Stadia Maps account. Routes are asked for under your account and its terms."
+  - title: "A Stadia Maps key or a Mapbox token"
+    text: "From your own Stadia Maps or Mapbox account. Routes are asked for under your account and its terms. Mapbox’s free tier covers about 100,000 routes a month."
   - title: "Vehicle location on"
     text: "Guidance follows your comma’s GPS. Turn on **Vehicle location** for your comma on Home."
   - title: "Internet on your phone"
@@ -21,10 +21,10 @@ howItWorks:
   - title: "Where to?"
     text: "Finds places near your comma, from OpenStreetMap’s data (Photon)."
     edge: "your key"
-  - title: "Stadia Maps"
-    text: "Plans the routes, asked by your phone with your key. Nothing goes through CommaView."
+  - title: "Stadia Maps or Mapbox"
+    text: "Plans the routes, asked by your phone with your key: Mapbox’s with live traffic. Nothing goes through CommaView."
   - title: "Live View"
-    text: "Guides you from your comma’s position: the turn card, the map and spoken prompts."
+    text: "Guides you from your comma’s position: the turn card, chevrons in your lane, the map and spoken prompts."
 steps:
   - id: open
     title: "Open Maps & navigation"
@@ -35,36 +35,55 @@ steps:
       - target: maps-row
         text: "**Maps & navigation**."
   - id: get-key
-    title: "Get a key from Stadia Maps"
+    title: "Choose Stadia Maps or Mapbox, and get a key"
     body: |
-      Under **Your Stadia Maps key**, **API key** says **Not added**. Tap **Get a key from Stadia Maps**: it opens Stadia’s sign-up in your browser. Sign up, then copy your API key from your Stadia Maps dashboard.
-    screen: settings-maps-navigation
-    pins:
-      - target: own-key-panel
-        text: "**Your Stadia Maps key**: “Routes need your own Stadia Maps key…”"
-      - target: get-key
-        text: "**Get a key from Stadia Maps** opens Stadia’s sign-up."
-      - target: add-key
-        text: "**Add**, once you’ve copied your key."
-    note: "Stadia’s site isn’t pictured: it’s theirs. Its dashboard shows your key’s use, plan and limits."
+      Under **Routing**, **Routes from** chooses who plans your routes: **Stadia Maps** (“OpenStreetMap routes, as before”) or **Mapbox** (“Live traffic, on your own Mapbox token”). Either takes a key from your own account.
+    tabs:
+      - label: "Stadia Maps"
+        body: |
+          Under **Your Stadia Maps key**, **API key** says **Not added**. Tap **Get a key from Stadia Maps**: it opens Stadia’s sign-up in your browser. Sign up, then copy your API key from your Stadia Maps dashboard.
+        screen: settings-maps-navigation
+        pins:
+          - target: own-key-panel
+            text: "**Your Stadia Maps key**: “Routes need your own Stadia Maps key…”"
+          - target: get-key
+            text: "**Get a key from Stadia Maps** opens Stadia’s sign-up."
+          - target: add-key
+            text: "**Add**, once you’ve copied your key."
+        note: "Stadia’s site isn’t pictured: it’s theirs. Its dashboard shows your key’s use, plan and limits."
+      - label: "Mapbox"
+        body: |
+          Choose **Mapbox** under **Routes from**. Tap **Get a Mapbox token**: sign up at mapbox.com, then copy a token from your Mapbox account. A **Public token (pk.)** is for routes here, and for openpilot’s and carrot’s navigation on your comma. A **Secret token (sk.)** is for StarPilot’s navigation on your comma. Its scopes must include Directions.
+        screen: settings-maps-navigation-mapbox
+        note: "Until you add a Mapbox token, routes go to Stadia Maps. **Your Mapbox account** opens account.mapbox.com, for tokens, usage and billing."
   - id: add-key
     title: "Paste it, then Check and save"
     body: |
-      Back in CommaView, tap **Add**. Tap **Paste** to put your key in the field, then **Check and save**. CommaView asks Stadia Maps for one short route between two fixed points, nothing of yours, to check the key: **Checking with Stadia Maps…**. Once it’s taken, **API key** shows it masked, such as **•••• e1f0**.
-    screen: stadia-key-dialog
-    clip: stadia-key
-    pins:
-      - target: key-field
-        text: "**Your Stadia Maps API key**, masked."
-      - target: paste
-        text: "**Paste** from the clipboard."
-      - target: check-and-save
-        text: "**Check and save**."
-    note: "“Kept on this phone only, sealed. Checked with one short route to Stadia Maps before it’s kept.” It’s never in a support bundle or a crash report."
+      Back in CommaView, tap **Add**. Tap **Paste** to put your key in the field, then **Check and save**. CommaView asks for one short route between two fixed points, nothing of yours, to check the key. Once it’s taken, it shows masked, such as **•••• e1f0**.
+    tabs:
+      - label: "Stadia Maps"
+        body: |
+          **Checking with Stadia Maps…**, then **API key** shows your key masked.
+        screen: stadia-key-dialog
+        clip: stadia-key
+        pins:
+          - target: key-field
+            text: "**Your Stadia Maps API key**, masked."
+          - target: paste
+            text: "**Paste** from the clipboard."
+          - target: check-and-save
+            text: "**Check and save**."
+      - label: "Mapbox"
+        body: |
+          Tap **Add** beside **Public token (pk.)**, or **Secret token (sk.)**, paste it and check it: “Mapbox took your key.” A public token pasted into the secret one’s field, or the other way round, is refused before anything is sent.
+        screen: mapbox-token-dialog
+    note: "“Kept on this phone only, sealed. Checked with one short route before it’s kept.” Your keys are never in a support bundle or a crash report, and never go to CommaView."
   - id: where-to
     title: "Tap Where to? on Home"
     body: |
-      Parked, tap **Where to?** on Home, under your comma’s card. Type a place or an address, or tap the microphone to say it. Once you’ve saved them, **Home** and **Work** are one tap away on the card.
+      Parked, tap **Where to?** on Home, under your comma’s card. Type a place or an address, or tap the microphone to say it, in the app’s language: “take me to work” works, and so does “bring mich zur Arbeit”. Once you’ve saved them, **Home** and **Work** are one tap away on the card.
+
+      Found it in Google Maps or Apple Maps already? Share it and choose **Navigate with CommaView**: its route preview opens on Home.
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -102,10 +121,23 @@ steps:
   - id: follow
     title: "Follow it in Live View"
     body: |
-      The turn card shows the next turn: its arrow, the distance, the instruction and the step after it, and when you’ll arrive. A spoken prompt comes about 20 seconds before each turn, another just before it, and one as you arrive. In CommaView’s own onroad screen, chevrons are painted in your lane, and across the turn’s exit.
+      The turn card shows the next turn: its arrow, the distance, the instruction and the step after it, and when you’ll arrive. A spoken prompt comes about 20 seconds before each turn, another just before it, and one as you arrive, in the app’s language and your distance units.
+
+      In CommaView’s own onroad screen, the route is drawn into the road itself: chevrons painted in your lane, and across the turn’s exit, with the map blended into the video’s corner.
 
       Miss a turn and a new route comes within seconds. The trip ends by itself once you’ve arrived and switched off.
     tabs:
+      - label: "CommaView’s screen"
+        body: |
+          With **Onroad screen** set to CommaView’s own, the chevrons show the way in your lane and across the exit, and with **Live View map** set to **In the corner**, the map sits in the video’s corner, so the road stays full width.
+        screen: car-live-view-navigation-corner
+        pins:
+          - target: chevrons
+            text: "Chevrons in your lane, and across the turn’s exit."
+          - target: map-corner
+            text: "The map, blended into the video’s corner."
+          - target: turn-card
+            text: "The turn card."
       - label: "Phone"
         body: |
           Upright, the turn card and the map sit under the video.
@@ -137,14 +169,16 @@ steps:
       Under **Start**, the route preview has **Send to comma** for forks whose own navigation takes a destination: StarPilot, carrotpilot, and openpilot’s navigation (alpha), with sunnypilot’s from it. Other forks don’t show it.
 
       Tap it. CommaView asks first and says what the fork does to driving with its settings now, such as slowing down for turns. Tap **Send**: “Sent to your comma. StarPilot plans its own route there.” The fork routes with its own service, so its route may differ from CommaView’s. **Clear from comma** takes it off again, and ending the trip clears it too.
+
+      Where the fork has nothing to route with yet, **Send your Mapbox key** puts your own Mapbox token on the comma, where the fork reads one: the secret token (sk.) for StarPilot, the public one (pk.) for openpilot’s and carrot’s navigation. It stays on the comma until you clear it. Where openpilot’s navigation (alpha) is off, **Turn on navigation (alpha)** turns it on.
     screen: send-to-comma-dialog
     pins:
       - target: send
         text: "**Send**."
     note: "**Send every trip to this comma**, under Send to comma, sends each trip when you tap Start. It pauses by itself if the fork’s driving settings change, until you agree again."
-check: "In **Maps & navigation**, **API key** shows your key masked, and the route preview says **Routing by Stadia Maps · Guidance is display only and never controls the car.**"
+check: "In **Maps & navigation**, your key shows masked, and the route preview says **Routing by Stadia Maps** or **Routing by Mapbox**, then **Guidance is display only and never controls the car.**"
 fixes:
-  - q: "“Add your own Stadia Maps key to get routes: Settings › Maps & navigation.”"
+  - q: "“Add your own Stadia Maps or Mapbox key to get routes: Settings › Maps & navigation.”"
     a: "No key is kept yet. Tap **Add your key** in the route preview, or follow [steps 2 and 3](#step-get-key). Where to?, search and places work without one."
   - q: "“Stadia Maps didn’t accept this key (401). Check that it’s copied whole from your dashboard.”"
     a: "Copy the key again from your Stadia Maps dashboard, whole, and paste it once more."
@@ -156,6 +190,16 @@ fixes:
     a: "Its credits for this month are used up, or it asked too often just now. Check it in your Stadia Maps dashboard. The app doesn’t ask with it again for five minutes."
   - q: "“Couldn’t reach Stadia Maps to check the key. Check this phone’s internet connection and try again.”"
     a: "Your phone has no internet just now. Try again with mobile data or a Wi‑Fi that reaches the internet."
+  - q: "“Mapbox didn’t accept this key (401). Check that it’s copied whole from your Mapbox account, and that its scopes include Directions.”"
+    a: "Copy the token again from account.mapbox.com, whole, and check that its scopes include Directions."
+  - q: "“That isn’t a Mapbox access token.”"
+    a: "Mapbox tokens start with pk. (public) or sk. (secret). Copy one from your Mapbox account."
+  - q: "“Your Mapbox key is over its limit (429)”"
+    a: "It asked too often, or the account’s usage is used up. Check it at account.mapbox.com."
+  - q: "“StarPilot needs a secret Mapbox token (sk.).”"
+    a: "StarPilot’s navigation reads a secret token. Add one under **Secret token (sk.)** in Settings › Maps & navigation, then tap **Send your Mapbox key** again."
+  - q: "“Your Mapbox key is on your comma. Reboot the comma to use it.”"
+    a: "The fork reads the key when it starts. Reboot the comma, parked, then send the place again."
   - q: "There’s no **Where to?** on Home"
     a: "Navigation is for signed-in members from CommaView 0.0.167. Signed out, or with a pass that doesn’t check out, it isn’t offered. It’s off in mainland China."
   - q: "The turn card says “Vehicle location is off”"
@@ -179,24 +223,26 @@ related: [live-view, car-screens, overlays]
 
 - **Layout**: **Automatic** (beside the video where there’s room, else in the corner), **Beside the video**, or **In the corner**. The comma 3X, comma four, StarPilot and Surround screens always show the map beside the video.
 - **Width beside the video** is set by dragging the divider in Live View. **Reset** puts it back.
+- **In the corner**, in CommaView’s own onroad screen, blends the map into the video’s corner, beside the chevrons in your lane.
 - **Map theme**: **Same as the app** (the default: light maps while CommaView is light, dark while it’s dark), **Auto** (light from sunrise to sunset where your comma is), **Same as the phone**, **Light** or **Dark**. It applies to every map: Live View’s, Home’s location card, Vehicle location and the route preview.
 
 ## Spoken guidance and your places
 
 - **Spoken guidance** turns the prompts off and on. The turn card’s speaker, **Mute guidance voice**, is the same setting.
+- **In your language**: the turn card and the voice follow the app’s language, in German, Spanish, French, Japanese, Korean, Portuguese, Turkish, Ukrainian or Simplified Chinese. The route services have no Thai or Traditional Chinese yet, so guidance there stays in English. A phone without a text-to-speech voice for the language speaks with its English one; the page says how to add one.
 - **Your places**: **Home** and **Work**, and **Recent places**, kept on this phone. **Clear** takes the recent ones off.
 
 ## A place from another app
 
-In Google Maps or another maps app, share a place and choose **Navigate with CommaView**. Its route preview opens on Home, as a saved place’s does.
+In Google Maps or Apple Maps, share a place and choose **Navigate with CommaView**. Its route preview opens on Home, on your comma’s card; an address without a position opens Search with it typed in. Short links (maps.app.goo.gl) are followed to the place first.
 
 ## Mapbox
 
-If your account offers it, Settings › Maps & navigation can route with your own Mapbox token instead of Stadia Maps.
+**Routes from › Mapbox** plans routes with live traffic on your own Mapbox account. Your tokens are kept sealed on your phone and go only to Mapbox and to your own comma’s navigation, never to CommaView. Their use counts against your Mapbox account, under Mapbox’s terms. Clearing a token deletes it from the phone; a token you sent to your comma stays there until you clear it from the comma.
 
 ## Privacy
 
-Your Stadia Maps key is kept on this phone only, sealed, and is never logged or put in a support bundle. Routes go from your phone to Stadia Maps with it; nothing goes to CommaView’s account service. Searches go to Photon, near your comma’s position. Clearing your key, or signing out, takes it off the phone.
+Your Stadia Maps key and Mapbox tokens are kept on this phone only, sealed, and are never logged or put in a support bundle. Routes go from your phone to Stadia Maps or Mapbox with them; nothing goes to CommaView’s account service. Searches go to Photon, near your comma’s position. Clearing your key, or signing out, takes it off the phone.
 
 ## Safety
 

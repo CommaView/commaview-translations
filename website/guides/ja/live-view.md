@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Live View** は、comma の道路カメラをライブで、走行画面（comma four、comma 3X、または CommaView 独自のもの）を重ねて表示します。映像はインターネットではなく、あなた自身のネットワークを通って comma から直接届きます。"
 parked: true
-updated: 2026-11-27
+updated: 2026-11-28
 needs:
   - title: "CommaView のセットアップ済み"
     text: "Android スマートフォンの CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
@@ -119,8 +119,12 @@ fixes:
     a: "1 秒間、新しいフレームが届いていません。Live View は映像の横にそう表示し、映像が戻らなければ自動で再接続します。"
   - q: "「この comma の映像を再生できません」"
     a: "スマートフォンのどの動画デコーダーでも再生できませんでした。CommaView は試行を続けます。CommaView が調べられるよう、設定からサポートに報告を送ってください：[サポートに報告を送る](/ja/guides/support-bundle)をご覧ください。"
-related: [overlays, record, browser-view, car-screens]
+related: [navigation, overlays, record, browser-view, car-screens]
 ---
+
+## Live View でのナビ
+
+ホームの **どこへ行きますか？** から案内を始めると、Live View が案内します。ターンカード、あなたの言語の音声案内、そして CommaView 独自の走行画面では、走行車線に描かれる矢印と、映像の隅に溶け込む地図です。ルートは、ご自身の Stadia Maps または Mapbox のキーで取得します。各ステップは [CommaView でナビを使う](/ja/guides/navigation) をご覧ください。
 
 ## 安全のために
 

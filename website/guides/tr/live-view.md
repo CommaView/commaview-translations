@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Live View**, comma'nızın yol kamerasını canlı olarak, üzerine çizilmiş sürüş ekranıyla gösterir: comma four'unki, comma 3X'inki veya CommaView'un kendisi. Görüntü internetten değil, kendi ağınız üzerinden doğrudan comma'dan gelir."
 parked: true
-updated: 2026-11-27
+updated: 2026-11-28
 needs:
   - title: "CommaView kurulmuş"
     text: "Bir Android telefonda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
@@ -119,8 +119,12 @@ fixes:
     a: "Bir saniyedir yeni kare gelmedi. Live View bunu görüntünün yanında söyler ve video geri gelmezse kendiliğinden yeniden bağlanır."
   - q: "“Bu comma'nın videosu oynatılamıyor”"
     a: "Telefonun video kod çözücülerinden hiçbiri oynatamadı. CommaView denemeye devam eder. CommaView'un inceleyebilmesi için Ayarlar'dan bir destek raporu gönderin: [Destek raporu gönderin](/tr/guides/support-bundle) sayfasına bakın."
-related: [overlays, record, browser-view, car-screens]
+related: [navigation, overlays, record, browser-view, car-screens]
 ---
+
+## Live View'da navigasyon
+
+Ana sayfa'da **Nereye?** ile bir yolculuk başlatın, Live View size yol göstersin: dönüş kartı, kendi dilinizde sesli komutlar ve CommaView'un kendi sürüş ekranında, harita videonun köşesine harmanlanmış olarak şeridinize çizilen oklar. Rotalar kendi Stadia Maps veya Mapbox anahtarınızla gelir. Her adım için [CommaView ile yol tarifi alın](/tr/guides/navigation) sayfasına bakın.
 
 ## Güvenlik
 
