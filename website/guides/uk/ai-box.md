@@ -114,6 +114,8 @@ blogPost: android-ai-box-commaview
 
 [Найкращі Android AI box для CommaView](/blog/android-ai-box-commaview) порівнює бокси, які варто купувати. У Tesla немає CarPlay чи Android Auto: використовуйте натомість [Browser View](/uk/guides/browser-view).
 
+Купуєте коробку Carlinkit чи Ottocast? [Власний магазин Carlinkit](https://carlinkitmall.com/?ref=Rhyno_Tech) і [магазин Ottocast](https://www.ottocast.com/Rhyno_Tech) — наші реферальні посилання: якщо купите там, CommaView отримає комісію, без додаткових витрат для вас.
+
 Перш ніж оновлювати середовище виконання comma, оновіть CommaView на боксі, як і на кожному пристрої, що дивиться ваш comma.
 
 ## Безпека

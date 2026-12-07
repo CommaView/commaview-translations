@@ -17,6 +17,8 @@ Aracınızda fabrika çıkışlı **kablolu** CarPlay veya Android Auto varsa bi
 
 Çoğu kişi için kısa cevap: 8 GB RAM'li bir **Carlinkit TBox Plus** veya **TBox Ambient** ya da bir **Ottocast P3 Pro**. En hızlı kutu için **Carlinkit TBox Ultra**. Bütçe daha kısıtlıysa aracınızda kablolu CarPlay varsa **Ottocast P3 Lite**, yalnızca Android Auto varsa **Carlinkit TBox Mini S**. Zaten sonradan takılmış bir Android teybiniz mi var? CommaView'u kendisi çalıştırabilir: bkz. [Android multimedya üniteleri](#zaten-bir-android-multimedya-üniteniz-var-mı). Kapalı sistemli “video” adaptörlerini, düz kablosuz CarPlay adaptörlerini ve taşınabilir CarPlay ekranlarını atlayın: CommaView bunlara yüklenemez.
 
+**Carlinkit ya da Ottocast kutusu mu alacaksınız?** [Carlinkit'in kendi mağazası](https://carlinkitmall.com/?ref=Rhyno_Tech) ve [Ottocast'inki](https://www.ottocast.com/Rhyno_Tech) yönlendirme bağlantılarımızdır: oradan alırsanız CommaView, size ek maliyet olmadan komisyon kazanır. Seçtiğimiz kutuları değiştirmez.
+
 Bu rehber, Kasım 2026 itibarıyla CommaView'un bir kutudan neye ihtiyaç duyduğunu anlatıyor. CommaView ekibi henüz bir AI box ile sürüş yapmadı; bu yüzden aşağıdakilerin hiçbiri [test edilmiş donanım](/tr/guides/car-screens#test-edilen-donanım) listemizde değil. Bunlar üreticilerin yayımladığı bilgiler; CommaView'un çalıştığı cihazdan beklentileriyle karşılaştırıldı. CommaView'u birinde çalıştırırsanız [nasıl gittiğini bize anlatın](/tr/guides/car-screens#araç-ekranınızı-bize-anlatın).
 
 ## Neden doğrudan telefonunuzdan CarPlay veya Android Auto kullanmıyorsunuz?

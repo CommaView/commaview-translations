@@ -17,6 +17,8 @@ draft: false
 
 對大多數人來說，簡短的答案是：8 GB 記憶體的 **Carlinkit TBox Plus** 或 **TBox Ambient**，或是 **Ottocast P3 Pro**。想要最快的盒子，選 **Carlinkit TBox Ultra**。預算比較緊的話，如果車子有有線 CarPlay，選 **Ottocast P3 Lite**；如果只有 Android Auto，選 **Carlinkit TBox Mini S**。已經裝了副廠 Android 車機？它本身就能執行 CommaView：請看 [Android 車機](#already-have-an-android-head-unit)。系統封閉的「影音」盒、一般的無線 CarPlay 轉接器和攜帶式 CarPlay 螢幕都不要買：CommaView 無法安裝在它們上面。
 
+**要買 Carlinkit 或 Ottocast 盒子？**[Carlinkit 官方商店](https://carlinkitmall.com/?ref=Rhyno_Tech)和 [Ottocast 官方商店](https://www.ottocast.com/Rhyno_Tech)是我們的推薦連結：在那裡購買，CommaView 會獲得佣金，你不用多付錢。這不影響我們推薦哪些盒子。
+
 本指南說明截至 2026 年 11 月，CommaView 對盒子有哪些要求。CommaView 團隊還沒有搭配 AI 盒實際上路，所以以下沒有任何一款在我們的[測試過的硬體](/zh-tw/guides/car-screens#測試過的硬體)清單上。這些內容來自廠商公布的資訊，並對照了 CommaView 對執行裝置的要求。如果您在某款盒子上執行了 CommaView，[請告訴我們結果如何](/zh-tw/guides/car-screens#告訴我們您的車用螢幕)。
 
 ## 為什麼不直接在手機上用 CarPlay 或 Android Auto？

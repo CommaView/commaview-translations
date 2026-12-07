@@ -17,6 +17,8 @@ draft: false
 
 간단히 말해 대부분의 사람에게는 RAM 8 GB의 **Carlinkit TBox Plus**나 **TBox Ambient**, 또는 **Ottocast P3 Pro**를 권합니다. 가장 빠른 박스는 **Carlinkit TBox Ultra**입니다. 예산이 빠듯하다면, 차에 유선 CarPlay가 있으면 **Ottocast P3 Lite**, Android Auto만 있으면 **Carlinkit TBox Mini S**입니다. 이미 애프터마켓 Android 오디오가 있나요? 그 자체로 CommaView를 실행할 수 있습니다. [Android 헤드 유닛](#이미-android-헤드-유닛이-있나요)을 참고하세요. 폐쇄형 시스템의 “동영상” 어댑터, 단순 무선 CarPlay 어댑터, 휴대용 CarPlay 화면은 피하세요. CommaView를 설치할 수 없습니다.
 
+**Carlinkit나 Ottocast 박스를 사시나요?** [Carlinkit 공식 스토어](https://carlinkitmall.com/?ref=Rhyno_Tech)와 [Ottocast 공식 스토어](https://www.ottocast.com/Rhyno_Tech)는 저희 추천 링크입니다. 여기서 구매하면 추가 비용 없이 CommaView가 수수료를 받습니다. 추천하는 박스는 달라지지 않습니다.
+
 이 가이드는 2026년 11월 기준으로 CommaView가 박스에 요구하는 것을 다룹니다. CommaView 팀은 아직 AI 박스로 주행해 보지 않았으므로, 아래의 어느 것도 [테스트한 하드웨어](/ko/guides/car-screens#테스트한-하드웨어) 목록에 없습니다. 제조사가 공개한 정보를 CommaView가 실행되는 기기에 요구하는 조건과 맞춰 본 것입니다. 직접 CommaView를 실행해 보셨다면 [결과를 알려 주세요](/ko/guides/car-screens#차량-화면에-대해-알려-주세요).
 
 ## 휴대폰의 CarPlay나 Android Auto를 쓰면 안 되나요?

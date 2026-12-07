@@ -114,6 +114,8 @@ Mağazalar aynı adla oldukça farklı dört şey satar. Yalnızca biri CommaVie
 
 [CommaView için en iyi Android AI box'lar](/blog/android-ai-box-commaview), almaya değer kutuları karşılaştırır. Tesla'da CarPlay veya Android Auto yoktur: bunun yerine [Browser View](/tr/guides/browser-view) kullanın.
 
+Carlinkit ya da Ottocast kutusu mu alacaksınız? [Carlinkit'in kendi mağazası](https://carlinkitmall.com/?ref=Rhyno_Tech) ve [Ottocast'inki](https://www.ottocast.com/Rhyno_Tech) yönlendirme bağlantılarımızdır: oradan alırsanız CommaView, size ek maliyet olmadan komisyon kazanır.
+
 comma'nızın çalışma ortamını güncellediğinizde, comma'nızı izleyen her cihazda olduğu gibi önce kutudaki CommaView'u güncelleyin.
 
 ## Güvenlik

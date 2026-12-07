@@ -17,6 +17,8 @@ If your car has factory **wired** CarPlay or Android Auto, an **Android AI box**
 
 The short answer, for most people: a **Carlinkit TBox Plus** or **TBox Ambient** with 8 GB of RAM, or an **Ottocast P3 Pro**. For the fastest box, the **Carlinkit TBox Ultra**. On a tighter budget, the **Ottocast P3 Lite** if your car has wired CarPlay, or a **Carlinkit TBox Mini S** if it has only Android Auto. Already have an aftermarket Android stereo? It can run CommaView itself: see [Android head units](#already-have-an-android-head-unit). Skip the “video” adapters with a closed system, plain wireless CarPlay adapters and portable CarPlay screens: CommaView can’t install on them.
 
+**Buying a Carlinkit or Ottocast box?** [Carlinkit’s own store](https://carlinkitmall.com/?ref=Rhyno_Tech) and [Ottocast’s](https://www.ottocast.com/Rhyno_Tech) are our referral links: buy there and CommaView earns a commission, at no extra cost to you. It doesn’t change which boxes we pick.
+
 This guide is about what CommaView needs from a box, as of November 2026. The CommaView team hasn’t driven with an AI box yet, so nothing below is on our [tested hardware](/guides/car-screens#tested-hardware) list. It’s what the makers publish, checked against what CommaView asks of the device it runs on. If you run CommaView on one, [tell us how it went](/guides/car-screens#tell-us-about-your-car-screen).
 
 ## Why not just use CarPlay or Android Auto from your phone?

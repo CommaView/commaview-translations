@@ -17,6 +17,8 @@ draft: false
 
 手短に言えば、たいていの人には RAM 8 GB の **Carlinkit TBox Plus** か **TBox Ambient**、または **Ottocast P3 Pro** がおすすめです。いちばん速いのは **Carlinkit TBox Ultra**。予算を抑えるなら、車に有線 CarPlay があれば **Ottocast P3 Lite**、Android Auto しかなければ **Carlinkit TBox Mini S** です。すでに社外の Android カーオーディオをお持ちなら、それ自体で CommaView を動かせます。[Android カーナビ](#android-カーナビをすでにお持ちですか)をご覧ください。閉じたシステムの「動画」アダプター、ただのワイヤレス CarPlay アダプター、ポータブル CarPlay 画面は避けてください。CommaView をインストールできません。
 
+**Carlinkit か Ottocast のボックスを買うなら:** [Carlinkit の公式ストア](https://carlinkitmall.com/?ref=Rhyno_Tech)と [Ottocast の公式ストア](https://www.ottocast.com/Rhyno_Tech)は私たちの紹介リンクです。そこで購入すると、あなたの負担なしで CommaView に手数料が入ります。おすすめの選び方は変わりません。
+
 このガイドは、2026 年 11 月時点で CommaView がボックスに求めるものについて書いています。CommaView チームはまだ AI ボックスで運転したことがないので、以下のどれも[テスト済みのハードウェア](/ja/guides/car-screens#テスト済みのハードウェア)の一覧には入っていません。メーカーが公開している情報を、CommaView が動作するデバイスに求める条件と照らし合わせたものです。実際に CommaView を動かしたら、[結果を教えてください](/ja/guides/car-screens#車の画面について教えてください)。
 
 ## スマートフォンの CarPlay や Android Auto ではだめなのか

@@ -17,6 +17,8 @@ Si votre voiture a CarPlay ou Android Auto **filaire** d'origine, un **boîtier 
 
 La réponse courte, pour la plupart : un **Carlinkit TBox Plus** ou un **TBox Ambient** avec 8 Go de RAM, ou un **Ottocast P3 Pro**. Pour le boîtier le plus rapide, le **Carlinkit TBox Ultra**. Avec un budget plus serré, l'**Ottocast P3 Lite** si votre voiture a CarPlay filaire, ou un **Carlinkit TBox Mini S** si elle n'a qu'Android Auto. Vous avez déjà un autoradio Android de seconde monte ? Il peut faire tourner CommaView lui-même : voir [systèmes multimédias Android](#vous-avez-déjà-un-système-multimédia-android). Évitez les adaptateurs « vidéo » à système fermé, les simples adaptateurs CarPlay sans fil et les écrans CarPlay portables : CommaView ne peut pas s'y installer.
 
+**Vous achetez un boîtier Carlinkit ou Ottocast ?** [La boutique officielle de Carlinkit](https://carlinkitmall.com/?ref=Rhyno_Tech) et [celle d’Ottocast](https://www.ottocast.com/Rhyno_Tech) sont nos liens de parrainage : en y achetant, vous faites gagner une commission à CommaView, sans surcoût pour vous. Cela ne change rien à nos choix.
+
 Ce guide porte sur ce dont CommaView a besoin d'un boîtier, en date de novembre 2026. L'équipe CommaView n'a pas encore roulé avec un boîtier IA : rien ci-dessous ne figure donc sur notre liste de [matériel testé](/fr/guides/car-screens#matériel-testé). C'est ce que publient les fabricants, confronté à ce que CommaView demande à l'appareil sur lequel il tourne. Si vous utilisez CommaView sur l'un d'eux, [dites-nous comment ça s'est passé](/fr/guides/car-screens#parlez-nous-de-votre-écran-de-voiture).
 
 ## Pourquoi ne pas simplement utiliser CarPlay ou Android Auto depuis votre téléphone ?
