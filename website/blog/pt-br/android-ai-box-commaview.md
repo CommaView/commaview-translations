@@ -127,7 +127,7 @@ O que os fabricantes publicam, novembro de 2026. Os fabricantes trocam chips e m
 
 ## Já tem uma central multimídia Android?
 
-Se o seu carro tem um som Android de pós-venda (uma central multimídia), ela mesma roda o CommaView: não precisa de caixa, e a imagem não passa pelo CarPlay no caminho até a tela. A equipe do CommaView dirige com duas, que estão na nossa lista de [hardware testado](/pt-br/guides/car-screens#hardware-testado), e os membros rodam o CommaView em muitas outras. Como numa caixa, o que se confere é o chip, em Configurações › Sobre ou no anúncio.
+Se o seu carro tem um som Android de pós-venda (uma central multimídia), ela mesma roda o CommaView: não precisa de caixa, e a imagem não passa pelo CarPlay no caminho até a tela. A equipe do CommaView dirige com duas, que estão na nossa lista de [hardware testado](/pt-br/guides/car-screens#hardware-testado), e os membros rodam o CommaView em muitas outras. Como numa caixa, o que se confere é o chip, em Configurações › Sobre ou no anúncio. Pensando em trocar o som de fábrica por uma? [Centrais multimídia Android para o CommaView](/blog/android-head-unit-commaview) explica o que comprar, e mostra a Dasaita do nosso RAV4.
 
 <figure class="post-figure">
 <img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="O Live View do CommaView ocupando uma tela de carro larga numa viagem real: a barra de controles do lado do motorista, a trajetória desenhada em verde-azulado na faixa, o veículo à frente marcado com a distância e o bloco de velocidade.">

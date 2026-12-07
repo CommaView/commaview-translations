@@ -127,7 +127,7 @@ Tesla에는 CarPlay도 Android Auto도 없으므로 어떤 AI 박스도 작동�
 
 ## 이미 Android 헤드 유닛이 있나요?
 
-차에 애프터마켓 Android 오디오(헤드 유닛)가 있다면 그 자체로 CommaView를 실행합니다. 박스가 필요 없고, 영상이 CarPlay를 거쳐 화면에 가지도 않습니다. CommaView 팀은 두 대로 주행하며, [테스트한 하드웨어](/ko/guides/car-screens#테스트한-하드웨어) 목록에 있습니다. 회원들은 훨씬 많은 기종에서 CommaView를 씁니다. 박스와 마찬가지로 확인할 것은 칩이며, 헤드 유닛 설정의 기기 정보나 판매 페이지에서 알 수 있습니다.
+차에 애프터마켓 Android 오디오(헤드 유닛)가 있다면 그 자체로 CommaView를 실행합니다. 박스가 필요 없고, 영상이 CarPlay를 거쳐 화면에 가지도 않습니다. CommaView 팀은 두 대로 주행하며, [테스트한 하드웨어](/ko/guides/car-screens#테스트한-하드웨어) 목록에 있습니다. 회원들은 훨씬 많은 기종에서 CommaView를 씁니다. 박스와 마찬가지로 확인할 것은 칩이며, 헤드 유닛 설정의 기기 정보나 판매 페이지에서 알 수 있습니다. 순정 오디오를 헤드 유닛으로 바꿀 생각이신가요? [CommaView용 Android 헤드 유닛](/blog/android-head-unit-commaview)에서 무엇을 사야 할지와 저희 RAV4의 Dasaita를 다룹니다.
 
 <figure class="post-figure">
 <img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="실제 주행 중 넓은 차량 화면을 가득 채운 CommaView의 Live View: 운전석 쪽의 조작 버튼 레일, 차선 안에 청록색으로 그린 경로, 거리와 함께 상자로 표시한 앞차, 속도 클러스터.">
@@ -160,7 +160,7 @@ Tesla에는 CarPlay도 Android Auto도 없으므로 어떤 AI 박스도 작동�
 2. **CommaView를 설치하세요.** 박스의 브라우저에서 초대받은 이메일로 my.commaview.com에 로그인하고 Get the app에서 CommaView를 내려받으세요. 이번 설치에만 브라우저의 설치를 허용하고, 끝나면 다시 끄세요.
 3. **박스와 comma를 같은 네트워크에 연결하세요.** 박스의 핫스팟을 켜고 comma를 연결하거나, 둘 다 휴대폰 핫스팟에 연결하거나, comma의 핫스팟(openpilot에서는 테더링이라고 합니다)을 켜고 박스에서 연결하세요.
 4. **박스를 comma와 페어링하세요.** 휴대폰에서 이미 그 comma와 CommaView를 쓰고 있다면, 휴대폰에서 comma의 장치 설정을 열고 다른 휴대폰 페어링 › 다른 휴대폰 추가 › **초대 코드 표시**를 누른 다음, 박스에서 코드를 입력하거나 QR 코드를 스캔하세요.
-5. **화면에 맞추세요.** CommaView 0.0.166 이상에서는 차가 화면을 잘라 내면 화면 가장자리를 설정하고, 운전하기 전에 Live View가 재생되는지 확인하세요. 설정 › 디스플레이 › Live View 여는 중에서 박스가 켜질 때 CommaView를 열고, comma가 연결되면 바로 Live View로 들어가게 할 수 있습니다.
+5. **화면에 맞추세요.** CommaView 0.0.166 이상에서는 차가 화면을 잘라 내면 화면 가장자리를 설정하고, 운전하기 전에 Live View가 재생되는지 확인하세요. 설정 › 디스플레이 › **Live View를 열 때** 항목에서 박스가 켜질 때 CommaView를 열고, comma가 연결되면 바로 Live View로 들어가게 할 수 있습니다.
 
 comma의 런타임을 업데이트할 때는 comma를 보는 다른 모든 기기처럼 박스의 CommaView를 먼저 업데이트하세요.
 

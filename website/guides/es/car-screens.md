@@ -182,7 +182,7 @@ Pantallas del coche con las que el equipo de CommaView ha conducido. CommaView d
 | Dispositivo | Tipo | Qué comprobamos |
 | --- | --- | --- |
 | **Pantalla del coche Doro** (Qualcomm QCM6125, Android 13, 1280 × 720) | Pantalla del coche | Live View en trayectos urbanos (octubre de 2026). |
-| **Pantalla del coche Dasaita de 10,2″** (1280 × 720, en un Toyota RAV4) | Pantalla del coche | Live View conduciendo; subida de grabaciones, estacionado. |
+| **Pantalla del coche Dasaita de 10,2″** (1280 × 720, en un Toyota RAV4 de 2013–2018; [más](/blog/android-head-unit-commaview)) | Pantalla del coche | Live View conduciendo; subida de grabaciones, estacionado. |
 
 **Ayúdanos a probar.** Cada pantalla del coche es distinta. Si usas CommaView en una pantalla del coche o una AI box, [cuéntanos cómo te fue](#cuéntanos-sobre-tu-pantalla-del-coche) y la añadiremos aquí cuando la hayamos comprobado.
 

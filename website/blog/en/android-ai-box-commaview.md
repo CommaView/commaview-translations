@@ -127,7 +127,7 @@ What the makers publish, November 2026. Makers change chips and memory between b
 
 ## Already have an Android head unit?
 
-If your car has an aftermarket Android stereo (a head unit), it runs CommaView itself: no box needed, and the picture doesn’t go through CarPlay on its way to the screen. The CommaView team drives with two, on our [tested hardware](/guides/car-screens#tested-hardware) list, and members run CommaView on many more. As with a box, the chip is what to check, in Settings › About or on the listing.
+If your car has an aftermarket Android stereo (a head unit), it runs CommaView itself: no box needed, and the picture doesn’t go through CarPlay on its way to the screen. The CommaView team drives with two, on our [tested hardware](/guides/car-screens#tested-hardware) list, and members run CommaView on many more. As with a box, the chip is what to check, in Settings › About or on the listing. Thinking of replacing your factory stereo with one? [Android head units for CommaView](/blog/android-head-unit-commaview) covers what to buy, and the Dasaita in our RAV4.
 
 <figure class="post-figure">
 <img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="CommaView’s Live View filling a wide car screen on a real drive: the controls rail on the driver’s side, the path drawn in teal in its lane, the car ahead boxed with its distance, and the speed cluster.">

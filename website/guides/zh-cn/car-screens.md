@@ -182,7 +182,7 @@ CommaView 团队实际开车用过的车载屏幕。CommaView 应该能在任何
 | 设备 | 类型 | 我们检查了什么 |
 | --- | --- | --- |
 | **Doro 车机**（Qualcomm QCM6125，Android 13，1280 × 720） | 车机 | 城市道路行驶中的 Live View（2026 年 10 月）。 |
-| **Dasaita 10.2″ 车机**（1280 × 720，装在 Toyota RAV4 上） | 车机 | 行驶中的 Live View；停车时的录像上传。 |
+| **Dasaita 10.2″ 车机**（1280 × 720，装在 2013–2018 款 Toyota RAV4 上；[详情](/blog/android-head-unit-commaview)） | 车机 | 行驶中的 Live View；停车时的录像上传。 |
 
 **帮我们测试。** 每块车载屏幕都不一样。如果您在车机或盒子上运行 CommaView，请[告诉我们效果如何](#告诉我们您的车载屏幕)，我们核实后会把它加到这里。
 

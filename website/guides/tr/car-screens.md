@@ -182,7 +182,7 @@ CommaView ekibinin sürüş yaptığı araç ekranları. CommaView Android 8 vey
 | Cihaz | Tür | Ne kontrol ettik |
 | --- | --- | --- |
 | **Doro multimedya ünitesi** (Qualcomm QCM6125, Android 13, 1280 × 720) | Multimedya ünitesi | Şehir sürüşlerinde Live View (Ekim 2026). |
-| **Dasaita 10.2″ multimedya ünitesi** (1280 × 720, bir Toyota RAV4'te) | Multimedya ünitesi | Sürerken Live View; park hâlinde kayıt yüklemeleri. |
+| **Dasaita 10.2″ multimedya ünitesi** (1280 × 720, 2013–2018 model bir Toyota RAV4'te; [daha fazlası](/blog/android-head-unit-commaview)) | Multimedya ünitesi | Sürerken Live View; park hâlinde kayıt yüklemeleri. |
 
 **Test etmemize yardım edin.** Her araç ekranı farklıdır. CommaView'u bir multimedya ünitesinde veya kutuda çalıştırıyorsanız [nasıl gittiğini bize anlatın](#araç-ekranınızı-bize-anlatın), kontrol ettikten sonra buraya ekleyelim.
 
