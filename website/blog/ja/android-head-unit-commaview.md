@@ -60,7 +60,7 @@ Dasaita は特定の車向けの Android カーナビを作っており、それ
 ほかの車にお乗りですか？ Dasaita はほかの多くの車向けにも機種を作っています。[公式ストア](https://www.dasaita.com/?ref=Rhyno_Tech)で車種と年式を検索し、チップ、メモリー、ハーネスを同じように確かめてください。
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="実際の走行中、横長の車の画面いっぱいに表示された CommaView の Live View。運転席側に操作ボタンのレール、車線内にティール色で描かれた走行経路、距離付きの枠で囲まれた先行車、速度のクラスター。">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="実際の走行中、横長の車の画面いっぱいに表示された CommaView の Live View。運転席側に操作ボタンのレール、車線内にティール色で描かれた走行経路、距離付きの枠で囲まれた先行車、速度のクラスター。">
 <figcaption>実際の走行中、ダッシュボードの横長の画面に表示した Live View。カーナビは自身で描画し、画面の解像度を最大限に生かします。</figcaption>
 </figure>
 

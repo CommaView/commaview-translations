@@ -60,7 +60,7 @@ Dasaita는 특정 차종용 Android 헤드 유닛을 만들며, 각 제품에는
 다른 차를 타시나요? Dasaita는 다른 많은 차종용 제품도 만듭니다. [공식 스토어](https://www.dasaita.com/?ref=Rhyno_Tech)에서 차종과 연식을 검색하고, 칩, 메모리, 하네스를 같은 방식으로 확인하세요.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="실제 주행 중 넓은 차량 화면을 가득 채운 CommaView의 Live View: 운전석 쪽의 조작 버튼 레일, 차선 안에 청록색으로 그린 경로, 거리와 함께 상자로 표시한 앞차, 속도 클러스터.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="실제 주행 중 넓은 차량 화면을 가득 채운 CommaView의 Live View: 운전석 쪽의 조작 버튼 레일, 차선 안에 청록색으로 그린 경로, 거리와 함께 상자로 표시한 앞차, 속도 클러스터.">
 <figcaption>실제 주행 중 대시보드의 넓은 화면에 띄운 Live View. 헤드 유닛은 직접 그려, 화면 해상도를 최대한 살립니다.</figcaption>
 </figure>
 

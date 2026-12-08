@@ -130,7 +130,7 @@ Tesla에는 CarPlay도 Android Auto도 없으므로 어떤 AI 박스도 작동�
 차에 애프터마켓 Android 오디오(헤드 유닛)가 있다면 그 자체로 CommaView를 실행합니다. 박스가 필요 없고, 영상이 CarPlay를 거쳐 화면에 가지도 않습니다. CommaView 팀은 두 대로 주행하며, [테스트한 하드웨어](/ko/guides/car-screens#테스트한-하드웨어) 목록에 있습니다. 회원들은 훨씬 많은 기종에서 CommaView를 씁니다. 박스와 마찬가지로 확인할 것은 칩이며, 헤드 유닛 설정의 기기 정보나 판매 페이지에서 알 수 있습니다. 순정 오디오를 헤드 유닛으로 바꿀 생각이신가요? [CommaView용 Android 헤드 유닛](/blog/android-head-unit-commaview)에서 무엇을 사야 할지와 저희 RAV4의 Dasaita를 다룹니다.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="실제 주행 중 넓은 차량 화면을 가득 채운 CommaView의 Live View: 운전석 쪽의 조작 버튼 레일, 차선 안에 청록색으로 그린 경로, 거리와 함께 상자로 표시한 앞차, 속도 클러스터.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="실제 주행 중 넓은 차량 화면을 가득 채운 CommaView의 Live View: 운전석 쪽의 조작 버튼 레일, 차선 안에 청록색으로 그린 경로, 거리와 함께 상자로 표시한 앞차, 속도 클러스터.">
 <figcaption>실제 주행 중 대시보드의 넓은 화면에 띄운 Live View. 헤드 유닛은 바로 보여 주고, AI 박스를 거치면 차량 화면에 같은 영상이 약간 덜 선명하게 나옵니다.</figcaption>
 </figure>
 

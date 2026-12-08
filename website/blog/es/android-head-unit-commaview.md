@@ -60,7 +60,7 @@ Dasaita fabrica pantallas del coche Android para coches concretos, cada una con 
 ¿Conduces otro coche? Dasaita fabrica unidades para muchos otros coches: busca tu coche y su año en [su tienda](https://www.dasaita.com/?ref=Rhyno_Tech), y comprueba el chip, la memoria y el arnés de la misma forma.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Live View de CommaView ocupando una pantalla del coche ancha en un viaje real: la barra de controles en el lado del conductor, la trayectoria dibujada en verde azulado en su carril, el vehículo delantero enmarcado con su distancia y el bloque de velocidad.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Live View de CommaView ocupando una pantalla del coche ancha en un viaje real: la barra de controles en el lado del conductor, la trayectoria dibujada en verde azulado en su carril, el vehículo delantero enmarcado con su distancia y el bloque de velocidad.">
 <figcaption>Live View en una pantalla ancha del salpicadero, en un viaje real. Una pantalla del coche lo dibuja ella misma, con toda la nitidez de su pantalla.</figcaption>
 </figure>
 

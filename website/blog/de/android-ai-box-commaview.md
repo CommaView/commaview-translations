@@ -130,7 +130,7 @@ Was die Hersteller angeben, November 2026. Hersteller wechseln Chips und Speiche
 Wenn Ihr Auto ein nachgerüstetes Android-Radio (ein Infotainment) hat, läuft CommaView direkt darauf: keine Box nötig, und das Bild geht auf dem Weg zum Bildschirm nicht durch CarPlay. Das CommaView-Team fährt mit zweien, die auf unserer Liste [getesteter Hardware](/de/guides/car-screens#getestete-hardware) stehen, und Mitglieder nutzen CommaView auf vielen weiteren. Wie bei einer Box ist der Chip das, was Sie prüfen sollten, unter Einstellungen › Über oder im Angebot. Sie denken daran, Ihr Werksradio durch eines zu ersetzen? [Android-Infotainments für CommaView](/blog/android-head-unit-commaview) zeigt, was Sie kaufen sollten, und das Dasaita in unserem RAV4.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Live View von CommaView füllt einen breiten Bildschirm im Auto bei einer echten Fahrt: die Leiste mit den Bedienelementen auf der Fahrerseite, der Fahrpfad in Türkis auf seiner Spur, das Vorderfahrzeug mit seinem Abstand umrahmt und der Block mit der Geschwindigkeit.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Live View von CommaView füllt einen breiten Bildschirm im Auto bei einer echten Fahrt: die Leiste mit den Bedienelementen auf der Fahrerseite, der Fahrpfad in Türkis auf seiner Spur, das Vorderfahrzeug mit seinem Abstand umrahmt und der Block mit der Geschwindigkeit.">
 <figcaption>Live View auf einem breiten Bildschirm im Armaturenbrett, bei einer echten Fahrt. Ein Infotainment zeigt es direkt; über eine AI-Box zeigt der Bildschirm des Autos dasselbe, etwas weicher.</figcaption>
 </figure>
 

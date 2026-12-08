@@ -60,7 +60,7 @@ Dasaita belirli araçlar için Android multimedya üniteleri yapıyor; her biri 
 Başka bir araç mı kullanıyorsunuz? Dasaita başka birçok araç için ünite yapıyor: [mağazasında](https://www.dasaita.com/?ref=Rhyno_Tech) aracınızı ve model yılını arayın; yongayı, belleği ve kablo demetini aynı şekilde kontrol edin.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Gerçek bir sürüşte geniş bir araç ekranını dolduran CommaView Live View'u: sürücü tarafında denetim şeridi, şeridinde camgöbeği renkte çizilmiş yol, mesafesiyle çerçeve içine alınmış öndeki araç ve hız kümesi.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Gerçek bir sürüşte geniş bir araç ekranını dolduran CommaView Live View'u: sürücü tarafında denetim şeridi, şeridinde camgöbeği renkte çizilmiş yol, mesafesiyle çerçeve içine alınmış öndeki araç ve hız kümesi.">
 <figcaption>Gerçek bir sürüşte geniş bir gösterge paneli ekranında Live View. Bir multimedya ünitesi onu kendisi çizer, ekranının tam netliğinde.</figcaption>
 </figure>
 

@@ -132,7 +132,7 @@ Tesla 沒有 CarPlay 或 Android Auto，所以任何 AI 盒都不能用。不過
 如果您的車裝了副廠 Android 車機，它本身就能執行 CommaView：不需要盒子，畫面也不必經過 CarPlay 才到螢幕上。CommaView 團隊開車時用的兩台，都在我們的[測試過的硬體](/zh-tw/guides/car-screens#測試過的硬體)清單上，會員們還在更多車機上執行 CommaView。和盒子一樣，要確認的是晶片，可以在 設定 › 關於 或商品頁面查看。想用車機取代原廠音響？[CommaView 的 Android 車機](/blog/android-head-unit-commaview) 介紹了該買什麼，以及我們 RAV4 上的 Dasaita。
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="CommaView 的 Live View 在一次真實行程中填滿寬幅車上螢幕：控制列在駕駛座那一側，路徑以藍綠色畫在車道內，前車以框線標出並附上距離，還有車速儀表區。">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="CommaView 的 Live View 在一次真實行程中填滿寬幅車上螢幕：控制列在駕駛座那一側，路徑以藍綠色畫在車道內，前車以框線標出並附上距離，還有車速儀表區。">
 <figcaption>真實行程中，寬幅嵌入式螢幕上的 Live View。車機會直接顯示它；透過 AI 盒時，車上螢幕顯示的內容相同，只是稍微柔和一點。</figcaption>
 </figure>
 

@@ -60,7 +60,7 @@ Dasaita ผลิตจอในรถ Android สำหรับรถเฉพ
 ขับรถรุ่นอื่นอยู่ใช่ไหม? Dasaita ผลิตจอสำหรับรถอีกหลายรุ่น: ค้นหารถและปีของคุณใน[ร้านค้าของ Dasaita](https://www.dasaita.com/?ref=Rhyno_Tech) แล้วตรวจชิป หน่วยความจำ และชุดสายไฟแบบเดียวกัน
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Live View ของ CommaView เต็มจอรถแบบกว้างในการขับจริง: แถบปุ่มควบคุมอยู่ฝั่งคนขับ เส้นทางวาดเป็นสีเขียวอมฟ้าในเลน รถคันหน้ามีกรอบพร้อมระยะห่าง และกลุ่มแสดงความเร็ว">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Live View ของ CommaView เต็มจอรถแบบกว้างในการขับจริง: แถบปุ่มควบคุมอยู่ฝั่งคนขับ เส้นทางวาดเป็นสีเขียวอมฟ้าในเลน รถคันหน้ามีกรอบพร้อมระยะห่าง และกลุ่มแสดงความเร็ว">
 <figcaption>Live View บนจอในคอนโซลแบบกว้าง ในการขับจริง จอในรถวาดภาพเอง คมชัดเต็มที่ตามจอ</figcaption>
 </figure>
 

@@ -130,7 +130,7 @@ Tesla には CarPlay も Android Auto もないので、どの AI ボックス�
 車に社外の Android カーオーディオ（カーナビ）が付いていれば、それ自体で CommaView が動きます。ボックスは不要で、映像が CarPlay を経由して画面に届くこともありません。CommaView チームは 2 台で運転しており、[テスト済みのハードウェア](/ja/guides/car-screens#テスト済みのハードウェア)の一覧に載っています。メンバーはもっと多くの機種で CommaView を動かしています。ボックスと同じく、確認すべきはチップで、カーナビの設定の「デバイス情報」か商品ページでわかります。純正のカーオーディオを Android カーナビに替えようとお考えなら、何を買えばよいかと私たちの RAV4 の Dasaita を[CommaView 向けの Android カーナビ](/blog/android-head-unit-commaview)で紹介しています。
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="実際の走行中、横長の車の画面いっぱいに表示された CommaView の Live View。運転席側に操作ボタンのレール、車線内にティール色で描かれた走行経路、距離付きの枠で囲まれた先行車、速度のクラスター。">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="実際の走行中、横長の車の画面いっぱいに表示された CommaView の Live View。運転席側に操作ボタンのレール、車線内にティール色で描かれた走行経路、距離付きの枠で囲まれた先行車、速度のクラスター。">
 <figcaption>実際の走行中、ダッシュボードの横長の画面に表示した Live View。カーナビなら直接表示し、AI ボックス経由なら車の画面にわずかに柔らかい同じ映像が表示されます。</figcaption>
 </figure>
 

@@ -130,7 +130,7 @@ Tesla'da CarPlay veya Android Auto yok; bu yüzden hiçbir AI box onda çalışm
 Aracınızda sonradan takılmış bir Android teyp (multimedya ünitesi) varsa CommaView'u kendisi çalıştırır: kutuya gerek yok ve görüntü ekrana giderken CarPlay'den geçmez. CommaView ekibi [test edilmiş donanım](/tr/guides/car-screens#test-edilen-donanım) listemizdeki iki tanesiyle sürüyor, üyeler de CommaView'u çok daha fazlasında çalıştırıyor. Kutuda olduğu gibi kontrol edilecek şey yonga; Ayarlar › Hakkında'da veya ilanda. Fabrika teybinizi bununla değiştirmeyi mi düşünüyorsunuz? [CommaView için Android multimedya üniteleri](/blog/android-head-unit-commaview) neyi almanız gerektiğini ve RAV4'ümüzdeki Dasaita'yı anlatıyor.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Gerçek bir sürüşte geniş bir araç ekranını dolduran CommaView Live View'u: sürücü tarafında denetim şeridi, şeridinde camgöbeği renkte çizilmiş yol, mesafesiyle çerçeve içine alınmış öndeki araç ve hız kümesi.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Gerçek bir sürüşte geniş bir araç ekranını dolduran CommaView Live View'u: sürücü tarafında denetim şeridi, şeridinde camgöbeği renkte çizilmiş yol, mesafesiyle çerçeve içine alınmış öndeki araç ve hız kümesi.">
 <figcaption>Gerçek bir sürüşte geniş bir gösterge paneli ekranında Live View. Bir multimedya ünitesi onu doğrudan gösterir; bir AI box üzerinden aracın ekranı aynısını, biraz daha yumuşak gösterir.</figcaption>
 </figure>
 

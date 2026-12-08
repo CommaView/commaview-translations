@@ -60,7 +60,7 @@ Dasaita baut Android-Infotainments für bestimmte Autos, jedes mit einem Kabelba
 Sie fahren etwas anderes? Dasaita baut Geräte für viele andere Autos: Suchen Sie in [seinem Shop](https://www.dasaita.com/?ref=Rhyno_Tech) nach Ihrem Auto und Baujahr, und prüfen Sie Chip, Speicher und Kabelbaum auf dieselbe Weise.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Live View von CommaView füllt einen breiten Bildschirm im Auto bei einer echten Fahrt: die Leiste mit den Bedienelementen auf der Fahrerseite, der Fahrpfad in Türkis auf seiner Spur, das Vorderfahrzeug mit seinem Abstand umrahmt und der Block mit der Geschwindigkeit.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Live View von CommaView füllt einen breiten Bildschirm im Auto bei einer echten Fahrt: die Leiste mit den Bedienelementen auf der Fahrerseite, der Fahrpfad in Türkis auf seiner Spur, das Vorderfahrzeug mit seinem Abstand umrahmt und der Block mit der Geschwindigkeit.">
 <figcaption>Live View auf einem breiten Bildschirm im Armaturenbrett, bei einer echten Fahrt. Ein Infotainment zeichnet es selbst, in der vollen Schärfe seines Bildschirms.</figcaption>
 </figure>
 

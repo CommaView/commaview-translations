@@ -130,7 +130,7 @@ Ce que publient les fabricants, novembre 2026. Les fabricants changent de puce e
 Si votre voiture a un autoradio Android de seconde monte (un système multimédia), il fait tourner CommaView lui-même : pas besoin de boîtier, et l'image ne passe pas par CarPlay pour arriver à l'écran. L'équipe CommaView roule avec deux d'entre eux, sur notre liste de [matériel testé](/fr/guides/car-screens#matériel-testé), et des membres utilisent CommaView sur bien d'autres. Comme pour un boîtier, c'est la puce qu'il faut vérifier, dans Paramètres › À propos ou sur l'annonce. Vous pensez remplacer votre autoradio d'origine par l'un d'eux ? [Systèmes multimédias Android pour CommaView](/blog/android-head-unit-commaview) explique quoi acheter, et présente le Dasaita de notre RAV4.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Le Live View de CommaView remplit un large écran de voiture lors d'un vrai trajet : le rail de commandes du côté conducteur, la trajectoire dessinée en bleu-vert dans sa voie, le véhicule de tête encadré avec sa distance, et le bloc de vitesse.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Le Live View de CommaView remplit un large écran de voiture lors d'un vrai trajet : le rail de commandes du côté conducteur, la trajectoire dessinée en bleu-vert dans sa voie, le véhicule de tête encadré avec sa distance, et le bloc de vitesse.">
 <figcaption>Live View sur un large écran intégré au tableau de bord, lors d'un vrai trajet. Un système multimédia l'affiche directement ; via un boîtier IA, l'écran de la voiture montre la même chose, un peu plus doux.</figcaption>
 </figure>
 

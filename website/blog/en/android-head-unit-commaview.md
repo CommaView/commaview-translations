@@ -60,7 +60,7 @@ Dasaita makes Android head units for particular cars, each with a harness for th
 Driving something else? Dasaita makes units for many other cars: search [its store](https://www.dasaita.com/?ref=Rhyno_Tech) for your car and year, and check the chip, memory and harness the same way.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="CommaView’s Live View filling a wide car screen on a real drive: the controls rail on the driver’s side, the path drawn in teal in its lane, the car ahead boxed with its distance, and the speed cluster.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="CommaView’s Live View filling a wide car screen on a real drive: the controls rail on the driver’s side, the path drawn in teal in its lane, the car ahead boxed with its distance, and the speed cluster.">
 <figcaption>Live View on a wide in-dash screen, on a real drive. A head unit draws it itself, at its screen’s full sharpness.</figcaption>
 </figure>
 

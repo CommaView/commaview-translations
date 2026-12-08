@@ -60,7 +60,7 @@ Dasaita fabrique des systèmes multimédias Android pour des voitures précises,
 Vous roulez dans autre chose ? Dasaita fabrique des modèles pour beaucoup d'autres voitures : cherchez votre voiture et son année dans [sa boutique](https://www.dasaita.com/?ref=Rhyno_Tech), et vérifiez la puce, la mémoire et le faisceau de la même façon.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Le Live View de CommaView remplit un large écran de voiture lors d'un vrai trajet : le rail de commandes du côté conducteur, la trajectoire dessinée en bleu-vert dans sa voie, le véhicule de tête encadré avec sa distance, et le bloc de vitesse.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Le Live View de CommaView remplit un large écran de voiture lors d'un vrai trajet : le rail de commandes du côté conducteur, la trajectoire dessinée en bleu-vert dans sa voie, le véhicule de tête encadré avec sa distance, et le bloc de vitesse.">
 <figcaption>Live View sur un large écran intégré au tableau de bord, lors d'un vrai trajet. Un système multimédia le dessine lui-même, à la pleine netteté de son écran.</figcaption>
 </figure>
 

@@ -130,7 +130,7 @@ Lo que publican los fabricantes, noviembre de 2026. Los fabricantes cambian chip
 Si tu coche tiene una radio Android de posventa (una pantalla del coche), ejecuta CommaView por sí misma: no hace falta caja, y la imagen no pasa por CarPlay de camino a la pantalla. El equipo de CommaView conduce con dos, que están en nuestra lista de [hardware probado](/es/guides/car-screens#hardware-probado), y los miembros usan CommaView en muchas más. Como con una caja, lo que hay que comprobar es el chip, en Ajustes › Información o en el anuncio. ¿Piensas cambiar la radio de fábrica por una? [Pantallas del coche Android para CommaView](/blog/android-head-unit-commaview) explica qué comprar, y cómo es la Dasaita de nuestro RAV4.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Live View de CommaView ocupando una pantalla del coche ancha en un viaje real: la barra de controles en el lado del conductor, la trayectoria dibujada en verde azulado en su carril, el vehículo delantero enmarcado con su distancia y el bloque de velocidad.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Live View de CommaView ocupando una pantalla del coche ancha en un viaje real: la barra de controles en el lado del conductor, la trayectoria dibujada en verde azulado en su carril, el vehículo delantero enmarcado con su distancia y el bloque de velocidad.">
 <figcaption>Live View en una pantalla ancha del salpicadero, en un viaje real. Una pantalla del coche lo muestra directamente; a través de una AI box, la pantalla del coche muestra lo mismo, un poco menos nítido.</figcaption>
 </figure>
 

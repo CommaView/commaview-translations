@@ -60,7 +60,7 @@ A Dasaita faz centrais multimídia Android para carros específicos, cada uma co
 Tem outro carro? A Dasaita faz unidades para muitos outros carros: procure o seu carro e ano [na loja dela](https://www.dasaita.com/?ref=Rhyno_Tech), e confira o chip, a memória e o chicote da mesma forma.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="O Live View do CommaView ocupando uma tela de carro larga numa viagem real: a barra de controles do lado do motorista, a trajetória desenhada em verde-azulado na faixa, o veículo à frente marcado com a distância e o bloco de velocidade.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="O Live View do CommaView ocupando uma tela de carro larga numa viagem real: a barra de controles do lado do motorista, a trajetória desenhada em verde-azulado na faixa, o veículo à frente marcado com a distância e o bloco de velocidade.">
 <figcaption>O Live View numa tela larga no painel, numa viagem real. Uma central multimídia o desenha ela mesma, com toda a nitidez da tela.</figcaption>
 </figure>
 

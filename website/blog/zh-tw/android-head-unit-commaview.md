@@ -60,7 +60,7 @@ Dasaita 為特定車款製造 Android 車機，每款都附有適合該車的線
 開的是別的車？Dasaita 為許多其他車款製造車機：在[它的商店](https://www.dasaita.com/?ref=Rhyno_Tech)中搜尋您的車款和年份，並用同樣的方式確認晶片、記憶體和線組。
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="CommaView 的 Live View 在一次真實行程中填滿寬幅車上螢幕：控制列在駕駛座那一側，路徑以藍綠色畫在車道內，前車以框線標出並附上距離，還有車速儀表區。">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="CommaView 的 Live View 在一次真實行程中填滿寬幅車上螢幕：控制列在駕駛座那一側，路徑以藍綠色畫在車道內，前車以框線標出並附上距離，還有車速儀表區。">
 <figcaption>真實行程中，寬幅嵌入式螢幕上的 Live View。車機自己繪製它，達到螢幕的完整清晰度。</figcaption>
 </figure>
 
