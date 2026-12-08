@@ -182,7 +182,7 @@ CommaView チームが実際に走行して使った車の画面です。CommaVi
 | デバイス | 種類 | 確認した内容 |
 | --- | --- | --- |
 | **Doro head unit**（Qualcomm QCM6125、Android 13、1280 × 720） | カーナビ | 市街地走行での Live View（2026 年 10 月）。 |
-| **Dasaita 10.2″ head unit**（1280 × 720、Toyota RAV4 に搭載） | カーナビ | 走行中の Live View、停車中の録画のアップロード。 |
+| **Dasaita 10.2″ head unit**（1280 × 720、2013〜2018 年式の Toyota RAV4 に搭載。[詳しく](/blog/android-head-unit-commaview)） | カーナビ | 走行中の Live View、停車中の録画のアップロード。 |
 
 **テストにご協力ください。** 車の画面はそれぞれ異なります。カーナビやボックスで CommaView を使っている場合は、[結果を教えてください](#車の画面について教えてください)。確認できたらここに追加します。
 

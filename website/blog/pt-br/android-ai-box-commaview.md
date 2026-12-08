@@ -17,6 +17,8 @@ Se o seu carro tem CarPlay ou Android Auto de fábrica **com fio**, uma **AI box
 
 A resposta curta, para a maioria: uma **Carlinkit TBox Plus** ou **TBox Ambient** com 8 GB de RAM, ou uma **Ottocast P3 Pro**. Para a caixa mais rápida, a **Carlinkit TBox Ultra**. Com orçamento mais apertado, a **Ottocast P3 Lite** se o seu carro tem CarPlay com fio, ou uma **Carlinkit TBox Mini S** se ele tem só Android Auto. Já tem um som Android de pós-venda? Ele mesmo pode rodar o CommaView: veja [centrais multimídia Android](#já-tem-uma-central-multimídia-android). Evite os adaptadores de "vídeo" com sistema fechado, os adaptadores simples de CarPlay sem fio e as telas CarPlay portáteis: o CommaView não pode ser instalado neles.
 
+**Vai comprar uma caixa Carlinkit ou Ottocast?** [A loja oficial da Carlinkit](https://carlinkitmall.com/?ref=Rhyno_Tech) e [a da Ottocast](https://www.ottocast.com/Rhyno_Tech) são nossos links de indicação: comprando lá, o CommaView ganha uma comissão, sem custo extra para você. Isso não muda quais caixas recomendamos.
+
 Este guia trata do que o CommaView precisa de uma caixa, em novembro de 2026. A equipe do CommaView ainda não dirigiu com uma AI box, então nada abaixo está na nossa lista de [hardware testado](/pt-br/guides/car-screens#hardware-testado). É o que os fabricantes publicam, conferido com o que o CommaView pede do dispositivo em que roda. Se você rodar o CommaView numa delas, [conte como foi](/pt-br/guides/car-screens#conte-sobre-a-sua-tela-do-carro).
 
 ## Por que não usar o CarPlay ou o Android Auto do celular?
@@ -125,10 +127,10 @@ O que os fabricantes publicam, novembro de 2026. Os fabricantes trocam chips e m
 
 ## Já tem uma central multimídia Android?
 
-Se o seu carro tem um som Android de pós-venda (uma central multimídia), ela mesma roda o CommaView: não precisa de caixa, e a imagem não passa pelo CarPlay no caminho até a tela. A equipe do CommaView dirige com duas, que estão na nossa lista de [hardware testado](/pt-br/guides/car-screens#hardware-testado), e os membros rodam o CommaView em muitas outras. Como numa caixa, o que se confere é o chip, em Configurações › Sobre ou no anúncio.
+Se o seu carro tem um som Android de pós-venda (uma central multimídia), ela mesma roda o CommaView: não precisa de caixa, e a imagem não passa pelo CarPlay no caminho até a tela. A equipe do CommaView dirige com duas, que estão na nossa lista de [hardware testado](/pt-br/guides/car-screens#hardware-testado), e os membros rodam o CommaView em muitas outras. Como numa caixa, o que se confere é o chip, em Configurações › Sobre ou no anúncio. Pensando em trocar o som de fábrica por uma? [Centrais multimídia Android para o CommaView](/blog/android-head-unit-commaview) explica o que comprar, e mostra a Dasaita do nosso RAV4.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="O Live View do CommaView ocupando uma tela de carro larga numa viagem real: a barra de controles do lado do motorista, a trajetória desenhada em verde-azulado na faixa, o veículo à frente marcado com a distância e o bloco de velocidade.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="O Live View do CommaView ocupando uma tela de carro larga numa viagem real: a barra de controles do lado do motorista, a trajetória desenhada em verde-azulado na faixa, o veículo à frente marcado com a distância e o bloco de velocidade.">
 <figcaption>O Live View numa tela larga no painel, numa viagem real. Uma central multimídia o mostra diretamente; por uma AI box, a tela do carro mostra o mesmo, um pouco menos nítido.</figcaption>
 </figure>
 

@@ -182,7 +182,7 @@ Car screens the CommaView team has driven with. CommaView should run on any devi
 | Device | Kind | What we checked |
 | --- | --- | --- |
 | **Doro head unit** (Qualcomm QCM6125, Android 13, 1280 × 720) | Head unit | Live View on city drives (October 2026). |
-| **Dasaita 10.2″ head unit** (1280 × 720, in a Toyota RAV4) | Head unit | Live View while driving; recording uploads, parked. |
+| **Dasaita 10.2″ head unit** (1280 × 720, in a 2013–2018 Toyota RAV4; [more](/blog/android-head-unit-commaview)) | Head unit | Live View while driving; recording uploads, parked. |
 
 **Help us test.** Every car screen is different. If you run CommaView on a head unit or box, [tell us how it went](#tell-us-about-your-car-screen), and we’ll add it here once we’ve checked it.
 

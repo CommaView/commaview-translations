@@ -17,6 +17,8 @@ draft: false
 
 手短に言えば、たいていの人には RAM 8 GB の **Carlinkit TBox Plus** か **TBox Ambient**、または **Ottocast P3 Pro** がおすすめです。いちばん速いのは **Carlinkit TBox Ultra**。予算を抑えるなら、車に有線 CarPlay があれば **Ottocast P3 Lite**、Android Auto しかなければ **Carlinkit TBox Mini S** です。すでに社外の Android カーオーディオをお持ちなら、それ自体で CommaView を動かせます。[Android カーナビ](#android-カーナビをすでにお持ちですか)をご覧ください。閉じたシステムの「動画」アダプター、ただのワイヤレス CarPlay アダプター、ポータブル CarPlay 画面は避けてください。CommaView をインストールできません。
 
+**Carlinkit か Ottocast のボックスを買うなら:** [Carlinkit の公式ストア](https://carlinkitmall.com/?ref=Rhyno_Tech)と [Ottocast の公式ストア](https://www.ottocast.com/Rhyno_Tech)は私たちの紹介リンクです。そこで購入すると、あなたの負担なしで CommaView に手数料が入ります。おすすめの選び方は変わりません。
+
 このガイドは、2026 年 11 月時点で CommaView がボックスに求めるものについて書いています。CommaView チームはまだ AI ボックスで運転したことがないので、以下のどれも[テスト済みのハードウェア](/ja/guides/car-screens#テスト済みのハードウェア)の一覧には入っていません。メーカーが公開している情報を、CommaView が動作するデバイスに求める条件と照らし合わせたものです。実際に CommaView を動かしたら、[結果を教えてください](/ja/guides/car-screens#車の画面について教えてください)。
 
 ## スマートフォンの CarPlay や Android Auto ではだめなのか
@@ -125,10 +127,10 @@ Tesla には CarPlay も Android Auto もないので、どの AI ボックス�
 
 ## Android カーナビをすでにお持ちですか？
 
-車に社外の Android カーオーディオ（カーナビ）が付いていれば、それ自体で CommaView が動きます。ボックスは不要で、映像が CarPlay を経由して画面に届くこともありません。CommaView チームは 2 台で運転しており、[テスト済みのハードウェア](/ja/guides/car-screens#テスト済みのハードウェア)の一覧に載っています。メンバーはもっと多くの機種で CommaView を動かしています。ボックスと同じく、確認すべきはチップで、カーナビの設定の「デバイス情報」か商品ページでわかります。
+車に社外の Android カーオーディオ（カーナビ）が付いていれば、それ自体で CommaView が動きます。ボックスは不要で、映像が CarPlay を経由して画面に届くこともありません。CommaView チームは 2 台で運転しており、[テスト済みのハードウェア](/ja/guides/car-screens#テスト済みのハードウェア)の一覧に載っています。メンバーはもっと多くの機種で CommaView を動かしています。ボックスと同じく、確認すべきはチップで、カーナビの設定の「デバイス情報」か商品ページでわかります。純正のカーオーディオを Android カーナビに替えようとお考えなら、何を買えばよいかと私たちの RAV4 の Dasaita を[CommaView 向けの Android カーナビ](/blog/android-head-unit-commaview)で紹介しています。
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="実際の走行中、横長の車の画面いっぱいに表示された CommaView の Live View。運転席側に操作ボタンのレール、車線内にティール色で描かれた走行経路、距離付きの枠で囲まれた先行車、速度のクラスター。">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="実際の走行中、横長の車の画面いっぱいに表示された CommaView の Live View。運転席側に操作ボタンのレール、車線内にティール色で描かれた走行経路、距離付きの枠で囲まれた先行車、速度のクラスター。">
 <figcaption>実際の走行中、ダッシュボードの横長の画面に表示した Live View。カーナビなら直接表示し、AI ボックス経由なら車の画面にわずかに柔らかい同じ映像が表示されます。</figcaption>
 </figure>
 
@@ -158,7 +160,7 @@ Tesla には CarPlay も Android Auto もないので、どの AI ボックス�
 2. **CommaView をインストールします。** ボックスのブラウザーで、招待が届いたメールアドレスを使って my.commaview.com にログインし、Get the app から CommaView をダウンロードします。このインストールのときだけブラウザーからのインストールを許可し、終わったら再びオフにします。
 3. **ボックスと comma を同じネットワークにつなぎます。** ボックスのテザリングをオンにして comma をつなぐか、両方をスマートフォンのテザリングにつなぐか、comma のテザリングをオンにしてボックスからつなぎます。
 4. **ボックスを comma とペアリングします。** すでにスマートフォンでその comma と CommaView を使っているなら、スマートフォンで comma のデバイス設定を開き、別のスマートフォンをペアリング › 別のスマートフォンを追加 › **招待を表示** をタップして、ボックスでコードを入力するか QR コードを読み取ります。
-5. **画面に合わせます。** CommaView 0.0.166 以降では、車が映像を切り取る場合は「画面の端」を設定し、運転する前に Live View が再生できるか確かめてください。設定 › 表示 › Live View を開いています で、ボックスの起動時に CommaView を開き、comma が接続したらそのまま Live View に入るようにできます。
+5. **画面に合わせます。** CommaView 0.0.166 以降では、車が映像を切り取る場合は「画面の端」を設定し、運転する前に Live View が再生できるか確かめてください。設定 › 表示 › 「Live View を開いたとき」 で、ボックスの起動時に CommaView を開き、comma が接続したらそのまま Live View に入るようにできます。
 
 comma のランタイムをアップデートするときは、comma を見ているほかのデバイスと同じく、先にボックスの CommaView をアップデートしてください。
 

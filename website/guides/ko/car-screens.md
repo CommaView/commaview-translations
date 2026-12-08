@@ -182,7 +182,7 @@ CommaView 팀이 직접 주행하며 써 본 차량 화면입니다. CommaView�
 | 기기 | 종류 | 확인한 내용 |
 | --- | --- | --- |
 | **Doro head unit** (Qualcomm QCM6125, Android 13, 1280 × 720) | 헤드 유닛 | 시내 주행에서 Live View(2026년 10월). |
-| **Dasaita 10.2″ head unit** (1280 × 720, Toyota RAV4에 장착) | 헤드 유닛 | 주행 중 Live View, 주차 중 녹화 업로드. |
+| **Dasaita 10.2″ head unit** (1280 × 720, 2013~2018년형 Toyota RAV4에 장착; [자세히](/blog/android-head-unit-commaview)) | 헤드 유닛 | 주행 중 Live View, 주차 중 녹화 업로드. |
 
 **테스트를 도와주세요.** 차량 화면은 저마다 다릅니다. 헤드 유닛이나 박스에서 CommaView를 쓰고 있다면 [결과를 알려 주세요](#차량-화면에-대해-알려-주세요). 확인한 뒤 여기에 추가하겠습니다.
 

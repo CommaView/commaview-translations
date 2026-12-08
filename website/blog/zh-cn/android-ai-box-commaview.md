@@ -17,6 +17,8 @@ draft: false
 
 对大多数人来说，简短的答案是：8 GB 内存的 **Carlinkit TBox Plus** 或 **TBox Ambient**，或者 **Ottocast P3 Pro**。想要最快的盒子，选 **Carlinkit TBox Ultra**。预算更紧的话，如果车辆有有线 CarPlay，选 **Ottocast P3 Lite**；如果只有 Android Auto，选 **Carlinkit TBox Mini S**。已经装了一台后装 Android 车机？它本身就能运行 CommaView：请看 [Android 车机](#already-have-an-android-head-unit)。系统封闭的“视频”盒子、普通的无线 CarPlay 适配器和便携式 CarPlay 屏幕都不要买：CommaView 无法安装在它们上面。
 
+**要买 Carlinkit 或 Ottocast 盒子？**[Carlinkit 官方商店](https://carlinkitmall.com/?ref=Rhyno_Tech)和 [Ottocast 官方商店](https://www.ottocast.com/Rhyno_Tech)是我们的推荐链接：在那里购买，CommaView 会获得佣金，您无需多付钱。这不影响我们推荐哪些盒子。
+
 本指南讲的是截至 2026 年 11 月，CommaView 对盒子有哪些要求。CommaView 团队还没有搭配 AI 盒子实际开过车，所以下面没有一款在我们的[已测试硬件](/zh-cn/guides/car-screens#已测试的硬件)列表上。这些内容来自厂商公布的信息，并对照了 CommaView 对运行设备的要求。如果您在某款盒子上运行了 CommaView，[请告诉我们效果如何](/zh-cn/guides/car-screens#告诉我们您的车载屏幕)。
 
 ## 为什么不直接在手机上用 CarPlay 或 Android Auto？
@@ -127,10 +129,10 @@ Tesla 没有 CarPlay 或 Android Auto，所以任何 AI 盒子都用不了。不
 
 ## 已经有 Android 车机了？
 
-如果您的车装了后装 Android 车机，它本身就能运行 CommaView：不需要盒子，画面也不用经过 CarPlay 再到屏幕上。CommaView 团队开车时用着两台，都在我们的[已测试硬件](/zh-cn/guides/car-screens#已测试的硬件)列表上，会员们还在更多车机上运行 CommaView。和盒子一样，要检查的是芯片，可以在 设置 › 关于 或商品页面中查看。
+如果您的车装了后装 Android 车机，它本身就能运行 CommaView：不需要盒子，画面也不用经过 CarPlay 再到屏幕上。CommaView 团队开车时用着两台，都在我们的[已测试硬件](/zh-cn/guides/car-screens#已测试的硬件)列表上，会员们还在更多车机上运行 CommaView。和盒子一样，要检查的是芯片，可以在 设置 › 关于 或商品页面中查看。想用车机替换原厂音响？[CommaView 的 Android 车机](/blog/android-head-unit-commaview) 介绍了该买什么，以及我们 RAV4 上的 Dasaita。
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="CommaView 的 Live View 在一次真实行程中铺满宽幅车载屏幕：控件栏在驾驶员一侧，路径以青绿色绘制在车道内，前车带距离框出，还有车速仪表区。">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="CommaView 的 Live View 在一次真实行程中铺满宽幅车载屏幕：控件栏在驾驶员一侧，路径以青绿色绘制在车道内，前车带距离框出，还有车速仪表区。">
 <figcaption>真实行程中，宽幅嵌入式屏幕上的 Live View。车机直接显示它；通过 AI 盒子时，车辆屏幕显示的内容相同，只是略微柔和一点。</figcaption>
 </figure>
 
@@ -160,7 +162,7 @@ Tesla 没有 CarPlay 或 Android Auto，所以任何 AI 盒子都用不了。不
 2. **安装 CommaView。** 在盒子的浏览器中，用收到邀请的邮箱登录 my.commaview.com，并从“Get the app”下载 CommaView。仅为这一次安装允许浏览器安装应用，之后再关闭。
 3. **让盒子和 comma 处于同一网络。** 开启盒子的热点并让 comma 加入，或者让两者都连接手机的热点，或者开启 comma 的热点（openpilot 称之为网络共享）并从盒子加入。
 4. **把盒子与您的 comma 配对。** 如果您的手机已经在用 CommaView 连接这台 comma，在手机上打开 comma 的 **设备设置**，点按 **配对其他手机** › **添加另一部手机** › **显示邀请码**，然后在盒子上输入代码，或扫描二维码。
-5. **调整适配。** 在 CommaView 0.0.166 或更高版本上，如果车辆裁切了画面，请设置 **屏幕边缘**，并在开车前确认 Live View 能正常播放。设置 › 显示 › **打开 Live View** 可以在盒子启动时打开 CommaView，并在 comma 连接后直接进入 Live View。
+5. **调整适配。** 在 CommaView 0.0.166 或更高版本上，如果车辆裁切了画面，请设置 **屏幕边缘**，并在开车前确认 Live View 能正常播放。设置 › 显示 › **打开 Live View 时** 可以在盒子启动时打开 CommaView，并在 comma 连接后直接进入 Live View。
 
 更新 comma 的运行环境时，请先更新盒子上的 CommaView，就像在每一台观看您 comma 的设备上一样。
 

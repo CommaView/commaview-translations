@@ -182,7 +182,7 @@ Bildschirme im Auto, mit denen das CommaView-Team gefahren ist. CommaView sollte
 | Gerät | Art | Was wir geprüft haben |
 | --- | --- | --- |
 | **Doro-Infotainment** (Qualcomm QCM6125, Android 13, 1280 × 720) | Infotainment | Live View auf Stadtfahrten (Oktober 2026). |
-| **Dasaita-Infotainment, 10,2″** (1280 × 720, in einem Toyota RAV4) | Infotainment | Live View während der Fahrt; Hochladen von Aufnahmen im Stand. |
+| **Dasaita-Infotainment, 10,2″** (1280 × 720, in einem Toyota RAV4 von 2013–2018; [mehr](/blog/android-head-unit-commaview)) | Infotainment | Live View während der Fahrt; Hochladen von Aufnahmen im Stand. |
 
 **Helfen Sie beim Testen.** Jeder Bildschirm im Auto ist anders. Nutzen Sie CommaView auf einem Infotainment oder einer Box, [erzählen Sie uns, wie es lief](#erzählen-sie-uns-von-ihrem-bildschirm-im-auto), und wir nehmen es hier auf, sobald wir es geprüft haben.
 

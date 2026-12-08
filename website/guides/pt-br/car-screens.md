@@ -182,7 +182,7 @@ Telas do carro com que a equipe do CommaView já dirigiu. O CommaView deve rodar
 | Dispositivo | Tipo | O que verificamos |
 | --- | --- | --- |
 | **Central multimídia Doro** (Qualcomm QCM6125, Android 13, 1280 × 720) | Central multimídia | Live View em trajetos urbanos (outubro de 2026). |
-| **Central multimídia Dasaita de 10,2″** (1280 × 720, em um Toyota RAV4) | Central multimídia | Live View dirigindo; envio de gravações, estacionado. |
+| **Central multimídia Dasaita de 10,2″** (1280 × 720, em um Toyota RAV4 2013–2018; [saiba mais](/blog/android-head-unit-commaview)) | Central multimídia | Live View dirigindo; envio de gravações, estacionado. |
 
 **Ajude a testar.** Cada tela do carro é diferente. Se você roda o CommaView em uma central multimídia ou AI box, [conte como foi](#conte-sobre-a-sua-tela-do-carro), e vamos incluí-la aqui depois de verificar.
 

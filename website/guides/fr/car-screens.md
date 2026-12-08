@@ -182,7 +182,7 @@ Les écrans de voiture avec lesquels l'équipe CommaView a roulé. CommaView dev
 | Appareil | Type | Ce que nous avons vérifié |
 | --- | --- | --- |
 | **Système multimédia Doro** (Qualcomm QCM6125, Android 13, 1280 × 720) | Système multimédia | Live View en trajets urbains (octobre 2026). |
-| **Système multimédia Dasaita 10,2″** (1280 × 720, dans un Toyota RAV4) | Système multimédia | Live View en conduite ; envoi des enregistrements, garé. |
+| **Système multimédia Dasaita 10,2″** (1280 × 720, dans un Toyota RAV4 2013–2018 ; [en savoir plus](/blog/android-head-unit-commaview)) | Système multimédia | Live View en conduite ; envoi des enregistrements, garé. |
 
 **Aidez-nous à tester.** Chaque écran de voiture est différent. Si vous utilisez CommaView sur un système multimédia ou un boîtier, [dites-nous comment ça s'est passé](#parlez-nous-de-votre-écran-de-voiture), et nous l'ajouterons ici une fois vérifié.
 

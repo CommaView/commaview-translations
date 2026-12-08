@@ -17,6 +17,8 @@ Wenn Ihr Auto ab Werk **kabelgebundenes** CarPlay oder Android Auto hat, kann ei
 
 Die kurze Antwort, für die meisten: eine **Carlinkit TBox Plus** oder **TBox Ambient** mit 8 GB RAM oder eine **Ottocast P3 Pro**. Für die schnellste Box die **Carlinkit TBox Ultra**. Mit kleinerem Budget die **Ottocast P3 Lite**, wenn Ihr Auto kabelgebundenes CarPlay hat, oder eine **Carlinkit TBox Mini S**, wenn es nur Android Auto hat. Sie haben schon ein nachgerüstetes Android-Radio? Darauf läuft CommaView selbst: siehe [Android-Infotainment](#schon-ein-android-infotainment). Meiden Sie „Video“-Adapter mit geschlossenem System, reine Adapter für kabelloses CarPlay und tragbare CarPlay-Bildschirme: Darauf lässt sich CommaView nicht installieren.
 
+**Sie kaufen eine Carlinkit- oder Ottocast-Box?** [Carlinkits eigener Shop](https://carlinkitmall.com/?ref=Rhyno_Tech) und [der von Ottocast](https://www.ottocast.com/Rhyno_Tech) sind unsere Empfehlungslinks: Kaufen Sie dort, erhält CommaView eine Provision, ohne Mehrkosten für Sie. An unserer Auswahl ändert das nichts.
+
 Dieser Leitfaden zeigt, was CommaView von einer Box braucht, Stand November 2026. Das CommaView-Team ist noch nicht mit einer AI-Box gefahren, daher steht nichts von unten auf unserer Liste [getesteter Hardware](/de/guides/car-screens#getestete-hardware). Es ist das, was die Hersteller angeben, abgeglichen mit dem, was CommaView von dem Gerät verlangt, auf dem es läuft. Wenn Sie CommaView auf einer nutzen, [erzählen Sie uns, wie es lief](/de/guides/car-screens#erzählen-sie-uns-von-ihrem-bildschirm-im-auto).
 
 ## Warum nicht einfach CarPlay oder Android Auto vom Handy?
@@ -125,10 +127,10 @@ Was die Hersteller angeben, November 2026. Hersteller wechseln Chips und Speiche
 
 ## Schon ein Android-Infotainment?
 
-Wenn Ihr Auto ein nachgerüstetes Android-Radio (ein Infotainment) hat, läuft CommaView direkt darauf: keine Box nötig, und das Bild geht auf dem Weg zum Bildschirm nicht durch CarPlay. Das CommaView-Team fährt mit zweien, die auf unserer Liste [getesteter Hardware](/de/guides/car-screens#getestete-hardware) stehen, und Mitglieder nutzen CommaView auf vielen weiteren. Wie bei einer Box ist der Chip das, was Sie prüfen sollten, unter Einstellungen › Über oder im Angebot.
+Wenn Ihr Auto ein nachgerüstetes Android-Radio (ein Infotainment) hat, läuft CommaView direkt darauf: keine Box nötig, und das Bild geht auf dem Weg zum Bildschirm nicht durch CarPlay. Das CommaView-Team fährt mit zweien, die auf unserer Liste [getesteter Hardware](/de/guides/car-screens#getestete-hardware) stehen, und Mitglieder nutzen CommaView auf vielen weiteren. Wie bei einer Box ist der Chip das, was Sie prüfen sollten, unter Einstellungen › Über oder im Angebot. Sie denken daran, Ihr Werksradio durch eines zu ersetzen? [Android-Infotainments für CommaView](/blog/android-head-unit-commaview) zeigt, was Sie kaufen sollten, und das Dasaita in unserem RAV4.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Live View von CommaView füllt einen breiten Bildschirm im Auto bei einer echten Fahrt: die Leiste mit den Bedienelementen auf der Fahrerseite, der Fahrpfad in Türkis auf seiner Spur, das Vorderfahrzeug mit seinem Abstand umrahmt und der Block mit der Geschwindigkeit.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Live View von CommaView füllt einen breiten Bildschirm im Auto bei einer echten Fahrt: die Leiste mit den Bedienelementen auf der Fahrerseite, der Fahrpfad in Türkis auf seiner Spur, das Vorderfahrzeug mit seinem Abstand umrahmt und der Block mit der Geschwindigkeit.">
 <figcaption>Live View auf einem breiten Bildschirm im Armaturenbrett, bei einer echten Fahrt. Ein Infotainment zeigt es direkt; über eine AI-Box zeigt der Bildschirm des Autos dasselbe, etwas weicher.</figcaption>
 </figure>
 
@@ -158,7 +160,7 @@ Erledigen Sie all das im Stand. [Bildschirme im Auto](/de/guides/car-screens) ha
 2. **Installieren Sie CommaView.** Melden Sie sich im Browser der Box unter my.commaview.com mit der E-Mail-Adresse an, an die Ihre Einladung ging, und laden Sie CommaView unter **Get the app** herunter. Erlauben Sie Installationen aus dem Browser für diese eine Installation und schalten Sie das danach wieder aus.
 3. **Bringen Sie Box und comma ins selbe Netz.** Schalten Sie den Hotspot der Box ein und verbinden Sie das comma damit, bringen Sie beide in den Hotspot Ihres Handys oder schalten Sie den Hotspot des comma ein (openpilot nennt das Tethering) und verbinden Sie die Box damit.
 4. **Koppeln Sie die Box mit Ihrem comma.** Wenn auf Ihrem Handy CommaView schon damit läuft, öffnen Sie dort die **Einstellungen des Geräts** des comma, tippen Sie auf Weiteres Handy koppeln › Weiteres Handy hinzufügen › **Einladung zeigen** und geben Sie den Code auf der Box ein, oder scannen Sie den QR-Code.
-5. **Passen Sie es an.** Ab CommaView 0.0.166 stellen Sie **Ränder des Bildschirms** ein, wenn Ihr Auto das Bild beschneidet, und prüfen, ob Live View läuft, bevor Sie losfahren. Einstellungen › Anzeige › **Live View wird geöffnet** kann CommaView beim Start der Box öffnen und direkt zu Live View wechseln, sobald Ihr comma sich verbindet.
+5. **Passen Sie es an.** Ab CommaView 0.0.166 stellen Sie **Ränder des Bildschirms** ein, wenn Ihr Auto das Bild beschneidet, und prüfen, ob Live View läuft, bevor Sie losfahren. Einstellungen › Anzeige › **Beim Öffnen von Live View** kann CommaView beim Start der Box öffnen und direkt zu Live View wechseln, sobald Ihr comma sich verbindet.
 
 Wenn Sie die Runtime Ihres comma aktualisieren, aktualisieren Sie zuerst CommaView auf der Box, wie auf jedem Gerät, das Ihr comma ansieht.
 

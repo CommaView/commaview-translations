@@ -17,6 +17,8 @@ draft: false
 
 對大多數人來說，簡短的答案是：8 GB 記憶體的 **Carlinkit TBox Plus** 或 **TBox Ambient**，或是 **Ottocast P3 Pro**。想要最快的盒子，選 **Carlinkit TBox Ultra**。預算比較緊的話，如果車子有有線 CarPlay，選 **Ottocast P3 Lite**；如果只有 Android Auto，選 **Carlinkit TBox Mini S**。已經裝了副廠 Android 車機？它本身就能執行 CommaView：請看 [Android 車機](#already-have-an-android-head-unit)。系統封閉的「影音」盒、一般的無線 CarPlay 轉接器和攜帶式 CarPlay 螢幕都不要買：CommaView 無法安裝在它們上面。
 
+**要買 Carlinkit 或 Ottocast 盒子？**[Carlinkit 官方商店](https://carlinkitmall.com/?ref=Rhyno_Tech)和 [Ottocast 官方商店](https://www.ottocast.com/Rhyno_Tech)是我們的推薦連結：在那裡購買，CommaView 會獲得佣金，你不用多付錢。這不影響我們推薦哪些盒子。
+
 本指南說明截至 2026 年 11 月，CommaView 對盒子有哪些要求。CommaView 團隊還沒有搭配 AI 盒實際上路，所以以下沒有任何一款在我們的[測試過的硬體](/zh-tw/guides/car-screens#測試過的硬體)清單上。這些內容來自廠商公布的資訊，並對照了 CommaView 對執行裝置的要求。如果您在某款盒子上執行了 CommaView，[請告訴我們結果如何](/zh-tw/guides/car-screens#告訴我們您的車用螢幕)。
 
 ## 為什麼不直接在手機上用 CarPlay 或 Android Auto？
@@ -127,10 +129,10 @@ Tesla 沒有 CarPlay 或 Android Auto，所以任何 AI 盒都不能用。不過
 
 ## 已經有 Android 車機了？
 
-如果您的車裝了副廠 Android 車機，它本身就能執行 CommaView：不需要盒子，畫面也不必經過 CarPlay 才到螢幕上。CommaView 團隊開車時用的兩台，都在我們的[測試過的硬體](/zh-tw/guides/car-screens#測試過的硬體)清單上，會員們還在更多車機上執行 CommaView。和盒子一樣，要確認的是晶片，可以在 設定 › 關於 或商品頁面查看。
+如果您的車裝了副廠 Android 車機，它本身就能執行 CommaView：不需要盒子，畫面也不必經過 CarPlay 才到螢幕上。CommaView 團隊開車時用的兩台，都在我們的[測試過的硬體](/zh-tw/guides/car-screens#測試過的硬體)清單上，會員們還在更多車機上執行 CommaView。和盒子一樣，要確認的是晶片，可以在 設定 › 關於 或商品頁面查看。想用車機取代原廠音響？[CommaView 的 Android 車機](/blog/android-head-unit-commaview) 介紹了該買什麼，以及我們 RAV4 上的 Dasaita。
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="CommaView 的 Live View 在一次真實行程中填滿寬幅車上螢幕：控制列在駕駛座那一側，路徑以藍綠色畫在車道內，前車以框線標出並附上距離，還有車速儀表區。">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="CommaView 的 Live View 在一次真實行程中填滿寬幅車上螢幕：控制列在駕駛座那一側，路徑以藍綠色畫在車道內，前車以框線標出並附上距離，還有車速儀表區。">
 <figcaption>真實行程中，寬幅嵌入式螢幕上的 Live View。車機會直接顯示它；透過 AI 盒時，車上螢幕顯示的內容相同，只是稍微柔和一點。</figcaption>
 </figure>
 

@@ -17,6 +17,8 @@ draft: false
 
 간단히 말해 대부분의 사람에게는 RAM 8 GB의 **Carlinkit TBox Plus**나 **TBox Ambient**, 또는 **Ottocast P3 Pro**를 권합니다. 가장 빠른 박스는 **Carlinkit TBox Ultra**입니다. 예산이 빠듯하다면, 차에 유선 CarPlay가 있으면 **Ottocast P3 Lite**, Android Auto만 있으면 **Carlinkit TBox Mini S**입니다. 이미 애프터마켓 Android 오디오가 있나요? 그 자체로 CommaView를 실행할 수 있습니다. [Android 헤드 유닛](#이미-android-헤드-유닛이-있나요)을 참고하세요. 폐쇄형 시스템의 “동영상” 어댑터, 단순 무선 CarPlay 어댑터, 휴대용 CarPlay 화면은 피하세요. CommaView를 설치할 수 없습니다.
 
+**Carlinkit나 Ottocast 박스를 사시나요?** [Carlinkit 공식 스토어](https://carlinkitmall.com/?ref=Rhyno_Tech)와 [Ottocast 공식 스토어](https://www.ottocast.com/Rhyno_Tech)는 저희 추천 링크입니다. 여기서 구매하면 추가 비용 없이 CommaView가 수수료를 받습니다. 추천하는 박스는 달라지지 않습니다.
+
 이 가이드는 2026년 11월 기준으로 CommaView가 박스에 요구하는 것을 다룹니다. CommaView 팀은 아직 AI 박스로 주행해 보지 않았으므로, 아래의 어느 것도 [테스트한 하드웨어](/ko/guides/car-screens#테스트한-하드웨어) 목록에 없습니다. 제조사가 공개한 정보를 CommaView가 실행되는 기기에 요구하는 조건과 맞춰 본 것입니다. 직접 CommaView를 실행해 보셨다면 [결과를 알려 주세요](/ko/guides/car-screens#차량-화면에-대해-알려-주세요).
 
 ## 휴대폰의 CarPlay나 Android Auto를 쓰면 안 되나요?
@@ -125,10 +127,10 @@ Tesla에는 CarPlay도 Android Auto도 없으므로 어떤 AI 박스도 작동�
 
 ## 이미 Android 헤드 유닛이 있나요?
 
-차에 애프터마켓 Android 오디오(헤드 유닛)가 있다면 그 자체로 CommaView를 실행합니다. 박스가 필요 없고, 영상이 CarPlay를 거쳐 화면에 가지도 않습니다. CommaView 팀은 두 대로 주행하며, [테스트한 하드웨어](/ko/guides/car-screens#테스트한-하드웨어) 목록에 있습니다. 회원들은 훨씬 많은 기종에서 CommaView를 씁니다. 박스와 마찬가지로 확인할 것은 칩이며, 헤드 유닛 설정의 기기 정보나 판매 페이지에서 알 수 있습니다.
+차에 애프터마켓 Android 오디오(헤드 유닛)가 있다면 그 자체로 CommaView를 실행합니다. 박스가 필요 없고, 영상이 CarPlay를 거쳐 화면에 가지도 않습니다. CommaView 팀은 두 대로 주행하며, [테스트한 하드웨어](/ko/guides/car-screens#테스트한-하드웨어) 목록에 있습니다. 회원들은 훨씬 많은 기종에서 CommaView를 씁니다. 박스와 마찬가지로 확인할 것은 칩이며, 헤드 유닛 설정의 기기 정보나 판매 페이지에서 알 수 있습니다. 순정 오디오를 헤드 유닛으로 바꿀 생각이신가요? [CommaView용 Android 헤드 유닛](/blog/android-head-unit-commaview)에서 무엇을 사야 할지와 저희 RAV4의 Dasaita를 다룹니다.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="실제 주행 중 넓은 차량 화면을 가득 채운 CommaView의 Live View: 운전석 쪽의 조작 버튼 레일, 차선 안에 청록색으로 그린 경로, 거리와 함께 상자로 표시한 앞차, 속도 클러스터.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="실제 주행 중 넓은 차량 화면을 가득 채운 CommaView의 Live View: 운전석 쪽의 조작 버튼 레일, 차선 안에 청록색으로 그린 경로, 거리와 함께 상자로 표시한 앞차, 속도 클러스터.">
 <figcaption>실제 주행 중 대시보드의 넓은 화면에 띄운 Live View. 헤드 유닛은 바로 보여 주고, AI 박스를 거치면 차량 화면에 같은 영상이 약간 덜 선명하게 나옵니다.</figcaption>
 </figure>
 
@@ -158,7 +160,7 @@ Tesla에는 CarPlay도 Android Auto도 없으므로 어떤 AI 박스도 작동�
 2. **CommaView를 설치하세요.** 박스의 브라우저에서 초대받은 이메일로 my.commaview.com에 로그인하고 Get the app에서 CommaView를 내려받으세요. 이번 설치에만 브라우저의 설치를 허용하고, 끝나면 다시 끄세요.
 3. **박스와 comma를 같은 네트워크에 연결하세요.** 박스의 핫스팟을 켜고 comma를 연결하거나, 둘 다 휴대폰 핫스팟에 연결하거나, comma의 핫스팟(openpilot에서는 테더링이라고 합니다)을 켜고 박스에서 연결하세요.
 4. **박스를 comma와 페어링하세요.** 휴대폰에서 이미 그 comma와 CommaView를 쓰고 있다면, 휴대폰에서 comma의 장치 설정을 열고 다른 휴대폰 페어링 › 다른 휴대폰 추가 › **초대 코드 표시**를 누른 다음, 박스에서 코드를 입력하거나 QR 코드를 스캔하세요.
-5. **화면에 맞추세요.** CommaView 0.0.166 이상에서는 차가 화면을 잘라 내면 화면 가장자리를 설정하고, 운전하기 전에 Live View가 재생되는지 확인하세요. 설정 › 디스플레이 › Live View 여는 중에서 박스가 켜질 때 CommaView를 열고, comma가 연결되면 바로 Live View로 들어가게 할 수 있습니다.
+5. **화면에 맞추세요.** CommaView 0.0.166 이상에서는 차가 화면을 잘라 내면 화면 가장자리를 설정하고, 운전하기 전에 Live View가 재생되는지 확인하세요. 설정 › 디스플레이 › **Live View를 열 때** 항목에서 박스가 켜질 때 CommaView를 열고, comma가 연결되면 바로 Live View로 들어가게 할 수 있습니다.
 
 comma의 런타임을 업데이트할 때는 comma를 보는 다른 모든 기기처럼 박스의 CommaView를 먼저 업데이트하세요.
 

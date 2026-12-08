@@ -17,6 +17,8 @@ Aracınızda fabrika çıkışlı **kablolu** CarPlay veya Android Auto varsa bi
 
 Çoğu kişi için kısa cevap: 8 GB RAM'li bir **Carlinkit TBox Plus** veya **TBox Ambient** ya da bir **Ottocast P3 Pro**. En hızlı kutu için **Carlinkit TBox Ultra**. Bütçe daha kısıtlıysa aracınızda kablolu CarPlay varsa **Ottocast P3 Lite**, yalnızca Android Auto varsa **Carlinkit TBox Mini S**. Zaten sonradan takılmış bir Android teybiniz mi var? CommaView'u kendisi çalıştırabilir: bkz. [Android multimedya üniteleri](#zaten-bir-android-multimedya-üniteniz-var-mı). Kapalı sistemli “video” adaptörlerini, düz kablosuz CarPlay adaptörlerini ve taşınabilir CarPlay ekranlarını atlayın: CommaView bunlara yüklenemez.
 
+**Carlinkit ya da Ottocast kutusu mu alacaksınız?** [Carlinkit'in kendi mağazası](https://carlinkitmall.com/?ref=Rhyno_Tech) ve [Ottocast'inki](https://www.ottocast.com/Rhyno_Tech) yönlendirme bağlantılarımızdır: oradan alırsanız CommaView, size ek maliyet olmadan komisyon kazanır. Seçtiğimiz kutuları değiştirmez.
+
 Bu rehber, Kasım 2026 itibarıyla CommaView'un bir kutudan neye ihtiyaç duyduğunu anlatıyor. CommaView ekibi henüz bir AI box ile sürüş yapmadı; bu yüzden aşağıdakilerin hiçbiri [test edilmiş donanım](/tr/guides/car-screens#test-edilen-donanım) listemizde değil. Bunlar üreticilerin yayımladığı bilgiler; CommaView'un çalıştığı cihazdan beklentileriyle karşılaştırıldı. CommaView'u birinde çalıştırırsanız [nasıl gittiğini bize anlatın](/tr/guides/car-screens#araç-ekranınızı-bize-anlatın).
 
 ## Neden doğrudan telefonunuzdan CarPlay veya Android Auto kullanmıyorsunuz?
@@ -125,10 +127,10 @@ Tesla'da CarPlay veya Android Auto yok; bu yüzden hiçbir AI box onda çalışm
 
 ## Zaten bir Android multimedya üniteniz var mı?
 
-Aracınızda sonradan takılmış bir Android teyp (multimedya ünitesi) varsa CommaView'u kendisi çalıştırır: kutuya gerek yok ve görüntü ekrana giderken CarPlay'den geçmez. CommaView ekibi [test edilmiş donanım](/tr/guides/car-screens#test-edilen-donanım) listemizdeki iki tanesiyle sürüyor, üyeler de CommaView'u çok daha fazlasında çalıştırıyor. Kutuda olduğu gibi kontrol edilecek şey yonga; Ayarlar › Hakkında'da veya ilanda.
+Aracınızda sonradan takılmış bir Android teyp (multimedya ünitesi) varsa CommaView'u kendisi çalıştırır: kutuya gerek yok ve görüntü ekrana giderken CarPlay'den geçmez. CommaView ekibi [test edilmiş donanım](/tr/guides/car-screens#test-edilen-donanım) listemizdeki iki tanesiyle sürüyor, üyeler de CommaView'u çok daha fazlasında çalıştırıyor. Kutuda olduğu gibi kontrol edilecek şey yonga; Ayarlar › Hakkında'da veya ilanda. Fabrika teybinizi bununla değiştirmeyi mi düşünüyorsunuz? [CommaView için Android multimedya üniteleri](/blog/android-head-unit-commaview) neyi almanız gerektiğini ve RAV4'ümüzdeki Dasaita'yı anlatıyor.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Gerçek bir sürüşte geniş bir araç ekranını dolduran CommaView Live View'u: sürücü tarafında denetim şeridi, şeridinde camgöbeği renkte çizilmiş yol, mesafesiyle çerçeve içine alınmış öndeki araç ve hız kümesi.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Gerçek bir sürüşte geniş bir araç ekranını dolduran CommaView Live View'u: sürücü tarafında denetim şeridi, şeridinde camgöbeği renkte çizilmiş yol, mesafesiyle çerçeve içine alınmış öndeki araç ve hız kümesi.">
 <figcaption>Gerçek bir sürüşte geniş bir gösterge paneli ekranında Live View. Bir multimedya ünitesi onu doğrudan gösterir; bir AI box üzerinden aracın ekranı aynısını, biraz daha yumuşak gösterir.</figcaption>
 </figure>
 
@@ -158,7 +160,7 @@ Bunların hepsini park hâlindeyken yapın. Her adım [Araç ekranları](/tr/gui
 2. **CommaView'u yükleyin.** Kutunun tarayıcısında, davetinizin geldiği e-postayla my.commaview.com'da giriş yapın ve CommaView'u Get the app bölümünden indirin. Bu tek kurulum için tarayıcıdan yüklemeye izin verin, sonra yeniden kapatın.
 3. **Kutuyu ve comma'yı aynı ağa koyun.** Kutunun hotspot'unu açıp comma'yı ona bağlayın, ikisini de telefonunuzun hotspot'una bağlayın ya da comma'nın hotspot'unu açın (openpilot buna tethering der) ve kutudan ona bağlanın.
 4. **Kutuyu comma'nızla eşleştirin.** Telefonunuz zaten onunla CommaView çalıştırıyorsa telefonda comma'nın Cihaz ayarları'nı açın, Başka bir telefon eşleştir › Başka bir telefon ekle › **Davet göster**'e dokunun ve kodu kutuya girin ya da QR kodunu okutun.
-5. **Sığdırın.** CommaView 0.0.166 veya sonrasında, aracınız görüntüyü kırpıyorsa Ekran kenarları'nı ayarlayın ve sürmeden önce Live View'un oynadığını kontrol edin. Ayarlar › Ekran › Live View açılıyor, kutu açıldığında CommaView'u açabilir ve comma'nız bağlanınca doğrudan Live View'a geçebilir.
+5. **Sığdırın.** CommaView 0.0.166 veya sonrasında, aracınız görüntüyü kırpıyorsa Ekran kenarları'nı ayarlayın ve sürmeden önce Live View'un oynadığını kontrol edin. Ayarlar › Ekran › **Live View açılınca**, kutu açıldığında CommaView'u açabilir ve comma'nız bağlanınca doğrudan Live View'a geçebilir.
 
 comma'nızın çalışma ortamını güncellediğinizde, comma'nızı izleyen her cihazda olduğu gibi önce kutudaki CommaView'u güncelleyin.
 

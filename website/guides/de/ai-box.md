@@ -114,6 +114,8 @@ Im Handel heißen vier ganz verschiedene Dinge gleich. Nur eines führt CommaVie
 
 [Die besten Android-AI-Boxen für CommaView](/blog/android-ai-box-commaview) vergleicht die Boxen, die sich lohnen. Ein Tesla hat weder CarPlay noch Android Auto: Nutzen Sie stattdessen [Browser View](/de/guides/browser-view).
 
+Sie kaufen eine Carlinkit- oder Ottocast-Box? [Carlinkits eigener Shop](https://carlinkitmall.com/?ref=Rhyno_Tech) und [der von Ottocast](https://www.ottocast.com/Rhyno_Tech) sind unsere Empfehlungslinks: Kaufen Sie dort, erhält CommaView eine Provision, ohne Mehrkosten für Sie.
+
 Wenn Sie die Runtime Ihres comma aktualisieren, aktualisieren Sie zuerst CommaView auf der Box, wie auf jedem Gerät, das Ihr comma ansieht.
 
 ## Sicherheit

@@ -114,6 +114,8 @@ blogPost: android-ai-box-commaview
 
 [最适合 CommaView 的 Android AI 盒子](/blog/android-ai-box-commaview) 比较了值得购买的盒子。Tesla 没有 CarPlay 或 Android Auto：请改用 [Browser View](/zh-cn/guides/browser-view)。
 
+要买 Carlinkit 或 Ottocast 盒子？[Carlinkit 官方商店](https://carlinkitmall.com/?ref=Rhyno_Tech)和 [Ottocast 官方商店](https://www.ottocast.com/Rhyno_Tech)是我们的推荐链接：在那里购买，CommaView 会获得佣金，您无需多付钱。
+
 更新 comma 的运行环境时，请先更新盒子上的 CommaView，就像对每台观看您 comma 的设备一样。
 
 ## 安全

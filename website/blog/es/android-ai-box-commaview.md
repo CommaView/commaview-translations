@@ -17,6 +17,8 @@ Si tu coche tiene CarPlay o Android Auto de fábrica **con cable**, una **AI box
 
 La respuesta corta, para la mayoría: una **Carlinkit TBox Plus** o **TBox Ambient** con 8 GB de RAM, o una **Ottocast P3 Pro**. Para la caja más rápida, la **Carlinkit TBox Ultra**. Con un presupuesto más ajustado, la **Ottocast P3 Lite** si tu coche tiene CarPlay con cable, o una **Carlinkit TBox Mini S** si solo tiene Android Auto. ¿Ya tienes una radio Android de posventa? Puede ejecutar CommaView por sí misma: consulta [pantallas del coche Android](#ya-tienes-una-pantalla-del-coche-android). Evita los adaptadores de «vídeo» con sistema cerrado, los adaptadores simples de CarPlay inalámbrico y las pantallas CarPlay portátiles: CommaView no se puede instalar en ellos.
 
+**¿Vas a comprar una caja Carlinkit u Ottocast?** [La tienda oficial de Carlinkit](https://carlinkitmall.com/?ref=Rhyno_Tech) y [la de Ottocast](https://www.ottocast.com/Rhyno_Tech) son nuestros enlaces de referido: si compras allí, CommaView gana una comisión, sin coste adicional para ti. No cambia qué cajas recomendamos.
+
 Esta guía trata de lo que CommaView necesita de una caja, a noviembre de 2026. El equipo de CommaView aún no ha conducido con una AI box, así que nada de lo que sigue está en nuestra lista de [hardware probado](/es/guides/car-screens#hardware-probado). Es lo que publican los fabricantes, contrastado con lo que CommaView pide al dispositivo en el que funciona. Si usas CommaView en una, [cuéntanos qué tal fue](/es/guides/car-screens#cuéntanos-sobre-tu-pantalla-del-coche).
 
 ## ¿Por qué no usar CarPlay o Android Auto desde el teléfono?
@@ -125,10 +127,10 @@ Lo que publican los fabricantes, noviembre de 2026. Los fabricantes cambian chip
 
 ## ¿Ya tienes una pantalla del coche Android?
 
-Si tu coche tiene una radio Android de posventa (una pantalla del coche), ejecuta CommaView por sí misma: no hace falta caja, y la imagen no pasa por CarPlay de camino a la pantalla. El equipo de CommaView conduce con dos, que están en nuestra lista de [hardware probado](/es/guides/car-screens#hardware-probado), y los miembros usan CommaView en muchas más. Como con una caja, lo que hay que comprobar es el chip, en Ajustes › Información o en el anuncio.
+Si tu coche tiene una radio Android de posventa (una pantalla del coche), ejecuta CommaView por sí misma: no hace falta caja, y la imagen no pasa por CarPlay de camino a la pantalla. El equipo de CommaView conduce con dos, que están en nuestra lista de [hardware probado](/es/guides/car-screens#hardware-probado), y los miembros usan CommaView en muchas más. Como con una caja, lo que hay que comprobar es el chip, en Ajustes › Información o en el anuncio. ¿Piensas cambiar la radio de fábrica por una? [Pantallas del coche Android para CommaView](/blog/android-head-unit-commaview) explica qué comprar, y cómo es la Dasaita de nuestro RAV4.
 
 <figure class="post-figure">
-<img src="/product/app-car-live-view-433b29dde4.webp" width="2112" height="1080" loading="lazy" decoding="async" alt="Live View de CommaView ocupando una pantalla del coche ancha en un viaje real: la barra de controles en el lado del conductor, la trayectoria dibujada en verde azulado en su carril, el vehículo delantero enmarcado con su distancia y el bloque de velocidad.">
+<img src="screen:car-live-view" loading="lazy" decoding="async" alt="Live View de CommaView ocupando una pantalla del coche ancha en un viaje real: la barra de controles en el lado del conductor, la trayectoria dibujada en verde azulado en su carril, el vehículo delantero enmarcado con su distancia y el bloque de velocidad.">
 <figcaption>Live View en una pantalla ancha del salpicadero, en un viaje real. Una pantalla del coche lo muestra directamente; a través de una AI box, la pantalla del coche muestra lo mismo, un poco menos nítido.</figcaption>
 </figure>
 

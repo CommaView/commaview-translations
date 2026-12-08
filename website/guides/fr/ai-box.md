@@ -114,6 +114,8 @@ Les magasins vendent quatre choses bien différentes sous le même nom. Une seul
 
 [Les meilleurs boîtiers IA Android pour CommaView](/blog/android-ai-box-commaview) compare les boîtiers qui valent la peine. Une Tesla n'a ni CarPlay ni Android Auto : utilisez plutôt [Browser View](/fr/guides/browser-view).
 
+Vous achetez un boîtier Carlinkit ou Ottocast ? [La boutique officielle de Carlinkit](https://carlinkitmall.com/?ref=Rhyno_Tech) et [celle d’Ottocast](https://www.ottocast.com/Rhyno_Tech) sont nos liens de parrainage : en y achetant, vous faites gagner une commission à CommaView, sans surcoût pour vous.
+
 Quand vous mettez à jour le runtime de votre comma, mettez d'abord à jour CommaView sur le boîtier, comme sur chaque appareil qui regarde votre comma.
 
 ## Sécurité
