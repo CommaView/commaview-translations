@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "Les écrans du comma 3X et du comma four sont petits. CommaView affiche le Live View de votre comma sur un plus grand : un système multimédia Android, un boîtier IA Android branché sur l'écran de la voiture, ou un téléphone ou une tablette sur un support. L'écran de voiture exécute sa propre copie de CommaView, associée à votre comma."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Android 8 ou ultérieur"
     text: "Un système multimédia, un boîtier IA, un téléphone ou une tablette sous Android 8 ou ultérieur, qui vous laisse installer une application."
@@ -24,10 +24,10 @@ steps:
   - id: install
     title: "Installer CommaView sur l'écran de voiture"
     body: |
-      Sur le système multimédia, le boîtier IA, le téléphone ou la tablette, ouvrez le navigateur web et connectez-vous sur [my.commaview.com](https://my.commaview.com) avec l'adresse e-mail à laquelle votre invitation est arrivée. Sous **Get the app**, touchez **Download CommaView**, ouvrez le téléchargement et autorisez les installations depuis le navigateur pour celle-ci, puis désactivez-les à nouveau, comme dans le [guide d'installation](/fr/guides/setup).
+      Sur le système multimédia, le boîtier IA, le téléphone ou la tablette, ouvrez le navigateur web et connectez-vous sur [my.commaview.com](https://my.commaview.com) avec l'adresse e-mail à laquelle votre invitation est arrivée. Sous **Get the app**, touchez **Get it on Google Play** et installez CommaView depuis Google Play, connecté à Google Play avec le compte Google que la page indique, comme dans le [guide d'installation](/fr/guides/setup). Un iPad l'installe depuis TestFlight.
 
       Ouvrez CommaView et connectez-vous. Pendant la bêta, il a besoin d'Internet de temps en temps pour renouveler son pass d'accès : donnez-lui donc au moins de temps en temps un Wi‑Fi avec Internet.
-    note: "Certains systèmes multimédias et boîtiers bloquent les installations depuis le navigateur. Téléchargez l'application sur un ordinateur, copiez-la avec une clé USB, et ouvrez-la depuis le gestionnaire de fichiers de l'appareil."
+    note: "L'écran de la voiture a besoin de Google Play, connecté avec ce compte Google. Un système multimédia ou un boîtier sans Google Play ne peut pas installer CommaView pour l'instant."
   - id: network
     title: "Le mettre sur le même réseau que le comma"
     body: |

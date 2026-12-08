@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "Las pantallas del comma 3X y del comma four son pequeñas. CommaView muestra Live View de tu comma en una más grande: una pantalla del coche Android, una AI box Android en la propia pantalla del coche, o un teléfono o una tablet en un soporte. La pantalla del coche usa su propia copia de CommaView, emparejada con tu comma."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Android 8 o posterior"
     text: "Una pantalla del coche, una AI box, un teléfono o una tablet con Android 8 o posterior que te deje instalar una app."
@@ -24,10 +24,10 @@ steps:
   - id: install
     title: "Instala CommaView en la pantalla del coche"
     body: |
-      En la pantalla del coche, la AI box, el teléfono o la tablet, abre su navegador web e inicia sesión en [my.commaview.com](https://my.commaview.com) con el correo al que llegó tu invitación. En **Get the app**, toca **Download CommaView**, abre la descarga y permite las instalaciones desde el navegador para esta, y luego vuelve a desactivarlo, como en la [guía de configuración](/es/guides/setup).
+      En la pantalla del coche, la AI box, el teléfono o la tablet, abre su navegador web e inicia sesión en [my.commaview.com](https://my.commaview.com) con el correo al que llegó tu invitación. En **Get the app**, toca **Get it on Google Play** e instala CommaView desde Google Play, con la sesión de Google Play iniciada en la cuenta de Google que indica la página, como en la [guía de configuración](/es/guides/setup). Un iPad lo instala desde TestFlight.
 
       Abre CommaView e inicia sesión. Durante la beta necesita internet de vez en cuando para renovar su pase de acceso, así que dale un Wi‑Fi con internet al menos de vez en cuando.
-    note: "Algunas pantallas del coche y AI box bloquean las instalaciones desde el navegador. Descarga la app en un ordenador, cópiala con una memoria USB y ábrela desde el gestor de archivos del equipo."
+    note: "La pantalla del coche necesita Google Play, con la sesión iniciada en esa cuenta de Google. Una pantalla del coche o una AI box sin Google Play no puede instalar CommaView por ahora."
   - id: network
     title: "Ponla en la misma red que el comma"
     body: |

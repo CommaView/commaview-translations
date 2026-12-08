@@ -1,17 +1,17 @@
 ---
 title: "Configurar o CommaView"
-description: "Instale o app CommaView no Android, prepare seu comma 3X ou comma four e deixe a configuração guiada instalar o runtime e emparelhar seu comma."
+description: "Instale o app CommaView pelo Google Play ou pelo TestFlight, prepare seu comma 3X ou comma four e deixe a configuração guiada instalar o runtime e emparelhar seu comma."
 topic: start
 order: 1
 kind: walkthrough
-lede: "O CommaView tem duas partes: o app no seu celular, tablet ou central multimídia Android, e o pequeno runtime dele no seu comma. Instale o app, e a configuração guiada coloca o runtime no seu comma, verifica e emparelha. Leva alguns minutos, com o carro em P e o openpilot desativado."
+lede: "O CommaView tem duas partes: o app no seu celular, tablet ou central multimídia Android, iPhone ou iPad, e o pequeno runtime dele no seu comma. Instale o app, e a configuração guiada coloca o runtime no seu comma, verifica e emparelha. Leva alguns minutos, com o carro em P e o openpilot desativado."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Um comma 3X ou comma four"
     text: "Com openpilot ou um [fork compatível](/pt-br/guides/forks). O comma 3 não é compatível: a versão do openpilot dele está congelada e desenha a tela de outro jeito, então o CommaView não consegue mostrar a sobreposição. [Por que o comma 3 não é compatível](/pt-br#faq-comma-3)."
-  - title: "Um dispositivo Android e seu convite"
-    text: "Android 8 ou posterior, e o e-mail que recebeu seu convite. O CommaView está em beta: você entra com a conta convidada."
+  - title: "Um celular e seu convite"
+    text: "Android 8 ou posterior com Google Play, ou um iPhone ou iPad, e o e-mail que recebeu seu convite. O CommaView está em beta: você entra com a conta convidada."
   - title: "A mesma rede"
     text: "Seu celular e o comma em uma mesma rede local: seu Wi-Fi, o ponto de acesso do seu celular, o do próprio comma ou qualquer outra em que os dois possam entrar. No carro? [Conectar sem o Wi-Fi de casa](/pt-br/guides/connect-in-the-car)."
   - title: "Uma conta no GitHub"
@@ -29,9 +29,12 @@ steps:
   - id: get-the-app
     title: "Baixe o app e entre na conta"
     body: |
-      No seu dispositivo Android, entre em [my.commaview.com](https://my.commaview.com) com o e-mail que recebeu seu convite. Em **Get the app**, toque em **Download CommaView**. A soma de verificação SHA-256 aparece ao lado, se você quiser conferir o arquivo.
+      Entre em [my.commaview.com](https://my.commaview.com) com o e-mail que recebeu seu convite. **Get the app** mostra de onde o CommaView vem para você: **Google Play** no Android, **TestFlight** no iPhone e no iPad.
 
-      Abra o download. O Android pede para permitir instalações pelo seu navegador: permita para esta instalação e depois desative de novo.
+      - **No Android**, toque em **Get it on Google Play**. O Google Play convida testadores pela Conta do Google: use a que a página indica, ou adicione uma se a sua conta ainda não tem um endereço do Google. Depois instale o CommaView pelo Google Play, que o mantém atualizado.
+      - **No iPhone ou iPad**, instale o app TestFlight da Apple, abra o convite que a Apple envia por e-mail e instale o CommaView pelo TestFlight.
+
+      Um convite pode levar um tempinho; a página avisa quando você estiver dentro.
 
       Abra o CommaView. Ele pergunta uma vez se você quer **Ajude a melhorar o CommaView**: **Enviar** ou **Não enviar**. Depois pede para você entrar: toque em **Entrar** e use o e-mail que recebeu seu convite. A partir daí ele funciona offline enquanto o passe de acesso for válido.
     tabs:
@@ -49,7 +52,7 @@ steps:
         pins:
           - target: sign-in
             text: "**Entrar** com o e-mail que recebeu seu convite."
-    note: "Vai instalar em uma central multimídia ou em uma AI box na tela do carro? [Telas do carro](/pt-br/guides/car-screens) explica a rede dela e como emparelhá-la com seu comma."
+    note: "Instalou o CommaView pelo nosso site antes de dezembro de 2026? Ele oferece uma última atualização, que o leva para o Google Play e mantém seus commas, configurações e gravações. Vai instalar em uma central multimídia ou em uma AI box na tela do carro? [Telas do carro](/pt-br/guides/car-screens) explica a rede dela e como emparelhá-la com seu comma."
   - id: connect
     title: "Comece a configurar seu comma"
     body: |

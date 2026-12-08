@@ -1,0 +1,36 @@
+date: 2026-11-28
+app: 0.0.167
+runtimeVersion: 0.0.63
+title: Navigation for every member, your car’s photo, and a light theme
+out:
+  - title: Navigation for every member
+    text: "Where to?, the route preview and turn-by-turn guidance are out of early access for every signed-in member. Routes need your own Stadia Maps key, added in Settings › Maps & navigation."
+  - title: Places from your maps app
+    text: Share a place from Google Maps or Apple Maps to CommaView, and Home opens its route preview on your comma’s card.
+  - title: Send to comma
+    text: "Sends a place to your fork’s own navigation (StarPilot, carrotpilot, openpilot’s navigation (alpha)), after saying what the fork does to driving with a route. Send every trip to this comma does it each time."
+  - title: Guidance in your language
+    text: The turn card and the voice speak nine of CommaView’s languages, in your distance units. Thai and Traditional Chinese stay in English, as the route services don’t have them.
+  - title: A light theme
+    text: "Settings › Display › Theme: Auto (light by day where your comma is, dark at night), Same as the phone, Light or Dark. Map theme’s Same as the app sets every map to match."
+  - title: openpilot 0.11.3 and sunnypilot 2026.003
+    text: Live View follows the comma four’s new screen in openpilot 0.11.3, and sunnypilot’s newest, by the version your comma runs. Neither has been driven with CommaView yet.
+  - title: Keep the status bar
+    text: Settings › Display › Keep the status bar shows the phone’s clock above Live View.
+  - title: New features without Refresh access
+    text: What’s turned on for your account reaches the app by itself, the next time you open it.
+  - title: Your language, better
+    text: Numbers as your language writes them (“1,2 GB”), fewer English words left, and translation fixes.
+earlyAccessNote: Routes from Mapbox, Go live to X, Twitch, Kick and Facebook, Video only, Fork settings, making overlay packs and Surround are for a limited group of testers behind feature flags while we gather feedback. To help test them, reach out to us on Discord.
+earlyAccess:
+  - title: Routes from Mapbox
+    text: Routes from your own Mapbox account, with live traffic, in place of Stadia Maps.
+runtime:
+  - title: Your car’s photo
+    text: Choose a photo of your own car in Device settings. It’s kept on the comma, so every paired phone shows it, without its location and never with your VIN.
+  - title: Navigation on the comma
+    text: Send to comma writes the destination to your fork’s navigation, can turn on openpilot’s navigation (alpha), and can put your own Mapbox key where the fork reads one.
+  - title: Pairing from the comma’s screen
+    text: CommaView’s fork of sunnypilot shows a one-time code on the comma that pairs a phone, and installs as sunnypilot.
+  - title: openpilot 0.11.3
+    text: Built and checked against openpilot 0.11.3’s new layout.

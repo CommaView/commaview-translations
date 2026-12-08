@@ -1,16 +1,16 @@
 ---
 title: "CommaView 릴리스 방식"
-description: "CommaView 앱과 comma의 런타임이 릴리스되는 방식: 알파 다음 베타, 서명된 다운로드, 짝을 이루는 런타임, P단을 기다리는 업데이트."
+description: "CommaView 앱과 comma의 런타임이 릴리스되는 방식: 알파 다음 베타, Google Play와 TestFlight를 통한 업데이트, 짝을 이루는 런타임, P단을 기다리는 업데이트."
 topic: account
 order: 2
 kind: reference
-lede: "CommaView에는 함께 업데이트되는 두 부분이 있습니다. Android 앱과 comma에서 실행되는 작은 런타임입니다. 릴리스가 어떻게 전달되는지, 업데이트가 어떻게 안전하게 유지되는지 설명합니다."
-updated: 2026-11-27
+lede: "CommaView에는 함께 업데이트되는 두 부분이 있습니다. 앱과 comma에서 실행되는 작은 런타임입니다. 릴리스가 어떻게 전달되는지, 업데이트가 어떻게 안전하게 유지되는지 설명합니다."
+updated: 2026-12-08
 steps:
   - id: version
     title: "사용 중인 버전 확인하기"
     body: |
-      설정 › **정보**에 앱 버전과, **최신 버전**인지 또는 업데이트가 있다면 그 버전이 표시됩니다. CommaView는 계정에서 새 릴리스를 확인하고 준비되면 알려 줍니다.
+      설정 › **정보**에 앱 버전과, **최신 버전**인지 또는 업데이트가 있다면 그 버전이 표시됩니다. Android에서는 CommaView가 Google Play에 새 릴리스가 있는지 확인하고 준비되면 알려 줍니다.
     screen: support-about
     pins:
       - target: version
@@ -18,15 +18,11 @@ steps:
       - target: up-to-date
         text: "**최신 버전**, 또는 준비된 릴리스."
   - id: app-update
-    title: "앱 안에서 앱 업데이트하기"
+    title: "스토어에서 앱 업데이트하기"
     body: |
-      릴리스가 준비되면 홈 맨 위와 **정보**에 **업데이트**가 표시됩니다. **CommaView 업데이트**에 버전과 채널이 나옵니다. 초대받은 모든 사람을 위한 **베타**, 또는 **알파**입니다: “테스터용 초기 빌드입니다. 베타보다 문제가 많을 수 있습니다.” **다운로드**를 누르면 CommaView가 백그라운드에서 내려받아 확인한 다음 Android가 설치 확인을 요청합니다.
-    screen: app-update-offer
-    pins:
-      - target: channel
-        text: "채널: **베타** 또는 **알파**."
-      - target: download
-        text: "**다운로드**. **나중에**를 누르면 미뤄 둡니다."
+      CommaView는 Android에서는 Google Play, iPhone과 iPad에서는 TestFlight에서 받으며, 업데이트도 이들이 설치합니다. Android에서는 Google Play에 새 버전이 있으면 홈 맨 위와 **정보**에 **업데이트**가 표시되고, 누르면 Google Play의 업데이트가 열립니다. iPhone과 iPad에서는 TestFlight가 새 빌드를 알려 주고 설치합니다.
+
+      2026년 12월 전에 저희 사이트에서 CommaView를 설치했나요? 마지막 업데이트를 한 번 안내하며, 이 업데이트로 comma, 설정, 녹화를 그대로 둔 채 Google Play로 옮겨 갑니다.
   - id: runtime
     title: "그다음 comma의 런타임 업데이트하기"
     body: |
@@ -42,11 +38,11 @@ related: [update-runtime, uninstall, setup]
 
 - 각 버전은 먼저 소수의 테스터에게 일련의 알파로 릴리스됩니다.
 - 알파가 문제없으면 그 버전의 베타가 되어 초대받은 모든 사람에게 전달됩니다.
-- [my.commaview.com](https://my.commaview.com) 계정에는 항상 나에게 맞는 릴리스가 표시됩니다.
+- Google Play와 TestFlight가 나에게 맞는 릴리스를 전해 줍니다. 어디서 받는지는 [my.commaview.com](https://my.commaview.com)에 나옵니다.
 
 ## 서명되고 짝을 이룸
 
-- 모든 앱 다운로드는 디버그 빌드가 아닌 서명된 릴리스 빌드이며, my.commaview.com에서 옆에 SHA-256 체크섬이 표시됩니다. 앱은 내려받은 업데이트의 크기와 체크섬을 확인한 뒤에 설치를 제안합니다: “다운로드한 파일이 체크섬과 일치하지 않아 설치하지 않았습니다.”
+- Google Play나 TestFlight의 앱은 모두 디버그 빌드가 아닌 서명된 릴리스 빌드입니다.
 - 앱 릴리스마다 테스트한 런타임이 정해져 있으며, 앱은 comma에 정확히 그 런타임을 설치합니다.
 - 이전 앱에는 테스트하지 않은 런타임이 제안되지 않습니다. 앱이 설치하는 것보다 새 런타임을 가진 comma라면 그렇게 표시됩니다. CommaView를 업데이트한 다음 다시 시도하세요.
 

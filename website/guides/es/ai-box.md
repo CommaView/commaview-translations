@@ -6,7 +6,7 @@ order: 4
 kind: walkthrough
 lede: "Si tu coche trae de fábrica CarPlay o Android Auto **con cable**, una **AI box Android** puede llevar Live View de CommaView a la propia pantalla del coche, sin cambiar el equipo de audio y sin cables nuevos. La AI box es un pequeño ordenador Android que se conecta al puerto USB donde conectarías tu teléfono. CommaView funciona en la AI box, así que tu teléfono queda libre para llamadas y mapas."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "CarPlay o Android Auto con cable"
     text: "CarPlay con cable o Android Auto con cable de fábrica, a través de un puerto USB que transmita datos. Comprueba que la AI box admite lo que tiene tu coche."
@@ -29,7 +29,7 @@ steps:
     body: |
       Conecta la AI box al puerto USB de CarPlay o Android Auto del coche y deja que arranque. Conéctala por ahora a un Wi‑Fi con internet.
 
-      En el navegador de la AI box, inicia sesión en [my.commaview.com](https://my.commaview.com) con el correo al que llegó tu invitación y toca **Download CommaView** en **Get the app**. Permite las instalaciones desde el navegador solo para esta instalación y luego vuelve a desactivarlo. Abre CommaView e inicia sesión.
+      En el navegador de la AI box, inicia sesión en [my.commaview.com](https://my.commaview.com) con el correo al que llegó tu invitación y toca **Get it on Google Play** en **Get the app**. Instala CommaView desde Google Play, con la sesión iniciada en la cuenta de Google que indica la página. Abre CommaView e inicia sesión.
     note: "Usa CommaView en el modo Android de la AI box, no con el CarPlay de tu teléfono pasado a través de ella."
   - id: network
     title: "Pon la AI box y el comma en la misma red"
@@ -86,7 +86,7 @@ steps:
 check: "La pantalla del coche muestra Inicio de CommaView y luego Live View con la píldora de la transmisión diciendo **En vivo**, y la línea de **Bordes de la pantalla** se ve en todo el contorno."
 fixes:
   - q: "La AI box no puede instalar CommaView"
-    a: "Algunas AI box bloquean las instalaciones desde el navegador. Descarga la app en un ordenador, cópiala con una memoria USB y ábrela desde el gestor de archivos de la AI box. Una AI box con un sistema cerrado y una lista fija de apps no puede instalarla en absoluto."
+    a: "CommaView llega desde Google Play, así que la AI box necesita Google Play, con la sesión iniciada en la cuenta de Google que indica my.commaview.com. Una AI box sin Google Play, o con un sistema cerrado y una lista fija de apps, no puede instalarla por ahora."
   - q: "La AI box no encuentra el comma"
     a: "Comprueba que ambos están en la misma red y que la AI box no ha soltado su Wi‑Fi por el CarPlay inalámbrico. Introduce la dirección IP del comma si hace falta: 192.168.43.1 en el punto de acceso del propio comma. Más en [Conectar en el coche](/es/guides/connect-in-the-car)."
   - q: "La imagen se entrecorta o no se reproduce"

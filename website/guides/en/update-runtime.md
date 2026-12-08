@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "The CommaView runtime on your comma updates from the app, never on its own. Update CommaView first, then the runtime when the app offers it. If the car is being driven, **Safe Update** queues the update on the comma and installs it once the car is in Park with openpilot disengaged."
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "The phone and the comma together"
     text: "On the same Wi‑Fi as the comma, or on its hotspot."
@@ -23,13 +23,7 @@ steps:
   - id: app-first
     title: "Update CommaView first"
     body: |
-      The app installs the runtime it was tested with, so update the app before the runtime. When an update is ready, **Update** shows at the top of Home and in Settings › **About**. Tap it: **Update CommaView** says the version, its channel and size. Tap **Download**; CommaView downloads it in the background and checks it, then Android asks you to confirm the install.
-    screen: app-update-offer
-    pins:
-      - target: download
-        text: "**Download**."
-      - target: channel
-        text: "The release’s channel: **Beta**, or **Alpha** for testers."
+      The app installs the runtime it was tested with, so update the app before the runtime. On Android, when Google Play has a newer version, **Update** shows at the top of Home and in Settings › **About**, and opens Google Play’s update. On iPhone and iPad, install the newest build from TestFlight.
     note: "Update CommaView on every phone, tablet and car screen that watches this comma before you update its runtime."
   - id: open
     title: "Open the runtime update"

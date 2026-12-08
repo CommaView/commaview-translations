@@ -1,17 +1,17 @@
 ---
 title: "CommaView 설정하기"
-description: "Android에 CommaView 앱을 설치하고, comma 3X나 comma four를 준비한 다음, 안내 설정으로 런타임을 설치하고 comma를 페어링합니다."
+description: "Google Play나 TestFlight에서 CommaView 앱을 설치하고, comma 3X나 comma four를 준비한 다음, 안내 설정으로 런타임을 설치하고 comma를 페어링합니다."
 topic: start
 order: 1
 kind: walkthrough
-lede: "CommaView는 두 부분으로 되어 있습니다. Android 휴대폰, 태블릿 또는 헤드 유닛의 앱과 comma에서 실행되는 작은 런타임입니다. 앱을 설치하면 앱의 안내 설정이 comma에 런타임을 설치하고, 확인하고, 페어링합니다. 몇 분이면 되며, P단에서 openpilot을 해제한 상태로 진행합니다."
+lede: "CommaView는 두 부분으로 되어 있습니다. Android 휴대폰, 태블릿, 헤드 유닛 또는 iPhone, iPad의 앱과 comma에서 실행되는 작은 런타임입니다. 앱을 설치하면 앱의 안내 설정이 comma에 런타임을 설치하고, 확인하고, 페어링합니다. 몇 분이면 되며, P단에서 openpilot을 해제한 상태로 진행합니다."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "comma 3X 또는 comma four"
     text: "openpilot이나 [지원 포크](/ko/guides/forks)를 실행 중이어야 합니다. comma 3는 지원하지 않습니다. comma 3의 openpilot 릴리스는 업스트림에서 업데이트가 멈췄고 화면을 다르게 그리기 때문에 CommaView가 오버레이를 표시할 수 없습니다. [comma 3를 지원하지 않는 이유](/ko/#faq-comma-3)."
-  - title: "Android 기기와 초대"
-    text: "Android 8 이상, 그리고 초대를 받은 이메일 주소. CommaView는 베타 중이므로 초대받은 계정으로 로그인합니다."
+  - title: "휴대폰과 초대"
+    text: "Google Play가 있는 Android 8 이상 기기 또는 iPhone이나 iPad, 그리고 초대를 받은 이메일 주소. CommaView는 베타 중이므로 초대받은 계정으로 로그인합니다."
   - title: "같은 네트워크"
     text: "휴대폰과 comma가 같은 로컬 네트워크에 있어야 합니다. 집 Wi‑Fi, 휴대폰의 핫스팟, comma 자체 핫스팟 등 둘 다 연결할 수 있는 네트워크면 됩니다. 차 안이라면 [집 Wi‑Fi 없이 연결하기](/ko/guides/connect-in-the-car)를 보세요."
   - title: "GitHub 계정"
@@ -29,9 +29,12 @@ steps:
   - id: get-the-app
     title: "앱 받고 로그인하기"
     body: |
-      Android 기기에서 초대받은 이메일 주소로 [my.commaview.com](https://my.commaview.com)에 로그인합니다. **Get the app** 아래에서 **Download CommaView**를 누르세요. 파일을 확인하고 싶다면 옆에 SHA-256 체크섬이 표시됩니다.
+      초대받은 이메일 주소로 [my.commaview.com](https://my.commaview.com)에 로그인합니다. **Get the app**에 CommaView를 어디서 받는지 나옵니다. Android는 **Google Play**, iPhone과 iPad는 **TestFlight**입니다.
 
-      다운로드한 파일을 여세요. Android가 브라우저의 설치 허용을 요청하면 이번 설치에만 허용하고, 끝나면 다시 끄세요.
+      - **Android에서는** **Get it on Google Play**를 누르세요. Google Play는 Google 계정으로 테스터를 초대합니다. 페이지에 나온 계정을 쓰거나, 계정에 아직 Google 주소가 없다면 추가하세요. 그다음 Google Play에서 CommaView를 설치하면, 업데이트도 Google Play가 해 줍니다.
+      - **iPhone이나 iPad에서는** Apple의 TestFlight 앱을 설치하고, Apple이 이메일로 보내는 초대를 연 다음 TestFlight에서 CommaView를 설치하세요.
+
+      초대에는 시간이 조금 걸릴 수 있습니다. 참여가 완료되면 페이지에 표시됩니다.
 
       CommaView를 여세요. 처음 한 번 **CommaView 개선에 참여**할지 묻습니다(**보내기** 또는 **보내지 않음**). 다음으로 로그인을 요청합니다. **로그인**을 누르고 초대받은 이메일 주소를 사용하세요. 그 후에는 이용권이 유효한 동안 오프라인으로도 작동합니다.
     tabs:
@@ -49,7 +52,7 @@ steps:
         pins:
           - target: sign-in
             text: "초대받은 이메일 주소로 **로그인**."
-    note: "헤드 유닛이나 차량 화면의 AI 박스에 설치하나요? 네트워크와 comma 페어링은 [차량 화면](/ko/guides/car-screens)에서 다룹니다."
+    note: "2026년 12월 전에 저희 사이트에서 CommaView를 설치했나요? 마지막 업데이트를 한 번 안내하며, 이 업데이트로 comma, 설정, 녹화를 그대로 둔 채 Google Play로 옮겨 갑니다. 헤드 유닛이나 차량 화면의 AI 박스에 설치하나요? 네트워크와 comma 페어링은 [차량 화면](/ko/guides/car-screens)에서 다룹니다."
   - id: connect
     title: "comma 설정 시작하기"
     body: |

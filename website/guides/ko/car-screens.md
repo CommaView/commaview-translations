@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "comma 3X와 comma four의 화면은 작습니다. CommaView는 comma의 Live View를 Android 헤드 유닛, 차량 화면에 연결하는 Android AI 박스, 거치대에 단 휴대폰이나 태블릿 같은 더 큰 화면에 보여 줍니다. 차량 화면에서는 CommaView가 따로 실행되며 comma와 페어링됩니다."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Android 8 이상"
     text: "Android 8 이상에서 실행되고 앱을 설치할 수 있는 헤드 유닛, AI 박스, 휴대폰 또는 태블릿."
@@ -24,10 +24,10 @@ steps:
   - id: install
     title: "차량 화면에 CommaView 설치하기"
     body: |
-      헤드 유닛, AI 박스, 휴대폰 또는 태블릿에서 웹 브라우저를 열고 초대받은 이메일 주소로 [my.commaview.com](https://my.commaview.com)에 로그인하세요. **Get the app** 아래에서 **Download CommaView**를 누르고, 다운로드한 파일을 연 다음 이번 설치에만 브라우저의 설치를 허용하고 끝나면 다시 끄세요. [설정 가이드](/ko/guides/setup)와 같은 방법입니다.
+      헤드 유닛, AI 박스, 휴대폰 또는 태블릿에서 웹 브라우저를 열고 초대받은 이메일 주소로 [my.commaview.com](https://my.commaview.com)에 로그인하세요. **Get the app** 아래에서 **Get it on Google Play**를 누르고, 페이지에 나온 Google 계정으로 Google Play에 로그인한 상태에서 Google Play로 CommaView를 설치하세요. [설정 가이드](/ko/guides/setup)와 같은 방법입니다. iPad는 TestFlight에서 설치합니다.
 
       CommaView를 열고 로그인하세요. 베타 기간에는 이용권을 갱신하려고 가끔 인터넷이 필요하므로, 적어도 가끔은 인터넷이 되는 Wi‑Fi에 연결해 주세요.
-    note: "일부 헤드 유닛과 박스는 브라우저에서의 설치를 막습니다. 컴퓨터에서 앱을 내려받아 USB 메모리로 옮긴 다음 기기의 파일 관리자에서 여세요."
+    note: "차량 화면에는 그 Google 계정으로 로그인한 Google Play가 필요합니다. Google Play가 없는 헤드 유닛이나 박스에는 지금은 CommaView를 설치할 수 없습니다."
   - id: network
     title: "comma와 같은 네트워크에 연결하기"
     body: |

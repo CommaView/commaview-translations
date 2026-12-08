@@ -1,17 +1,17 @@
 ---
 title: "CommaView einrichten"
-description: "Installieren Sie die CommaView-App auf Android, bereiten Sie Ihr comma 3X oder comma four vor und lassen Sie die geführte Einrichtung die Runtime installieren und Ihr comma koppeln."
+description: "Installieren Sie CommaView über Google Play oder TestFlight, bereiten Sie Ihr comma 3X oder comma four vor und lassen Sie die geführte Einrichtung die Runtime installieren und Ihr comma koppeln."
 topic: start
 order: 1
 kind: walkthrough
-lede: "CommaView besteht aus zwei Teilen: der App auf Ihrem Android-Handy, Tablet oder Infotainment und ihrer kleinen Runtime auf Ihrem comma. Installieren Sie die App, dann bringt die geführte Einrichtung in der App die Runtime auf Ihr comma, prüft sie und koppelt es. Das dauert ein paar Minuten, in P und mit deaktiviertem openpilot."
+lede: "CommaView besteht aus zwei Teilen: der App auf Ihrem Android-Handy, Tablet oder Infotainment, iPhone oder iPad, und ihrer kleinen Runtime auf Ihrem comma. Installieren Sie die App, dann bringt die geführte Einrichtung in der App die Runtime auf Ihr comma, prüft sie und koppelt es. Das dauert ein paar Minuten, in P und mit deaktiviertem openpilot."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Ein comma 3X oder comma four"
     text: "Mit openpilot oder einem [unterstützten Fork](/de/guides/forks). Das comma 3 wird nicht unterstützt: Sein openpilot-Release ist upstream eingefroren und zeichnet seinen Bildschirm anders, deshalb kann CommaView seine Einblendungen nicht zeigen. [Warum das comma 3 nicht unterstützt wird](/#faq-comma-3)."
-  - title: "Ein Android-Gerät und Ihre Einladung"
-    text: "Android 8 oder neuer und die E-Mail-Adresse, an die Ihre Einladung ging. CommaView ist in der Beta: Sie melden sich mit dem eingeladenen Konto an."
+  - title: "Ein Handy und Ihre Einladung"
+    text: "Android 8 oder neuer mit Google Play oder ein iPhone oder iPad, und die E-Mail-Adresse, an die Ihre Einladung ging. CommaView ist in der Beta: Sie melden sich mit dem eingeladenen Konto an."
   - title: "Dasselbe Netzwerk"
     text: "Ihr Handy und das comma in einem lokalen Netzwerk: Ihr WLAN, der Hotspot Ihres Handys, der eigene Hotspot des comma oder ein anderes Netz, in das beide können. Im Auto? [Ohne WLAN zu Hause verbinden](/de/guides/connect-in-the-car)."
   - title: "Ein GitHub-Konto"
@@ -29,9 +29,12 @@ steps:
   - id: get-the-app
     title: "App holen und anmelden"
     body: |
-      Melden Sie sich auf Ihrem Android-Gerät unter [my.commaview.com](https://my.commaview.com) mit der E-Mail-Adresse an, an die Ihre Einladung ging. Tippen Sie unter **Get the app** auf **Download CommaView**. Daneben steht die SHA-256-Prüfsumme, falls Sie die Datei prüfen möchten.
+      Melden Sie sich unter [my.commaview.com](https://my.commaview.com) mit der E-Mail-Adresse an, an die Ihre Einladung ging. **Get the app** zeigt, woher CommaView für Sie kommt: **Google Play** auf Android, **TestFlight** auf iPhone und iPad.
 
-      Öffnen Sie den Download. Android bittet Sie, Installationen aus Ihrem Browser zu erlauben: Erlauben Sie es für diese Installation und schalten Sie es danach wieder aus.
+      - **Auf Android** tippen Sie auf **Get it on Google Play**. Google Play lädt Tester über ihr Google-Konto ein: Nutzen Sie das Konto, das die Seite nennt, oder fügen Sie eines hinzu, wenn Ihr Konto noch keine Google-Adresse hat. Installieren Sie CommaView dann über Google Play, das es aktuell hält.
+      - **Auf iPhone oder iPad** installieren Sie Apples App TestFlight, öffnen die Einladung, die Apple Ihnen per E-Mail schickt, und installieren CommaView über TestFlight.
+
+      Eine Einladung kann etwas dauern; die Seite sagt, wann Sie dabei sind.
 
       Öffnen Sie CommaView. Es fragt einmal, ob Sie **CommaView verbessern helfen** möchten: **Senden** oder **Nicht senden**. Dann bittet es Sie, sich anzumelden: Tippen Sie auf **Anmelden** und nutzen Sie die E-Mail-Adresse, an die Ihre Einladung ging. Danach funktioniert es offline, solange sein Zugangspass gültig ist.
     tabs:
@@ -49,7 +52,7 @@ steps:
         pins:
           - target: sign-in
             text: "**Anmelden** mit der E-Mail-Adresse, an die Ihre Einladung ging."
-    note: "Installieren Sie auf einem Infotainment oder einer AI-Box am Bildschirm Ihres Autos? [Bildschirme im Auto](/de/guides/car-screens) erklärt das Netzwerk und das Koppeln mit Ihrem comma."
+    note: "Haben Sie CommaView vor Dezember 2026 von unserer Website installiert? Es bietet ein letztes Update an, das es zu Google Play bringt und Ihre commas, Einstellungen und Aufnahmen behält. Installieren Sie auf einem Infotainment oder einer AI-Box am Bildschirm Ihres Autos? [Bildschirme im Auto](/de/guides/car-screens) erklärt das Netzwerk und das Koppeln mit Ihrem comma."
   - id: connect
     title: "Ihr comma einrichten"
     body: |

@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "comma의 CommaView 런타임은 앱에서 업데이트하며, 절대 알아서 업데이트되지 않습니다. 먼저 CommaView를 업데이트하고, 앱이 제안하면 런타임을 업데이트하세요. 차가 주행 중이면 **안전 업데이트**가 comma에 업데이트를 대기시키고, openpilot이 해제된 상태로 차가 P단에 있으면 설치합니다."
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "휴대폰과 comma가 함께 있음"
     text: "comma와 같은 Wi‑Fi나 comma의 핫스팟에 연결되어 있어야 합니다."
@@ -23,13 +23,7 @@ steps:
   - id: app-first
     title: "먼저 CommaView 업데이트하기"
     body: |
-      앱은 테스트한 런타임을 설치하므로 런타임보다 앱을 먼저 업데이트하세요. 업데이트가 준비되면 홈 맨 위와 설정 › **정보**에 **업데이트**가 표시됩니다. 누르면 **CommaView 업데이트**에 버전, 채널, 크기가 나옵니다. **다운로드**를 누르면 CommaView가 백그라운드에서 내려받아 확인한 다음 Android가 설치 확인을 요청합니다.
-    screen: app-update-offer
-    pins:
-      - target: download
-        text: "**다운로드**."
-      - target: channel
-        text: "릴리스 채널: **베타**, 또는 테스터용 **알파**."
+      앱은 테스트한 런타임을 설치하므로 런타임보다 앱을 먼저 업데이트하세요. Android에서는 Google Play에 새 버전이 있으면 홈 맨 위와 설정 › **정보**에 **업데이트**가 표시되고, 누르면 Google Play의 업데이트가 열립니다. iPhone과 iPad에서는 TestFlight에서 최신 빌드를 설치하세요.
     note: "런타임을 업데이트하기 전에 이 comma를 보는 모든 휴대폰, 태블릿, 차량 화면에서 CommaView를 업데이트하세요."
   - id: open
     title: "런타임 업데이트 열기"

@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "The comma 3X’s and comma four’s screens are small. CommaView shows your comma’s Live View on a bigger one: an Android head unit, an Android AI box on the car’s own screen, or a phone or tablet on a mount. The car screen runs its own copy of CommaView, paired with your comma."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Android 8 or later"
     text: "A head unit, AI box, phone or tablet that runs Android 8 or later, and lets you install an app."
@@ -24,10 +24,10 @@ steps:
   - id: install
     title: "Install CommaView on the car screen"
     body: |
-      On the head unit, AI box, phone or tablet, open its web browser and sign in at [my.commaview.com](https://my.commaview.com) with the email your invite came to. Under **Get the app**, tap **Download CommaView**, open the download and allow installs from the browser for this one, then turn that back off, as in the [setup guide](/guides/setup).
+      On the head unit, AI box, phone or tablet, open its web browser and sign in at [my.commaview.com](https://my.commaview.com) with the email your invite came to. Under **Get the app**, tap **Get it on Google Play** and install CommaView from Google Play, signed in to Google Play with the Google account the page names, as in the [setup guide](/guides/setup). An iPad installs it from TestFlight.
 
       Open CommaView and sign in. During the beta it needs the internet now and then to renew its access pass, so give it Wi‑Fi with internet at least once in a while.
-    note: "Some head units and boxes block installs from the browser. Download the app on a computer, copy it over on a USB stick, and open it from the unit’s file manager."
+    note: "The car screen needs Google Play, signed in with that Google account. A head unit or box without Google Play can’t install CommaView for now."
   - id: network
     title: "Put it on the same network as the comma"
     body: |

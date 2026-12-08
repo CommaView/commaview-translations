@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "comma 3X 和 comma four 的螢幕都很小。CommaView 可以把您 comma 的 Live View 顯示在更大的螢幕上：Android 車機、接在車輛原廠螢幕上的 Android AI 盒，或架在支架上的手機或平板。車用螢幕會執行自己的一份 CommaView，並與您的 comma 配對。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Android 8 以上版本"
     text: "執行 Android 8 以上版本、並允許安裝 App 的車機、AI 盒、手機或平板。"
@@ -24,10 +24,10 @@ steps:
   - id: install
     title: "在車用螢幕上安裝 CommaView"
     body: |
-      在車機、AI 盒、手機或平板上開啟網頁瀏覽器，用收到邀請的電子郵件地址登入 [my.commaview.com](https://my.commaview.com)。在 **Get the app** 底下輕觸 **Download CommaView**，開啟下載的檔案，並只為這次安裝允許從瀏覽器安裝 App，裝好後再關閉，做法和[設定指南](/zh-tw/guides/setup)相同。
+      在車機、AI 盒、手機或平板上開啟網頁瀏覽器，用收到邀請的電子郵件地址登入 [my.commaview.com](https://my.commaview.com)。在 **Get the app** 底下輕觸 **Get it on Google Play**，並從 Google Play 安裝 CommaView，Google Play 需登入頁面上顯示的那個 Google 帳號，做法和[設定指南](/zh-tw/guides/setup)相同。iPad 則從 TestFlight 安裝。
 
       開啟 CommaView 並登入。Beta 期間，它需要不時連上網路來續期存取通行證，所以請至少偶爾讓它連上可以上網的 Wi‑Fi。
-    note: "有些車機和盒子禁止從瀏覽器安裝 App。請在電腦上下載 App，用隨身碟複製過去，再從裝置的檔案管理員開啟。"
+    note: "車用螢幕需要有 Google Play，並登入那個 Google 帳號。沒有 Google Play 的車機或盒子目前無法安裝 CommaView。"
   - id: network
     title: "讓它和 comma 連上同一個網路"
     body: |

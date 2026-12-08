@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "comma 3X'in ve comma four'un ekranları küçüktür. CommaView, comma'nızın Live View'unu daha büyük bir ekranda gösterir: bir Android multimedya ünitesi, aracın kendi ekranındaki bir Android AI box veya tutucudaki bir telefon ya da tablet. Araç ekranı, comma'nızla eşleştirilmiş kendi CommaView kopyasını çalıştırır."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Android 8 veya üstü"
     text: "Android 8 veya üstü çalıştıran ve uygulama yüklemenize izin veren bir multimedya ünitesi, AI box, telefon veya tablet."
@@ -24,10 +24,10 @@ steps:
   - id: install
     title: "CommaView'u araç ekranına yükleyin"
     body: |
-      Multimedya ünitesinde, AI box'ta, telefonda veya tablette web tarayıcısını açın ve davetinizin geldiği e-postayla [my.commaview.com](https://my.commaview.com) adresinde giriş yapın. **Get the app** altında **Download CommaView**'a dokunun, indirileni açın ve bu seferlik tarayıcıdan yüklemeye izin verin, sonra [kurulum rehberindeki](/tr/guides/setup) gibi yeniden kapatın.
+      Multimedya ünitesinde, AI box'ta, telefonda veya tablette web tarayıcısını açın ve davetinizin geldiği e-postayla [my.commaview.com](https://my.commaview.com) adresinde giriş yapın. **Get the app** altında **Get it on Google Play**'e dokunun ve [kurulum rehberindeki](/tr/guides/setup) gibi, Google Play'de sayfanın adını verdiği Google hesabıyla giriş yapmış olarak CommaView'u Google Play'den yükleyin. Bir iPad onu TestFlight'tan yükler.
 
       CommaView'u açın ve giriş yapın. Beta süresince erişim hakkını yenilemek için ara sıra internete ihtiyaç duyar; bu yüzden ona arada bir internetli Wi‑Fi verin.
-    note: "Bazı multimedya üniteleri ve kutular tarayıcıdan yüklemeyi engeller. Uygulamayı bir bilgisayara indirin, USB belleğe kopyalayın ve ünitenin dosya yöneticisinden açın."
+    note: "Araç ekranında, o Google hesabıyla giriş yapılmış Google Play olmalı. Google Play'i olmayan bir multimedya ünitesi veya kutu şimdilik CommaView'u yükleyemez."
   - id: network
     title: "comma ile aynı ağa alın"
     body: |

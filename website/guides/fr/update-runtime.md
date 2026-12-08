@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "Le runtime CommaView de votre comma se met à jour depuis l'application, jamais tout seul. Mettez d'abord à jour CommaView, puis le runtime quand l'application le propose. Si la voiture roule, la **mise à jour sûre** met la mise à jour en attente sur le comma et l'installe dès que la voiture est en position P avec openpilot désengagé."
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Le téléphone et le comma ensemble"
     text: "Sur le même Wi‑Fi que le comma, ou sur son point d'accès."
@@ -23,13 +23,7 @@ steps:
   - id: app-first
     title: "Mettre d'abord à jour CommaView"
     body: |
-      L'application installe le runtime avec lequel elle a été testée : mettez donc à jour l'application avant le runtime. Quand une mise à jour est prête, **Mettre à jour** apparaît en haut de l'accueil et dans Paramètres › **À propos**. Touchez-le : **Mettre à jour CommaView** indique la version, son canal et sa taille. Touchez **Télécharger** ; CommaView la télécharge en arrière-plan et la vérifie, puis Android vous demande de confirmer l'installation.
-    screen: app-update-offer
-    pins:
-      - target: download
-        text: "**Télécharger**."
-      - target: channel
-        text: "Le canal de la version : **Bêta**, ou **Alpha** pour les testeurs."
+      L'application installe le runtime avec lequel elle a été testée : mettez donc à jour l'application avant le runtime. Sur Android, quand Google Play a une version plus récente, **Mettre à jour** apparaît en haut de l'accueil et dans Paramètres › **À propos**, et ouvre la mise à jour dans Google Play. Sur iPhone et iPad, installez le dernier build depuis TestFlight.
     note: "Mettez à jour CommaView sur chaque téléphone, tablette et écran de voiture qui regarde ce comma avant de mettre à jour son runtime."
   - id: open
     title: "Ouvrir la mise à jour du runtime"

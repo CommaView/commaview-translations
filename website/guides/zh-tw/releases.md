@@ -1,16 +1,16 @@
 ---
 title: "CommaView 的版本發布方式"
-description: "CommaView App 和您 comma 上的執行環境如何發布：先是 Alpha，再是 Beta；經過簽署的下載檔、相符的執行環境，以及等到打入 P 檔才進行的更新。"
+description: "CommaView App 和您 comma 上的執行環境如何發布：先是 Alpha，再是 Beta；來自 Google Play 和 TestFlight 的更新、相符的執行環境，以及等到打入 P 檔才進行的更新。"
 topic: account
 order: 2
 kind: reference
-lede: "CommaView 有兩個部分，會一起更新：Android App，以及您 comma 上的小型執行環境。以下說明一個版本如何送到您手上，以及更新如何保持安全。"
-updated: 2026-11-27
+lede: "CommaView 有兩個部分，會一起更新：App，以及您 comma 上的小型執行環境。以下說明一個版本如何送到您手上，以及更新如何保持安全。"
+updated: 2026-12-08
 steps:
   - id: version
     title: "查看您使用的版本"
     body: |
-      設定 › **關於** 會顯示 App 的版本，以及它是 **已是最新版本**，還是有可用的更新和更新的版本號碼。CommaView 會在您的帳號中檢查是否有新版本，並在新版本準備好時通知您。
+      設定 › **關於** 會顯示 App 的版本，以及它是 **已是最新版本**，還是有可用的更新和更新的版本號碼。在 Android 上，CommaView 會向 Google Play 查詢是否有新版本，並在新版本準備好時通知您。
     screen: support-about
     pins:
       - target: version
@@ -18,15 +18,11 @@ steps:
       - target: up-to-date
         text: "**已是最新版本**，或為您準備好的新版本。"
   - id: app-update
-    title: "在 App 中更新 App"
+    title: "從商店更新 App"
     body: |
-      有新版本時，首頁頂端和 **關於** 中會顯示 **更新**。**更新 CommaView** 會顯示版本號碼和發布管道：**Beta** 給所有受邀的使用者；**Alpha** 則是「給測試人員的早期版本，可能比 Beta 問題更多。」輕觸 **下載**：CommaView 會在背景下載並檢查，接著由 Android 請您確認安裝。
-    screen: app-update-offer
-    pins:
-      - target: channel
-        text: "發布管道：**Beta** 或 **Alpha**。"
-      - target: download
-        text: "**下載**。**稍後再說** 則留到之後再處理。"
+      CommaView 在 Android 上來自 Google Play，在 iPhone 和 iPad 上來自 TestFlight，由它們安裝更新。在 Android 上，當 Google Play 有較新的版本時，首頁頂端和 **關於** 中會顯示 **更新**，輕觸後會開啟 Google Play 的更新頁面。在 iPhone 和 iPad 上，TestFlight 會通知您有新建置並安裝它。
+
+      在 2026 年 12 月之前從我們的網站安裝過 CommaView？它會提供最後一次更新，把它移至 Google Play，並保留您的 comma、設定和錄影。
   - id: runtime
     title: "接著更新您 comma 的執行環境"
     body: |
@@ -42,11 +38,11 @@ related: [update-runtime, uninstall, setup]
 
 - 每個版本會先以一系列 Alpha 版發給少數測試人員。
 - 某個 Alpha 版表現穩定後，它就成為這個版本的 Beta 版，發給所有受邀的使用者。
-- 您在 [my.commaview.com](https://my.commaview.com) 的帳號一律會提供適合您的版本。
+- Google Play 和 TestFlight 會提供適合您的版本：[my.commaview.com](https://my.commaview.com) 會顯示從哪裡取得。
 
 ## 簽署與相符
 
-- 每個 App 下載檔都是經過簽署的正式版建置，絕不是偵錯建置，my.commaview.com 上會在旁邊顯示它的 SHA-256 校驗碼。App 在提供安裝之前，會先檢查下載的更新的大小和校驗碼：「下載內容與校驗碼不符，因此未安裝。」
+- 來自 Google Play 或 TestFlight 的每個 App 都是經過簽署的正式版建置，絕不是偵錯建置。
 - 每個 App 版本都會指明與它一起測試過的執行環境，App 在您 comma 上安裝的就是那一個。
 - 舊版 App 絕不會收到沒有和它一起測試過的執行環境。如果 comma 的執行環境比 App 會安裝的還新，App 會如實告知：請更新 CommaView，再試一次。
 

@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "El entorno de ejecución de CommaView en tu comma se actualiza desde la app, nunca solo. Actualiza primero CommaView y luego el entorno cuando la app lo ofrezca. Si el coche está en marcha, **Actualización segura** pone la actualización en cola en el comma y la instala cuando el coche esté en P con openpilot desactivado."
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "El teléfono y el comma juntos"
     text: "En el mismo Wi‑Fi que el comma, o en su punto de acceso."
@@ -23,13 +23,7 @@ steps:
   - id: app-first
     title: "Actualiza primero CommaView"
     body: |
-      La app instala el entorno de ejecución con el que se probó, así que actualiza la app antes que el entorno. Cuando hay una actualización lista, **Actualizar** aparece arriba en Inicio y en Ajustes › **Acerca de**. Tócalo: **Actualiza CommaView** indica la versión, su canal y su tamaño. Toca **Descargar**; CommaView la descarga en segundo plano y la comprueba, y luego Android te pide confirmar la instalación.
-    screen: app-update-offer
-    pins:
-      - target: download
-        text: "**Descargar**."
-      - target: channel
-        text: "El canal de la versión: **Beta**, o **Alfa** para testers."
+      La app instala el entorno de ejecución con el que se probó, así que actualiza la app antes que el entorno. En Android, cuando Google Play tiene una versión más nueva, **Actualizar** aparece arriba en Inicio y en Ajustes › **Acerca de**, y abre la actualización de Google Play. En iPhone y iPad, instala la compilación más reciente desde TestFlight.
     note: "Actualiza CommaView en todos los teléfonos, tablets y pantallas del coche que ven este comma antes de actualizar su entorno de ejecución."
   - id: open
     title: "Abre la actualización del entorno"

@@ -1,16 +1,16 @@
 ---
 title: "CommaView sürümleri nasıl çıkar"
-description: "CommaView uygulaması ve comma'nızdaki çalışma ortamı nasıl yayımlanır: alfalar, ardından bir beta, imzalı indirmeler, eşleşen çalışma ortamları ve P konumunu bekleyen güncellemeler."
+description: "CommaView uygulaması ve comma'nızdaki çalışma ortamı nasıl yayımlanır: alfalar, sonra beta, Google Play ve TestFlight'tan güncellemeler, eşleşen çalışma ortamları ve P konumunu bekleyen yüklemeler."
 topic: account
 order: 2
 kind: reference
-lede: "CommaView'un birlikte güncellenen iki parçası vardır: Android uygulaması ve comma'nızdaki küçük çalışma ortamı. Bir sürümün size nasıl ulaştığı ve güncellemelerin nasıl güvenli kaldığı burada."
-updated: 2026-11-27
+lede: "CommaView'un birlikte güncellenen iki parçası vardır: uygulama ve comma'nızdaki küçük çalışma ortamı. Bir sürümün size nasıl ulaştığı ve güncellemelerin nasıl güvenli kaldığı burada."
+updated: 2026-12-08
 steps:
   - id: version
     title: "Hangi sürümde olduğunuzu görün"
     body: |
-      Ayarlar › **Hakkında**, uygulamanın sürümünü ve **Güncel** olup olmadığını ya da sürümüyle birlikte bir güncellemenin mevcut olduğunu gösterir. CommaView yeni bir sürüm için hesabınızı denetler ve biri hazır olduğunda size söyler.
+      Ayarlar › **Hakkında**, uygulamanın sürümünü ve **Güncel** olup olmadığını ya da sürümüyle birlikte bir güncellemenin mevcut olduğunu gösterir. Android'de CommaView yeni bir sürüm için Google Play'e sorar ve biri hazır olduğunda size söyler.
     screen: support-about
     pins:
       - target: version
@@ -18,15 +18,11 @@ steps:
       - target: up-to-date
         text: "**Güncel** veya sizin için hazır olan sürüm."
   - id: app-update
-    title: "Uygulamayı kendi içinden güncelleyin"
+    title: "Uygulamayı mağazasından güncelleyin"
     body: |
-      Bir sürüm hazır olduğunda **Güncelle**, Ana sayfa'nın üstünde ve **Hakkında**'da görünür. **CommaView'u güncelle** sürümü ve kanalını adlandırır: davet edilen herkes için **Beta** veya **Alfa**, “Test edenler için erken bir sürüm. Betadan daha fazla sorunu olabilir.” **İndir**'e dokunun: CommaView onu arka planda indirir, denetler, ardından Android yüklemeyi onaylamanızı ister.
-    screen: app-update-offer
-    pins:
-      - target: channel
-        text: "Kanal: **Beta** veya **Alfa**."
-      - target: download
-        text: "**İndir**. **Şimdi değil** sonraya bırakır."
+      CommaView, Android'de Google Play'den, iPhone ve iPad'de TestFlight'tan gelir ve güncellemelerini onlar yükler. Android'de Google Play'de daha yeni bir sürüm olduğunda **Güncelle**, Ana sayfa'nın üstünde ve **Hakkında**'da görünür ve Google Play'in güncellemesini açar. iPhone ve iPad'de TestFlight size yeni bir yapıyı haber verir ve onu yükler.
+
+      CommaView'u Aralık 2026'dan önce sitemizden mi yüklemiştiniz? Son bir güncelleme sunar; bu güncelleme onu Google Play'e taşır ve comma'larınızı, ayarlarınızı ve kayıtlarınızı korur.
   - id: runtime
     title: "Ardından comma'nızın çalışma ortamını güncelleyin"
     body: |
@@ -42,11 +38,11 @@ related: [update-runtime, uninstall, setup]
 
 - Her sürüm önce birkaç test kullanıcısına bir dizi alfa olarak yayımlanır.
 - Bir alfa sağlam kalınca o sürümün betası olur ve davet edilen herkese gider.
-- [my.commaview.com](https://my.commaview.com) adresindeki hesabınız her zaman size uygun sürümü sunar.
+- Google Play ve TestFlight size uygun sürümü verir: [my.commaview.com](https://my.commaview.com) onu nereden alacağınızı gösterir.
 
 ## İmzalı ve eşleşen
 
-- Her uygulama indirmesi imzalı bir sürüm yapısıdır, asla bir hata ayıklama yapısı değil; SHA-256 sağlama toplamı my.commaview.com'da yanında gösterilir. Uygulama indirdiği bir güncellemenin boyutunu ve sağlama toplamını, yüklemeyi önermeden önce denetler: “İndirme sağlama toplamıyla eşleşmediği için yüklenmedi.”
+- Google Play'den veya TestFlight'tan gelen her uygulama imzalı bir sürüm yapısıdır, asla bir hata ayıklama yapısı değil.
 - Her uygulama sürümü birlikte test edildiği çalışma ortamını adlandırır ve uygulama comma'nıza tam olarak onu yükler.
 - Eski bir uygulamaya, birlikte test edilmediği bir çalışma ortamı asla sunulmaz. Çalışma ortamı uygulamanın yüklediğinden daha yeni olan bir comma bunu söyler: CommaView'u güncelleyin, ardından yeniden deneyin.
 
