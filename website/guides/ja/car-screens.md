@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "comma 3X と comma four の画面は小さめです。CommaView は comma の Live View を、Android カーナビ、車の画面につなぐ Android AI ボックス、マウントしたスマートフォンやタブレットといった大きな画面に表示します。車の画面では CommaView が個別に動き、comma とペアリングします。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Android 8 以降"
     text: "Android 8 以降で動き、アプリをインストールできるカーナビ、AI ボックス、スマートフォン、タブレット。"
@@ -24,10 +24,10 @@ steps:
   - id: install
     title: "車の画面に CommaView をインストールする"
     body: |
-      カーナビ、AI ボックス、スマートフォン、タブレットの Web ブラウザを開き、招待が届いたメールアドレスで [my.commaview.com](https://my.commaview.com) にログインします。**Get the app** の下の **Download CommaView** をタップし、ダウンロードしたファイルを開いて、このインストールのためにブラウザからのインストールを許可し、終わったら元に戻します。[セットアップガイド](/ja/guides/setup)と同じ手順です。
+      カーナビ、AI ボックス、スマートフォン、タブレットの Web ブラウザを開き、招待が届いたメールアドレスで [my.commaview.com](https://my.commaview.com) にログインします。**Get the app** の下の **Get it on Google Play** をタップし、ページに表示された Google アカウントで Google Play にログインした状態で、Google Play から CommaView をインストールします。[セットアップガイド](/ja/guides/setup)と同じ手順です。iPad は TestFlight からインストールします。
 
       CommaView を開いてログインします。Beta の間はアクセスパスの更新のためにときどきインターネットが必要なので、少なくともたまにはインターネットにつながる Wi‑Fi に接続してください。
-    note: "カーナビやボックスによっては、ブラウザからのインストールがブロックされます。パソコンでアプリをダウンロードし、USB メモリーでコピーして、本体のファイルマネージャーから開いてください。"
+    note: "車の画面には、その Google アカウントでログインした Google Play が必要です。Google Play のないカーナビやボックスには、今のところ CommaView をインストールできません。"
   - id: network
     title: "comma と同じネットワークにつなぐ"
     body: |

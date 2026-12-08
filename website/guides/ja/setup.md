@@ -1,17 +1,17 @@
 ---
 title: "CommaView をセットアップ"
-description: "Android に CommaView アプリをインストールし、comma 3X または comma four を準備して、ガイド付きセットアップでランタイムのインストールと comma のペアリングを行います。"
+description: "Google Play または TestFlight から CommaView アプリをインストールし、comma 3X または comma four を準備して、ガイド付きセットアップでランタイムのインストールと comma のペアリングを行います。"
 topic: start
 order: 1
 kind: walkthrough
-lede: "CommaView は 2 つの部分でできています。Android のスマートフォン、タブレット、カーナビで動くアプリと、comma で動く小さなランタイムです。アプリをインストールすると、アプリのガイド付きセットアップがランタイムを comma に入れ、確認し、ペアリングします。所要時間は数分で、P レンジに入れて openpilot を解除した状態で行います。"
+lede: "CommaView は 2 つの部分でできています。Android のスマートフォン、タブレット、カーナビ、または iPhone や iPad で動くアプリと、comma で動く小さなランタイムです。アプリをインストールすると、アプリのガイド付きセットアップがランタイムを comma に入れ、確認し、ペアリングします。所要時間は数分で、P レンジに入れて openpilot を解除した状態で行います。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "comma 3X または comma four"
     text: "openpilot または[対応フォーク](/ja/guides/forks)で動いていること。comma 3 には対応していません。comma 3 の openpilot リリースは上流で更新が止まっており、画面の描き方も異なるため、CommaView はオーバーレイを表示できません。[comma 3 に対応していない理由](/ja/#faq-comma-3)。"
-  - title: "Android デバイスと招待"
-    text: "Android 8 以降と、招待が届いたメールアドレス。CommaView は Beta 版のため、招待されたアカウントでログインします。"
+  - title: "スマートフォンと招待"
+    text: "Google Play が使える Android 8 以降のデバイス、または iPhone や iPad と、招待が届いたメールアドレス。CommaView は Beta 版のため、招待されたアカウントでログインします。"
   - title: "同じネットワーク"
     text: "スマートフォンと comma が同じローカルネットワークにあること。自宅の Wi‑Fi、スマートフォンのテザリング、comma 自身のテザリングなど、両方が参加できるものなら何でも構いません。車内の場合は[自宅の Wi‑Fi なしで接続する](/ja/guides/connect-in-the-car)をご覧ください。"
   - title: "GitHub アカウント"
@@ -29,9 +29,12 @@ steps:
   - id: get-the-app
     title: "アプリを入手してログイン"
     body: |
-      Android デバイスで、招待が届いたメールアドレスを使って [my.commaview.com](https://my.commaview.com) にログインします。**Get the app** の下にある **Download CommaView** をタップします。ファイルを確認したい場合は、横に SHA-256 チェックサムが表示されています。
+      招待が届いたメールアドレスを使って [my.commaview.com](https://my.commaview.com) にログインします。**Get the app** に、CommaView の入手先が表示されます。Android は **Google Play**、iPhone と iPad は **TestFlight** です。
 
-      ダウンロードしたファイルを開きます。Android がブラウザからのインストールを許可するよう求めるので、このインストールのために許可し、終わったら元に戻してください。
+      - **Android では**、**Get it on Google Play** をタップします。Google Play はテスターを Google アカウントで招待します。ページに表示されたアカウントを使うか、アカウントにまだ Google のアドレスがなければ追加してください。その後 Google Play から CommaView をインストールします。アップデートも Google Play が行います。
+      - **iPhone や iPad では**、Apple の TestFlight アプリをインストールし、Apple からメールで届く招待を開いて、TestFlight から CommaView をインストールします。
+
+      招待には少し時間がかかることがあります。参加できたらページに表示されます。
 
       CommaView を開きます。最初に一度だけ **CommaView の改善に協力** するかどうか（**送信** または **送信しない**）を尋ねます。次にログインを求められるので、**ログイン** をタップし、招待が届いたメールアドレスを使います。その後は、アクセスパスが有効な間はオフラインでも動作します。
     tabs:
@@ -49,7 +52,7 @@ steps:
         pins:
           - target: sign-in
             text: "招待が届いたメールアドレスで **ログイン**。"
-    note: "カーナビや車の画面の AI ボックスにインストールしますか？ そのネットワークと comma とのペアリングは[車の画面](/ja/guides/car-screens)で説明しています。"
+    note: "2026 年 12 月より前に当サイトから CommaView をインストールしましたか？ 最後のアップデートが一度だけ案内され、comma、設定、録画をそのままに Google Play へ移行します。カーナビや車の画面の AI ボックスにインストールしますか？ そのネットワークと comma とのペアリングは[車の画面](/ja/guides/car-screens)で説明しています。"
   - id: connect
     title: "comma のセットアップを始める"
     body: |

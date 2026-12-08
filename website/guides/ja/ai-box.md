@@ -6,7 +6,7 @@ order: 4
 kind: walkthrough
 lede: "車に純正の **有線** CarPlay または Android Auto があれば、**Android AI ボックス** で CommaView の Live View を車の画面に表示できます。オーディオの交換も配線も不要です。ボックスは、スマートフォンを差し込む USB ポートにつなぐ小型の Android コンピューターです。CommaView はボックス上で動くので、スマートフォンは通話や地図に使えます。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "有線の CarPlay または Android Auto"
     text: "純正の有線 CarPlay か有線 Android Auto で、データを通す USB ポートがあること。ボックスが車の方式に対応しているか確認してください。"
@@ -29,7 +29,7 @@ steps:
     body: |
       ボックスを車の CarPlay または Android Auto の USB ポートに差し込み、起動させます。ひとまず、インターネットにつながる Wi‑Fi に接続します。
 
-      ボックスのブラウザで、招待が届いたメールアドレスを使って [my.commaview.com](https://my.commaview.com) にログインし、**Get the app** の下の **Download CommaView** をタップします。このインストールのためにブラウザからのインストールを許可し、終わったら元に戻します。CommaView を開いてログインします。
+      ボックスのブラウザで、招待が届いたメールアドレスを使って [my.commaview.com](https://my.commaview.com) にログインし、**Get the app** の下の **Get it on Google Play** をタップします。ページに表示された Google アカウントでログインした状態で、Google Play から CommaView をインストールします。CommaView を開いてログインします。
     note: "CommaView はボックスの Android モードで動かしてください。スマートフォンの CarPlay を中継するモードではありません。"
   - id: network
     title: "ボックスと comma を同じネットワークにつなぐ"
@@ -86,7 +86,7 @@ steps:
 check: "車の画面に CommaView のホームが表示され、続いて Live View が表示されて配信状態のピルに **ライブ** と表示されます。**画面の端** の線が一周すべて見えています。"
 fixes:
   - q: "ボックスに CommaView をインストールできない"
-    a: "ボックスによっては、ブラウザからのインストールがブロックされます。パソコンでアプリをダウンロードし、USB メモリーでコピーして、ボックスのファイルマネージャーから開いてください。システムが閉じていてアプリの一覧が固定されたボックスには、インストールできません。"
+    a: "CommaView は Google Play から入手するため、ボックスには my.commaview.com に表示された Google アカウントでログインした Google Play が必要です。Google Play のないボックスや、システムが閉じていてアプリの一覧が固定されたボックスには、今のところインストールできません。"
   - q: "ボックスが comma を見つけられない"
     a: "両方が同じネットワークにあること、ボックスがワイヤレス CarPlay のために Wi‑Fi を切っていないことを確認してください。必要なら comma の IP アドレスを入力します。comma 自身のテザリングでは 192.168.43.1 です。詳しくは[車内で接続する](/ja/guides/connect-in-the-car)をご覧ください。"
   - q: "映像がカクつく、または再生されない"

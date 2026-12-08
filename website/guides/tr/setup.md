@@ -1,17 +1,17 @@
 ---
 title: "CommaView'u kurun"
-description: "CommaView uygulamasını Android'e yükleyin, comma 3X veya comma four'unuzu hazırlayın ve rehberli kurulumun çalışma ortamını yükleyip comma'nızı eşleştirmesine izin verin."
+description: "CommaView uygulamasını Google Play'den veya TestFlight'tan yükleyin, comma 3X veya comma four'unuzu hazırlayın ve rehberli kurulumun çalışma ortamını yükleyip comma'nızı eşleştirmesine izin verin."
 topic: start
 order: 1
 kind: walkthrough
-lede: "CommaView iki parçadan oluşur: Android telefonunuzdaki, tabletinizdeki veya multimedya ünitenizdeki uygulama ve comma'nızdaki küçük çalışma ortamı. Uygulamayı yükleyin; ardından uygulamadaki rehberli kurulum çalışma ortamını comma'nıza yükler, denetler ve eşleştirir. Birkaç dakika sürer; araç P konumunda ve openpilot devre dışıyken yapılır."
+lede: "CommaView iki parçadan oluşur: Android telefonunuzdaki, tabletinizdeki veya multimedya ünitenizdeki, iPhone'unuzdaki veya iPad'inizdeki uygulama ve comma'nızdaki küçük çalışma ortamı. Uygulamayı yükleyin; ardından uygulamadaki rehberli kurulum çalışma ortamını comma'nıza yükler, denetler ve eşleştirir. Birkaç dakika sürer; araç P konumunda ve openpilot devre dışıyken yapılır."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Bir comma 3X veya comma four"
     text: "openpilot ya da [desteklenen bir fork](/tr/guides/forks) ile. comma 3 desteklenmiyor: openpilot sürümü kaynağında dondurulmuş ve ekranını farklı çiziyor, bu yüzden CommaView katmanını gösteremiyor. [comma 3 neden desteklenmiyor](/#faq-comma-3)."
-  - title: "Bir Android cihaz ve davetiniz"
-    text: "Android 8 veya üstü ve davetinizin geldiği e-posta adresi. CommaView beta aşamasında: davet edilen hesapla giriş yaparsınız."
+  - title: "Bir telefon ve davetiniz"
+    text: "Google Play'li Android 8 veya üstü ya da bir iPhone veya iPad ve davetinizin geldiği e-posta adresi. CommaView beta aşamasında: davet edilen hesapla giriş yaparsınız."
   - title: "Aynı ağ"
     text: "Telefonunuz ve comma aynı yerel ağda: Wi‑Fi'nız, telefonunuzun hotspot'u, comma'nın kendi hotspot'u veya ikisinin de katılabildiği başka bir ağ. Araçta mısınız? [Ev Wi‑Fi'ı olmadan bağlanın](/tr/guides/connect-in-the-car)."
   - title: "Bir GitHub hesabı"
@@ -29,9 +29,12 @@ steps:
   - id: get-the-app
     title: "Uygulamayı edinin ve giriş yapın"
     body: |
-      Android cihazınızda, davetinizin geldiği e-postayla [my.commaview.com](https://my.commaview.com) adresinde giriş yapın. **Get the app** altında **Download CommaView**'a dokunun. Dosyayı kontrol etmek isterseniz SHA-256 sağlama toplamı yanında gösterilir.
+      Davetinizin geldiği e-postayla [my.commaview.com](https://my.commaview.com) adresinde giriş yapın. **Get the app**, CommaView'u sizin için nereden alacağınızı gösterir: Android'de **Google Play**, iPhone ve iPad'de **TestFlight**.
 
-      İndirilen dosyayı açın. Android, tarayıcınızdan yüklemeye izin vermenizi ister: bu yükleme için izin verin, sonra yeniden kapatın.
+      - **Android'de** **Get it on Google Play**'e dokunun. Google Play test kullanıcılarını Google hesaplarıyla davet eder: sayfanın adını verdiği hesabı kullanın ya da hesabınızın henüz Google adresi yoksa bir tane ekleyin. Ardından CommaView'u, onu güncel tutan Google Play'den yükleyin.
+      - **iPhone veya iPad'de** Apple'ın TestFlight uygulamasını yükleyin, Apple'ın size e-postayla gönderdiği daveti açın ve CommaView'u TestFlight'tan yükleyin.
+
+      Bir davetin gelmesi biraz sürebilir; sayfa, ne zaman katıldığınızı söyler.
 
       CommaView'u açın. Bir kez **CommaView'u geliştirmeye yardım edin** sorusunu sorar: **Gönder** veya **Gönderme**. Ardından giriş yapmanızı ister: **Giriş yap**'a dokunun ve davetinizin geldiği e-postayı kullanın. Bundan sonra erişim hakkı geçerli olduğu sürece çevrimdışı çalışır.
     tabs:
@@ -49,7 +52,7 @@ steps:
         pins:
           - target: sign-in
             text: "Davetinizin geldiği e-postayla **Giriş yap**."
-    note: "Bir multimedya ünitesine veya aracınızın ekranındaki bir AI box'a mı yüklüyorsunuz? [Araç ekranları](/tr/guides/car-screens) ağını ve comma'nızla eşleştirmeyi anlatır."
+    note: "CommaView'u Aralık 2026'dan önce sitemizden mi yüklemiştiniz? Son bir güncelleme sunar; bu güncelleme onu Google Play'e taşır ve comma'larınızı, ayarlarınızı ve kayıtlarınızı korur. Bir multimedya ünitesine veya aracınızın ekranındaki bir AI box'a mı yüklüyorsunuz? [Araç ekranları](/tr/guides/car-screens) ağını ve comma'nızla eşleştirmeyi anlatır."
   - id: connect
     title: "comma'nızı kurmaya başlayın"
     body: |

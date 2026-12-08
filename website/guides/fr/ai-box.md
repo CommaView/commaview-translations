@@ -6,7 +6,7 @@ order: 4
 kind: walkthrough
 lede: "Si votre voiture a d'origine CarPlay ou Android Auto **filaire**, un **boîtier IA Android** peut afficher le Live View de CommaView sur l'écran de la voiture, sans nouvel autoradio ni câblage. Le boîtier est un petit ordinateur Android qui se branche sur le port USB où vous brancheriez votre téléphone. CommaView tourne sur le boîtier, donc votre téléphone reste libre pour les appels et les cartes."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "CarPlay ou Android Auto filaire"
     text: "CarPlay ou Android Auto filaire d'origine, par un port USB qui transporte des données. Vérifiez que le boîtier prend en charge ce qu'a votre voiture."
@@ -29,7 +29,7 @@ steps:
     body: |
       Branchez le boîtier sur le port USB CarPlay ou Android Auto de la voiture et laissez-le démarrer. Connectez-le pour l'instant à un Wi‑Fi avec Internet.
 
-      Dans le navigateur du boîtier, connectez-vous sur [my.commaview.com](https://my.commaview.com) avec l'adresse e-mail à laquelle votre invitation est arrivée, et touchez **Download CommaView** sous **Get the app**. Autorisez les installations depuis le navigateur pour cette seule installation, puis désactivez-les à nouveau. Ouvrez CommaView et connectez-vous.
+      Dans le navigateur du boîtier, connectez-vous sur [my.commaview.com](https://my.commaview.com) avec l'adresse e-mail à laquelle votre invitation est arrivée, et touchez **Get it on Google Play** sous **Get the app**. Installez CommaView depuis Google Play, connecté avec le compte Google que la page indique. Ouvrez CommaView et connectez-vous.
     note: "Faites tourner CommaView dans le mode Android du boîtier, pas avec le CarPlay de votre téléphone relayé."
   - id: network
     title: "Mettre le boîtier et le comma sur le même réseau"
@@ -86,7 +86,7 @@ steps:
 check: "L'écran de la voiture affiche l'accueil de CommaView, puis Live View avec l'indicateur du flux sur **Direct**, et la ligne de **Bords de l'écran** est visible sur tout le pourtour."
 fixes:
   - q: "Le boîtier ne peut pas installer CommaView"
-    a: "Certains boîtiers bloquent les installations depuis le navigateur. Téléchargez l'application sur un ordinateur, copiez-la avec une clé USB, et ouvrez-la depuis le gestionnaire de fichiers du boîtier. Un boîtier au système fermé avec une liste d'applications fixe ne peut pas l'installer du tout."
+    a: "CommaView vient de Google Play : le boîtier a donc besoin de Google Play, connecté avec le compte Google qu'indique my.commaview.com. Un boîtier sans Google Play, ou au système fermé avec une liste d'applications fixe, ne peut pas l'installer pour l'instant."
   - q: "Le boîtier ne trouve pas le comma"
     a: "Vérifiez que les deux sont sur le même réseau, et que le boîtier n'a pas abandonné son Wi‑Fi pour le CarPlay sans fil. Saisissez l'adresse IP du comma si besoin : 192.168.43.1 sur le point d'accès du comma. Plus d'infos dans [Se connecter en voiture](/fr/guides/connect-in-the-car)."
   - q: "L'image saccade ou ne s'affiche pas"

@@ -1,17 +1,17 @@
 ---
 title: "設定 CommaView"
-description: "在 Android 上安裝 CommaView App，準備好您的 comma 3X 或 comma four，再讓引導設定安裝執行環境並配對您的 comma。"
+description: "從 Google Play 或 TestFlight 安裝 CommaView App，準備好您的 comma 3X 或 comma four，再讓引導設定安裝執行環境並配對您的 comma。"
 topic: start
 order: 1
 kind: walkthrough
-lede: "CommaView 有兩個部分：您 Android 手機、平板或車機上的 App，以及 comma 上的小型執行環境。先安裝 App，再由 App 中的引導設定把執行環境裝到 comma 上、加以檢查並完成配對。整個過程只要幾分鐘，請在車輛打入 P 檔、openpilot 未啟用時進行。"
+lede: "CommaView 有兩個部分：您的 Android 手機、平板或車機，或 iPhone、iPad 上的 App，以及 comma 上的小型執行環境。先安裝 App，再由 App 中的引導設定把執行環境裝到 comma 上、加以檢查並完成配對。整個過程只要幾分鐘，請在車輛打入 P 檔、openpilot 未啟用時進行。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "一台 comma 3X 或 comma four"
     text: "執行 openpilot 或[支援的分支版本](/zh-tw/guides/forks)。不支援 comma 3：它的 openpilot 版本已在上游凍結，畫面的繪製方式也不同，因此 CommaView 無法顯示它的疊加圖層。[為什麼不支援 comma 3](/#faq-comma-3)。"
-  - title: "一部 Android 裝置和您的邀請"
-    text: "Android 8 以上版本，以及收到邀請的電子郵件地址。CommaView 目前是 Beta 版：請用受邀的帳號登入。"
+  - title: "一支手機和您的邀請"
+    text: "裝有 Google Play 的 Android 8 以上版本，或是 iPhone 或 iPad，以及收到邀請的電子郵件地址。CommaView 目前是 Beta 版：請用受邀的帳號登入。"
   - title: "同一個網路"
     text: "您的手機和 comma 在同一個區域網路中：您的 Wi‑Fi、手機熱點、comma 自己的熱點，或兩者都能連上的其他網路。人在車上？請看[不用家裡的 Wi‑Fi，在車上連線](/zh-tw/guides/connect-in-the-car)。"
   - title: "一個 GitHub 帳號"
@@ -29,9 +29,12 @@ steps:
   - id: get-the-app
     title: "取得 App 並登入"
     body: |
-      在您的 Android 裝置上，用收到邀請的電子郵件地址登入 [my.commaview.com](https://my.commaview.com)。在 **Get the app** 底下輕觸 **Download CommaView**。如果想驗證檔案，旁邊會顯示它的 SHA-256 校驗碼。
+      用收到邀請的電子郵件地址登入 [my.commaview.com](https://my.commaview.com)。**Get the app** 會顯示您從哪裡取得 CommaView：Android 上是 **Google Play**，iPhone 和 iPad 上是 **TestFlight**。
 
-      開啟下載的檔案。Android 會請您允許從瀏覽器安裝 App：只為這次安裝允許，裝好後再關閉。
+      - **在 Android 上**，輕觸 **Get it on Google Play**。Google Play 透過 Google 帳號邀請測試人員：請使用頁面上顯示的那個帳號；如果您的帳號還沒有 Google 地址，請新增一個。接著從 Google Play 安裝 CommaView，它會讓 App 保持最新。
+      - **在 iPhone 或 iPad 上**，安裝 Apple 的 TestFlight App，開啟 Apple 以電子郵件寄給您的邀請，然後從 TestFlight 安裝 CommaView。
+
+      邀請可能需要一點時間才會送達；您加入後，頁面會顯示出來。
 
       開啟 CommaView。它會詢問一次是否要 **協助改善 CommaView**：選擇 **傳送** 或 **不傳送**。接著它會請您登入：輕觸 **登入**，並使用收到邀請的電子郵件地址。之後只要存取通行證有效，它就能離線使用。
     tabs:
@@ -49,7 +52,7 @@ steps:
         pins:
           - target: sign-in
             text: "用收到邀請的電子郵件地址 **登入**。"
-    note: "要裝在車機上，或接在車上螢幕的 AI 盒上？[車用螢幕](/zh-tw/guides/car-screens) 說明了它的網路設定，以及如何與您的 comma 配對。"
+    note: "在 2026 年 12 月之前從我們的網站安裝過 CommaView？它會提供最後一次更新，把它移至 Google Play，並保留您的 comma、設定和錄影。要裝在車機上，或接在車上螢幕的 AI 盒上？[車用螢幕](/zh-tw/guides/car-screens) 說明了它的網路設定，以及如何與您的 comma 配對。"
   - id: connect
     title: "開始設定您的 comma"
     body: |

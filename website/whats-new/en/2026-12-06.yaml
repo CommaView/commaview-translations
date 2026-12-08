@@ -1,0 +1,32 @@
+date: 2026-12-06
+app: 0.1.0
+runtimeVersion: 0.0.64
+title: Google Play, TestFlight for iPhone and iPad, and your fork’s settings
+out:
+  - title: Google Play and TestFlight
+    text: "Members get CommaView from Google Play on Android and TestFlight on iPhone and iPad: Get the app at my.commaview.com shows yours. An app installed from our site offers one last update, and Play then updates it in place, keeping your commas, settings and recordings."
+  - title: CommaView on iPhone and iPad
+    text: The same app, from one shared code, through TestFlight. It’s newer than Android’s, so tell us what’s missing.
+  - title: Sign in your way
+    text: Google, Apple or an email code on every platform. Sign in the same way on each phone.
+  - title: Your fork’s settings
+    text: "Your driving software’s own settings, in Device settings under its name, now for everyone. With runtime 0.0.64 they change while the car is on, as the fork’s own screen allows; a change the car can’t take yet waits on the comma, with Undo. Backups stay on your phone."
+  - title: Recordings that wouldn’t process
+    text: A recording that stopped at “Downloading” with “invalid source snapshot clock” now processes, the ones already on your comma included.
+  - title: Replay export
+    text: A phone with no HEVC encoder exports in H.264, and a full phone says “Not enough free space”.
+  - title: Android 16
+    text: The app targets Android 16, as Google Play requires.
+earlyAccessNote: Routes from Mapbox, Go live to X, Twitch, Kick and Facebook, Video only, making overlay packs and Surround are for a limited group of testers behind feature flags while we gather feedback. To help test them, reach out to us on Discord.
+earlyAccess:
+  - title: Routes from Mapbox
+    text: Routes from your own Mapbox account, with live traffic, in place of Stadia Maps.
+runtime:
+  - title: Video after a boot
+    text: The runtime waits at boot for openpilot’s video encoders to run steadily, where one could stop for the rest of the boot. We think this fixes a black Live View after a reboot.
+  - title: Recordings with a clock
+    text: The comma no longer saves the car’s details in a recording without a time, which made it impossible to process.
+  - title: Settings while the car is on
+    text: Each of a fork’s settings follows the fork’s own screen, and a change the car can’t take yet waits on the comma until it can.
+  - title: Sturdier services
+    text: A stream port that can’t open no longer crashes the video bridge, a failed telemetry connection closes alone, and log rotation keeps every line.

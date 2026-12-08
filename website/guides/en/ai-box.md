@@ -6,7 +6,7 @@ order: 4
 kind: walkthrough
 lede: "If your car has factory **wired** CarPlay or Android Auto, an **Android AI box** can put CommaView’s Live View on the car’s own screen, with no new stereo and no wiring. The box is a small Android computer that plugs into the USB port you’d plug your phone into. CommaView runs on the box, so your phone stays free for calls and maps."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Wired CarPlay or Android Auto"
     text: "Factory wired CarPlay or wired Android Auto, through a USB port that carries data. Check the box takes what your car has."
@@ -29,7 +29,7 @@ steps:
     body: |
       Plug the box into the car’s CarPlay or Android Auto USB port and let it start. Connect it to Wi‑Fi with internet for now.
 
-      In the box’s browser, sign in at [my.commaview.com](https://my.commaview.com) with the email your invite came to, and tap **Download CommaView** under **Get the app**. Allow installs from the browser for this one install, then turn that off again. Open CommaView and sign in.
+      In the box’s browser, sign in at [my.commaview.com](https://my.commaview.com) with the email your invite came to, and tap **Get it on Google Play** under **Get the app**. Install CommaView from Google Play, signed in with the Google account the page names. Open CommaView and sign in.
     note: "Run CommaView in the box’s Android mode, not with your phone’s CarPlay passed through."
   - id: network
     title: "Put the box and the comma on the same network"
@@ -86,7 +86,7 @@ steps:
 check: "The car’s screen shows CommaView’s Home, then Live View with the stream pill saying **Live**, and the line from **Screen edges** shows all the way round."
 fixes:
   - q: "The box can’t install CommaView"
-    a: "Some boxes block installs from the browser. Download the app on a computer, copy it over on a USB stick, and open it from the box’s file manager. A box with a closed system and a fixed list of apps can’t install it at all."
+    a: "CommaView comes from Google Play, so the box needs Google Play, signed in with the Google account my.commaview.com names. A box without Google Play, or with a closed system and a fixed list of apps, can’t install it for now."
   - q: "The box can’t find the comma"
     a: "Check both are on the same network, and that the box hasn’t dropped its Wi‑Fi for wireless CarPlay. Enter the comma’s IP address if you need to: 192.168.43.1 on the comma’s own hotspot. More in [Connect in the car](/guides/connect-in-the-car)."
   - q: "The picture stutters or won’t play"

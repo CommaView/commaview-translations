@@ -6,7 +6,7 @@ order: 4
 kind: walkthrough
 lede: "Hat Ihr Auto ab Werk **kabelgebundenes** CarPlay oder Android Auto, kann eine **Android-AI-Box** Live View von CommaView auf den Bildschirm des Autos bringen, ohne neues Radio und ohne Verkabelung. Die Box ist ein kleiner Android-Computer, den Sie in den USB-Anschluss stecken, an den Sie sonst Ihr Handy anschließen. CommaView läuft auf der Box, Ihr Handy bleibt also frei für Anrufe und Karten."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Kabelgebundenes CarPlay oder Android Auto"
     text: "Kabelgebundenes CarPlay oder Android Auto ab Werk, über einen USB-Anschluss, der Daten überträgt. Prüfen Sie, ob die Box das unterstützt, was Ihr Auto hat."
@@ -29,7 +29,7 @@ steps:
     body: |
       Stecken Sie die Box in den CarPlay- oder Android-Auto-USB-Anschluss des Autos und lassen Sie sie starten. Verbinden Sie sie fürs Erste mit einem WLAN mit Internet.
 
-      Melden Sie sich im Browser der Box unter [my.commaview.com](https://my.commaview.com) mit der E-Mail-Adresse an, an die Ihre Einladung ging, und tippen Sie unter **Get the app** auf **Download CommaView**. Erlauben Sie Installationen aus dem Browser für diese eine Installation und schalten Sie das danach wieder aus. Öffnen Sie CommaView und melden Sie sich an.
+      Melden Sie sich im Browser der Box unter [my.commaview.com](https://my.commaview.com) mit der E-Mail-Adresse an, an die Ihre Einladung ging, und tippen Sie unter **Get the app** auf **Get it on Google Play**. Installieren Sie CommaView über Google Play, angemeldet mit dem Google-Konto, das die Seite nennt. Öffnen Sie CommaView und melden Sie sich an.
     note: "Führen Sie CommaView im Android-Modus der Box aus, nicht mit durchgereichtem CarPlay Ihres Handys."
   - id: network
     title: "Box und comma ins selbe Netzwerk bringen"
@@ -86,7 +86,7 @@ steps:
 check: "Der Bildschirm des Autos zeigt die Startseite von CommaView, dann Live View mit der Stream-Anzeige **Live**, und die Linie von **Ränder des Bildschirms** ist rundum zu sehen."
 fixes:
   - q: "Die Box kann CommaView nicht installieren"
-    a: "Manche Boxen blockieren Installationen aus dem Browser. Laden Sie die App auf einem Computer herunter, kopieren Sie sie per USB-Stick hinüber und öffnen Sie sie im Dateimanager der Box. Eine Box mit geschlossenem System und fester App-Liste kann sie gar nicht installieren."
+    a: "CommaView kommt über Google Play, deshalb braucht die Box Google Play, angemeldet mit dem Google-Konto, das my.commaview.com nennt. Eine Box ohne Google Play oder mit geschlossenem System und fester App-Liste kann es vorerst nicht installieren."
   - q: "Die Box findet das comma nicht"
     a: "Prüfen Sie, ob beide im selben Netz sind und ob die Box ihr WLAN nicht für kabelloses CarPlay aufgegeben hat. Geben Sie bei Bedarf die IP-Adresse des comma ein: 192.168.43.1 im eigenen Hotspot des comma. Mehr unter [Im Auto verbinden](/de/guides/connect-in-the-car)."
   - q: "Das Bild ruckelt oder läuft nicht"

@@ -1,0 +1,33 @@
+title: Navegação para todos os membros, a foto do seu carro e um tema claro
+out:
+  - title: Navegação para todos os membros
+    text: "Para onde?, a prévia da rota e a orientação curva a curva saem do acesso antecipado para todos os membros conectados. As rotas precisam da sua própria chave do Stadia Maps, adicionada em Configurações › Mapas e navegação."
+  - title: Lugares do seu app de mapas
+    text: "Compartilhe um lugar do Google Maps ou do Apple Maps com o CommaView, e o Início abre a prévia da rota no cartão do seu comma."
+  - title: Enviar ao comma
+    text: "Envia um lugar para a navegação própria do seu fork (StarPilot, carrotpilot, a navegação do openpilot (alfa)), depois de dizer o que o fork faz com a condução quando tem uma rota. Enviar cada viagem a este comma faz isso toda vez."
+  - title: Orientação no seu idioma
+    text: "O cartão de curva e a voz falam nove dos idiomas do CommaView, nas suas unidades de distância. O tailandês e o chinês tradicional continuam em inglês, já que os serviços de rota não os têm."
+  - title: Um tema claro
+    text: "Configurações › Tela › Tema: Auto (claro de dia onde o seu comma está, escuro à noite), Igual ao celular, Claro ou Escuro. Igual ao app, em Tema do mapa, faz todos os mapas combinarem."
+  - title: openpilot 0.11.3 e sunnypilot 2026.003
+    text: "O Live View acompanha a nova tela do comma four no openpilot 0.11.3, e a mais recente do sunnypilot, pela versão que o seu comma roda. Nenhum dos dois foi testado dirigindo com o CommaView ainda."
+  - title: Manter a barra de status
+    text: "Configurações › Tela › Manter a barra de status mostra o relógio do celular acima do Live View."
+  - title: Recursos novos sem Atualizar acesso
+    text: "O que está ativado para a sua conta chega ao app sozinho, na próxima vez que você o abrir."
+  - title: O seu idioma, melhor
+    text: "Números como o seu idioma escreve (“1,2 GB”), menos palavras em inglês e traduções corrigidas."
+earlyAccessNote: "As rotas do Mapbox, Transmitir para X, Twitch, Kick e Facebook, Só vídeo, as configurações do fork, a criação de pacotes de sobreposição e o Surround são para um grupo limitado de testadores, ativados por conta, enquanto reunimos opiniões. Para ajudar a testar, fale com a gente no Discord."
+earlyAccess:
+  - title: Rotas do Mapbox
+    text: "Rotas pela sua própria conta do Mapbox, com trânsito ao vivo, no lugar do Stadia Maps."
+runtime:
+  - title: A foto do seu carro
+    text: "Escolha uma foto do seu próprio carro em Configurações do dispositivo. Ela fica no comma, então todos os celulares emparelhados a mostram, sem a localização e nunca com o seu VIN."
+  - title: Navegação no comma
+    text: "Enviar ao comma grava o destino na navegação do seu fork, pode ligar a navegação do openpilot (alfa) e pode colocar a sua própria chave do Mapbox onde o fork a lê."
+  - title: Emparelhar pela tela do comma
+    text: "O fork do sunnypilot do CommaView mostra no comma um código de uso único que emparelha um celular, e é instalado como sunnypilot."
+  - title: openpilot 0.11.3
+    text: "Compilado e verificado com o novo layout do openpilot 0.11.3."

@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "您 comma 上的 CommaView 執行環境只會從 App 更新，絕不會自行更新。請先更新 CommaView，等 App 提供執行環境更新時再更新執行環境。如果車輛正在行駛，**安全更新** 會先在 comma 上排入更新，等車輛打入 P 檔且 openpilot 未啟用時再安裝。"
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "手機和 comma 在一起"
     text: "和 comma 連上同一個 Wi‑Fi，或連上它的熱點。"
@@ -23,13 +23,7 @@ steps:
   - id: app-first
     title: "先更新 CommaView"
     body: |
-      App 會安裝與它一起測試過的執行環境，所以請先更新 App，再更新執行環境。有更新時，首頁頂端和設定 › **關於** 中會顯示 **更新**。輕觸它：**更新 CommaView** 會顯示版本號碼、發布管道和大小。輕觸 **下載**；CommaView 會在背景下載並檢查，接著由 Android 請您確認安裝。
-    screen: app-update-offer
-    pins:
-      - target: download
-        text: "**下載**。"
-      - target: channel
-        text: "版本的發布管道：**Beta**，或給測試人員的 **Alpha**。"
+      App 會安裝與它一起測試過的執行環境，所以請先更新 App，再更新執行環境。在 Android 上，當 Google Play 有較新的版本時，首頁頂端和設定 › **關於** 中會顯示 **更新**，輕觸後會開啟 Google Play 的更新頁面。在 iPhone 和 iPad 上，請從 TestFlight 安裝最新的建置。
     note: "更新這台 comma 的執行環境之前，請先更新每一支觀看它的手機、平板和車用螢幕上的 CommaView。"
   - id: open
     title: "開啟執行環境更新"

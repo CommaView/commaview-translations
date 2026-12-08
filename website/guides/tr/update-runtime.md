@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "comma'nızdaki CommaView çalışma ortamı kendiliğinden değil, uygulamadan güncellenir. Önce CommaView'u, ardından uygulama sunduğunda çalışma ortamını güncelleyin. Araç sürülüyorsa **Güvenli güncelleme** güncellemeyi comma'da sıraya alır ve araç P konumunda ve openpilot devre dışı olduğunda yükler."
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Telefon ve comma bir arada"
     text: "comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda."
@@ -23,13 +23,7 @@ steps:
   - id: app-first
     title: "Önce CommaView'u güncelleyin"
     body: |
-      Uygulama birlikte test edildiği çalışma ortamını yükler; bu yüzden uygulamayı çalışma ortamından önce güncelleyin. Bir güncelleme hazır olduğunda **Güncelle**, Ana sayfa'nın üstünde ve Ayarlar › **Hakkında**'da görünür. Dokunun: **CommaView'u güncelle** sürümü, kanalını ve boyutunu söyler. **İndir**'e dokunun; CommaView onu arka planda indirir ve denetler, ardından Android yüklemeyi onaylamanızı ister.
-    screen: app-update-offer
-    pins:
-      - target: download
-        text: "**İndir**."
-      - target: channel
-        text: "Sürümün kanalı: **Beta** veya test edenler için **Alfa**."
+      Uygulama birlikte test edildiği çalışma ortamını yükler; bu yüzden uygulamayı çalışma ortamından önce güncelleyin. Android'de Google Play'de daha yeni bir sürüm olduğunda **Güncelle**, Ana sayfa'nın üstünde ve Ayarlar › **Hakkında**'da görünür ve Google Play'in güncellemesini açar. iPhone ve iPad'de en yeni yapıyı TestFlight'tan yükleyin.
     note: "Çalışma ortamını güncellemeden önce bu comma'yı izleyen her telefonda, tablette ve araç ekranında CommaView'u güncelleyin."
   - id: open
     title: "Çalışma ortamı güncellemesini açın"

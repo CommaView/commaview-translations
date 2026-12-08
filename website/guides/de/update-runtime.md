@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "Die CommaView-Runtime auf Ihrem comma wird über die App aktualisiert, nie von selbst. Aktualisieren Sie zuerst CommaView, dann die Runtime, wenn die App sie anbietet. Fährt das Auto, reiht das **sichere Update** das Update auf dem comma ein und installiert es, sobald das Auto in P ist und openpilot deaktiviert."
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Handy und comma zusammen"
     text: "Im selben WLAN wie das comma oder in seinem Hotspot."
@@ -23,13 +23,7 @@ steps:
   - id: app-first
     title: "Zuerst CommaView aktualisieren"
     body: |
-      Die App installiert die Runtime, mit der sie getestet wurde. Aktualisieren Sie deshalb erst die App, dann die Runtime. Ist ein Update bereit, erscheint **Update** oben auf der Startseite und unter Einstellungen › **Über**. Tippen Sie darauf: **CommaView aktualisieren** nennt die Version, ihren Kanal und die Größe. Tippen Sie auf **Herunterladen**; CommaView lädt es im Hintergrund herunter und prüft es, dann bittet Android Sie, die Installation zu bestätigen.
-    screen: app-update-offer
-    pins:
-      - target: download
-        text: "**Herunterladen**."
-      - target: channel
-        text: "Der Kanal des Releases: **Beta**, oder **Alpha** für Tester."
+      Die App installiert die Runtime, mit der sie getestet wurde. Aktualisieren Sie deshalb erst die App, dann die Runtime. Hat Google Play auf Android eine neuere Version, erscheint **Update** oben auf der Startseite und unter Einstellungen › **Über** und öffnet das Update in Google Play. Auf iPhone und iPad installieren Sie den neuesten Build über TestFlight.
     note: "Aktualisieren Sie CommaView auf jedem Handy, Tablet und Bildschirm im Auto, das dieses comma ansieht, bevor Sie seine Runtime aktualisieren."
   - id: open
     title: "Das Runtime-Update öffnen"

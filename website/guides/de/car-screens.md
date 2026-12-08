@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "Die Bildschirme von comma 3X und comma four sind klein. CommaView zeigt Live View Ihres comma auf einem größeren: einem Android-Infotainment, einer Android-AI-Box am Bildschirm des Autos oder einem Handy oder Tablet in einer Halterung. Der Bildschirm im Auto führt seine eigene Kopie von CommaView aus, gekoppelt mit Ihrem comma."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Android 8 oder neuer"
     text: "Ein Infotainment, eine AI-Box, ein Handy oder Tablet mit Android 8 oder neuer, auf dem Sie eine App installieren können."
@@ -24,10 +24,10 @@ steps:
   - id: install
     title: "CommaView auf dem Bildschirm im Auto installieren"
     body: |
-      Öffnen Sie auf dem Infotainment, der AI-Box, dem Handy oder Tablet den Webbrowser und melden Sie sich unter [my.commaview.com](https://my.commaview.com) mit der E-Mail-Adresse an, an die Ihre Einladung ging. Tippen Sie unter **Get the app** auf **Download CommaView**, öffnen Sie den Download und erlauben Sie für diese eine Installation Installationen aus dem Browser; schalten Sie das danach wieder aus, wie in der [Einrichtungsanleitung](/de/guides/setup).
+      Öffnen Sie auf dem Infotainment, der AI-Box, dem Handy oder Tablet den Webbrowser und melden Sie sich unter [my.commaview.com](https://my.commaview.com) mit der E-Mail-Adresse an, an die Ihre Einladung ging. Tippen Sie unter **Get the app** auf **Get it on Google Play** und installieren Sie CommaView über Google Play, in Google Play mit dem Google-Konto angemeldet, das die Seite nennt, wie in der [Einrichtungsanleitung](/de/guides/setup). Ein iPad installiert es über TestFlight.
 
       Öffnen Sie CommaView und melden Sie sich an. Während der Beta braucht es ab und zu Internet, um seinen Zugangspass zu erneuern. Geben Sie ihm also zumindest hin und wieder ein WLAN mit Internet.
-    note: "Manche Infotainments und Boxen blockieren Installationen aus dem Browser. Laden Sie die App auf einem Computer herunter, kopieren Sie sie per USB-Stick hinüber und öffnen Sie sie im Dateimanager des Geräts."
+    note: "Der Bildschirm im Auto braucht Google Play, angemeldet mit diesem Google-Konto. Ein Infotainment oder eine Box ohne Google Play kann CommaView vorerst nicht installieren."
   - id: network
     title: "Ins selbe Netzwerk wie das comma bringen"
     body: |

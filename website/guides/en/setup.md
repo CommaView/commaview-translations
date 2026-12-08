@@ -1,17 +1,17 @@
 ---
 title: "Set up CommaView"
-description: "Install the CommaView app on Android, get your comma 3X or comma four ready, and let guided setup install the runtime and pair your comma."
+description: "Install the CommaView app from Google Play or TestFlight, get your comma 3X or comma four ready, and let guided setup install the runtime and pair your comma."
 topic: start
 order: 1
 kind: walkthrough
-lede: "CommaView has two pieces: the app on your Android phone, tablet or head unit, and its small runtime on your comma. Install the app, then guided setup in the app puts the runtime on your comma, checks it and pairs it. It takes a few minutes, in Park with openpilot disengaged."
+lede: "CommaView has two pieces: the app on your Android phone, tablet or head unit, iPhone or iPad, and its small runtime on your comma. Install the app, then guided setup in the app puts the runtime on your comma, checks it and pairs it. It takes a few minutes, in Park with openpilot disengaged."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "A comma 3X or comma four"
     text: "On openpilot or a [supported fork](/guides/forks). The comma 3 isn’t supported: its openpilot release is frozen upstream and draws its screen differently, so CommaView can’t show its overlay. [Why the comma 3 isn’t supported](/#faq-comma-3)."
-  - title: "An Android device and your invite"
-    text: "Android 8 or later, and the email your invite came to. CommaView is in beta: you sign in with the invited account."
+  - title: "A phone and your invite"
+    text: "Android 8 or later with Google Play, or an iPhone or iPad, and the email your invite came to. CommaView is in beta: you sign in with the invited account."
   - title: "The same network"
     text: "Your phone and the comma on one local network: your Wi‑Fi, your phone’s hotspot, the comma’s own hotspot or any other they can both join. In the car? [Connect without home Wi‑Fi](/guides/connect-in-the-car)."
   - title: "A GitHub account"
@@ -29,9 +29,12 @@ steps:
   - id: get-the-app
     title: "Get the app and sign in"
     body: |
-      On your Android device, sign in at [my.commaview.com](https://my.commaview.com) with the email your invite came to. Under **Get the app**, tap **Download CommaView**. Its SHA-256 checksum is shown beside it if you want to check the file.
+      Sign in at [my.commaview.com](https://my.commaview.com) with the email your invite came to. **Get the app** shows where CommaView comes from for you: **Google Play** on Android, **TestFlight** on iPhone and iPad.
 
-      Open the download. Android asks you to allow installs from your browser: allow it for this install, then turn it back off.
+      - **On Android**, tap **Get it on Google Play**. Google Play invites testers by their Google account: use the one the page names, or add one if your account has no Google address yet. Then install CommaView from Google Play, which keeps it up to date.
+      - **On iPhone or iPad**, install Apple’s TestFlight app, open the invitation Apple emails you, and install CommaView from TestFlight.
+
+      An invitation can take a little while; the page says when you’re in.
 
       Open CommaView. It asks once whether to **Help improve CommaView**: **Send** or **Don’t send**. Then it asks you to sign in: tap **Sign in** and use the email your invite came to. After that it works offline while its access pass is valid.
     tabs:
@@ -49,7 +52,7 @@ steps:
         pins:
           - target: sign-in
             text: "**Sign in** with the email your invite came to."
-    note: "Installing on a head unit or an AI box on your car’s screen? [Car screens](/guides/car-screens) covers its network and pairing it with your comma."
+    note: "Installed CommaView from our site before December 2026? It offers one last update, which moves it to Google Play and keeps your commas, settings and recordings. Installing on a head unit or an AI box on your car’s screen? [Car screens](/guides/car-screens) covers its network and pairing it with your comma."
   - id: connect
     title: "Start setting up your comma"
     body: |

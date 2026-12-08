@@ -6,7 +6,7 @@ order: 4
 kind: walkthrough
 lede: "Aracınızda fabrikadan **kablolu** CarPlay veya Android Auto varsa, bir **Android AI box** CommaView'un Live View'unu yeni bir teyp veya kablolama olmadan aracın kendi ekranına taşıyabilir. Kutu, telefonunuzu taktığınız USB bağlantı noktasına takılan küçük bir Android bilgisayardır. CommaView kutuda çalışır, böylece telefonunuz aramalar ve haritalar için boş kalır."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Kablolu CarPlay veya Android Auto"
     text: "Veri taşıyan bir USB bağlantı noktası üzerinden fabrikadan kablolu CarPlay veya kablolu Android Auto. Kutunun aracınızdakini desteklediğini kontrol edin."
@@ -29,7 +29,7 @@ steps:
     body: |
       Kutuyu aracın CarPlay veya Android Auto USB bağlantı noktasına takın ve başlamasını bekleyin. Şimdilik internetli bir Wi‑Fi'a bağlayın.
 
-      Kutunun tarayıcısında, davetinizin geldiği e-postayla [my.commaview.com](https://my.commaview.com) adresinde giriş yapın ve **Get the app** altında **Download CommaView**'a dokunun. Bu tek yükleme için tarayıcıdan yüklemeye izin verin, sonra yeniden kapatın. CommaView'u açın ve giriş yapın.
+      Kutunun tarayıcısında, davetinizin geldiği e-postayla [my.commaview.com](https://my.commaview.com) adresinde giriş yapın ve **Get the app** altında **Get it on Google Play**'e dokunun. Sayfanın adını verdiği Google hesabıyla giriş yapmış olarak CommaView'u Google Play'den yükleyin. CommaView'u açın ve giriş yapın.
     note: "CommaView'u, telefonunuzun CarPlay'i aktarılırken değil, kutunun Android modunda çalıştırın."
   - id: network
     title: "Kutuyu ve comma'yı aynı ağa alın"
@@ -86,7 +86,7 @@ steps:
 check: "Aracın ekranı CommaView'un Ana sayfa'sını, ardından akış etiketi **Canlı** diyen Live View'u gösterir ve **Ekran kenarları**'ndaki çizgi baştan sona görünür."
 fixes:
   - q: "Kutu CommaView'u yükleyemiyor"
-    a: "Bazı kutular tarayıcıdan yüklemeyi engeller. Uygulamayı bir bilgisayara indirin, USB belleğe kopyalayın ve kutunun dosya yöneticisinden açın. Kapalı sistemli ve sabit uygulama listeli bir kutu onu hiç yükleyemez."
+    a: "CommaView Google Play'den gelir; bu yüzden kutuda, my.commaview.com'un adını verdiği Google hesabıyla giriş yapılmış Google Play olmalı. Google Play'i olmayan ya da kapalı sistemli ve sabit uygulama listeli bir kutu onu şimdilik yükleyemez."
   - q: "Kutu comma'yı bulamıyor"
     a: "İkisinin aynı ağda olduğunu ve kutunun kablosuz CarPlay için Wi‑Fi'ını kesmediğini kontrol edin. Gerekirse comma'nın IP adresini girin: comma'nın kendi hotspot'unda 192.168.43.1. Daha fazlası [Araçta bağlanın](/tr/guides/connect-in-the-car) sayfasında."
   - q: "Görüntü takılıyor veya oynamıyor"

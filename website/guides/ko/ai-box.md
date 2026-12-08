@@ -6,7 +6,7 @@ order: 4
 kind: walkthrough
 lede: "차량에 순정 **유선** CarPlay나 Android Auto가 있다면, **Android AI 박스**로 CommaView의 Live View를 차량 자체 화면에 띄울 수 있습니다. 새 오디오도 배선도 필요 없습니다. 박스는 휴대폰을 꽂는 USB 포트에 꽂는 작은 Android 컴퓨터입니다. CommaView가 박스에서 실행되므로 휴대폰은 통화와 지도에 그대로 쓸 수 있습니다."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "유선 CarPlay 또는 Android Auto"
     text: "데이터를 전달하는 USB 포트를 통한 순정 유선 CarPlay나 유선 Android Auto. 박스가 차량의 방식을 지원하는지 확인하세요."
@@ -29,7 +29,7 @@ steps:
     body: |
       박스를 차량의 CarPlay나 Android Auto USB 포트에 꽂고 켜질 때까지 기다리세요. 우선 인터넷이 되는 Wi‑Fi에 연결하세요.
 
-      박스의 브라우저에서 초대받은 이메일 주소로 [my.commaview.com](https://my.commaview.com)에 로그인하고, **Get the app** 아래의 **Download CommaView**를 누르세요. 이번 설치에만 브라우저의 설치를 허용하고 끝나면 다시 끄세요. CommaView를 열고 로그인하세요.
+      박스의 브라우저에서 초대받은 이메일 주소로 [my.commaview.com](https://my.commaview.com)에 로그인하고, **Get the app** 아래의 **Get it on Google Play**를 누르세요. 페이지에 나온 Google 계정으로 로그인한 상태에서 Google Play로 CommaView를 설치하세요. CommaView를 열고 로그인하세요.
     note: "CommaView는 휴대폰의 CarPlay를 전달하는 모드가 아니라 박스의 Android 모드에서 실행하세요."
   - id: network
     title: "박스와 comma를 같은 네트워크에 연결하기"
@@ -86,7 +86,7 @@ steps:
 check: "차량 화면에 CommaView 홈이, 이어서 Live View가 표시되고 스트림 표시에 **실시간**이 나오며, **화면 가장자리**의 선이 한 바퀴 모두 보입니다."
 fixes:
   - q: "박스에 CommaView를 설치할 수 없습니다"
-    a: "일부 박스는 브라우저에서의 설치를 막습니다. 컴퓨터에서 앱을 내려받아 USB 메모리로 옮긴 다음 박스의 파일 관리자에서 여세요. 시스템이 폐쇄되어 앱 목록이 고정된 박스에는 아예 설치할 수 없습니다."
+    a: "CommaView는 Google Play에서 받으므로, 박스에 my.commaview.com에 나온 Google 계정으로 로그인한 Google Play가 있어야 합니다. Google Play가 없거나, 시스템이 폐쇄되어 앱 목록이 고정된 박스에는 지금은 설치할 수 없습니다."
   - q: "박스가 comma를 찾지 못합니다"
     a: "둘 다 같은 네트워크에 있는지, 박스가 무선 CarPlay 때문에 Wi‑Fi를 끊지 않았는지 확인하세요. 필요하면 comma의 IP 주소를 입력하세요. comma 자체 핫스팟에서는 192.168.43.1입니다. 자세한 내용은 [차 안에서 연결하기](/ko/guides/connect-in-the-car)에 있습니다."
   - q: "화면이 끊기거나 재생되지 않습니다"

@@ -1,0 +1,29 @@
+title: Google Play, TestFlight para iPhone y iPad, y los ajustes de tu fork
+out:
+  - title: Google Play y TestFlight
+    text: "Los miembros consiguen CommaView en Google Play en Android y en TestFlight en iPhone y iPad: Get the app en my.commaview.com muestra el tuyo. Una app instalada desde nuestro sitio ofrece una última actualización, y luego Play la actualiza sin reinstalarla, conservando tus commas, ajustes y grabaciones."
+  - title: CommaView en iPhone y iPad
+    text: "La misma app, de un mismo código compartido, a través de TestFlight. Es más nueva que la de Android, así que cuéntanos qué falta."
+  - title: Inicia sesión a tu manera
+    text: "Google, Apple o un código por correo en todas las plataformas. Inicia sesión de la misma forma en cada teléfono."
+  - title: Los ajustes de tu fork
+    text: "Los ajustes propios de tu software de conducción, en Ajustes del dispositivo bajo su nombre, ahora para todos. Con el entorno 0.0.64 se cambian con el coche encendido, como lo permite la propia pantalla del fork; un cambio que el coche aún no puede aceptar espera en el comma, con Deshacer. Las copias de seguridad se quedan en tu teléfono."
+  - title: Grabaciones que no se procesaban
+    text: "Una grabación que se quedaba en «Descargando» con «invalid source snapshot clock» ahora se procesa, incluidas las que ya están en tu comma."
+  - title: Exportar reproducciones
+    text: "Un teléfono sin codificador HEVC exporta en H.264, y un teléfono lleno dice «No hay suficiente espacio libre»."
+  - title: Android 16
+    text: "La app apunta a Android 16, como exige Google Play."
+earlyAccessNote: "Las rutas de Mapbox, Transmitir a X, Twitch, Kick y Facebook, Solo vídeo, la creación de paquetes de superposición y Surround son para un grupo limitado de testers, activados por cuenta, mientras recogemos opiniones. Para ayudar a probarlos, escríbenos en Discord."
+earlyAccess:
+  - title: Rutas de Mapbox
+    text: "Rutas desde tu propia cuenta de Mapbox, con tráfico en directo, en lugar de Stadia Maps."
+runtime:
+  - title: Vídeo tras un arranque
+    text: "El entorno espera al arrancar a que los codificadores de vídeo de openpilot funcionen de forma estable, cuando uno podía detenerse durante el resto del arranque. Creemos que esto arregla un Live View en negro tras un reinicio."
+  - title: Grabaciones con hora
+    text: "El comma ya no guarda los datos del coche en una grabación sin hora, lo que impedía procesarla."
+  - title: Ajustes con el coche encendido
+    text: "Cada ajuste de un fork sigue la propia pantalla del fork, y un cambio que el coche aún no puede aceptar espera en el comma hasta que pueda."
+  - title: Servicios más sólidos
+    text: "Un puerto de transmisión que no se puede abrir ya no hace caer el puente de vídeo, una conexión de telemetría fallida se cierra sola, y la rotación de registros conserva cada línea."

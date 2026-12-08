@@ -6,7 +6,7 @@ order: 4
 kind: walkthrough
 lede: "如果您的车辆原厂配备**有线** CarPlay 或 Android Auto，**Android AI 盒子**可以把 CommaView 的 Live View 放到车辆自己的屏幕上，无需更换音响，也无需布线。这种盒子是一台小型 Android 电脑，插在您平时连接手机的 USB 接口上。CommaView 在盒子上运行，您的手机就可以空出来打电话和看地图。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "有线 CarPlay 或 Android Auto"
     text: "原厂有线 CarPlay 或有线 Android Auto，且 USB 接口支持数据传输。请确认盒子支持您车辆的系统。"
@@ -29,7 +29,7 @@ steps:
     body: |
       把盒子插到车辆的 CarPlay 或 Android Auto USB 接口，等它启动。暂时先把它连接到可以上网的 Wi‑Fi。
 
-      在盒子的浏览器中，用收到邀请的电子邮箱登录 [my.commaview.com](https://my.commaview.com)，在 **Get the app** 下点按 **Download CommaView**。仅为这次安装允许从浏览器安装应用，装完后再关闭。打开 CommaView 并登录。
+      在盒子的浏览器中，用收到邀请的电子邮箱登录 [my.commaview.com](https://my.commaview.com)，在 **Get the app** 下点按 **Get it on Google Play**。用页面上显示的那个 Google 账号登录 Google Play，并从中安装 CommaView。打开 CommaView 并登录。
     note: "请在盒子的 Android 模式下运行 CommaView，而不是通过手机的 CarPlay 投屏。"
   - id: network
     title: "让盒子和 comma 连接同一个网络"
@@ -86,7 +86,7 @@ steps:
 check: "车载屏幕先显示 CommaView 的首页，然后显示 Live View，推流状态标签显示 **实时**，**屏幕边缘** 的那条线整圈都能看到。"
 fixes:
   - q: "盒子无法安装 CommaView"
-    a: "有些盒子禁止从浏览器安装应用。请在电脑上下载应用，用 U 盘拷到盒子上，再从盒子的文件管理器打开。系统封闭、只能使用固定应用列表的盒子则完全无法安装。"
+    a: "CommaView 来自 Google Play，因此盒子需要有 Google Play，并登录 my.commaview.com 上显示的那个 Google 账号。没有 Google Play，或者系统封闭、只能使用固定应用列表的盒子，目前无法安装。"
   - q: "盒子找不到 comma"
     a: "请确认两者在同一个网络中，并且盒子没有为了无线 CarPlay 而断开 Wi‑Fi。必要时请输入 comma 的 IP 地址：在 comma 自己的热点上是 192.168.43.1。更多内容见[在车上连接](/zh-cn/guides/connect-in-the-car)。"
   - q: "画面卡顿或无法播放"

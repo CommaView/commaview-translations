@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "As telas do comma 3X e do comma four são pequenas. O CommaView mostra o Live View do seu comma em uma maior: uma central multimídia Android, uma AI box Android na própria tela do carro, ou um celular ou tablet em um suporte. A tela do carro roda a própria cópia do CommaView, emparelhada com seu comma."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-08
 needs:
   - title: "Android 8 ou posterior"
     text: "Uma central multimídia, AI box, celular ou tablet com Android 8 ou posterior que permita instalar um app."
@@ -24,10 +24,10 @@ steps:
   - id: install
     title: "Instale o CommaView na tela do carro"
     body: |
-      Na central multimídia, AI box, celular ou tablet, abra o navegador e entre em [my.commaview.com](https://my.commaview.com) com o e-mail que recebeu seu convite. Em **Get the app**, toque em **Download CommaView**, abra o download e permita instalações pelo navegador para este, depois desative de novo, como no [guia de configuração](/pt-br/guides/setup).
+      Na central multimídia, AI box, celular ou tablet, abra o navegador e entre em [my.commaview.com](https://my.commaview.com) com o e-mail que recebeu seu convite. Em **Get the app**, toque em **Get it on Google Play** e instale o CommaView pelo Google Play, conectado ao Google Play com a Conta do Google que a página indica, como no [guia de configuração](/pt-br/guides/setup). Um iPad instala pelo TestFlight.
 
       Abra o CommaView e entre na conta. Durante a beta ele precisa de internet de vez em quando para renovar o passe de acesso, então dê a ele um Wi-Fi com internet pelo menos de vez em quando.
-    note: "Algumas centrais multimídia e AI boxes bloqueiam instalações pelo navegador. Baixe o app em um computador, copie para um pendrive e abra pelo gerenciador de arquivos do aparelho."
+    note: "A tela do carro precisa do Google Play, conectado com essa Conta do Google. Uma central multimídia ou AI box sem Google Play não consegue instalar o CommaView por enquanto."
   - id: network
     title: "Coloque-a na mesma rede que o comma"
     body: |

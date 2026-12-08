@@ -1,16 +1,16 @@
 ---
 title: "Como funcionam as versões do CommaView"
-description: "Como o app CommaView e o runtime do seu comma são lançados: versões alfa, depois uma beta, downloads assinados, runtimes compatíveis e atualizações que esperam o carro em P."
+description: "Como o app CommaView e o runtime do seu comma são lançados: versões alfa, depois uma beta, atualizações pelo Google Play e TestFlight, runtimes compatíveis e atualizações que esperam o carro em P."
 topic: account
 order: 2
 kind: reference
-lede: "O CommaView tem duas partes que se atualizam juntas: o app Android e o pequeno runtime no seu comma. Veja como uma versão chega até você e como as atualizações continuam seguras."
-updated: 2026-11-27
+lede: "O CommaView tem duas partes que se atualizam juntas: o app e o pequeno runtime no seu comma. Veja como uma versão chega até você e como as atualizações continuam seguras."
+updated: 2026-12-08
 steps:
   - id: version
     title: "Veja qual versão você tem"
     body: |
-      Configurações › **Sobre** mostra a versão do app e se ele está **Atualizado** ou se há uma atualização disponível, com a versão dela. O CommaView consulta sua conta em busca de uma nova versão e avisa quando ela estiver pronta.
+      Configurações › **Sobre** mostra a versão do app e se ele está **Atualizado** ou se há uma atualização disponível, com a versão dela. No Android, o CommaView consulta o Google Play em busca de uma nova versão e avisa quando ela estiver pronta.
     screen: support-about
     pins:
       - target: version
@@ -18,15 +18,11 @@ steps:
       - target: up-to-date
         text: "**Atualizado**, ou a versão pronta para você."
   - id: app-update
-    title: "Atualize o app por dentro dele"
+    title: "Atualize o app pela loja dele"
     body: |
-      Quando uma versão está pronta, **Atualizar** aparece no topo do Início e em **Sobre**. **Atualize o CommaView** mostra a versão e o canal: **Beta** para todos os convidados, ou **Alfa**, “Uma versão inicial para testadores. Pode ter mais problemas que a beta.” Toque em **Baixar**: o CommaView baixa em segundo plano, verifica e depois o Android pede para você confirmar a instalação.
-    screen: app-update-offer
-    pins:
-      - target: channel
-        text: "O canal: **Beta** ou **Alfa**."
-      - target: download
-        text: "**Baixar**. **Agora não** deixa para depois."
+      O CommaView vem do Google Play no Android e do TestFlight no iPhone e no iPad, e eles instalam as atualizações. No Android, quando o Google Play tem uma versão mais nova, **Atualizar** aparece no topo do Início e em **Sobre**, e abre a atualização do Google Play. No iPhone e no iPad, o TestFlight avisa sobre um build novo e o instala.
+
+      Instalou o CommaView pelo nosso site antes de dezembro de 2026? Ele oferece uma última atualização, que o leva para o Google Play e mantém seus commas, configurações e gravações.
   - id: runtime
     title: "Depois atualize o runtime do seu comma"
     body: |
@@ -42,11 +38,11 @@ related: [update-runtime, uninstall, setup]
 
 - Cada versão sai primeiro como uma série de alfas para alguns testadores.
 - Quando uma alfa se mostra estável, ela vira a beta dessa versão e vai para todos os convidados.
-- Sua conta em [my.commaview.com](https://my.commaview.com) sempre oferece a versão certa para você.
+- O Google Play e o TestFlight entregam a versão certa para você: [my.commaview.com](https://my.commaview.com) mostra onde obtê-la.
 
 ## Assinadas e compatíveis
 
-- Cada download do app é uma versão de lançamento assinada, nunca uma versão de depuração, com a soma de verificação SHA-256 ao lado em my.commaview.com. O app confere o tamanho e a soma de verificação de uma atualização baixada antes de oferecer a instalação: “O download não correspondeu à soma de verificação, então não foi instalado.”
+- Cada app do Google Play ou do TestFlight é uma versão de lançamento assinada, nunca uma versão de depuração.
 - Cada versão do app indica o runtime com que foi testada, e o app instala exatamente esse no seu comma.
 - Um app mais antigo nunca recebe a oferta de um runtime com que não foi testado. Um comma cujo runtime é mais novo do que o app instala avisa: atualize o CommaView e tente de novo.
 
