@@ -2,6 +2,7 @@
 title: "comma connect or local video: which one does what you need?"
 description: "comma connect, SSH and CommaView compared after openpilot 0.11.2: parked livestreams, clips, drive retention, video quality, privacy and what each one is for."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: comma-connect-vs-local-video-access
 tags:
   - comma connect
@@ -51,9 +52,9 @@ Local access means getting video from the comma itself, on the same network, ins
 
 Every openpilot drive is saved on the comma as one-minute segments, each with its own files: `fcamera.hevc` (road), `ecamera.hevc` (wide road), `dcamera.hevc` (driver), `qcamera.ts` (the small preview) and the logs. Over SSH you can copy any of them while the comma still has them; it deletes the oldest drives when it runs short of space. That's the way to get full-resolution video for development or your own archive, but it's one-minute HEVC files, not a clip you can share. Our guide to [downloading comma footage](/blog/download-comma-dashcam-footage) walks through it.
 
-### CommaView: Live View and Recordings on Android
+### CommaView: Live View and Recordings on your phone
 
-CommaView is an Android app and a small runtime on the comma, `commaviewd`, that sends the camera and driving data to your phone over your own local network: your Wi-Fi, or a hotspot in the car, whether it's your phone's, your head unit's or the comma's.
+CommaView is an app for Android, iPhone and iPad and a small runtime on the comma, `commaviewd`, that sends the camera and driving data to your phone over your own local network: your Wi-Fi, or a hotspot in the car, whether it's your phone's, your head unit's or the comma's.
 
 - **Live View, while you drive.** The road camera with your fork's own screen drawn on it, as the comma four or comma 3X draws it, or CommaView's own screen, on a phone, a tablet on the dash or an Android head unit. The comma four's screen is 1.9 inches; your phone's is a lot bigger.
 - **Recordings on your phone.** Tap Record in Live View, and once you park, CommaView downloads the comma's own video for that stretch, up to 10 minutes, and draws your fork's screen over it on the phone. Or save a live copy of what Live View shows, at 720p or 1080p, with no 10-minute limit. Play it back, share it or open it in another app.
@@ -69,7 +70,7 @@ It works with the comma 3X and comma four, on openpilot, sunnypilot, StarPilot, 
 | Live video | Road and driver cameras, while parked | Road camera, while you drive |
 | Driving overlay | No | Your fork's screen, or CommaView's |
 | Where the video goes | Over the internet, watched in connect | Your own local network (Wi-Fi or a hotspot), to your paired phones |
-| Needs | Internet, a comma power for the livestream | An Android phone, tablet or head unit on the same network |
+| Needs | Internet, a comma power for the livestream | An Android phone, tablet or head unit, or an iPhone or iPad, on the same network |
 | Clips | Any part of a drive, as an MP4 cut on the comma and downloaded from connect | What you recorded in Live View: a replay of up to 10 minutes, or a live copy, with the overlay |
 | How long drives last | 3 days, a year with prime | On your phone until you delete them |
 | Cost | Free, or prime $24 / lite $14 a month | No subscription; CommaView is in an invite-only beta |

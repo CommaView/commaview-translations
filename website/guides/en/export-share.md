@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "Every recording on your phone is an MP4 you can share, save to your files or open in another app, from its **Recording actions** menu in Recordings. **Export whole drive…** copies a whole drive’s road video from your comma to your phone too, as the comma recorded it."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "A recording on your phone"
     text: "A replay or a live copy in Recordings. Not yet? [Record a drive](/guides/record) or [record a live copy](/guides/live-copy)."
@@ -36,18 +36,18 @@ steps:
   - id: share
     title: "Share it, or open it in another app"
     body: |
-      **Share** hands the video to Android’s share sheet, where you can send it or save it to your files. **Open in another app** plays it in another video player.
+      **Share** hands the video to your phone’s share sheet, where you can send it or save it to your files. **Open in another app** plays it in another video player; on iPhone and iPad it opens the share sheet too, with the apps that can open the video.
 
       **Files**, where a drive has several, lists each file to share on its own, such as each part of a long whole drive.
     screen: recordings-watch-menu
     pins:
       - target: share
-        text: "**Share**: Android’s share sheet."
+        text: "**Share**: your phone’s share sheet."
       - target: open-in
         text: "**Open in another app**."
       - target: send
         text: "**Send to CommaView…** sends a problem with this drive to CommaView instead: [Send a support bundle](/guides/support-bundle)."
-    note: "Android’s share sheet isn’t pictured: it’s Android’s, and looks different on each phone."
+    note: "The share sheet isn’t pictured: it’s Android’s or iOS’s, and looks different on each phone."
     warn: "A video can show more than the road: where and when you drove, number plates, faces and places, and the driver camera in a live copy made with Driver cam on. Check it before you share it."
   - id: export
     title: "Export a whole drive"
@@ -77,7 +77,7 @@ steps:
     pins:
       - text: "The **Whole drive** row, titled by when the drive started."
     note: "A drive longer than about 45 minutes of road video is saved in parts of 3.5 GB: **Files** lists each."
-check: "Android’s share sheet opens with the video. For a whole drive, its row plays, and Watch’s **Saved** fact says **The whole drive · on this phone**."
+check: "Your phone’s share sheet opens with the video. For a whole drive, its row plays, and Watch’s **Saved** fact says **The whole drive · on this phone**."
 fixes:
   - q: "**Export whole drive…** isn’t in the menu"
     a: "It’s offered for a drive your comma recorded, while that comma is paired with this phone and its runtime lists its drives. [Update the comma’s runtime](/guides/update-runtime) if it’s older. A live copy has no comma drive to export."
@@ -100,7 +100,7 @@ related: [record, live-copy, support-bundle]
 
 ## Share several at once
 
-Press and hold a drive to select it, then tap others to add them. The bar at the bottom says how many are selected. Its **More** menu has **Share**, which hands every selected video to Android’s share sheet together, and the bar has **Delete**. A drive without a video on your phone yet is left out, and the action says how many it takes.
+Press and hold a drive to select it, then tap others to add them. The bar at the bottom says how many are selected. Its **More** menu has **Share**, which hands every selected video to your phone’s share sheet together, and the bar has **Delete**. A drive without a video on your phone yet is left out, and the action says how many it takes.
 
 ## Pull new drives automatically
 
@@ -108,4 +108,4 @@ Press and hold a drive to select it, then tap others to add them. The bar at the
 
 ## Where they go
 
-Shared files go only where you send them. Recordings stay on your phone, and Android’s backup and a transfer to a new phone leave them out.
+Shared files go only where you send them. Recordings stay on your phone. On Android, its backup and a transfer to a new phone leave them out. On iPhone and iPad, they’re part of your iCloud or computer backup unless you turn that off for CommaView, they show in the Files app, and each replay you make is also saved to Photos if you allow it.

@@ -6,10 +6,10 @@ order: 3
 kind: walkthrough
 lede: "The comma 3X’s and comma four’s screens are small. CommaView shows your comma’s Live View on a bigger one: an Android head unit, an Android AI box on the car’s own screen, or a phone or tablet on a mount. The car screen runs its own copy of CommaView, paired with your comma."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-13
 needs:
-  - title: "Android 8 or later"
-    text: "A head unit, AI box, phone or tablet that runs Android 8 or later, and lets you install an app."
+  - title: "Android 8 or later, or an iPad"
+    text: "A head unit, AI box, phone or tablet that runs Android 8 or later, and lets you install an app. An iPad or iPhone on a mount works too."
   - title: "Your invite"
     text: "The email your CommaView invite came to, to sign in at my.commaview.com and in the app."
   - title: "CommaView on your phone"
@@ -137,6 +137,8 @@ steps:
       - **Open CommaView when Bluetooth connects**: when the device you pick connects, your car, or on a head unit, your phone.
 
       With **Display over other apps** allowed, CommaView opens by itself. Otherwise a notification offers to open it.
+
+      The last two are on Android only: iOS doesn’t let an app open by itself. An iPad or iPhone has **Open Live View with Shortcuts** and **Notify when connected** there instead.
     screen: settings-display-opening-live-view
     pins:
       - target: open-live-view-when-connected
@@ -160,11 +162,11 @@ related: [ai-box, browser-view, another-phone, connect-in-the-car]
 
 ## What works while driving
 
-CommaView is an Android app, so it needs an Android device in front of you. Any of these can run it while you drive:
+CommaView runs on Android, iPhone and iPad, so it needs one of them in front of you. Any of these can run it while you drive:
 
 - **An Android head unit.** An aftermarket head unit that runs Android 8 or later: CommaView installs on it like on a phone, and runs on the car’s screen while you drive.
 - **An Android “AI box”.** A small Android computer that plugs into a car’s wired CarPlay or Android Auto port and draws its own Android screen there. CommaView runs on the box, not on your phone. See [Run CommaView on an Android AI box](/guides/ai-box).
-- **A phone or tablet on a mount.** Any Android phone or tablet, on a dash or vent mount that doesn’t block your view. The simplest route, and the one most people use.
+- **A phone or tablet on a mount.** Any Android phone or tablet, an iPhone or an iPad, on a dash or vent mount that doesn’t block your view. The simplest route, and the one most people use.
 
 A car with a web browser, such as a Tesla, can show Live View in it instead: see [Show Live View in your car’s browser](/guides/browser-view).
 

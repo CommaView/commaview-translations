@@ -6,14 +6,14 @@ order: 1
 kind: walkthrough
 lede: "**Enregistrer** dans Live View garde un trajet. Sauf si vous choisissez autrement, il crée une **relecture** : une fois garé, CommaView télécharge la vidéo propre du comma pour ce que vous avez enregistré, jusqu'à 10 minutes, et dessine l'écran de conduite par-dessus sur votre téléphone. Rien n'est envoyé en ligne : les enregistrements restent sur votre téléphone jusqu'à ce que vous les supprimiez."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View fonctionne"
     text: "CommaView sur votre téléphone, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup), puis [ouvrir Live View](/fr/guides/live-view)."
   - title: "La voiture allumée"
     text: "Enregistrer démarre une fois que le comma a commencé un trajet : allumez donc d'abord la voiture. Lancez l'enregistrement en position P, avant de partir."
   - title: "De la place sur votre téléphone"
-    text: "Une relecture est créée sur votre téléphone, à partir de la vidéo du comma. Paramètres › Enregistrements affiche le stockage utilisé et l'espace libre."
+    text: "Une relecture est créée sur votre téléphone, à partir de la vidéo du comma. Paramètres › Enregistrement affiche le stockage utilisé et l'espace libre."
 howItWorks:
   - title: "Enregistrer dans Live View"
     text: "Ouvre la fenêtre de capture du comma : il garde les données de l'écran de conduite pendant que vous enregistrez."
@@ -88,7 +88,7 @@ fixes:
   - q: "« Redémarrez d'abord le comma : CommaView a été installé, mis à jour ou réparé, et enregistre à nouveau après un redémarrage. »"
     a: "Redémarrez le comma quand la voiture est en position P, puis enregistrez à nouveau."
   - q: "« Le stockage d'enregistrement est plein. Libérez de l'espace, puis réessayez Enregistrer. »"
-    a: "Supprimez dans Enregistrements les trajets dont vous n'avez plus besoin, ou choisissez un autre stockage dans **Paramètres › Enregistrements › Stockage** avec **Modifier**."
+    a: "Supprimez dans Enregistrements les trajets dont vous n'avez plus besoin, ou choisissez un autre stockage dans **Paramètres › Enregistrement › Stockage** avec **Modifier**."
   - q: "« Le comma n'a plus de place pour les données du HUD de ce trajet (environ 55 minutes d'enregistrements). Enregistrez à nouveau lors de votre prochain trajet. »"
     a: "Le comma garde les données du HUD d'environ 55 minutes d'enregistrements par trajet. Créez les relectures de ce que vous avez enregistré, et enregistrez à nouveau au prochain trajet."
   - q: "« Passez en position P pour créer cette relecture », ou le trajet indique « En attente de votre arrêt »"
@@ -114,7 +114,7 @@ related: [live-copy, export-share, live-view]
 
 ## Où sont gardés les enregistrements
 
-Les enregistrements restent sur votre téléphone. **Paramètres › Enregistrements › Stockage** affiche le stockage utilisé et l'espace libre, et **Modifier** en choisit un autre quand votre téléphone en a un. La sauvegarde d'Android et le transfert vers un nouveau téléphone les laissent de côté. **Envoyer à CommaView** n'envoie que les données propres du comma pour un trajet, et seulement quand vous l'envoyez.
+Les enregistrements restent sur votre téléphone. **Paramètres › Enregistrement › Stockage** affiche le stockage utilisé et l'espace libre, et **Modifier** en choisit un autre quand votre téléphone en a un (une carte SD ou une clé USB, sur Android). Sur Android, sa sauvegarde et le transfert vers un nouveau téléphone les laissent de côté. Sur iPhone et iPad, ils font partie de votre sauvegarde iCloud ou sur ordinateur tant que vous ne la désactivez pas pour CommaView, ils apparaissent dans l'app Fichiers, et chaque relecture que vous créez est aussi enregistrée dans Photos si vous l'autorisez. **Envoyer à CommaView** n'envoie que les données propres du comma pour un trajet, et seulement quand vous l'envoyez.
 
 ## Sécurité
 

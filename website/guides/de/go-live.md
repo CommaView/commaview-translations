@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Live gehen** streamt, was Live View zeigt, die Straße und ihre Fahransicht, von Ihrem Handy auf Ihren YouTube-Kanal oder einen beliebigen RTMP-Server, in 720p oder 1080p. Richten Sie es einmal in den Einstellungen ein und starten Sie es dann aus Live View."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View funktioniert"
-    text: "CommaView auf einem Android-Handy, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
+    text: "CommaView auf Ihrem Android-Handy, iPhone oder iPad, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
   - title: "Ein Ziel zum Streamen"
     text: "Ein YouTube-Kanal zum Anmelden, oder ein Streamschlüssel aus YouTube Studio oder von einem anderen RTMP-Server."
   - title: "Internet auf dem Handy"
@@ -93,7 +93,7 @@ steps:
   - id: stop
     title: "Den Stream nach dem Parken stoppen"
     body: |
-      Tippen Sie erneut auf **Live gehen**, um zu stoppen. Der Stream stoppt auch, wenn Sie Live View verlassen, über **Stoppen** in seiner Benachrichtigung und von selbst eine Minute, nachdem sein Video stoppt. Er läuft weiter, wenn Sie die App wechseln oder das Handy sperren.
+      Tippen Sie erneut auf **Live gehen**, um zu stoppen. Der Stream stoppt auch, wenn Sie Live View verlassen, und von selbst eine Minute, nachdem sein Video stoppt. Unter Android läuft er weiter, wenn Sie die App wechseln oder das Handy sperren, und seine Benachrichtigung hat **Stoppen**. Auf iPhone und iPad schalten Sie zuerst **Bei ausgeschaltetem Bildschirm weiterlaufen** unter Einstellungen › Livestream ein: CommaView nutzt dann den Standort des Handys, solange Sie streamen, und läuft so bei ausgeschaltetem Bildschirm oder mit einer anderen App im Vordergrund weiter.
 check: "**Live gehen** in Live View zeigt einen laufenden Timer in den Live-Farben, Details meldet **Live**, und Ihre Übertragung läuft auf YouTube oder Ihrem Server."
 fixes:
   - q: "In Live View gibt es kein „Live gehen“"

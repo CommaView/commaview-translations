@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Passer en direct** diffuse ce que montre Live View, la route et son écran de conduite, de votre téléphone vers votre chaîne YouTube ou tout serveur RTMP, en 720p ou 1080p. Configurez-le une fois dans Paramètres, puis lancez-le depuis Live View."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View fonctionne"
-    text: "CommaView sur un téléphone Android, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
+    text: "CommaView sur votre téléphone Android, iPhone ou iPad, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
   - title: "Une destination"
     text: "Une chaîne YouTube avec laquelle se connecter, ou une clé de flux de YouTube Studio ou d'un autre serveur RTMP."
   - title: "Internet sur le téléphone"
@@ -93,7 +93,7 @@ steps:
   - id: stop
     title: "Arrêter la diffusion une fois garé"
     body: |
-      Touchez à nouveau **En direct** pour arrêter. La diffusion s'arrête aussi quand vous quittez Live View, avec **Arrêter** dans sa notification, et toute seule une minute après l'arrêt de sa vidéo. Elle continue quand vous changez d'application ou verrouillez le téléphone.
+      Touchez à nouveau **En direct** pour arrêter. La diffusion s'arrête aussi quand vous quittez Live View, et toute seule une minute après l'arrêt de sa vidéo. Sur Android, elle continue quand vous changez d'application ou verrouillez le téléphone, et sa notification propose **Arrêter**. Sur iPhone et iPad, activez d'abord **Continuer écran éteint** dans Paramètres › Diffusion en direct : CommaView utilise alors la position du téléphone pendant la diffusion, et continue ainsi de fonctionner écran éteint ou avec une autre application au premier plan.
 check: "**En direct** dans Live View affiche un minuteur qui défile dans les couleurs du direct, les Détails indiquent **Diffusion**, et votre diffusion se lit sur YouTube ou votre serveur."
 fixes:
   - q: "Il n'y a pas d'En direct dans Live View"
@@ -114,7 +114,7 @@ blogPost: commaview-0-0-165-go-live-send-to-commaview
 
 ## Garder une copie de chaque diffusion
 
-**Paramètres › Enregistrements › Garder chaque diffusion en direct** garde un MP4 de chaque direct dans Enregistrements, tel qu'il a été envoyé, à la qualité de la diffusion. Il reste sur votre téléphone. Voyez [Garder une copie en direct](/fr/guides/live-copy).
+**Paramètres › Enregistrement › Garder chaque diffusion en direct** garde un MP4 de chaque direct dans Enregistrements, tel qu'il a été envoyé, à la qualité de la diffusion. Il reste sur votre téléphone. Voyez [Garder une copie en direct](/fr/guides/live-copy).
 
 ## Ce qui est dans la diffusion, et ce qui n'y est pas
 

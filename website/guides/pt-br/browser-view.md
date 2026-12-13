@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "O **Browser View** mostra o que o Live View mostra no próprio navegador do seu carro. Seu celular serve a imagem ao carro pelo ponto de acesso ou pelo Wi-Fi, então não há nada para instalar no carro. Ele foi feito para carros como um Tesla, que têm navegador mas não têm CarPlay nem Android Auto, e funciona em qualquer navegador que alcance seu celular."
 appVersion: "0.0.166"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "O Live View funciona"
-    text: "O CommaView em um celular Android, emparelhado com seu comma. Ainda não? [Configurar o CommaView](/pt-br/guides/setup)."
+    text: "O CommaView no seu celular Android, iPhone ou iPad, emparelhado com seu comma. Ainda não? [Configurar o CommaView](/pt-br/guides/setup)."
   - title: "Um navegador no carro"
     text: "Um Tesla, outro carro com navegador, ou um tablet ou notebook no carro."
   - title: "Uma só rede"
@@ -47,14 +47,14 @@ steps:
     tabs:
       - label: "Tesla"
         body: |
-          O navegador de um Tesla não abre os endereços que um ponto de acesso distribui. No cartão, toque em **Ativar endereço VPN** e permita quando o Android pedir para o CommaView configurar uma VPN. Seu celular recebe um endereço que o Tesla abre, `169.254.99.1`. Ele não carrega tráfego, e qualquer outro app de VPN fica desligado enquanto ele está ativo.
+          O navegador de um Tesla não abre os endereços que um ponto de acesso distribui. No cartão, toque em **Ativar endereço VPN** e permita quando o celular pedir: o Android pede para o CommaView configurar uma VPN, e o iOS, para adicionar configurações de VPN. Seu celular recebe um endereço que o Tesla abre, `169.254.99.1`. Ele não carrega tráfego, e qualquer outro app de VPN fica desligado enquanto ele está ativo.
         screen: live-view-browser-view-vpn
         pins:
           - target: short-link
             text: "O link curto, também para o Tesla: **No navegador do carro, inclusive de um Tesla, abra**."
           - target: vpn-address
             text: "Os endereços do celular no endereço VPN, `169.254.99.1`."
-        note: "A pergunta do próprio Android sobre a VPN não aparece na imagem: ela é do Android e muda de celular para celular."
+        note: "A pergunta do próprio celular sobre a VPN não aparece na imagem: ela é do Android ou do iOS e muda de celular para celular."
       - label: "Outro carro"
         body: |
           Nada a fazer aqui: os navegadores de outros carros abrem o endereço do ponto de acesso. Siga para o próximo passo.
@@ -114,7 +114,8 @@ O endereço do ponto de acesso do seu celular pode ser diferente do exemplo; o c
 
 ## Enquanto roda
 
-- **O Browser View continua com o celular bloqueado** ou em outro app. A notificação diz “Mostrando o Live View no Browser View”, e o **Parar** dela o encerra.
+- **No Android, o Browser View continua com o celular bloqueado** ou em outro app. A notificação diz “Mostrando o Live View no Browser View”, e o **Parar** dela o encerra.
+- **No iPhone e no iPad, o Browser View funciona enquanto o CommaView está na tela.** Para ele continuar com o celular bloqueado ou em outro app, ative **Continuar com a tela apagada** em Configurações › Transmissão ao vivo: o CommaView passa a usar a localização do celular enquanto o Browser View funciona.
 - **Sair do Live View o encerra**, como encerra Transmitir e as cópias ao vivo.
 - **Transmitir junto com o Browser View** compartilha a imagem dele. Iniciada enquanto o Browser View roda sozinho, a transmissão fica sem som: pare o Browser View antes para ter som.
 

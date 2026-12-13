@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "Une **copie en direct** garde ce que montre Live View, la route et son écran de conduite, sur votre téléphone pendant que vous roulez. Elle est prête dans Enregistrements dès que vous vous arrêtez : aucune relecture à créer et aucune limite de 10 minutes. Les copies en direct restent sur votre téléphone et ne sont jamais envoyées en ligne."
 appVersion: "0.0.164"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View fonctionne"
     text: "CommaView sur votre téléphone, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
@@ -51,7 +51,7 @@ steps:
     body: |
       Voiture allumée et toujours en position P, ouvrez **Live View** et touchez **Enregistrer**. Son minuteur défile, et **Détails** indique **Enregistrement ·** et la durée, comme pour tout enregistrement. Touchez à nouveau Enregistrer pour arrêter.
 
-      L'enregistrement continue quand vous changez d'application ou verrouillez le téléphone, avec une notification, **Enregistrement d'une copie en direct**, qui affiche son minuteur et **Arrêter**. Fermer Live View y met fin.
+      Sur Android, l'enregistrement continue quand vous changez d'application ou verrouillez le téléphone, avec une notification, **Enregistrement d'une copie en direct**, qui affiche son minuteur et **Arrêter**. Sur iPhone et iPad, activez d'abord **Continuer écran éteint** dans Paramètres › Enregistrement : CommaView utilise alors la position du téléphone pendant l'enregistrement, et continue ainsi de fonctionner écran éteint ou avec une autre application au premier plan. Fermer Live View y met fin.
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
@@ -82,7 +82,7 @@ steps:
 check: "La copie se lit dans Enregistrements dès qu'elle est sauvegardée, et la **Version** du lecteur indique **Copie en direct**."
 fixes:
   - q: "« Pas assez d'espace pour une copie en direct : elle laisse toujours 500 MB libres sur ce téléphone. Supprimez dans Enregistrements les trajets dont vous n'avez plus besoin. »"
-    a: "Supprimez les trajets dont vous n'avez plus besoin, ou choisissez un autre stockage dans **Paramètres › Enregistrements › Stockage**. La carte Stockage indique à peu près combien d'heures de copies en direct tiennent."
+    a: "Supprimez les trajets dont vous n'avez plus besoin, ou choisissez un autre stockage dans **Paramètres › Enregistrement › Stockage**. La carte Stockage indique à peu près combien d'heures de copies en direct tiennent."
   - q: "« Copie en direct arrêtée : ce téléphone est presque plein. Elle est sauvegardée dans Enregistrements ; elle laisse toujours 500 MB libres. »"
     a: "Ce qui a été enregistré est gardé. Libérez de l'espace avant le prochain trajet."
   - q: "« Copie en direct arrêtée : aucune vidéo du comma depuis une minute. Ce qui a été enregistré est dans Enregistrements. »"
@@ -98,7 +98,7 @@ fixes:
   - q: "Son information **Sauvegarde** indique « Récupérée après la fermeture de l'application : sa dernière minute peut manquer »"
     a: "L'application s'est fermée pendant l'enregistrement, donc la copie a été reconstituée à partir de ce qui avait été écrit : tout sauf, au plus, la dernière minute."
   - q: "« CommaView ne peut diffuser et enregistrer que lorsqu'il est à l'écran : Android ne l'a pas laissé fonctionner en arrière-plan. »"
-    a: "Android a empêché CommaView de fonctionner en arrière-plan. Gardez Live View à l'écran pendant l'enregistrement."
+    a: "C'est un message d'Android : Android a empêché CommaView de fonctionner en arrière-plan. Gardez Live View à l'écran pendant l'enregistrement."
 related: [record, export-share, go-live]
 blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 ---
@@ -114,7 +114,7 @@ blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 
 ## Pendant un direct
 
-Une copie en direct et le [direct](/fr/guides/go-live) partagent un même encodeur. Une copie lancée pendant que vous diffusez a la qualité de la diffusion. **Garder chaque diffusion en direct**, dans Paramètres › Enregistrements, garde un MP4 de chaque direct, tel qu'il a été envoyé, sans Enregistrer.
+Une copie en direct et le [direct](/fr/guides/go-live) partagent un même encodeur. Une copie lancée pendant que vous diffusez a la qualité de la diffusion. **Garder chaque diffusion en direct**, dans Paramètres › Enregistrement, garde un MP4 de chaque direct, tel qu'il a été envoyé, sans Enregistrer.
 
 ## Confidentialité
 

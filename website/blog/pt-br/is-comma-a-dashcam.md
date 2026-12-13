@@ -2,6 +2,7 @@
 title: "Um comma é uma dashcam? Útil, mas não substitui"
 description: "Um olhar cuidadoso sobre as imagens do comma após o openpilot 0.11.2: arquivos de rota, retenção e clipes do connect, armazenamento local, acidentes, modo estacionado e dashcams."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: is-comma-a-dashcam
 tags:
   - comma dashcam
@@ -136,7 +137,7 @@ A combinação não tem nada de estranha. Um comma pode ser ótimo para o openpi
 
 ## Onde o CommaView entra
 
-O CommaView é um app Android e um pequeno runtime no comma. Ele mostra ao vivo a câmera da via do comma com a sobreposição de condução do seu fork no seu celular, tablet ou central multimídia Android, pela sua própria rede, e salva no seu celular o que você grava. Toque em **Gravar** no Live View e, quando você estacionar, ele baixa o vídeo do próprio comma desse trecho, até 10 minutos, e desenha a sobreposição por cima; ou salve uma cópia ao vivo do que o Live View mostra, sem o limite de 10 minutos. Nada é enviado, e as gravações ficam no seu celular até você excluí-las. Ele grava quando você toca em **Gravar**, não sozinho, então não ajuda num incidente que você não viu chegando.
+O CommaView é um app para Android, iPhone e iPad e um pequeno runtime no comma. Ele mostra ao vivo a câmera da via do comma com a sobreposição de condução do seu fork no seu celular, tablet ou central multimídia Android, pela sua própria rede, e salva no seu celular o que você grava. Toque em **Gravar** no Live View e, quando você estacionar, ele baixa o vídeo do próprio comma desse trecho, até 10 minutos, e desenha a sobreposição por cima; ou salve uma cópia ao vivo do que o Live View mostra, sem o limite de 10 minutos. Nada é enviado, e as gravações ficam no seu celular até você excluí-las. Ele grava quando você toca em **Gravar**, não sozinho, então não ajuda num incidente que você não viu chegando.
 
 Isso deixa muito mais fácil conseguir um clipe do que você viu. Não transforma um comma numa dashcam crítica para a segurança.
 

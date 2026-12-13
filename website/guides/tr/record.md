@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "Live View'daki **Kayıt** bir sürüşü kaydeder. Aksini seçmezseniz bir **tekrar oynatma** oluşturur: park ettiğinizde CommaView, kaydettiğiniz bölüm için comma'nın kendi videosunu en fazla 10 dakika indirir ve sürüş ekranını telefonunuzda üzerine çizer. Hiçbir şey yüklenmez: kayıtlar siz silene kadar telefonunuzda kalır."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View çalışıyor"
     text: "Telefonunuzda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup), ardından [Live View'u açın](/tr/guides/live-view)."
@@ -114,7 +114,7 @@ related: [live-copy, export-share, live-view]
 
 ## Kayıtlar nerede tutulur
 
-Kayıtlar telefonunuzda kalır. **Ayarlar › Kayıtlar › Depolama** kullandıkları depolamayı ve boş alanı gösterir; telefonunuzda varsa **Değiştir** başka bir depolama seçer. Android'in yedeklemesi ve yeni bir telefona aktarım bunları dışarıda bırakır. **CommaView'a gönder…** bir sürüş için yalnızca comma'nın kendi verilerini, yalnızca siz gönderdiğinizde gönderir.
+Kayıtlar telefonunuzda kalır. **Ayarlar › Kayıtlar › Depolama** kullandıkları depolamayı ve boş alanı gösterir; telefonunuzda varsa (Android'de bir SD kart veya USB sürücü) **Değiştir** başka bir depolama seçer. Android'de yedekleme ve yeni bir telefona aktarım onları dışarıda bırakır. iPhone ve iPad'de, CommaView için kapatmadığınız sürece iCloud veya bilgisayar yedeğinizin parçasıdır, Dosyalar uygulamasında görünürler ve oluşturduğunuz her tekrar oynatma, izin verirseniz Fotoğraflar'a da kaydedilir. **CommaView'a gönder…** bir sürüş için yalnızca comma'nın kendi verilerini, yalnızca siz gönderdiğinizde gönderir.
 
 ## Güvenlik
 

@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Yayına başla**, Live View'un gösterdiğini, yolu ve sürüş ekranını, telefonunuzdan YouTube kanalınıza veya herhangi bir RTMP sunucusuna 720p ya da 1080p olarak yayınlar. Ayarlar'da bir kez kurun, ardından Live View'dan başlatın."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View çalışıyor"
-    text: "Bir Android telefonda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
+    text: "Android telefonunuzda, iPhone'unuzda veya iPad'inizde, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
   - title: "Yayın yapılacak bir yer"
     text: "Giriş yapılacak bir YouTube kanalı veya YouTube Studio'dan ya da başka bir RTMP sunucusundan bir yayın anahtarı."
   - title: "Telefonda internet"
@@ -93,7 +93,7 @@ steps:
   - id: stop
     title: "Park ettikten sonra yayını durdurun"
     body: |
-      Durdurmak için **Yayına başla**'ya yeniden dokunun. Yayın, Live View'dan çıktığınızda, bildiriminin **Durdur**'una dokunduğunuzda ve videosu durduktan bir dakika sonra kendiliğinden de durur. Uygulama değiştirdiğinizde veya telefonu kilitlediğinizde devam eder.
+      Durdurmak için **Yayına başla**'ya yeniden dokunun. Yayın, Live View'dan çıktığınızda ve videosu durduktan bir dakika sonra kendiliğinden de durur. Android'de uygulama değiştirdiğinizde veya telefonu kilitlediğinizde devam eder ve bildiriminde **Durdur** vardır. iPhone ve iPad'de önce Ayarlar › Canlı yayın'da **Ekran kapalıyken çalışmaya devam et**'i açın: CommaView yayın yaparken telefonun konumunu kullanır ve böylece ekran kapalıyken veya başka bir uygulama öndeyken çalışmayı sürdürür.
 check: "Live View'daki **Yayına başla** canlı renklerde işleyen bir zamanlayıcı gösterir, Ayrıntılar **Yayında** der ve yayınınız YouTube'da veya sunucunuzda oynar."
 fixes:
   - q: "Live View'da Yayına başla yok"

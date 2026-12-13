@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Transmitir** emite lo que muestra Live View, la carretera y su pantalla de conducción, desde tu teléfono a tu canal de YouTube o a cualquier servidor RTMP, a 720p o 1080p. Configúralo una vez en Ajustes y luego inícialo desde Live View."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View funciona"
-    text: "CommaView en un teléfono Android, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
+    text: "CommaView en tu teléfono Android, iPhone o iPad, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
   - title: "Un sitio al que transmitir"
     text: "Un canal de YouTube con el que iniciar sesión, o una clave de transmisión de YouTube Studio o de otro servidor RTMP."
   - title: "Internet en el teléfono"
@@ -93,7 +93,7 @@ steps:
   - id: stop
     title: "Detén la transmisión cuando hayas estacionado"
     body: |
-      Toca **Transmitir** de nuevo para detenerla. La transmisión también se detiene al salir de Live View, con **Detener** en su notificación, y sola un minuto después de que se detenga su vídeo. Sigue cuando cambias de app o bloqueas el teléfono.
+      Toca **Transmitir** de nuevo para detenerla. La transmisión también se detiene al salir de Live View, y sola un minuto después de que se detenga su vídeo. En Android sigue cuando cambias de app o bloqueas el teléfono, y su notificación tiene **Detener**. En iPhone y iPad, activa antes **Seguir funcionando con la pantalla apagada** en Ajustes › Transmisión en vivo: CommaView usa entonces la ubicación del teléfono mientras transmites, y así sigue funcionando con la pantalla apagada o con otra app delante.
 check: "**Transmitir** en Live View muestra un temporizador en marcha con los colores de en vivo, Detalles dice **Transmitiendo** y tu emisión se reproduce en YouTube o en tu servidor."
 fixes:
   - q: "No hay Transmitir en Live View"

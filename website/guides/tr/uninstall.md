@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "**Çalışma ortamını kaldır**, CommaView'u comma'nızdan kaldırır: CommaView'un kancalarını geri alır, çalışma ortamını durdurur ve `/data/commaview`'u siler. Fork'unuz her zamanki gibi sürmeye devam eder. CommaView'u kaldırmak veya rehberli kurulumu baştan yeniden çalıştırmak için kullanın."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Telefon ve comma bir arada"
     text: "comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda. Cihaz ayarları'nın güncellemeleri ve kaldırmayı yönetmek için comma'ya ihtiyacı var."
@@ -42,7 +42,7 @@ steps:
   - id: forget
     title: "İsterseniz comma'yı telefonunuzda unutun"
     body: |
-      Cihaz ayarları artık çalışma ortamının kaldırıldığını söyler. comma'yı telefonunuzdan da kaldırmak için Cihaz ayarları'nın sonundaki **Bu comma'yı unut**'a dokunun: CommaView bu comma'yı göstermeyi bırakır ve eşleştirme anahtarını siler. Uygulamanın kendisini kaldırmak için CommaView'u, her uygulamada olduğu gibi Android'in ayarlarından kaldırın.
+      Cihaz ayarları artık çalışma ortamının kaldırıldığını söyler. comma'yı telefonunuzdan da kaldırmak için Cihaz ayarları'nın sonundaki **Bu comma'yı unut**'a dokunun: CommaView bu comma'yı göstermeyi bırakır ve eşleştirme anahtarını siler. Uygulamanın kendisini kaldırmak için CommaView'u, her uygulamada olduğu gibi telefonunuzdan kaldırın.
     screen: device-settings-forget
     pins:
       - target: forget-row

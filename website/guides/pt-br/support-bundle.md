@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "Um pacote de suporte é um pequeno zip com o que o app CommaView viu no seu celular e o que o runtime dele viu no seu comma. Ele nos permite encontrar um problema sem estar no seu carro. Contém só logs: nada de vídeo, nada de localização."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Diagnóstico ativado"
     text: "**Guardar diagnóstico neste celular**, ativado a menos que alguém tenha desativado. Confira antes de o problema acontecer de novo."
@@ -58,7 +58,7 @@ steps:
   - id: send
     title: "Escolha o que vai e envie"
     body: |
-      Escolha **Problema** e conte o que aconteceu. Em **Anexos**, deixe ativados **Este celular: diagnóstico** e os logs do seu comma. **Ver** mostra exatamente o que cada um contém. Abaixo das linhas, a folha lista o que vai com todo relatório: a versão do app, o modelo do seu celular e a versão do Android, e o software de condução e a configuração do seu comma.
+      Escolha **Problema** e conte o que aconteceu. Em **Anexos**, deixe ativados **Este celular: diagnóstico** e os logs do seu comma. **Ver** mostra exatamente o que cada um contém. Abaixo das linhas, a folha lista o que vai com todo relatório: a versão do app, o modelo do seu celular e a versão do Android ou do iOS, e o software de condução e a configuração do seu comma.
 
       Toque em **Enviar**: “Enviando. Vai em segundo plano e aguarda uma conexão.”
     screen: support-send-feedback
@@ -72,7 +72,7 @@ steps:
   - id: save-file
     title: "Ou salve como arquivo"
     body: |
-      O suporte pediu o arquivo em si, ou você não está com a conta conectada? Toque em **Salvar como arquivo** em vez de Enviar. O app monta o mesmo pacote, um pequeno `.zip`, e abre o menu de compartilhamento do Android. Envie para onde o suporte pediu: uma mensagem direta no Discord, um e-mail ou um link de armazenamento em nuvem.
+      O suporte pediu o arquivo em si, ou você não está com a conta conectada? Toque em **Salvar como arquivo** em vez de Enviar. O app monta o mesmo pacote, um pequeno `.zip`, e abre o menu de compartilhamento do celular. Envie para onde o suporte pediu: uma mensagem direta no Discord, um e-mail ou um link de armazenamento em nuvem.
     screen: support-share-bug-report
     pins:
       - target: save-file
@@ -94,7 +94,7 @@ fixes:
   - q: "“Os anexos passam dos 25 MB que um relatório comporta. Desative um ou use Salvar como arquivo.”"
     a: "Desative um anexo de que não precisa, ou toque em **Salvar como arquivo** e envie o arquivo para onde o suporte pedir."
   - q: "Nada acontece quando toco em Salvar como arquivo"
-    a: "O Android não tem neste dispositivo nenhum app que aceite um arquivo. Isso é comum em centrais multimídia. [Envie](#step-send) ao CommaView em vez disso, ou salve a partir de um celular com o CommaView."
+    a: "Não há neste dispositivo nenhum app que aceite um arquivo. Isso é comum em centrais multimídia Android. [Envie](#step-send) ao CommaView em vez disso, ou salve a partir de um celular com o CommaView."
   - q: "“Não foi possível preparar o relatório. Verifique o armazenamento local e tente de novo.”"
     a: "O app não conseguiu gravar o pacote, normalmente porque falta armazenamento no dispositivo. Libere espaço e tente de novo."
 related: [setup-troubleshooting, comma-not-found, releases]
@@ -102,7 +102,7 @@ related: [setup-troubleshooting, comma-not-found, releases]
 
 ## O que há em um pacote de suporte
 
-- **O diagnóstico deste celular.** Os logs e contadores de diagnóstico do CommaView neste celular: a transmissão de vídeo, o desenho, a conexão e os erros de gravação, com a versão do app e o modelo do celular e a versão do Android. Com a Navegação, também quantas buscas de lugares de cada tipo funcionaram ou falharam, nunca o que você buscou.
+- **O diagnóstico deste celular.** Os logs e contadores de diagnóstico do CommaView neste celular: a transmissão de vídeo, o desenho, a conexão e os erros de gravação, com a versão do app e o modelo do celular e a versão do Android ou do iOS. Com a Navegação, também quantas buscas de lugares de cada tipo funcionaram ou falharam, nunca o que você buscou.
 - **Os logs do seu comma.** Com a linha do seu comma ativada: os logs, contadores e configurações do runtime do CommaView, quais processos do openpilot pararam e por quê, e as linhas de falta de memória do kernel do comma.
 - **Nunca em um pacote.** Nada de vídeo, localização GPS, VIN ou telemetria bruta de condução: uma gravação que você envia vai ao lado do pacote, não dentro dele. Um runtime do comma atualizado remove coordenadas GPS, VINs, nomes de Wi-Fi, endereços IP públicos, tokens e o ID completo do dongle antes de enviar os logs.
 - **Só quando você envia.** Um pacote só sai do seu celular quando você toca em Enviar ou Salvar como arquivo. Um arquivo que você salva só vai para onde você o enviar. Endereços IP locais, IDs de sessão e detalhes de versão podem permanecer, então compartilhe um pacote só com pessoas de confiança.

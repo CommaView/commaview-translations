@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "Cada grabación en tu teléfono es un MP4 que puedes compartir, guardar en tus archivos o abrir en otra app, desde su menú **Acciones de la grabación** en Grabaciones. **Exportar el viaje completo…** también copia de tu comma a tu teléfono el vídeo de carretera de un viaje entero, tal como lo grabó el comma."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Una grabación en tu teléfono"
     text: "Una reproducción o una copia en vivo en Grabaciones. ¿Aún no? [Grabar un viaje](/es/guides/record) o [grabar una copia en vivo](/es/guides/live-copy)."
@@ -36,18 +36,18 @@ steps:
   - id: share
     title: "Compártela o ábrela en otra app"
     body: |
-      **Compartir** pasa el vídeo al menú para compartir de Android, donde puedes enviarlo o guardarlo en tus archivos. **Abrir en otra app** lo reproduce en otro reproductor de vídeo.
+      **Compartir** pasa el vídeo al menú para compartir de tu teléfono, donde puedes enviarlo o guardarlo en tus archivos. **Abrir en otra app** lo reproduce en otro reproductor de vídeo; en iPhone y iPad abre también el menú para compartir, con las apps que pueden abrir el vídeo.
 
       **Archivos**, cuando un viaje tiene varios, muestra cada archivo para compartirlo por separado, como cada parte de un viaje completo largo.
     screen: recordings-watch-menu
     pins:
       - target: share
-        text: "**Compartir**: el menú para compartir de Android."
+        text: "**Compartir**: el menú para compartir de tu teléfono."
       - target: open-in
         text: "**Abrir en otra app**."
       - target: send
         text: "**Enviar a CommaView…** envía en cambio a CommaView un problema con este viaje: [Enviar un paquete de soporte](/es/guides/support-bundle)."
-    note: "El menú para compartir de Android no aparece en la imagen: es de Android y se ve distinto en cada teléfono."
+    note: "El menú para compartir no aparece en la imagen: es de Android o de iOS y se ve distinto en cada teléfono."
     warn: "Un vídeo puede mostrar más que la carretera: dónde y cuándo condujiste, matrículas, caras y lugares, y la cámara del conductor en una copia en vivo hecha con Cámara int. activada. Revísalo antes de compartirlo."
   - id: export
     title: "Exporta un viaje completo"
@@ -77,7 +77,7 @@ steps:
     pins:
       - text: "La fila **Viaje completo**, con el título de cuándo empezó el viaje."
     note: "Un viaje de más de unos 45 minutos de vídeo de carretera se guarda en partes de 3,5 GB: **Archivos** muestra cada una."
-check: "Se abre el menú para compartir de Android con el vídeo. Para un viaje completo, su fila se reproduce y el dato **Guardado** de la vista de reproducción dice **El viaje completo · en este teléfono**."
+check: "Se abre el menú para compartir de tu teléfono con el vídeo. Para un viaje completo, su fila se reproduce y el dato **Guardado** de la vista de reproducción dice **El viaje completo · en este teléfono**."
 fixes:
   - q: "**Exportar el viaje completo…** no está en el menú"
     a: "Se ofrece para un viaje que grabó tu comma, mientras ese comma está emparejado con este teléfono y su entorno de ejecución enumera sus viajes. [Actualiza el entorno de ejecución del comma](/es/guides/update-runtime) si es anterior. Una copia en vivo no tiene un viaje del comma que exportar."
@@ -100,7 +100,7 @@ related: [record, live-copy, support-bundle]
 
 ## Compartir varias a la vez
 
-Mantén pulsado un viaje para seleccionarlo y toca otros para añadirlos. La barra inferior dice cuántos hay seleccionados. Su menú **Más** tiene **Compartir**, que pasa todos los vídeos seleccionados juntos al menú para compartir de Android, y la barra tiene **Eliminar**. Un viaje que aún no tiene vídeo en tu teléfono queda fuera, y la acción dice cuántos incluye.
+Mantén pulsado un viaje para seleccionarlo y toca otros para añadirlos. La barra inferior dice cuántos hay seleccionados. Su menú **Más** tiene **Compartir**, que pasa todos los vídeos seleccionados juntos al menú para compartir de tu teléfono, y la barra tiene **Eliminar**. Un viaje que aún no tiene vídeo en tu teléfono queda fuera, y la acción dice cuántos incluye.
 
 ## Traer viajes nuevos automáticamente
 
@@ -108,4 +108,4 @@ Mantén pulsado un viaje para seleccionarlo y toca otros para añadirlos. La bar
 
 ## Adónde van
 
-Los archivos compartidos solo van adonde los envías. Las grabaciones se quedan en tu teléfono, y la copia de seguridad de Android y el paso a un teléfono nuevo las dejan fuera.
+Los archivos compartidos solo van adonde los envías. Las grabaciones se quedan en tu teléfono. En Android, su copia de seguridad y el paso a un teléfono nuevo las dejan fuera. En iPhone y iPad, forman parte de tu copia de seguridad de iCloud o del ordenador salvo que la desactives para CommaView, aparecen en la app Archivos, y cada reproducción que creas se guarda también en Fotos si lo permites.

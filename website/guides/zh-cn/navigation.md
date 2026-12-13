@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**导航** 会在 Live View 中引导您前往某个地点。在首页用 **要去哪里？** 搜索地点，或从 Google Maps 或 Apple Maps 分享过来，选择路线后点按 **开始**。然后跟随转向卡片、用您的语言播报的语音提示，以及 CommaView 画在您车道上的箭头，地图则显示在视频的角落。路线由 Stadia Maps 提供，或由带实时路况的 Mapbox 提供，使用您自己的密钥，密钥加密保存在您的手机上。**发送到 comma** 会把地点交给您分支版本自己的导航。导航仅供显示，绝不会控制车辆。"
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-13
 needs:
   - title: "已登录"
     text: "CommaView 0.0.167 或更高版本，并用您的 Beta 账号登录。未登录时不提供导航。"
@@ -83,7 +83,7 @@ steps:
     body: |
       停车时，点按首页上 comma 卡片下方的 **要去哪里？**。输入地点或地址，或点按麦克风用应用的语言说出来：说“带我去公司”可以，说“take me to work”也可以。保存过之后，**家** 和 **公司** 在卡片上一点即达。
 
-      已经在 Google Maps 或 Apple Maps 里找到了？分享它并选择 **用 CommaView 导航**：它的路线预览会在首页打开。
+      已经在 Google Maps 或 Apple Maps 里找到了？分享它并选择 **用 CommaView 导航**（在 iPhone 和 iPad 上是 **CommaView**）：它的路线预览会在首页打开。
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -234,7 +234,7 @@ related: [live-view, car-screens, overlays]
 
 ## 来自其他应用的地点
 
-在 Google Maps 或 Apple Maps 中分享一个地点，然后选择 **用 CommaView 导航**。它的路线预览会在首页您 comma 的卡片上打开；没有坐标的地址会打开搜索，并已填好该地址。短链接（maps.app.goo.gl）会先跳转到对应的地点。
+在 Google Maps 或 Apple Maps 中分享一个地点，然后选择 **用 CommaView 导航**（在 iPhone 和 iPad 上是 **CommaView**）。它的路线预览会在首页您 comma 的卡片上打开；没有坐标的地址会打开搜索，并已填好该地址。短链接（maps.app.goo.gl）会先跳转到对应的地点。
 
 ## Mapbox
 

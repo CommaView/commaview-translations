@@ -6,7 +6,7 @@ order: 2
 kind: fixes
 lede: "CommaView spricht direkt über Ihr lokales Netzwerk mit Ihrem comma, ohne Cloud-Dienst dazwischen. Findet es das comma nicht, sind Ihr Handy und das comma fast immer in verschiedenen Netzen, das comma schläft bei ausgeschaltetem Auto, oder seine Adresse hat sich geändert. Prüfen Sie das zuerst, dann die Kopplung."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Das Auto an"
     text: "Das comma schläft, wenn das Auto aus ist. Schalten Sie das Auto ein, in P."
@@ -43,7 +43,8 @@ steps:
       - Ein Handy, das ein WLAN ohne Internet zugunsten mobiler Daten verlassen hat, erreicht das comma nicht. Verbinden Sie es erneut.
       - Ein VPN auf Ihrem Handy kann seinen Datenverkehr woandershin leiten. Schalten Sie es aus und versuchen Sie es erneut.
       - Manche Hotspots verhindern, dass sich die Geräte darin gegenseitig erreichen. Versuchen Sie ein anderes Netz, etwa den eigenen Hotspot des comma.
-    note: "Die WLAN- und Hotspot-Einstellungen von Android sind nicht abgebildet: Sie sehen auf jedem Handy anders aus."
+      - Auf iPhone und iPad fragt iOS, ob CommaView Geräte in Ihrem lokalen Netzwerk finden darf. Wenn Sie es nicht erlaubt haben, schalten Sie in der App Einstellungen **Lokales Netzwerk** für CommaView ein.
+    note: "Die WLAN- und Hotspot-Einstellungen Ihres Handys sind nicht abgebildet: Sie sehen auf jedem Handy anders aus."
   - id: address
     title: "Die Adresse des comma prüfen"
     body: |

@@ -6,10 +6,10 @@ order: 3
 kind: walkthrough
 lede: "As telas do comma 3X e do comma four são pequenas. O CommaView mostra o Live View do seu comma em uma maior: uma central multimídia Android, uma AI box Android na própria tela do carro, ou um celular ou tablet em um suporte. A tela do carro roda a própria cópia do CommaView, emparelhada com seu comma."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-13
 needs:
-  - title: "Android 8 ou posterior"
-    text: "Uma central multimídia, AI box, celular ou tablet com Android 8 ou posterior que permita instalar um app."
+  - title: "Android 8 ou posterior, ou um iPad"
+    text: "Uma central multimídia, AI box, celular ou tablet com Android 8 ou posterior que permita instalar um app. Um iPad ou iPhone em um suporte também serve."
   - title: "Seu convite"
     text: "O e-mail que recebeu seu convite do CommaView, para entrar em my.commaview.com e no app."
   - title: "O CommaView no seu celular"
@@ -137,6 +137,8 @@ steps:
       - **Abrir o CommaView quando o Bluetooth conectar**: quando o dispositivo que você escolher se conectar, seu carro ou, em uma central multimídia, seu celular.
 
       Com **Sobrepor a outros apps** permitido, o CommaView abre sozinho. Sem isso, uma notificação oferece abri-lo.
+
+      As duas últimas são só do Android: o iOS não deixa um app abrir sozinho. Um iPad ou iPhone tem ali, no lugar delas, **Abrir o Live View com Atalhos** e **Avisar ao conectar**.
     screen: settings-display-opening-live-view
     pins:
       - target: open-live-view-when-connected
@@ -160,11 +162,11 @@ related: [ai-box, browser-view, another-phone, connect-in-the-car]
 
 ## O que funciona enquanto você dirige
 
-O CommaView é um app Android, então precisa de um dispositivo Android na sua frente. Qualquer um destes pode rodá-lo enquanto você dirige:
+O CommaView roda no Android, no iPhone e no iPad, então precisa de um deles na sua frente. Qualquer um destes pode rodá-lo enquanto você dirige:
 
 - **Uma central multimídia Android.** Uma central multimídia de reposição com Android 8 ou posterior: o CommaView instala nela como em um celular e roda na tela do carro enquanto você dirige.
 - **Uma “AI box” Android.** Um pequeno computador Android que se conecta à porta de CarPlay ou Android Auto com fio do carro e desenha ali a própria tela Android. O CommaView roda na AI box, não no seu celular. Veja [Rodar o CommaView em uma AI box Android](/pt-br/guides/ai-box).
-- **Um celular ou tablet em um suporte.** Qualquer celular ou tablet Android, em um suporte de painel ou de saída de ar que não atrapalhe a visão. O caminho mais simples, e o que a maioria das pessoas usa.
+- **Um celular ou tablet em um suporte.** Qualquer celular ou tablet Android, um iPhone ou um iPad, em um suporte de painel ou de saída de ar que não atrapalhe a visão. O caminho mais simples, e o que a maioria das pessoas usa.
 
 Um carro com navegador, como um Tesla, pode mostrar o Live View nele: veja [Mostrar o Live View no navegador do seu carro](/pt-br/guides/browser-view).
 

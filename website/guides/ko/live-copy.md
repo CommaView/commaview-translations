@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**실시간 사본**은 Live View에 보이는 도로와 주행 화면을 주행하면서 휴대폰에 저장합니다. 멈추는 즉시 녹화에서 볼 수 있습니다. 다시 보기를 만들 필요도 없고 10분 제한도 없습니다. 실시간 사본은 휴대폰에 남으며 업로드되지 않습니다."
 appVersion: "0.0.164"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View 작동"
     text: "휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
@@ -51,7 +51,7 @@ steps:
     body: |
       차를 켜고 아직 P단인 상태에서 **Live View**를 열고 **녹화**를 누르세요. 타이머가 돌아가고, 다른 녹화와 마찬가지로 **세부 정보**에 **녹화 중 ·**과 시간이 표시됩니다. 녹화를 다시 누르면 멈춥니다.
 
-      다른 앱으로 전환하거나 휴대폰을 잠가도 녹화가 계속되며, 타이머와 **중지**가 있는 **실시간 사본 녹화 중** 알림이 표시됩니다. Live View를 닫으면 끝납니다.
+      Android에서는 다른 앱으로 전환하거나 휴대폰을 잠가도 녹화가 계속되며, 타이머와 **중지**가 있는 **실시간 사본 녹화 중** 알림이 표시됩니다. iPhone과 iPad에서는 먼저 설정 › 녹화에서 **화면이 꺼져도 계속 실행**을 켜세요. 그러면 녹화하는 동안 CommaView가 휴대폰의 위치를 사용해, 화면이 꺼지거나 다른 앱이 앞에 있어도 계속 실행됩니다. Live View를 닫으면 끝납니다.
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
@@ -98,7 +98,7 @@ fixes:
   - q: "**저장됨** 정보에 “앱이 종료된 후 복구됨: 마지막 1분이 없을 수 있습니다”가 표시됩니다"
     a: "녹화 중에 앱이 종료되어, 기록된 부분으로 사본을 만들었습니다. 마지막 최대 1분을 뺀 모든 부분이 들어 있습니다."
   - q: "“CommaView는 화면에 표시되어 있는 동안에만 방송과 녹화를 계속할 수 있습니다. Android가 백그라운드 실행을 허용하지 않았습니다.”"
-    a: "Android가 CommaView의 백그라운드 실행을 막았습니다. 녹화하는 동안 Live View를 화면에 띄워 두세요."
+    a: "Android에서 나오는 메시지입니다. Android가 CommaView의 백그라운드 실행을 막았습니다. 녹화하는 동안 Live View를 화면에 띄워 두세요."
 related: [record, export-share, go-live]
 blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 ---

@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "**卸载运行环境** 会从您的 comma 移除 CommaView：它会撤销 CommaView 的钩子，停止它的运行环境，并删除 `/data/commaview`。您的分支版本会照常驾驶。可以用它来移除 CommaView，或从头重新运行引导设置。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "手机和 comma 在一起"
     text: "与 comma 连接同一个 Wi‑Fi，或连接它的热点。设备设置需要连接 comma 才能管理更新和移除。"
@@ -42,7 +42,7 @@ steps:
   - id: forget
     title: "如有需要，在手机上忘记这台 comma"
     body: |
-      设备设置现在会显示运行环境已移除。如果也想把这台 comma 从手机上移除，请点按设备设置底部的 **忘记这台 comma**：CommaView 将不再显示这台 comma，并删除它的配对密钥。要移除应用本身，请像卸载任何应用一样，在 Android 的设置中卸载 CommaView。
+      设备设置现在会显示运行环境已移除。如果也想把这台 comma 从手机上移除，请点按设备设置底部的 **忘记这台 comma**：CommaView 将不再显示这台 comma，并删除它的配对密钥。要移除应用本身，请像卸载任何应用一样，从手机上卸载 CommaView。
     screen: device-settings-forget
     pins:
       - target: forget-row

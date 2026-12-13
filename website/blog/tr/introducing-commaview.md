@@ -1,7 +1,8 @@
 ---
 title: "CommaView ile tanışın: comma cihazları için yerel kamera yayını"
-description: "CommaView, comma cihazının kamerasını yerel ağda yayınlayan bir Android uygulaması: MICI tarzı katmanlar, çalışma ortamı kurulumu, kayıtlar ve sürüş tekrarları."
+description: "CommaView, comma cihazının kamerasını yerel ağda yayınlayan bir Android, iPhone ve iPad uygulaması: MICI tarzı katmanlar, çalışma ortamı kurulumu, kayıtlar ve sürüş tekrarları."
 date: 2026-05-02
+updatedDate: 2026-12-13
 slug: introducing-commaview
 tags:
   - CommaView
@@ -14,7 +15,7 @@ draft: false
 
 CommaView, comma kamerasına yerel ağdan erişmenin bir SSH oturumuna yapıştırılmış bir yığın betik gibi değil, gerçek bir ürün gibi hissettirmesi gerektiği için var.
 
-Amaç basit: bir Android cihazı comma'nızla eşleştirmek, yol kamerasını yerel ağda yayınlamak, sürüş için işe yarar katmanlar göstermek ve kurulumu olabilecek en iyi anlamda sıkıcı hâle getirmek.
+Amaç basit: Android cihazınızı, iPhone'unuzu veya iPad'inizi comma'nızla eşleştirmek, yol kamerasını yerel ağda yayınlamak, sürüş için işe yarar katmanlar göstermek ve kurulumu olabilecek en iyi anlamda sıkıcı hâle getirmek.
 
 ## Neden önce yerel?
 
@@ -26,17 +27,17 @@ Bu önemli, çünkü önce yerel çalışan bir comma kamera yayını uygulamas�
 
 Şimdiki Alpha, günlük testleri daha az can sıkıcı hâle getiren kısımlara odaklanıyor:
 
-- yol kamerasının Android'e yerel ağdan yayını
+- yol kamerasının Android, iPhone ve iPad'e yerel ağdan yayını
 - MICI tarzı yol, şerit, durum ve sürücü izleme katmanları
 - comma tarafındaki `commaviewd` hizmeti için rehberli kurulum
 - sürüş kayıtları ve tekrar oynatmaların dışa aktarılması
 - test edenlerin uyumlu sürümleri yüklemesi için uygulama ve çalışma ortamı sürümlerinin eşleştirilmesi
 
-## Neden önce Android?
+## Önce Android, sonra iPhone ve iPad
 
-CommaView yalnızca Android'de, çünkü bu iş için pratik hedef Android: telefonlar, tabletler, dosyadan uygulama yükleme, yerel ağ ve araca uygun donanım orada çok daha iyi bir araya geliyor.
+CommaView Android'de başladı, çünkü bu iş için pratik hedef Android'di: telefonlar, tabletler, yerel ağ ve araca uygun donanım orada iyi bir araya geliyor.
 
-Bu odak, uygulamanın her olası platform için kendini sulandırmak yerine keskin kalmasını sağlıyor.
+CommaView 0.1.0'dan beri aynı uygulama, aynı ortak koddan derlenmiş olarak TestFlight üzerinden iPhone ve iPad'de de çalışıyor.
 
 ## Sırada ne var
 

@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**Navigation** guides you to a place in Live View. Search for it on Home with **Where to?**, or share it from Google Maps or Apple Maps, pick a route and tap **Start**. Then follow the turn card, the spoken prompts in your language, and the chevrons CommaView paints in your lane, with the map in the video’s corner. Routes come from Stadia Maps, or Mapbox with live traffic, on your own key, sealed on your phone. **Send to comma** hands the place to your fork’s own navigation. Guidance is display only and never controls the car."
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-13
 needs:
   - title: "Signed in"
     text: "CommaView 0.0.167 or later, signed in with your beta account. Navigation isn’t offered signed out."
@@ -83,7 +83,7 @@ steps:
     body: |
       Parked, tap **Where to?** on Home, under your comma’s card. Type a place or an address, or tap the microphone to say it, in the app’s language: “take me to work” works, and so does “bring mich zur Arbeit”. Once you’ve saved them, **Home** and **Work** are one tap away on the card.
 
-      Found it in Google Maps or Apple Maps already? Share it and choose **Navigate with CommaView**: its route preview opens on Home.
+      Found it in Google Maps or Apple Maps already? Share it and choose **Navigate with CommaView** (**CommaView** on iPhone and iPad): its route preview opens on Home.
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -234,7 +234,7 @@ related: [live-view, car-screens, overlays]
 
 ## A place from another app
 
-In Google Maps or Apple Maps, share a place and choose **Navigate with CommaView**. Its route preview opens on Home, on your comma’s card; an address without a position opens Search with it typed in. Short links (maps.app.goo.gl) are followed to the place first.
+In Google Maps or Apple Maps, share a place and choose **Navigate with CommaView** (**CommaView** on iPhone and iPad). Its route preview opens on Home, on your comma’s card; an address without a position opens Search with it typed in. Short links (maps.app.goo.gl) are followed to the place first.
 
 ## Mapbox
 

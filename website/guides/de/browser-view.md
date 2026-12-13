@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Browser View** zeigt, was Live View zeigt, im eigenen Webbrowser Ihres Autos. Ihr Handy liefert es über seinen Hotspot oder sein WLAN ans Auto, deshalb muss im Auto nichts installiert werden. Es wurde für Autos wie Tesla gemacht, die einen Browser, aber kein CarPlay oder Android Auto haben, und es funktioniert in jedem Browser, der Ihr Handy erreicht."
 appVersion: "0.0.166"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View funktioniert"
-    text: "CommaView auf einem Android-Handy, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
+    text: "CommaView auf Ihrem Android-Handy, iPhone oder iPad, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
   - title: "Ein Browser im Auto"
     text: "Ein Tesla, ein anderes Auto mit Webbrowser oder ein Tablet oder Laptop im Auto."
   - title: "Ein Netzwerk"
@@ -47,14 +47,14 @@ steps:
     tabs:
       - label: "Tesla"
         body: |
-          Der Browser eines Tesla öffnet die Adressen nicht, die ein Hotspot vergibt. Tippen Sie auf der Karte auf **VPN-Adresse an** und erlauben Sie es, wenn Android fragt, ob CommaView ein VPN einrichten darf. Ihr Handy bekommt eine Adresse, die der Tesla öffnet: `169.254.99.1`. Sie leitet keinen Datenverkehr, und jede andere VPN-App ist aus, solange sie an ist.
+          Der Browser eines Tesla öffnet die Adressen nicht, die ein Hotspot vergibt. Tippen Sie auf der Karte auf **VPN-Adresse an** und erlauben Sie es, wenn Ihr Handy fragt: Android fragt, ob CommaView ein VPN einrichten darf, iOS, ob es VPN-Konfigurationen hinzufügen darf. Ihr Handy bekommt eine Adresse, die der Tesla öffnet: `169.254.99.1`. Sie leitet keinen Datenverkehr, und jede andere VPN-App ist aus, solange sie an ist.
         screen: live-view-browser-view-vpn
         pins:
           - target: short-link
             text: "Der Kurzlink, auch für den Tesla: **Im Browser des Autos, auch bei Tesla, öffnen**."
           - target: vpn-address
             text: "Die Adressen des Handys über die VPN-Adresse, `169.254.99.1`."
-        note: "Die Frage von Android zum VPN ist nicht abgebildet: Sie gehört zu Android und sieht auf jedem Handy anders aus."
+        note: "Die Frage Ihres Handys zum VPN ist nicht abgebildet: Sie gehört zu Android oder iOS und sieht auf jedem Handy anders aus."
       - label: "Anderes Auto"
         body: |
           Hier ist nichts zu tun: Die Browser anderer Autos öffnen die Adresse des Hotspots. Weiter zum nächsten Schritt.
@@ -114,7 +114,8 @@ Die Hotspot-Adresse Ihres Handys kann vom Beispiel abweichen; die Karte zeigt im
 
 ## Während es läuft
 
-- **Browser View läuft weiter, wenn das Handy gesperrt ist** oder in einer anderen App. Seine Benachrichtigung meldet „Live View wird in Browser View gezeigt“, und ihr **Stoppen** beendet es.
+- **Unter Android läuft Browser View weiter, wenn das Handy gesperrt ist** oder in einer anderen App. Seine Benachrichtigung meldet „Live View wird in Browser View gezeigt“, und ihr **Stoppen** beendet es.
+- **Auf iPhone und iPad läuft Browser View, solange CommaView auf dem Bildschirm ist.** Damit es bei gesperrtem Handy oder in einer anderen App weiterläuft, schalten Sie **Bei ausgeschaltetem Bildschirm weiterlaufen** unter Einstellungen › Livestream ein: CommaView nutzt dann den Standort des Handys, solange Browser View läuft.
 - **Wenn Sie Live View verlassen, endet es**, wie auch „Live gehen“ und Live-Kopien.
 - **„Live gehen“ neben Browser View** teilt dessen Bild. Startet ein Stream, während Browser View allein läuft, hat er keinen Ton: Stoppen Sie für Ton zuerst Browser View.
 

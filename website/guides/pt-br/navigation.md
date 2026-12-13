@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "A **Navegação** guia você até um lugar no Live View. Busque o lugar no Início com **Para onde?**, ou compartilhe do Google Maps ou do Apple Maps, escolha uma rota e toque em **Iniciar**. Depois siga o cartão de manobras, a orientação por voz no seu idioma e as setas que o CommaView pinta na sua faixa, com o mapa no canto do vídeo. As rotas vêm do Stadia Maps, ou do Mapbox com trânsito ao vivo, com a sua própria chave, protegida no seu celular. **Enviar ao comma** passa o lugar para a própria navegação do seu fork. A orientação é só visual e nunca controla o carro."
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-13
 needs:
   - title: "Conta conectada"
     text: "CommaView 0.0.167 ou posterior, com a conta da beta conectada. A navegação não aparece fora da conta."
@@ -83,7 +83,7 @@ steps:
     body: |
       Estacionado, toque em **Para onde?** no Início, abaixo do cartão do seu comma. Digite um lugar ou endereço, ou toque no microfone para falar, no idioma do app: “me leve ao trabalho” funciona, e “take me to work” também. Depois de salvos, **Casa** e **Trabalho** ficam a um toque no cartão.
 
-      Já encontrou no Google Maps ou no Apple Maps? Compartilhe e escolha **Navegar com o CommaView**: a prévia da rota abre no Início.
+      Já encontrou no Google Maps ou no Apple Maps? Compartilhe e escolha **Navegar com o CommaView** (**CommaView** no iPhone e no iPad): a prévia da rota abre no Início.
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -234,7 +234,7 @@ related: [live-view, car-screens, overlays]
 
 ## Um lugar de outro app
 
-No Google Maps ou no Apple Maps, compartilhe um lugar e escolha **Navegar com o CommaView**. A prévia da rota abre no Início, no cartão do seu comma; um endereço sem posição abre a busca com ele já digitado. Links curtos (maps.app.goo.gl) são seguidos até o lugar primeiro.
+No Google Maps ou no Apple Maps, compartilhe um lugar e escolha **Navegar com o CommaView** (**CommaView** no iPhone e no iPad). A prévia da rota abre no Início, no cartão do seu comma; um endereço sem posição abre a busca com ele já digitado. Links curtos (maps.app.goo.gl) são seguidos até o lugar primeiro.
 
 ## Mapbox
 

@@ -15,7 +15,7 @@ out:
   - title: Abrir CommaView solo
     text: "Cuando arranca una pantalla del coche, cuando se conecta el Bluetooth, y directamente en Live View cuando se conecta tu comma. Cada opción está desactivada hasta que la activas en Ajustes › Pantalla."
   - title: Compartir con el desarrollador de mi fork…
-    text: "Un clip, un resumen y el registro de CommaView de ese tramo, compartidos con el menú de compartir de Android allí donde tu fork recoja los informes. No va nada a CommaView."
+    text: "Un clip, un resumen y el registro de CommaView de ese tramo, compartidos con el menú de compartir de tu teléfono allí donde tu fork recoja los informes. No va nada a CommaView."
   - title: Live View dice qué pasa
     text: "Espera a un reinicio que necesita el comma, avisa cuando dejan de llegar los datos del coche o la imagen va con retraso, dice por qué se está reconectando, y se reproduce en más pantallas del coche probando otro decodificador de vídeo."
   - title: Actualizar CommaView

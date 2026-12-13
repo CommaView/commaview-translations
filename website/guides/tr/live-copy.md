@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**Canlı kopya**, Live View'un gösterdiğini, yolu ve sürüş ekranını, siz sürerken telefonunuza kaydeder. Durduğunuz anda Kayıtlar'da hazırdır: oluşturulacak tekrar oynatma ve 10 dakika sınırı yok. Canlı kopyalar telefonunuzda kalır ve asla yüklenmez."
 appVersion: "0.0.164"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View çalışıyor"
     text: "Telefonunuzda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
@@ -51,7 +51,7 @@ steps:
     body: |
       Araç açık ve hâlâ P konumundayken **Live View**'u açın ve **Kayıt**'a dokunun. Zamanlayıcısı işler ve **Ayrıntılar**, her kayıtta olduğu gibi **Kaydediliyor ·** ile süreyi yazar. Durdurmak için Kayıt'a yeniden dokunun.
 
-      Uygulama değiştirdiğinizde veya telefonu kilitlediğinizde de zamanlayıcısı ve **Durdur** olan **Canlı kopya kaydı yapılıyor** bildirimiyle kaydetmeye devam eder. Live View'u kapatmak onu sonlandırır.
+      Android'de uygulama değiştirdiğinizde veya telefonu kilitlediğinizde de zamanlayıcısı ve **Durdur** olan **Canlı kopya kaydı yapılıyor** bildirimiyle kaydetmeye devam eder. iPhone ve iPad'de önce Ayarlar › Kayıtlar'da **Ekran kapalıyken çalışmaya devam et**'i açın: CommaView kayıt yaparken telefonun konumunu kullanır ve böylece ekran kapalıyken veya başka bir uygulama öndeyken çalışmayı sürdürür. Live View'u kapatmak onu sonlandırır.
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
@@ -98,7 +98,7 @@ fixes:
   - q: "**Kaydedildi** bilgisi “Uygulama kapandıktan sonra kurtarıldı: son dakikası eksik olabilir” diyor"
     a: "Uygulama kayıt sırasında kapandı, bu yüzden kopya yazılanlardan bir araya getirildi: son dakikaya kadarı hariç her şey."
   - q: "“CommaView yalnızca ekrandayken yayın ve kayıt yapmaya devam edebilir: Android arka planda çalışmasına izin vermedi.”"
-    a: "Android, CommaView'un arka planda çalışmasını engelledi. Kayıt yaparken Live View'u ekranda tutun."
+    a: "Bu Android'in mesajıdır: Android, CommaView'un arka planda çalışmasını engelledi. Kayıt yaparken Live View'u ekranda tutun."
 related: [record, export-share, go-live]
 blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 ---

@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Record** in Live View saves a drive. Unless you choose otherwise, it makes a **replay**: once you park, CommaView downloads the comma’s own video for what you recorded, up to 10 minutes, and draws the onroad screen over it on your phone. Nothing is uploaded: recordings stay on your phone until you delete them."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View works"
     text: "CommaView on your phone, paired with your comma. Not yet? [Set up CommaView](/guides/setup), then [open Live View](/guides/live-view)."
@@ -114,7 +114,7 @@ related: [live-copy, export-share, live-view]
 
 ## Where recordings are kept
 
-Recordings stay on your phone. **Settings › Recordings › Storage** shows the storage they use and what’s free, and **Change** picks another one when your phone has it. Android’s backup and a transfer to a new phone leave them out. **Send to CommaView** sends only the comma’s own data for a drive, and only when you send it.
+Recordings stay on your phone. **Settings › Recordings › Storage** shows the storage they use and what’s free, and **Change** picks another one when your phone has it (an SD card or a USB drive, on Android). On Android, its backup and a transfer to a new phone leave them out. On iPhone and iPad, they’re part of your iCloud or computer backup unless you turn that off for CommaView, they show in the Files app, and each replay you make is also saved to Photos if you allow it. **Send to CommaView** sends only the comma’s own data for a drive, and only when you send it.
 
 ## Safety
 

@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "Una **copia en vivo** guarda en tu teléfono, mientras conduces, lo que muestra Live View: la carretera y su pantalla de conducción. Está lista en Grabaciones en cuanto paras: sin reproducción que crear y sin límite de 10 minutos. Las copias en vivo se quedan en tu teléfono y nunca se suben."
 appVersion: "0.0.164"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View funciona"
     text: "CommaView en tu teléfono, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
@@ -51,7 +51,7 @@ steps:
     body: |
       Con el coche encendido y aún en P, abre **Live View** y toca **Grabar**. Corre su temporizador y **Detalles** dice **Grabando ·** y el tiempo, como en cualquier grabación. Toca Grabar de nuevo para detenerla.
 
-      Sigue grabando mientras cambias de app o bloqueas el teléfono, con una notificación, **Grabando una copia en vivo**, que tiene su temporizador y **Detener**. Cerrar Live View la termina.
+      En Android sigue grabando mientras cambias de app o bloqueas el teléfono, con una notificación, **Grabando una copia en vivo**, que tiene su temporizador y **Detener**. En iPhone y iPad, activa antes **Seguir funcionando con la pantalla apagada** en Ajustes › Grabaciones: CommaView usa entonces la ubicación del teléfono mientras grabas, y así sigue funcionando con la pantalla apagada o con otra app delante. Cerrar Live View la termina.
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
@@ -98,7 +98,7 @@ fixes:
   - q: "Su dato **Guardada** dice «Recuperada tras cerrarse la app: puede faltar su último minuto»"
     a: "La app se cerró mientras grababa, así que la copia se montó con lo que se había escrito: todo salvo, como mucho, el último minuto."
   - q: "«CommaView solo puede seguir transmitiendo y grabando mientras está en pantalla: Android no le dejó ejecutarse en segundo plano.»"
-    a: "Android impidió que CommaView funcionara en segundo plano. Mantén Live View en pantalla mientras grabas."
+    a: "Este mensaje es de Android: Android impidió que CommaView funcionara en segundo plano. Mantén Live View en pantalla mientras grabas."
 related: [record, export-share, go-live]
 blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 ---

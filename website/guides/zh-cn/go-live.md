@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**直播** 会把 Live View 显示的内容，也就是道路及其行车画面，从您的手机以 720p 或 1080p 推流到您的 YouTube 频道或任何 RTMP 服务器。在“设置”中设置一次，之后从 Live View 开始。"
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View 可以正常使用"
-    text: "Android 手机上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
+    text: "您的 Android 手机、iPhone 或 iPad 上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
   - title: "推流的去处"
     text: "一个可以登录的 YouTube 频道，或从 YouTube 工作室或其他 RTMP 服务器获取的推流密钥。"
   - title: "手机能上网"
@@ -93,7 +93,7 @@ steps:
   - id: stop
     title: "停车后停止推流"
     body: |
-      再次点按 **直播** 即可停止。离开 Live View、点按通知中的 **停止**，或视频中断一分钟后，推流也会停止。切换应用或锁屏时，推流会继续。
+      再次点按 **直播** 即可停止。离开 Live View，或视频中断一分钟后，推流也会停止。在 Android 上，切换应用或锁屏时推流会继续，它的通知中有 **停止**。在 iPhone 和 iPad 上，请先在 设置 › 直播 中开启 **熄屏时继续运行**：直播期间 CommaView 会使用手机的位置信息，这样在熄屏或其他应用位于前台时也能继续运行。
 check: "Live View 的 **直播** 按钮以直播配色显示正在计时，详细信息显示 **直播中**，您的直播在 YouTube 或您的服务器上播放。"
 fixes:
   - q: "Live View 中没有“直播”"

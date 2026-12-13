@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**配信を開始** は、Live View に表示される道路と走行画面を、スマートフォンから YouTube チャンネルや任意の RTMP サーバーに 720p または 1080p で配信します。設定で一度セットアップすれば、あとは Live View から開始できます。"
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View が使えること"
-    text: "Android スマートフォンの CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
+    text: "Android スマートフォン、iPhone、または iPad の CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
   - title: "配信先"
     text: "ログインに使う YouTube チャンネル、または YouTube Studio やほかの RTMP サーバーのストリームキー。"
   - title: "スマートフォンのインターネット"
@@ -93,7 +93,7 @@ steps:
   - id: stop
     title: "駐車したら配信を停止する"
     body: |
-      もう一度 **配信を開始** をタップすると停止します。Live View を離れたとき、通知の **停止** を押したとき、映像が止まってから 1 分後にも自動で停止します。アプリを切り替えたりスマートフォンをロックしたりしても続きます。
+      もう一度 **配信を開始** をタップすると停止します。Live View を離れたとき、映像が止まってから 1 分後にも自動で停止します。Android では、アプリを切り替えたりスマートフォンをロックしたりしても続き、通知に **停止** があります。iPhone と iPad では、先に 設定 › ライブ配信 で **画面オフでも動作を続ける** をオンにします。配信中は CommaView がスマートフォンの位置情報を使い、画面がオフでもほかのアプリが前面にあっても動作を続けます。
 check: "Live View の **配信を開始** に配信中の色でタイマーが表示され、詳細に **配信中** と表示され、YouTube やサーバーで配信が再生されます。"
 fixes:
   - q: "Live View に「配信を開始」がない"

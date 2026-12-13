@@ -2,6 +2,7 @@
 title: "สตรีมกล้อง comma ภายในเครือข่ายบน Android: CommaView ทำอะไรได้"
 description: "CommaView สตรีมกล้องหน้าของ comma พร้อมโอเวอร์เลย์การขับไปยัง Android ผ่านเครือข่ายของคุณเอง: Live View การบันทึก ถ่ายทอดสด และสิ่งที่มันไม่ได้ทำ"
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: local-comma-camera-streaming-android
 tags:
   - comma camera streaming
@@ -54,7 +55,7 @@ Live View และการบันทึกไม่ต้องใช้: �
 
 comma 3X และ comma four บน openpilot, sunnypilot, StarPilot, openpilot ของ xnor-tech, AdventurePilot, SunnyPilot-TeslaHW1 และ carrotpilot ฟอร์ก openpilot อื่นใช้ได้แบบเท่าที่ทำได้: การตั้งค่าจะตรวจฟอร์กและถามคุณก่อนติดตั้ง ไม่รองรับ comma 3: มันอยู่บน openpilot รุ่นที่หยุดพัฒนาแล้ว ซึ่งหน้าจอของรุ่นนั้น CommaView ใช้วาดโอเวอร์เลย์ไม่ได้ [ฟอร์กที่รองรับ](/th/forks)
 
-คุณต้องมีโทรศัพท์ แท็บเล็ต หรือจอในรถที่ใช้ Android 8 ขึ้นไป
+คุณต้องมีโทรศัพท์ แท็บเล็ต หรือจอในรถที่ใช้ Android 8 ขึ้นไป CommaView ใช้ได้บน iPhone และ iPad ด้วย ผ่าน TestFlight
 
 ## สิ่งที่ CommaView ไม่ใช่
 

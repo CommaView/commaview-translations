@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Browser View** 會在車輛內建的網頁瀏覽器中顯示 Live View 的畫面。由您的手機透過熱點或 Wi‑Fi 提供給車輛，所以車上不需要安裝任何東西。它是為 Tesla 這類有瀏覽器、卻沒有 CarPlay 或 Android Auto 的車輛設計的，任何能連到您手機的瀏覽器都能使用。"
 appVersion: "0.0.166"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View 可以正常使用"
-    text: "Android 手機上的 CommaView 已與您的 comma 配對。還沒有嗎？[設定 CommaView](/zh-tw/guides/setup)。"
+    text: "您的 Android 手機、iPhone 或 iPad 上的 CommaView 已與您的 comma 配對。還沒有嗎？[設定 CommaView](/zh-tw/guides/setup)。"
   - title: "車上有瀏覽器"
     text: "Tesla、其他有網頁瀏覽器的車輛，或車上的平板、筆電。"
   - title: "同一個網路"
@@ -47,14 +47,14 @@ steps:
     tabs:
       - label: "Tesla"
         body: |
-          Tesla 的瀏覽器無法開啟熱點分配的位址。在卡片上輕觸 **開啟 VPN 位址**，並在 Android 詢問是否允許 CommaView 設定 VPN 時允許。您的手機會取得一個 Tesla 能開啟的位址：`169.254.99.1`。它不傳輸任何流量，開啟期間其他 VPN App 都會關閉。
+          Tesla 的瀏覽器無法開啟熱點分配的位址。在卡片上輕觸 **開啟 VPN 位址**，並在手機詢問時允許：Android 會詢問是否允許 CommaView 設定 VPN，iOS 會詢問是否允許它加入 VPN 設定。您的手機會取得一個 Tesla 能開啟的位址：`169.254.99.1`。它不傳輸任何流量，開啟期間其他 VPN App 都會關閉。
         screen: live-view-browser-view-vpn
         pins:
           - target: short-link
             text: "短網址，Tesla 也能用：**在車上的瀏覽器（包括 Tesla 的）中開啟**。"
           - target: vpn-address
             text: "手機在 VPN 位址上的位址：`169.254.99.1`。"
-        note: "Android 對 VPN 的詢問沒有附圖：那是 Android 自己的畫面，每支手機看起來都不一樣。"
+        note: "手機對 VPN 的詢問沒有附圖：那是 Android 或 iOS 自己的畫面，每支手機看起來都不一樣。"
       - label: "其他車輛"
         body: |
           這一步不需要操作：其他車輛的瀏覽器可以開啟熱點的位址。請直接進行下一步。
@@ -114,7 +114,8 @@ blogPost: commaview-0-0-166-languages-browser-view
 
 ## 執行期間
 
-- **手機鎖定時 Browser View 仍會繼續執行**，切換到其他 App 時也一樣。它的通知會顯示「正在 Browser View 中顯示 Live View」，通知中的 **停止** 可以結束它。
+- **在 Android 上，手機鎖定時 Browser View 仍會繼續執行**，切換到其他 App 時也一樣。它的通知會顯示「正在 Browser View 中顯示 Live View」，通知中的 **停止** 可以結束它。
+- **在 iPhone 和 iPad 上，CommaView 在螢幕上時 Browser View 才會執行。** 要讓它在手機鎖定或切換到其他 App 時繼續執行，請在 設定 › 直播 中開啟 **關閉螢幕時繼續執行**：Browser View 執行期間，CommaView 會使用手機的位置資訊。
 - **離開 Live View 就會結束它**，就像會結束直播和即時副本一樣。
 - **在 Browser View 執行時直播** 會共用它的畫面。如果在 Browser View 單獨執行時開始直播，串流將沒有聲音：需要聲音時，請先停止 Browser View。
 

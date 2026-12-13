@@ -6,10 +6,10 @@ order: 3
 kind: walkthrough
 lede: "comma 3X と comma four の画面は小さめです。CommaView は comma の Live View を、Android カーナビ、車の画面につなぐ Android AI ボックス、マウントしたスマートフォンやタブレットといった大きな画面に表示します。車の画面では CommaView が個別に動き、comma とペアリングします。"
 parked: true
-updated: 2026-12-08
+updated: 2026-12-13
 needs:
-  - title: "Android 8 以降"
-    text: "Android 8 以降で動き、アプリをインストールできるカーナビ、AI ボックス、スマートフォン、タブレット。"
+  - title: "Android 8 以降、または iPad"
+    text: "Android 8 以降で動き、アプリをインストールできるカーナビ、AI ボックス、スマートフォン、タブレット。マウントした iPad や iPhone でも使えます。"
   - title: "招待"
     text: "CommaView の招待が届いたメールアドレス。my.commaview.com とアプリへのログインに使います。"
   - title: "スマートフォンの CommaView"
@@ -137,6 +137,8 @@ steps:
       - **Bluetooth 接続時に自動で開く**：選んだデバイス（車、カーナビならスマートフォン）が接続したときに開きます。
 
       **他のアプリの上に重ねて表示** が許可されていれば、CommaView は自動で開きます。許可されていない場合は、開くかどうかを通知で尋ねます。
+
+      あとの 2 つは Android だけのものです。iOS ではアプリが自動で開くことはできません。iPad や iPhone では、代わりに **ショートカットで Live View を開く** と **接続時に通知** がここにあります。
     screen: settings-display-opening-live-view
     pins:
       - target: open-live-view-when-connected
@@ -160,11 +162,11 @@ related: [ai-box, browser-view, another-phone, connect-in-the-car]
 
 ## 運転中に使えるもの
 
-CommaView は Android アプリなので、目の前に Android デバイスが必要です。次のどれでも、運転中に CommaView を動かせます。
+CommaView は Android、iPhone、iPad で動くので、そのどれかが目の前に必要です。次のどれでも、運転中に CommaView を動かせます。
 
 - **Android カーナビ。** Android 8 以降で動く社外品のカーナビ。スマートフォンと同じように CommaView をインストールでき、運転中も車の画面で動きます。
 - **Android の「AI ボックス」。** 車の有線 CarPlay や Android Auto のポートに差し込み、そこに自身の Android 画面を表示する小型の Android コンピューター。CommaView はスマートフォンではなくボックス上で動きます。[Android AI ボックスで CommaView を使う](/ja/guides/ai-box)をご覧ください。
-- **マウントしたスマートフォンやタブレット。** 視界を妨げないダッシュボードやエアコン吹き出し口のマウントに付けた、Android のスマートフォンやタブレット。最も簡単で、多くの人が使っている方法です。
+- **マウントしたスマートフォンやタブレット。** 視界を妨げないダッシュボードやエアコン吹き出し口のマウントに付けた、Android のスマートフォンやタブレット、iPhone、iPad。最も簡単で、多くの人が使っている方法です。
 
 Tesla のように Web ブラウザを持つ車では、代わりにそのブラウザに Live View を表示できます：[車のブラウザに Live View を表示する](/ja/guides/browser-view)。
 

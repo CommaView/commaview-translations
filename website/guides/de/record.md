@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Aufnehmen** in Live View speichert eine Fahrt. Wenn Sie nichts anderes wählen, entsteht eine **Wiedergabe**: Nach dem Parken lädt CommaView das eigene Video des comma für den aufgenommenen Abschnitt herunter, bis zu 10 Minuten, und zeichnet auf Ihrem Handy die Fahransicht darüber. Nichts wird hochgeladen: Aufnahmen bleiben auf Ihrem Handy, bis Sie sie löschen."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View funktioniert"
     text: "CommaView auf Ihrem Handy, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup), dann [Live View öffnen](/de/guides/live-view)."
@@ -114,7 +114,7 @@ related: [live-copy, export-share, live-view]
 
 ## Wo Aufnahmen gespeichert werden
 
-Aufnahmen bleiben auf Ihrem Handy. **Einstellungen › Aufnahmen › Speicher** zeigt den belegten und den freien Speicher, und **Ändern** wählt einen anderen, wenn Ihr Handy einen hat. Die Sicherung von Android und ein Umzug auf ein neues Handy lassen sie aus. **An CommaView senden** sendet nur die eigenen Daten des comma zu einer Fahrt, und nur, wenn Sie sie senden.
+Aufnahmen bleiben auf Ihrem Handy. **Einstellungen › Aufnahmen › Speicher** zeigt den belegten und den freien Speicher, und **Ändern** wählt einen anderen, wenn Ihr Handy einen hat (unter Android eine SD-Karte oder ein USB-Laufwerk). Unter Android lassen die Sicherung und ein Umzug auf ein neues Handy sie aus. Auf iPhone und iPad gehören sie zu Ihrem iCloud- oder Computer-Backup, solange Sie das für CommaView nicht ausschalten, sie erscheinen in der App Dateien, und jede Wiedergabe, die Sie erstellen, wird auch in Fotos gesichert, wenn Sie es erlauben. **An CommaView senden** sendet nur die eigenen Daten des comma zu einer Fahrt, und nur, wenn Sie sie senden.
 
 ## Sicherheit
 

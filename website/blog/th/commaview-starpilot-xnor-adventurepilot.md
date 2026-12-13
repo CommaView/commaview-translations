@@ -2,6 +2,7 @@
 title: "CommaView ใช้ได้แล้วกับ StarPilot, xnor และ AdventurePilot"
 description: "CommaView 0.0.163 เพิ่ม openpilot ของ xnor-tech และ AdventurePilot ต่อจาก StarPilot ใน 0.0.162 ฟอร์ก openpilot แต่ละตัวแสดงอะไรใน Live View บน comma 3X และ comma four"
 date: 2026-10-12
+updatedDate: 2026-12-13
 slug: commaview-starpilot-xnor-adventurepilot
 tags:
   - openpilot forks
@@ -14,7 +15,7 @@ heroLabel: "บันทึกประจำรุ่น"
 draft: false
 ---
 
-ตอนนี้ CommaView ใช้ได้กับ openpilot ห้ารุ่น: **openpilot**, **sunnypilot**, **StarPilot**, **openpilot ของ xnor-tech** (รุ่น xnor และ rx) และ **AdventurePilot** StarPilot มาใน CommaView 0.0.162 และ Beta 0.0.163 เพิ่ม xnor และ AdventurePilot ในแต่ละตัว Live View จะวาดหน้าจอของฟอร์กนั้นเองบนโทรศัพท์ แท็บเล็ต หรือจอในรถที่ใช้ Android พร้อมสิ่งที่ฟอร์กนั้นเพิ่มเข้ามา
+ตอนนี้ CommaView ใช้ได้กับ openpilot ห้ารุ่น: **openpilot**, **sunnypilot**, **StarPilot**, **openpilot ของ xnor-tech** (รุ่น xnor และ rx) และ **AdventurePilot** StarPilot มาใน CommaView 0.0.162 และ Beta 0.0.163 เพิ่ม xnor และ AdventurePilot ในแต่ละตัว Live View จะวาดหน้าจอของฟอร์กนั้นเองบนโทรศัพท์ แท็บเล็ต หรือจอในรถ พร้อมสิ่งที่ฟอร์กนั้นเพิ่มเข้ามา
 
 ก่อนหน้านี้ การตั้งค่าบนฟอร์กเหล่านี้จะหยุดพร้อมข้อความ “unsupported upstream remote” เมื่อใช้แอป 0.0.163 และรันไทม์ของมัน การตั้งค่าจะติดตั้งและจับคู่ได้เหมือนบน openpilot
 

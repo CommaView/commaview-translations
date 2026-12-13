@@ -2,6 +2,7 @@
 title: "comma connect ou vídeo local: qual faz o que você precisa?"
 description: "comma connect, SSH e CommaView comparados após o openpilot 0.11.2: transmissão com o carro parado, clipes, retenção de viagens, qualidade, privacidade e para que serve cada um."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: comma-connect-vs-local-video-access
 tags:
   - comma connect
@@ -51,9 +52,9 @@ Acesso local significa pegar o vídeo do próprio comma, na mesma rede, em vez d
 
 Cada viagem do openpilot é salva no comma em segmentos de um minuto, cada um com os próprios arquivos: `fcamera.hevc` (via), `ecamera.hevc` (via grande-angular), `dcamera.hevc` (motorista), `qcamera.ts` (a prévia pequena) e os logs. Por SSH você pode copiar qualquer um deles enquanto o comma ainda os tiver; ele apaga as viagens mais antigas quando fica sem espaço. É o jeito de conseguir vídeo em resolução total para desenvolvimento ou para o seu próprio arquivo, mas são arquivos HEVC de um minuto, não um clipe que dá para compartilhar. O nosso guia para [baixar as imagens do comma](/pt-br/blog/download-comma-dashcam-footage) mostra o passo a passo.
 
-### CommaView: Live View e Gravações no Android
+### CommaView: Live View e Gravações no seu celular
 
-O CommaView é um app Android e um pequeno runtime no comma, o `commaviewd`, que envia a câmera e os dados de condução para o seu celular pela sua própria rede local: o seu Wi‑Fi, ou um ponto de acesso no carro, seja do celular, da central multimídia ou do comma.
+O CommaView é um app para Android, iPhone e iPad e um pequeno runtime no comma, o `commaviewd`, que envia a câmera e os dados de condução para o seu celular pela sua própria rede local: o seu Wi‑Fi, ou um ponto de acesso no carro, seja do celular, da central multimídia ou do comma.
 
 - **Live View, enquanto você dirige.** A câmera da via com a tela do próprio fork desenhada por cima, como o comma four ou o comma 3X a desenha, ou com a tela própria do CommaView, num celular, num tablet no painel ou numa central multimídia Android. A tela do comma four tem 1,9 polegada; a do seu celular é bem maior.
 - **Gravações no seu celular.** Toque em **Gravar** no Live View e, quando você estacionar, o CommaView baixa o vídeo do próprio comma desse trecho, até 10 minutos, e desenha a tela do seu fork por cima no celular. Ou salve uma cópia ao vivo do que o Live View mostra, em 720p ou 1080p, sem o limite de 10 minutos. Assista, compartilhe ou abra em outro app.
@@ -69,7 +70,7 @@ Funciona com o comma 3X e o comma four, com openpilot, sunnypilot, StarPilot, xn
 | Vídeo ao vivo | Câmeras da via e do motorista, com o carro estacionado | Câmera da via, enquanto você dirige |
 | Sobreposição de condução | Não | A tela do seu fork, ou a do CommaView |
 | Por onde vai o vídeo | Pela internet, assistido no connect | Pela sua própria rede local (Wi‑Fi ou um ponto de acesso), para os seus celulares emparelhados |
-| Precisa de | Internet, e um comma power para a transmissão | Um celular, tablet ou central multimídia Android na mesma rede |
+| Precisa de | Internet, e um comma power para a transmissão | Um celular, tablet ou central multimídia Android, ou um iPhone ou iPad, na mesma rede |
 | Clipes | Qualquer parte de uma viagem, como MP4 cortado no comma e baixado pelo connect | O que você gravou no Live View: uma reprodução de até 10 minutos, ou uma cópia ao vivo, com a sobreposição |
 | Quanto tempo as viagens ficam | 3 dias, um ano com o prime | No seu celular até você excluí-las |
 | Custo | Grátis, ou prime US$ 24 / lite US$ 14 por mês | Sem assinatura; o CommaView está num beta só para convidados |

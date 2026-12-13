@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**Navigation** führt Sie in Live View zu einem Ort. Suchen Sie ihn auf der Startseite mit **Wohin?** oder teilen Sie ihn aus Google Maps oder Apple Maps, wählen Sie eine Route und tippen Sie auf **Start**. Folgen Sie dann der Abbiegekarte, den Sprachansagen in Ihrer Sprache und den Winkeln, die CommaView auf Ihre Spur malt, mit der Karte in der Ecke des Videos. Routen kommen von Stadia Maps, oder von Mapbox mit Live-Verkehr, mit Ihrem eigenen Schlüssel, verschlüsselt auf Ihrem Handy. **An comma senden** übergibt den Ort an die eigene Navigation Ihres Forks. Die Führung ist nur eine Anzeige und steuert nie das Auto."
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-13
 needs:
   - title: "Angemeldet"
     text: "CommaView 0.0.167 oder neuer, angemeldet mit Ihrem Beta-Konto. Abgemeldet wird Navigation nicht angeboten."
@@ -83,7 +83,7 @@ steps:
     body: |
       Tippen Sie im Stand auf der Startseite unter der Karte Ihres comma auf **Wohin?**. Geben Sie einen Ort oder eine Adresse ein, oder tippen Sie aufs Mikrofon, um ihn zu sagen, in der Sprache der App: „bring mich zur Arbeit“ funktioniert, und „take me to work“ ebenso. Haben Sie sie gespeichert, sind **Zuhause** und **Arbeit** auf der Karte nur ein Tippen entfernt.
 
-      Schon in Google Maps oder Apple Maps gefunden? Teilen Sie ihn und wählen Sie **Mit CommaView navigieren**: Seine Routenvorschau öffnet sich auf der Startseite.
+      Schon in Google Maps oder Apple Maps gefunden? Teilen Sie ihn und wählen Sie **Mit CommaView navigieren** (auf iPhone und iPad **CommaView**): Seine Routenvorschau öffnet sich auf der Startseite.
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -234,7 +234,7 @@ related: [live-view, car-screens, overlays]
 
 ## Ein Ort aus einer anderen App
 
-Teilen Sie in Google Maps oder Apple Maps einen Ort und wählen Sie **Mit CommaView navigieren**. Seine Routenvorschau öffnet sich auf der Startseite, auf der Karte Ihres comma; eine Adresse ohne Position öffnet die Suche mit ihr bereits eingetippt. Kurzlinks (maps.app.goo.gl) werden zuerst bis zum Ort verfolgt.
+Teilen Sie in Google Maps oder Apple Maps einen Ort und wählen Sie **Mit CommaView navigieren** (auf iPhone und iPad **CommaView**). Seine Routenvorschau öffnet sich auf der Startseite, auf der Karte Ihres comma; eine Adresse ohne Position öffnet die Suche mit ihr bereits eingetippt. Kurzlinks (maps.app.goo.gl) werden zuerst bis zum Ort verfolgt.
 
 ## Mapbox
 

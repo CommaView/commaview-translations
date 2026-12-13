@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "Live View의 **녹화**는 주행을 저장합니다. 따로 고르지 않으면 **다시 보기**를 만듭니다. 주차하면 CommaView가 녹화한 구간의 comma 자체 영상(최대 10분)을 내려받아 휴대폰에서 그 위에 주행 화면을 그립니다. 업로드되는 것은 없으며, 녹화는 삭제할 때까지 휴대폰에 남습니다."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View 작동"
     text: "휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정](/ko/guides/setup)한 다음 [Live View를 여세요](/ko/guides/live-view)."
@@ -114,7 +114,7 @@ related: [live-copy, export-share, live-view]
 
 ## 녹화가 보관되는 곳
 
-녹화는 휴대폰에 남습니다. **설정 › 녹화 › 저장 공간**에 사용 중인 저장 공간과 여유 공간이 표시되며, 휴대폰에 다른 저장 공간이 있으면 **변경**으로 고를 수 있습니다. Android 백업과 새 휴대폰으로의 이전에는 포함되지 않습니다. **CommaView로 보내기**는 주행의 comma 자체 데이터만, 직접 보낼 때만 보냅니다.
+녹화는 휴대폰에 남습니다. **설정 › 녹화 › 저장 공간**에 사용 중인 저장 공간과 여유 공간이 표시되며, 휴대폰에 다른 저장 공간(Android의 SD 카드나 USB 드라이브)이 있으면 **변경**으로 고를 수 있습니다. Android에서는 백업과 새 휴대폰으로의 이전에 포함되지 않습니다. iPhone과 iPad에서는 CommaView의 백업을 끄지 않는 한 iCloud 또는 컴퓨터 백업에 포함되고, 파일 앱에도 표시되며, 만든 다시 보기는 허용하면 사진 앱에도 저장됩니다. **CommaView로 보내기**는 주행의 comma 자체 데이터만, 직접 보낼 때만 보냅니다.
 
 ## 안전
 

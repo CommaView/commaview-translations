@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Grabar** en Live View guarda un viaje. Salvo que elijas otra cosa, crea una **reproducción**: cuando estacionas, CommaView descarga el vídeo propio del comma de lo que grabaste, hasta 10 minutos, y dibuja encima la pantalla de conducción en tu teléfono. No se sube nada: las grabaciones se quedan en tu teléfono hasta que las eliminas."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View funciona"
     text: "CommaView en tu teléfono, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup) y luego [abrir Live View](/es/guides/live-view)."
@@ -114,7 +114,7 @@ related: [live-copy, export-share, live-view]
 
 ## Dónde se guardan las grabaciones
 
-Las grabaciones se quedan en tu teléfono. **Ajustes › Grabaciones › Almacenamiento** muestra el almacenamiento que usan y lo que queda libre, y **Cambiar** elige otro cuando tu teléfono lo tiene. La copia de seguridad de Android y el paso a un teléfono nuevo las dejan fuera. **Enviar a CommaView** solo envía los datos propios del comma de un viaje, y solo cuando tú lo envías.
+Las grabaciones se quedan en tu teléfono. **Ajustes › Grabaciones › Almacenamiento** muestra el almacenamiento que usan y lo que queda libre, y **Cambiar** elige otro cuando tu teléfono lo tiene (una tarjeta SD o una unidad USB, en Android). En Android, su copia de seguridad y el paso a un teléfono nuevo las dejan fuera. En iPhone y iPad, forman parte de tu copia de seguridad de iCloud o del ordenador salvo que la desactives para CommaView, aparecen en la app Archivos, y cada reproducción que creas se guarda también en Fotos si lo permites. **Enviar a CommaView** solo envía los datos propios del comma de un viaje, y solo cuando tú lo envías.
 
 ## Seguridad
 

@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "Eine **Live-Kopie** speichert während der Fahrt auf Ihrem Handy, was Live View zeigt: die Straße und ihre Fahransicht. Sie ist in „Aufnahmen“ bereit, sobald Sie anhalten: keine Wiedergabe zu erstellen und kein 10-Minuten-Limit. Live-Kopien bleiben auf Ihrem Handy und werden nie hochgeladen."
 appVersion: "0.0.164"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View funktioniert"
     text: "CommaView auf Ihrem Handy, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
@@ -51,7 +51,7 @@ steps:
     body: |
       Öffnen Sie bei eingeschaltetem Auto, noch in P, **Live View** und tippen Sie auf **Aufnehmen**. Der Timer läuft, und **Details** meldet **Aufnahme ·** mit der Zeit, wie bei jeder Aufnahme. Tippen Sie erneut auf „Aufnehmen“, um zu stoppen.
 
-      Die Aufnahme läuft weiter, wenn Sie die App wechseln oder das Handy sperren, mit einer Benachrichtigung **Live-Kopie wird aufgenommen**, die ihren Timer und **Stoppen** hat. Wenn Sie Live View schließen, endet sie.
+      Unter Android läuft die Aufnahme weiter, wenn Sie die App wechseln oder das Handy sperren, mit einer Benachrichtigung **Live-Kopie wird aufgenommen**, die ihren Timer und **Stoppen** hat. Auf iPhone und iPad schalten Sie zuerst **Bei ausgeschaltetem Bildschirm weiterlaufen** unter Einstellungen › Aufnahmen ein: CommaView nutzt dann den Standort des Handys, solange Sie aufnehmen, und läuft so bei ausgeschaltetem Bildschirm oder mit einer anderen App im Vordergrund weiter. Wenn Sie Live View schließen, endet sie.
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
@@ -98,7 +98,7 @@ fixes:
   - q: "Ihre Angabe **Gespeichert** meldet „Nach Schließen der App wiederhergestellt: Die letzte Minute fehlt vielleicht“"
     a: "Die App wurde während der Aufnahme geschlossen, deshalb wurde die Kopie aus dem Geschriebenen zusammengesetzt: alles bis auf höchstens die letzte Minute."
   - q: "„CommaView kann nur streamen und aufnehmen, solange es im Vordergrund ist: Android hat es nicht im Hintergrund laufen lassen.“"
-    a: "Android hat verhindert, dass CommaView im Hintergrund läuft. Lassen Sie Live View während der Aufnahme auf dem Bildschirm."
+    a: "Das ist eine Meldung von Android: Android hat verhindert, dass CommaView im Hintergrund läuft. Lassen Sie Live View während der Aufnahme auf dem Bildschirm."
 related: [record, export-share, go-live]
 blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 ---

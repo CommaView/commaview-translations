@@ -6,10 +6,10 @@ order: 3
 kind: walkthrough
 lede: "comma 3X와 comma four의 화면은 작습니다. CommaView는 comma의 Live View를 Android 헤드 유닛, 차량 화면에 연결하는 Android AI 박스, 거치대에 단 휴대폰이나 태블릿 같은 더 큰 화면에 보여 줍니다. 차량 화면에서는 CommaView가 따로 실행되며 comma와 페어링됩니다."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-13
 needs:
-  - title: "Android 8 이상"
-    text: "Android 8 이상에서 실행되고 앱을 설치할 수 있는 헤드 유닛, AI 박스, 휴대폰 또는 태블릿."
+  - title: "Android 8 이상, 또는 iPad"
+    text: "Android 8 이상에서 실행되고 앱을 설치할 수 있는 헤드 유닛, AI 박스, 휴대폰 또는 태블릿. 거치대에 단 iPad나 iPhone도 됩니다."
   - title: "초대"
     text: "CommaView 초대를 받은 이메일 주소. my.commaview.com과 앱에 로그인할 때 씁니다."
   - title: "휴대폰의 CommaView"
@@ -137,6 +137,8 @@ steps:
       - **블루투스가 연결되면 CommaView 열기**: 고른 기기(차량, 헤드 유닛이라면 휴대폰)가 연결되면 엽니다.
 
       **다른 앱 위에 표시**를 허용하면 CommaView가 알아서 열립니다. 허용하지 않으면 알림으로 열지 묻습니다.
+
+      뒤의 두 가지는 Android에만 있습니다. iOS에서는 앱이 스스로 열릴 수 없습니다. iPad나 iPhone에는 그 자리에 **단축어로 Live View 열기**와 **연결되면 알림**이 있습니다.
     screen: settings-display-opening-live-view
     pins:
       - target: open-live-view-when-connected
@@ -160,11 +162,11 @@ related: [ai-box, browser-view, another-phone, connect-in-the-car]
 
 ## 주행 중에 쓸 수 있는 것
 
-CommaView는 Android 앱이므로 눈앞에 Android 기기가 있어야 합니다. 다음 중 어느 것으로든 주행 중에 실행할 수 있습니다.
+CommaView는 Android, iPhone, iPad에서 실행되므로 그중 하나가 눈앞에 있어야 합니다. 다음 중 어느 것으로든 주행 중에 실행할 수 있습니다.
 
 - **Android 헤드 유닛.** Android 8 이상에서 실행되는 애프터마켓 헤드 유닛. 휴대폰처럼 CommaView를 설치할 수 있고, 주행 중에도 차량 화면에서 실행됩니다.
 - **Android “AI 박스”.** 차량의 유선 CarPlay나 Android Auto 포트에 꽂아 그곳에 자체 Android 화면을 띄우는 작은 Android 컴퓨터. CommaView는 휴대폰이 아니라 박스에서 실행됩니다. [Android AI 박스에서 CommaView 실행하기](/ko/guides/ai-box)를 보세요.
-- **거치대의 휴대폰이나 태블릿.** 시야를 가리지 않는 대시보드나 송풍구 거치대에 단 Android 휴대폰이나 태블릿. 가장 간단하며 대부분의 사람이 쓰는 방법입니다.
+- **거치대의 휴대폰이나 태블릿.** 시야를 가리지 않는 대시보드나 송풍구 거치대에 단 Android 휴대폰이나 태블릿, iPhone 또는 iPad. 가장 간단하며 대부분의 사람이 쓰는 방법입니다.
 
 Tesla처럼 웹 브라우저가 있는 차량은 대신 브라우저에서 Live View를 볼 수 있습니다: [차량 브라우저에 Live View 표시하기](/ko/guides/browser-view).
 

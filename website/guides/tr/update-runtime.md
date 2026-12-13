@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "comma'nızdaki CommaView çalışma ortamı kendiliğinden değil, uygulamadan güncellenir. Önce CommaView'u, ardından uygulama sunduğunda çalışma ortamını güncelleyin. Araç sürülüyorsa **Güvenli güncelleme** güncellemeyi comma'da sıraya alır ve araç P konumunda ve openpilot devre dışı olduğunda yükler."
-updated: 2026-12-08
+updated: 2026-12-13
 needs:
   - title: "Telefon ve comma bir arada"
     text: "comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda."
@@ -65,7 +65,7 @@ steps:
   - id: progress
     title: "Çalışmasına izin verin"
     body: |
-      comma sürümü indirir, eksiksiz ve değiştirilmemiş olduğunu denetler, yükler ve CommaView'u yeniden başlatır; uygulama her adımı gösterir. Uygulama değiştirebilir veya telefonunuzu kilitleyebilirsiniz: güncelleme devam eder ve bildirimi ne kadar ilerlediğini gösterir.
+      comma sürümü indirir, eksiksiz ve değiştirilmemiş olduğunu denetler, yükler ve CommaView'u yeniden başlatır; uygulama her adımı gösterir. Android'de uygulama değiştirebilir veya telefonunuzu kilitleyebilirsiniz: güncelleme devam eder ve bildirimi ne kadar ilerlediğini gösterir. iPhone ve iPad'de iOS, ekranda olmayan bir uygulamayı yalnızca bir süre çalışır durumda tutar; bu yüzden CommaView'u açık bırakın. Güncelleme CommaView ekranda değilken biterse bir bildirim bunu söyler.
 
       comma yüklemeye başlayana kadar **Güncellemeyi iptal et** onu durdurur ve comma'nızda hiçbir şey değişmez.
     screen: runtime-update-progress

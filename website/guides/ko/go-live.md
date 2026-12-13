@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**라이브 시작**은 Live View에 보이는 도로와 주행 화면을 휴대폰에서 YouTube 채널이나 RTMP 서버로 720p 또는 1080p로 방송합니다. 설정에서 한 번 준비해 두면 Live View에서 시작할 수 있습니다."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View 작동"
-    text: "Android 휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
+    text: "Android 휴대폰, iPhone 또는 iPad의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
   - title: "방송할 곳"
     text: "로그인할 YouTube 채널, 또는 YouTube 스튜디오나 다른 RTMP 서버의 스트림 키."
   - title: "휴대폰의 인터넷"
@@ -93,7 +93,7 @@ steps:
   - id: stop
     title: "주차하면 방송 중지하기"
     body: |
-      **라이브 시작**을 다시 누르면 멈춥니다. Live View를 나갈 때, 알림의 **중지**를 누를 때, 영상이 멈추고 1분이 지났을 때도 방송이 멈춥니다. 다른 앱으로 전환하거나 휴대폰을 잠가도 계속됩니다.
+      **라이브 시작**을 다시 누르면 멈춥니다. Live View를 나갈 때, 영상이 멈추고 1분이 지났을 때도 방송이 멈춥니다. Android에서는 다른 앱으로 전환하거나 휴대폰을 잠가도 계속되며, 알림에 **중지**가 있습니다. iPhone과 iPad에서는 먼저 설정 › 라이브 방송에서 **화면이 꺼져도 계속 실행**을 켜세요. 그러면 방송하는 동안 CommaView가 휴대폰의 위치를 사용해, 화면이 꺼지거나 다른 앱이 앞에 있어도 계속 실행됩니다.
 check: "Live View의 **라이브 시작**에 방송 색으로 타이머가 돌아가고, 세부 정보에 **방송 중**이 표시되며, YouTube나 서버에서 방송이 재생됩니다."
 fixes:
   - q: "Live View에 라이브 시작이 없습니다"

@@ -54,7 +54,7 @@ Pendant qu'il tourne, votre téléphone envoie au service de compte de CommaView
 
 - **Garder ce moment.** **Garder**, dans Live View, conserve les 3 dernières minutes et la minute suivante d'un trajet ; un autre appui pendant cette minute ajoute une minute, jusqu'à 10 minutes. Rien n'est téléchargé pendant que vous roulez : une fois garé, c'est copié dans un MP4 sur votre téléphone.
 - **Exporter le trajet complet…** Dans le menu Plus d'un trajet : la caméra route en un seul MP4, en plusieurs parties au-delà de 3,5 Go. La fenêtre indique sa taille et s'il tient, avant tout téléchargement.
-- **Récupérer les trajets automatiquement.** Paramètres › Enregistrements : les nouveaux trajets sont rapatriés environ toutes les demi-heures sur les Wi‑Fi que vous choisissez, en Wi‑Fi seulement, dans la limite de la place que vous leur donnez. Une heure de conduite représente environ 4,5 Go.
+- **Récupérer les trajets automatiquement.** Paramètres › Enregistrement : les nouveaux trajets sont rapatriés environ toutes les demi-heures sur les Wi‑Fi que vous choisissez, en Wi‑Fi seulement, dans la limite de la place que vous leur donnez. Une heure de conduite représente environ 4,5 Go.
 - **Coupure de courant ?** Enregistrements prévient quand votre comma a perdu l'alimentation à la fin d'un trajet, et dit comment y remédier.
 
 Tout cela, c'est la caméra route sans HUD, et cela reste sur votre téléphone même après que votre comma a effacé le trajet.

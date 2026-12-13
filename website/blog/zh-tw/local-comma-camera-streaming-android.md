@@ -2,6 +2,7 @@
 title: "在 Android 上本機串流 comma 鏡頭：CommaView 能做什麼"
 description: "CommaView 透過您自己的網路，把 comma 的道路鏡頭畫面連同駕駛疊加圖層串流到 Android：Live View、錄影、直播，以及它不做的事。"
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: local-comma-camera-streaming-android
 tags:
   - comma 鏡頭串流
@@ -54,7 +55,7 @@ Live View 和錄影不需要：它們在同一個區域網路上，直接從 com
 
 comma 3X 和 comma four，執行 openpilot、sunnypilot、StarPilot、xnor-tech 的 openpilot、AdventurePilot、SunnyPilot-TeslaHW1 或 carrotpilot。其他 openpilot 分支版本以盡力支援的方式運作：設定會先檢查分支版本，並在安裝前詢問您。comma 3 不支援：它執行的是已凍結的 openpilot 版本，CommaView 無法從它的畫面繪製疊加圖層。[支援的分支版本](/forks)。
 
-您需要一支執行 Android 8 以上版本的 Android 手機、平板或車機。
+您需要一支執行 Android 8 以上版本的 Android 手機、平板或車機。CommaView 也可以透過 TestFlight 在 iPhone 和 iPad 上執行。
 
 ## CommaView 不是什麼
 

@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Go live** streams what Live View shows, the road and its onroad screen, from your phone to your YouTube channel or any RTMP server, at 720p or 1080p. Set it up once in Settings, then start it from Live View."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View works"
-    text: "CommaView on an Android phone, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
+    text: "CommaView on your Android phone, iPhone or iPad, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
   - title: "Somewhere to stream"
     text: "A YouTube channel to sign in with, or a stream key from YouTube Studio or another RTMP server."
   - title: "Internet on the phone"
@@ -93,7 +93,7 @@ steps:
   - id: stop
     title: "Stop the stream once you’ve parked"
     body: |
-      Tap **Go live** again to stop. The stream also stops when you leave Live View, from its notification’s **Stop**, and by itself a minute after its video does. It keeps going when you switch apps or lock the phone.
+      Tap **Go live** again to stop. The stream also stops when you leave Live View, and by itself a minute after its video does. On Android it keeps going when you switch apps or lock the phone, and its notification has **Stop**. On iPhone and iPad, turn on **Keep running with the screen off** in Settings › Live streaming first: CommaView then uses the phone’s location while you stream, so it keeps running with the screen off or another app in front.
 check: "Live View’s **Go live** shows a running timer in the live colours, Details says **Streaming**, and your broadcast plays on YouTube or your server."
 fixes:
   - q: "There’s no Go live in Live View"

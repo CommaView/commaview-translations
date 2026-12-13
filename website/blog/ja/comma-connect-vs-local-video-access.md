@@ -2,6 +2,7 @@
 title: "comma connect かローカル映像か：必要なことができるのはどちら？"
 description: "openpilot 0.11.2 以降の comma connect、SSH、CommaView を比較。駐車中のライブ配信、クリップ、ドライブの保存期間、画質、プライバシー、それぞれの用途。"
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: comma-connect-vs-local-video-access
 tags:
   - comma connect
@@ -51,9 +52,9 @@ comma 自身の Web アプリである comma connect は、多くのオーナー
 
 openpilot のドライブはすべて、comma 上に 1 分ごとのセグメントとして保存され、それぞれに専用のファイルがあります。`fcamera.hevc`（道路）、`ecamera.hevc`（広角の道路）、`dcamera.hevc`（ドライバー）、`qcamera.ts`（小さなプレビュー）、そしてログです。SSH を使えば、comma に残っている間はどれでもコピーできます。comma は空き容量が足りなくなると古いドライブから削除します。開発や自分のアーカイブ用にフル解像度の映像を手に入れるならこの方法ですが、手に入るのは 1 分ごとの HEVC ファイルで、そのまま共有できるクリップではありません。[comma の映像をダウンロードする](/ja/blog/download-comma-dashcam-footage)ガイドで手順を説明しています。
 
-### CommaView：Android での Live View と録画
+### CommaView：スマートフォンでの Live View と録画
 
-CommaView は、Android アプリと、comma 上の小さなランタイム `commaviewd` からなり、カメラと運転データを自分のローカルネットワーク経由でスマートフォンに送ります。そのネットワークは Wi-Fi でも、車内のテザリング（スマートフォン、カーナビ、comma のどれのものでも）でもかまいません。
+CommaView は、Android、iPhone、iPad 向けのアプリと、comma 上の小さなランタイム `commaviewd` からなり、カメラと運転データを自分のローカルネットワーク経由でスマートフォンに送ります。そのネットワークは Wi-Fi でも、車内のテザリング（スマートフォン、カーナビ、comma のどれのものでも）でもかまいません。
 
 - **運転中の Live View。** 道路カメラに、お使いのフォーク自身の画面を comma four や comma 3X が描くとおりに、あるいは CommaView 独自の画面を重ねて、スマートフォン、ダッシュボードのタブレット、Android カーナビに表示します。comma four の画面は 1.9 インチですが、スマートフォンの画面はずっと大きいはずです。
 - **スマートフォンに録画。** Live View で「録画」をタップすると、駐車後に CommaView がその区間の comma 自身の映像を最大 10 分ダウンロードし、スマートフォン上でフォークの画面を重ねて描きます。あるいは、Live View が表示しているもののライブコピーを、720p または 1080p で、10 分の制限なしに保存できます。再生、共有、ほかのアプリで開くことができます。
@@ -69,7 +70,7 @@ comma 3X と comma four で、openpilot、sunnypilot、StarPilot、xnor、Advent
 | ライブ映像 | 道路カメラとドライバーカメラ、駐車中 | 道路カメラ、運転中 |
 | 運転オーバーレイ | なし | フォークの画面、または CommaView の画面 |
 | 映像の行き先 | インターネット経由、connect で視聴 | 自分のローカルネットワーク（Wi-Fi またはテザリング）経由で、ペアリングしたスマートフォンへ |
-| 必要なもの | インターネット、ライブ配信には comma power | 同じネットワーク上の Android スマートフォン、タブレット、カーナビ |
+| 必要なもの | インターネット、ライブ配信には comma power | 同じネットワーク上の Android スマートフォン、タブレット、カーナビ、または iPhone か iPad |
 | クリップ | ドライブの任意の部分を、comma 上で MP4 に切り出し、connect からダウンロード | Live View で録画したもの：最大 10 分のリプレイ、またはライブコピー、オーバーレイ付き |
 | ドライブの保存期間 | 3 日、prime なら 1 年 | 削除するまでスマートフォンに |
 | 費用 | 無料、または prime 月額 24 ドル / lite 月額 14 ドル | サブスクリプションなし。CommaView は招待制の Beta |

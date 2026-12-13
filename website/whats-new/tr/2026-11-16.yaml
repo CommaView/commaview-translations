@@ -15,7 +15,7 @@ out:
   - title: "CommaView'u kendiliğinden açma"
     text: "Bir multimedya ünitesi açıldığında, Bluetooth bağlandığında ve comma'nız bağlanınca doğrudan Live View'a. Her biri siz Ayarlar › Ekran'da açana kadar kapalıdır."
   - title: "Fork'umun geliştiricisiyle paylaş"
-    text: "O bölüm için bir klip, bir özet ve CommaView'un günlüğü; Android'in paylaşım sayfasıyla fork'unuzun rapor aldığı yere paylaşılır. CommaView'a hiçbir şey gitmez."
+    text: "O bölüm için bir klip, bir özet ve CommaView'un günlüğü; telefonunuzun paylaşım sayfasıyla fork'unuzun rapor aldığı yere paylaşılır. CommaView'a hiçbir şey gitmez."
   - title: "Live View neler olduğunu söylüyor"
     text: "comma'nın ihtiyaç duyduğu yeniden başlatmayı bekler, araç verisi durduğunda veya görüntü geciktiğinde söyler, neden yeniden bağlandığını söyler ve başka bir video kod çözücüyü deneyerek daha fazla multimedya ünitesinde oynatır."
   - title: "CommaView'u güncelleme"

@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "**런타임 제거**는 comma에서 CommaView를 제거합니다. CommaView의 훅을 되돌리고, 런타임을 멈추고, `/data/commaview`를 삭제합니다. 포크는 늘 하던 대로 주행합니다. CommaView를 제거하거나, 안내 설정을 처음부터 다시 실행할 때 쓰세요."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "휴대폰과 comma가 함께 있음"
     text: "comma와 같은 Wi‑Fi나 comma의 핫스팟에 연결되어 있어야 합니다. 장치 설정에서 업데이트와 제거를 하려면 comma가 필요합니다."
@@ -42,7 +42,7 @@ steps:
   - id: forget
     title: "원하면 휴대폰에서 comma 삭제하기"
     body: |
-      이제 장치 설정에 런타임이 제거되었다고 표시됩니다. 휴대폰에서도 comma를 빼려면 장치 설정 맨 끝의 **이 comma 삭제**를 누르세요. CommaView에 이 comma가 더 이상 나오지 않고 페어링 키가 삭제됩니다. 앱 자체를 지우려면 다른 앱처럼 Android 설정에서 CommaView를 제거하세요.
+      이제 장치 설정에 런타임이 제거되었다고 표시됩니다. 휴대폰에서도 comma를 빼려면 장치 설정 맨 끝의 **이 comma 삭제**를 누르세요. CommaView에 이 comma가 더 이상 나오지 않고 페어링 키가 삭제됩니다. 앱 자체를 지우려면 다른 앱처럼 휴대폰에서 CommaView를 제거하세요.
     screen: device-settings-forget
     pins:
       - target: forget-row

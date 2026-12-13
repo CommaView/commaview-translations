@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "Telefonunuzdaki her kayıt, Kayıtlar'daki **Kayıt işlemleri** menüsünden paylaşabileceğiniz, dosyalarınıza kaydedebileceğiniz veya başka bir uygulamada açabileceğiniz bir MP4'tür. **Tüm sürüşü dışa aktar…** de tüm bir sürüşün yol videosunu comma'nın kaydettiği gibi comma'nızdan telefonunuza kopyalar."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Telefonunuzda bir kayıt"
     text: "Kayıtlar'da bir tekrar oynatma veya canlı kopya. Henüz yok mu? [Bir sürüşü kaydedin](/tr/guides/record) veya [canlı kopya kaydedin](/tr/guides/live-copy)."
@@ -36,18 +36,18 @@ steps:
   - id: share
     title: "Paylaşın veya başka bir uygulamada açın"
     body: |
-      **Paylaş**, videoyu Android'in paylaşım sayfasına verir; oradan gönderebilir veya dosyalarınıza kaydedebilirsiniz. **Başka bir uygulamada aç** başka bir video oynatıcıda oynatır.
+      **Paylaş**, videoyu telefonunuzun paylaşım sayfasına verir; oradan gönderebilir veya dosyalarınıza kaydedebilirsiniz. **Başka bir uygulamada aç** başka bir video oynatıcıda oynatır; iPhone ve iPad'de o da paylaşım sayfasını, videoyu açabilen uygulamalarla açar.
 
       **Dosyalar**, bir sürüşün birkaç dosyası olduğunda her birini ayrı paylaşmak için listeler; örneğin uzun bir tüm sürüşün her parçası.
     screen: recordings-watch-menu
     pins:
       - target: share
-        text: "**Paylaş**: Android'in paylaşım sayfası."
+        text: "**Paylaş**: telefonunuzun paylaşım sayfası."
       - target: open-in
         text: "**Başka bir uygulamada aç**."
       - target: send
         text: "**CommaView'a gönder…** bunun yerine bu sürüşle ilgili bir sorunu CommaView'a gönderir: [Destek paketi gönderin](/tr/guides/support-bundle)."
-    note: "Android'in paylaşım sayfası gösterilmiyor: Android'e aittir ve her telefonda farklı görünür."
+    note: "Paylaşım sayfası gösterilmiyor: Android'e veya iOS'e aittir ve her telefonda farklı görünür."
     warn: "Bir video yoldan fazlasını gösterebilir: nerede ve ne zaman sürdüğünüzü, plakaları, yüzleri ve yerleri, Sürücü kamerası açıkken yapılan bir canlı kopyada sürücü kamerasını. Paylaşmadan önce kontrol edin."
   - id: export
     title: "Tüm bir sürüşü dışa aktarın"
@@ -77,7 +77,7 @@ steps:
     pins:
       - text: "Sürüşün başladığı zamanla adlandırılmış **Tüm sürüş** satırı."
     note: "Yaklaşık 45 dakikadan uzun yol videosu olan bir sürüş 3,5 GB'lık parçalar hâlinde kaydedilir: **Dosyalar** her birini listeler."
-check: "Android'in paylaşım sayfası videoyla açılır. Tüm bir sürüş için satırı oynar ve izleme ekranındaki **Kaydedildi** bilgisi **Tüm sürüş · bu telefonda** der."
+check: "Telefonunuzun paylaşım sayfası videoyla açılır. Tüm bir sürüş için satırı oynar ve izleme ekranındaki **Kaydedildi** bilgisi **Tüm sürüş · bu telefonda** der."
 fixes:
   - q: "**Tüm sürüşü dışa aktar…** menüde yok"
     a: "comma'nızın kaydettiği bir sürüş için, o comma bu telefonla eşleştirilmişken ve çalışma ortamı sürüşlerini listelerken sunulur. Daha eskiyse [comma'nın çalışma ortamını güncelleyin](/tr/guides/update-runtime). Bir canlı kopyanın dışa aktarılacak comma sürüşü yoktur."
@@ -100,7 +100,7 @@ related: [record, live-copy, support-bundle]
 
 ## Birkaçını aynı anda paylaşın
 
-Seçmek için bir sürüşe basılı tutun, ardından eklemek için diğerlerine dokunun. Alttaki çubuk kaç tanesinin seçildiğini söyler. **Daha fazla** menüsünde, seçili her videoyu birlikte Android'in paylaşım sayfasına veren **Paylaş** vardır; çubukta **Sil** bulunur. Telefonunuzda henüz videosu olmayan bir sürüş dışarıda bırakılır ve işlem kaç tane aldığını söyler.
+Seçmek için bir sürüşe basılı tutun, ardından eklemek için diğerlerine dokunun. Alttaki çubuk kaç tanesinin seçildiğini söyler. **Daha fazla** menüsünde, seçili her videoyu birlikte telefonunuzun paylaşım sayfasına veren **Paylaş** vardır; çubukta **Sil** bulunur. Telefonunuzda henüz videosu olmayan bir sürüş dışarıda bırakılır ve işlem kaç tane aldığını söyler.
 
 ## Yeni sürüşleri otomatik çekin
 
@@ -108,4 +108,4 @@ Seçmek için bir sürüşe basılı tutun, ardından eklemek için diğerlerine
 
 ## Nereye gider
 
-Paylaşılan dosyalar yalnızca gönderdiğiniz yere gider. Kayıtlar telefonunuzda kalır; Android'in yedeklemesi ve yeni bir telefona aktarım onları dışarıda bırakır.
+Paylaşılan dosyalar yalnızca gönderdiğiniz yere gider. Kayıtlar telefonunuzda kalır. Android'de yedekleme ve yeni bir telefona aktarım onları dışarıda bırakır. iPhone ve iPad'de, CommaView için kapatmadığınız sürece iCloud veya bilgisayar yedeğinizin parçasıdır, Dosyalar uygulamasında görünürler ve oluşturduğunuz her tekrar oynatma, izin verirseniz Fotoğraflar'a da kaydedilir.

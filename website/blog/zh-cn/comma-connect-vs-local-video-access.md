@@ -2,6 +2,7 @@
 title: "comma connect 还是本地视频：哪个能满足您的需要？"
 description: "openpilot 0.11.2 之后，comma connect、SSH 和 CommaView 的对比：停车直播、短片、行程保留期、画质、隐私，以及各自的用途。"
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: comma-connect-vs-local-video-access
 tags:
   - comma connect
@@ -51,9 +52,9 @@ comma connect 是 comma 自己的网页应用，大多数车主都会先在这�
 
 每段 openpilot 行程都以一分钟为单位的片段保存在 comma 上，每个片段都有自己的文件：`fcamera.hevc`（道路）、`ecamera.hevc`（广角道路）、`dcamera.hevc`（驾驶员）、`qcamera.ts`（小尺寸预览）以及日志。通过 SSH，只要 comma 上还有，您可以复制其中任何一个；空间不足时，comma 会删除最早的行程。这是获取全分辨率视频用于开发或个人存档的方法，但得到的是一分钟长的 HEVC 文件，而不是可以直接分享的短片。我们的[下载 comma 录像](/zh-cn/blog/download-comma-dashcam-footage)指南会一步步说明。
 
-### CommaView：Android 上的 Live View 和录像
+### CommaView：手机上的 Live View 和录像
 
-CommaView 是一款 Android 应用，外加 comma 上的一个小型运行环境 `commaviewd`，它通过您自己的本地网络把摄像头画面和驾驶数据发送到您的手机：可以是您的 Wi‑Fi，也可以是车内的热点，无论是手机、车机还是 comma 开的热点。
+CommaView 是一款适用于 Android、iPhone 和 iPad 的应用，外加 comma 上的一个小型运行环境 `commaviewd`，它通过您自己的本地网络把摄像头画面和驾驶数据发送到您的手机：可以是您的 Wi‑Fi，也可以是车内的热点，无论是手机、车机还是 comma 开的热点。
 
 - **开车时的 Live View。** 道路摄像头画面上绘制着您的分支版本自己的画面，与 comma four 或 comma 3X 上绘制的一样，或者是 CommaView 自己的样式，显示在手机、仪表台上的平板或 Android 车机上。comma four 的屏幕是 1.9 英寸；您手机的屏幕要大得多。
 - **保存在手机上的录像。** 在 Live View 中点按 **录制**，停车后，CommaView 会下载 comma 自己录下的那一段视频（最长 10 分钟），并在手机上把分支版本的画面绘制上去。或者保存 Live View 所显示画面的实时副本，720p 或 1080p，没有 10 分钟的限制。您可以播放、分享，或在其他应用中打开它。
@@ -69,7 +70,7 @@ CommaView 是一款 Android 应用，外加 comma 上的一个小型运行环境
 | 实时视频 | 道路和车内摄像头，车辆停放时 | 道路摄像头，行驶时 |
 | 驾驶叠加图层 | 无 | 您的分支版本的画面，或 CommaView 的样式 |
 | 视频去向 | 经由互联网，在 connect 中观看 | 您自己的本地网络（Wi‑Fi 或热点），发送到已配对的手机 |
-| 需要 | 互联网；直播还需要 comma power | 同一网络上的 Android 手机、平板或车机 |
+| 需要 | 互联网；直播还需要 comma power | 同一网络上的 Android 手机、平板或车机，或者 iPhone 或 iPad |
 | 短片 | 行程的任意部分，在 comma 上剪成 MP4，从 connect 下载 | 您在 Live View 中录制的内容：最长 10 分钟的回放，或实时副本，带叠加图层 |
 | 行程保存多久 | 3 天，开通 prime 后一年 | 在您的手机上，直到您删除 |
 | 费用 | 免费，或 prime 每月 24 美元 / lite 每月 14 美元 | 无需订阅；CommaView 目前处于仅限邀请的 Beta 阶段 |

@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "O runtime do CommaView no seu comma é atualizado pelo app, nunca sozinho. Atualize primeiro o CommaView e depois o runtime quando o app oferecer. Se o carro estiver em movimento, a **Atualização segura** coloca a atualização na fila do comma e a instala quando o carro estiver em P com o openpilot desativado."
-updated: 2026-12-08
+updated: 2026-12-13
 needs:
   - title: "O celular e o comma juntos"
     text: "No mesmo Wi-Fi que o comma, ou no ponto de acesso dele."
@@ -65,7 +65,7 @@ steps:
   - id: progress
     title: "Deixe rodar"
     body: |
-      O comma baixa a versão, verifica se ela está completa e inalterada, instala e reinicia o CommaView, e o app mostra cada passo. Você pode trocar de app ou bloquear o celular: a atualização continua, e a notificação mostra o progresso.
+      O comma baixa a versão, verifica se ela está completa e inalterada, instala e reinicia o CommaView, e o app mostra cada passo. No Android, você pode trocar de app ou bloquear o celular: a atualização continua, e a notificação mostra o progresso. No iPhone e no iPad, o iOS só mantém por um tempo um app que saiu da tela, então deixe o CommaView aberto; se a atualização terminar com ele fora da tela, uma notificação avisa.
 
       Até o comma começar a instalar, **Cancelar atualização** a interrompe, e nada muda no seu comma.
     screen: runtime-update-progress

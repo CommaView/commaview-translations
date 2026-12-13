@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**直播** 會把 Live View 顯示的內容，也就是道路和它的行車畫面，從您的手機以 720p 或 1080p 串流到您的 YouTube 頻道或任何 RTMP 伺服器。在「設定」中設定一次，之後從 Live View 開始。"
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View 可以正常使用"
-    text: "Android 手機上的 CommaView 已與您的 comma 配對。還沒有嗎？[設定 CommaView](/zh-tw/guides/setup)。"
+    text: "您的 Android 手機、iPhone 或 iPad 上的 CommaView 已與您的 comma 配對。還沒有嗎？[設定 CommaView](/zh-tw/guides/setup)。"
   - title: "串流的目的地"
     text: "一個可以登入的 YouTube 頻道，或從 YouTube 工作室或其他 RTMP 伺服器取得的串流金鑰。"
   - title: "手機能上網"
@@ -93,7 +93,7 @@ steps:
   - id: stop
     title: "停好車後停止串流"
     body: |
-      再輕觸一次 **直播** 即可停止。離開 Live View、輕觸通知中的 **停止**，或影像中斷一分鐘後，串流也會停止。切換 App 或鎖定手機時，串流會繼續。
+      再輕觸一次 **直播** 即可停止。離開 Live View，或影像中斷一分鐘後，串流也會停止。在 Android 上，切換 App 或鎖定手機時串流會繼續，它的通知中有 **停止**。在 iPhone 和 iPad 上，請先在 設定 › 直播 中開啟 **關閉螢幕時繼續執行**：直播期間 CommaView 會使用手機的位置資訊，這樣在螢幕關閉或其他 App 位於前景時也能繼續執行。
 check: "Live View 的 **直播** 按鈕以直播配色顯示正在計時，詳細資訊顯示 **直播中**，您的直播在 YouTube 或您的伺服器上播放。"
 fixes:
   - q: "Live View 中沒有「直播」"

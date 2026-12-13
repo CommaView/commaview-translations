@@ -1,7 +1,8 @@
 ---
 title: "CommaView 介绍：comma 设备的本地摄像头推流"
-description: "CommaView 是一款 Android 应用，用于在本地查看 comma 设备的摄像头画面，提供 MICI 风格的叠加图层、运行环境设置、录像和行程回放。"
+description: "CommaView 是一款适用于 Android、iPhone 和 iPad 的应用，用于在本地查看 comma 设备的摄像头画面，提供 MICI 风格的叠加图层、运行环境设置、录像和行程回放。"
 date: 2026-05-02
+updatedDate: 2026-12-13
 slug: introducing-commaview
 tags:
   - CommaView
@@ -14,7 +15,7 @@ draft: false
 
 做 CommaView，是因为在本地查看 comma 设备的摄像头，应该是一件像样的产品，而不是一堆粘在 SSH 会话上的脚本。
 
-目标很简单：把一台 Android 设备与您的 comma 配对，在本地推流道路摄像头画面，显示有用的驾驶叠加图层，并让设置过程平淡无奇——这是最好的意义上的平淡。
+目标很简单：把您的 Android 设备、iPhone 或 iPad 与您的 comma 配对，在本地推流道路摄像头画面，显示有用的驾驶叠加图层，并让设置过程平淡无奇——这是最好的意义上的平淡。
 
 ## 为什么本地优先？
 
@@ -26,17 +27,17 @@ CommaView 并不想做一个云端控制台。应用通过本地连接与您的 
 
 当前的 Alpha 版专注于让日常测试少些麻烦的部分：
 
-- 把道路摄像头画面在本地推流到 Android
+- 把道路摄像头画面在本地推流到 Android、iPhone 和 iPad
 - MICI 风格的路径、车道、状态和驾驶员监控叠加图层
 - 为 comma 端的 `commaviewd` 服务提供引导式运行环境设置
 - 行程录像和回放导出
 - 应用与运行环境的版本配对，让测试者安装相互兼容的版本
 
-## 为什么先做 Android？
+## 先做 Android，再到 iPhone 和 iPad
 
-CommaView 只支持 Android，因为 Android 是这套流程最现实的平台：手机、平板、侧载安装、本地网络和适合车内使用的硬件，在这里都更容易配合。
+CommaView 从 Android 起步，因为 Android 当时是这套流程最现实的平台：手机、平板、本地网络和适合车内使用的硬件，在这里都容易配合。
 
-专注于此，应用才能保持精炼，而不必为了照顾所有平台而处处妥协。
+从 CommaView 0.1.0 起，同一款应用也可以通过 TestFlight 在 iPhone 和 iPad 上运行，由同一套共享代码构建。
 
 ## 接下来
 

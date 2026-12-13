@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**Navigasyon**, Live View'da sizi bir yere yönlendirir. Ana sayfa'da **Nereye?** ile arayın veya Google Maps ya da Apple Maps'ten paylaşın, bir rota seçin ve **Başlat**'a dokunun. Ardından dönüş kartını, kendi dilinizdeki sesli komutları ve CommaView'un şeridinize çizdiği okları izleyin; harita videonun köşesinde durur. Rotalar, telefonunuzda şifreli kalan kendi anahtarınızla Stadia Maps'ten veya canlı trafikli Mapbox'tan gelir. **comma'ya gönder** yeri fork'unuzun kendi navigasyonuna verir. Yönlendirme yalnızca gösterim içindir ve aracı asla kontrol etmez."
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-13
 needs:
   - title: "Giriş yapılmış"
     text: "CommaView 0.0.167 veya üstü, beta hesabınızla giriş yapılmış. Çıkış yapılmışken navigasyon sunulmaz."
@@ -83,7 +83,7 @@ steps:
     body: |
       Park hâlinde, Ana sayfa'da comma'nızın kartının altındaki **Nereye?**'ye dokunun. Bir yer veya adres yazın ya da uygulamanın dilinde söylemek için mikrofona dokunun: “beni işe götür” çalışır, “take me to work” de. Kaydettikten sonra **Ev** ve **İş** kartta tek dokunuş uzaklıktadır.
 
-      Google Maps'te veya Apple Maps'te zaten buldunuz mu? Paylaşın ve **CommaView ile yol tarifi**'ni seçin: rota önizlemesi Ana sayfa'da açılır.
+      Google Maps'te veya Apple Maps'te zaten buldunuz mu? Paylaşın ve **CommaView ile yol tarifi**'ni (iPhone ve iPad'de **CommaView**) seçin: rota önizlemesi Ana sayfa'da açılır.
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -234,7 +234,7 @@ related: [live-view, car-screens, overlays]
 
 ## Başka bir uygulamadan bir yer
 
-Google Maps'te veya Apple Maps'te bir yeri paylaşın ve **CommaView ile yol tarifi**'ni seçin. Rota önizlemesi Ana sayfa'da, comma'nızın kartında açılır; konumu olmayan bir adres, Arama'yı adres yazılmış olarak açar. Kısa bağlantılar (maps.app.goo.gl) önce yere kadar izlenir.
+Google Maps'te veya Apple Maps'te bir yeri paylaşın ve **CommaView ile yol tarifi**'ni (iPhone ve iPad'de **CommaView**) seçin. Rota önizlemesi Ana sayfa'da, comma'nızın kartında açılır; konumu olmayan bir adres, Arama'yı adres yazılmış olarak açar. Kısa bağlantılar (maps.app.goo.gl) önce yere kadar izlenir.
 
 ## Mapbox
 

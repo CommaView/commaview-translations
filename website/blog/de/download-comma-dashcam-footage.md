@@ -2,7 +2,7 @@
 title: "So laden Sie Dashcam-Aufnahmen von einem comma herunter"
 description: "Ein praktischer Leitfaden zu den Videodateien des comma, den Unterschieden zwischen comma 3, 3X und four und den sichersten Wegen, Routenaufnahmen zu exportieren."
 date: 2026-05-14
-updatedDate: 2026-10-22
+updatedDate: 2026-12-13
 slug: download-comma-dashcam-footage
 tags:
   - comma device video
@@ -164,7 +164,7 @@ Nehmen Sie SSH oder SFTP, wenn Sie rohe Dateien, ältere lokale Dateien, vollst�
 
 ## Wo CommaView dazupasst
 
-CommaView ist eine Android-App, die lokal zuerst arbeitet: Kamera-Streaming vom comma, Einblendungen, Einrichtung der Runtime, Aufnahmen und Wiedergaben.
+CommaView ist eine App für Android, iPhone und iPad, die lokal zuerst arbeitet: Kamera-Streaming vom comma, Einblendungen, Einrichtung der Runtime, Aufnahmen und Wiedergaben.
 
 Das berührt dieselbe Welt des lokalen Kamerazugriffs, aber es ist nicht comma connect, nicht Openpilot Toolkit und keine klassische Dashcam. Es sollte weder als Fahrhilfe noch als einziges System zur Beweissicherung in einem Fahrzeug dienen.
 

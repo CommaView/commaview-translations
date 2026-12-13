@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "您 comma 上的 CommaView 執行環境只會從 App 更新，絕不會自行更新。請先更新 CommaView，等 App 提供執行環境更新時再更新執行環境。如果車輛正在行駛，**安全更新** 會先在 comma 上排入更新，等車輛打入 P 檔且 openpilot 未啟用時再安裝。"
-updated: 2026-12-08
+updated: 2026-12-13
 needs:
   - title: "手機和 comma 在一起"
     text: "和 comma 連上同一個 Wi‑Fi，或連上它的熱點。"
@@ -65,7 +65,7 @@ steps:
   - id: progress
     title: "讓它執行"
     body: |
-      comma 會下載新版本，檢查它完整且未遭竄改，安裝後重新啟動 CommaView，App 會顯示每個步驟。您可以切換 App 或鎖定手機：更新會繼續進行，它的通知會顯示進度。
+      comma 會下載新版本，檢查它完整且未遭竄改，安裝後重新啟動 CommaView，App 會顯示每個步驟。在 Android 上，您可以切換 App 或鎖定手機：更新會繼續進行，它的通知會顯示進度。在 iPhone 和 iPad 上，iOS 只會讓不在螢幕上的 App 繼續執行一小段時間，所以請讓 CommaView 保持開啟；如果更新在它不在螢幕上時結束，會有通知告訴您。
 
       在 comma 開始安裝之前，**取消更新** 可以停止它，您 comma 上的任何東西都不會改變。
     screen: runtime-update-progress

@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "A **live copy** saves what Live View shows, the road and its onroad screen, on your phone as you drive. It’s ready in Recordings the moment you stop: no replay to make and no 10-minute limit. Live copies stay on your phone and are never uploaded."
 appVersion: "0.0.164"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View works"
     text: "CommaView on your phone, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
@@ -51,7 +51,7 @@ steps:
     body: |
       With the car on and still in Park, open **Live View** and tap **Record**. Its timer runs, and **Details** says **Recording ·** and the time, as for any recording. Tap Record again to stop.
 
-      It keeps recording while you switch apps or lock the phone, with a notification, **Recording a live copy**, that has its timer and **Stop**. Closing Live View ends it.
+      On Android it keeps recording while you switch apps or lock the phone, with a notification, **Recording a live copy**, that has its timer and **Stop**. On iPhone and iPad, turn on **Keep running with the screen off** in Settings › Recordings first: CommaView then uses the phone’s location while you record, so it keeps running with the screen off or another app in front. Closing Live View ends it.
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
@@ -98,7 +98,7 @@ fixes:
   - q: "Its **Saved** fact says “Recovered after the app closed: its last minute may be missing”"
     a: "The app closed while it recorded, so the copy was put together from what was written: everything but up to the last minute."
   - q: "“CommaView can keep streaming and recording only while it’s on screen: Android didn’t let it run in the background.”"
-    a: "Android stopped CommaView from running in the background. Keep Live View on screen while you record."
+    a: "This is Android’s message: Android stopped CommaView from running in the background. Keep Live View on screen while you record."
 related: [record, export-share, go-live]
 blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 ---

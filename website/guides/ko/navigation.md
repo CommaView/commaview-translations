@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**내비게이션**은 Live View에서 목적지까지 안내합니다. 홈의 **어디로 갈까요?**로 검색하거나 Google Maps나 Apple Maps에서 공유하고, 경로를 고른 다음 **시작**을 누르세요. 그러면 회전 카드, 내 언어로 나오는 음성 안내, CommaView가 차선에 그리는 화살표를 따라가면 되며, 지도는 영상 모서리에 나옵니다. 경로는 내 키로 Stadia Maps, 또는 실시간 교통 정보가 있는 Mapbox에서 받으며, 키는 휴대폰에 암호화해 보관됩니다. **comma로 보내기**는 장소를 포크 자체 내비게이션에 넘깁니다. 안내는 표시만 하며 차량을 제어하지 않습니다."
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-13
 needs:
   - title: "로그인"
     text: "CommaView 0.0.167 이상에서 베타 계정으로 로그인해야 합니다. 로그아웃 상태에서는 내비게이션을 쓸 수 없습니다."
@@ -83,7 +83,7 @@ steps:
     body: |
       주차 상태에서 홈의 comma 카드 아래에 있는 **어디로 갈까요?**를 누르세요. 장소나 주소를 입력하거나, 마이크를 눌러 앱의 언어로 말하세요: “회사로 가 줘”도 되고 “take me to work”도 됩니다. 저장해 두면 **집**과 **직장**을 카드에서 한 번에 고를 수 있습니다.
 
-      Google Maps나 Apple Maps에서 이미 찾았나요? 공유하고 **CommaView로 길 안내**를 고르면 홈에서 경로 미리보기가 열립니다.
+      Google Maps나 Apple Maps에서 이미 찾았나요? 공유하고 **CommaView로 길 안내**(iPhone과 iPad에서는 **CommaView**)를 고르면 홈에서 경로 미리보기가 열립니다.
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -234,7 +234,7 @@ related: [live-view, car-screens, overlays]
 
 ## 다른 앱의 장소
 
-Google Maps나 Apple Maps에서 장소를 공유하고 **CommaView로 길 안내**를 고르세요. 홈의 comma 카드에서 경로 미리보기가 열립니다. 위치 없이 주소만 있으면 그 주소가 입력된 채로 검색이 열립니다. 짧은 링크(maps.app.goo.gl)는 먼저 장소까지 따라갑니다.
+Google Maps나 Apple Maps에서 장소를 공유하고 **CommaView로 길 안내**(iPhone과 iPad에서는 **CommaView**)를 고르세요. 홈의 comma 카드에서 경로 미리보기가 열립니다. 위치 없이 주소만 있으면 그 주소가 입력된 채로 검색이 열립니다. 짧은 링크(maps.app.goo.gl)는 먼저 장소까지 따라갑니다.
 
 ## Mapbox
 

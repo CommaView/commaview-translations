@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**ナビ** は、Live View で目的地まで案内します。ホームの **どこへ行きますか？** で検索するか、Google Maps や Apple Maps からシェアして、ルートを選び **開始** をタップします。あとはターンカード、あなたの言語の音声案内、CommaView が走行車線に描く矢印に従います。地図は映像の隅に表示されます。ルートは、あなた自身のキーで Stadia Maps、またはリアルタイム交通情報付きの Mapbox から取得します。キーはスマートフォンに暗号化して保存されます。**comma に送る** で、場所をフォーク独自のナビに渡せます。案内は表示のみで、車を操作することはありません。"
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-13
 needs:
   - title: "ログイン済み"
     text: "CommaView 0.0.167 以降で、Beta のアカウントでログインしていること。ログアウト中はナビを使えません。"
@@ -83,7 +83,7 @@ steps:
     body: |
       停車中に、ホームの comma のカードの下にある **どこへ行きますか？** をタップします。場所や住所を入力するか、マイクをタップしてアプリの言語で話します：「職場に連れて行って」でも「take me to work」でも通じます。保存すると、**自宅** と **職場** がカードからワンタップで選べます。
 
-      Google Maps や Apple Maps ですでに見つけましたか？ シェアして **CommaView でナビ** を選ぶと、ホームでルートのプレビューが開きます。
+      Google Maps や Apple Maps ですでに見つけましたか？ シェアして **CommaView でナビ**（iPhone と iPad では **CommaView**）を選ぶと、ホームでルートのプレビューが開きます。
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -234,7 +234,7 @@ related: [live-view, car-screens, overlays]
 
 ## ほかのアプリからの場所
 
-Google Maps や Apple Maps で場所をシェアし、**CommaView でナビ** を選びます。ホームの comma のカードでルートのプレビューが開きます。位置のない住所の場合は、その住所を入力した状態で検索が開きます。短縮リンク（maps.app.goo.gl）は、まずリンク先の場所までたどります。
+Google Maps や Apple Maps で場所をシェアし、**CommaView でナビ**（iPhone と iPad では **CommaView**）を選びます。ホームの comma のカードでルートのプレビューが開きます。位置のない住所の場合は、その住所を入力した状態で検索が開きます。短縮リンク（maps.app.goo.gl）は、まずリンク先の場所までたどります。
 
 ## Mapbox
 

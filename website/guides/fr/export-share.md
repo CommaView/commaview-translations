@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "Chaque enregistrement sur votre téléphone est un MP4 que vous pouvez partager, enregistrer dans vos fichiers ou ouvrir dans une autre application, depuis son menu **Actions de l'enregistrement** dans Enregistrements. **Exporter le trajet complet…** copie aussi la vidéo route d'un trajet complet de votre comma vers votre téléphone, telle que le comma l'a enregistrée."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Un enregistrement sur votre téléphone"
     text: "Une relecture ou une copie en direct dans Enregistrements. Pas encore ? [Enregistrer un trajet](/fr/guides/record) ou [enregistrer une copie en direct](/fr/guides/live-copy)."
@@ -36,18 +36,18 @@ steps:
   - id: share
     title: "Le partager, ou l'ouvrir dans une autre application"
     body: |
-      **Partager** confie la vidéo au menu de partage d'Android, où vous pouvez l'envoyer ou l'enregistrer dans vos fichiers. **Ouvrir dans une autre application** la lit dans un autre lecteur vidéo.
+      **Partager** confie la vidéo au menu de partage de votre téléphone, où vous pouvez l'envoyer ou l'enregistrer dans vos fichiers. **Ouvrir dans une autre application** la lit dans un autre lecteur vidéo ; sur iPhone et iPad, il ouvre aussi le menu de partage, avec les applications qui peuvent ouvrir la vidéo.
 
       **Fichiers**, quand un trajet en a plusieurs, liste chaque fichier à partager séparément, comme chaque partie d'un long trajet complet.
     screen: recordings-watch-menu
     pins:
       - target: share
-        text: "**Partager** : le menu de partage d'Android."
+        text: "**Partager** : le menu de partage de votre téléphone."
       - target: open-in
         text: "**Ouvrir dans une autre application**."
       - target: send
         text: "**Envoyer à CommaView…** envoie plutôt un problème avec ce trajet à CommaView : [Envoyer un paquet d'assistance](/fr/guides/support-bundle)."
-    note: "Le menu de partage d'Android n'est pas illustré : il vient d'Android, et diffère d'un téléphone à l'autre."
+    note: "Le menu de partage n'est pas illustré : il vient d'Android ou d'iOS, et diffère d'un téléphone à l'autre."
     warn: "Une vidéo peut montrer plus que la route : où et quand vous avez roulé, des plaques d'immatriculation, des visages et des lieux, et la caméra conducteur dans une copie en direct faite avec Caméra cond. activé. Vérifiez-la avant de la partager."
   - id: export
     title: "Exporter un trajet complet"
@@ -77,7 +77,7 @@ steps:
     pins:
       - text: "La ligne **Trajet complet**, intitulée selon l'heure de début du trajet."
     note: "Un trajet de plus de 45 minutes environ de vidéo route est sauvegardé en parties de 3,5 GB : **Fichiers** les liste."
-check: "Le menu de partage d'Android s'ouvre avec la vidéo. Pour un trajet complet, sa ligne se lit, et l'information **Sauvegarde** du lecteur indique **Le trajet complet · sur ce téléphone**."
+check: "Le menu de partage de votre téléphone s'ouvre avec la vidéo. Pour un trajet complet, sa ligne se lit, et l'information **Sauvegarde** du lecteur indique **Le trajet complet · sur ce téléphone**."
 fixes:
   - q: "**Exporter le trajet complet…** n'est pas dans le menu"
     a: "Il est proposé pour un trajet enregistré par votre comma, tant que ce comma est associé à ce téléphone et que son runtime liste ses trajets. [Mettez à jour le runtime du comma](/fr/guides/update-runtime) s'il est plus ancien. Une copie en direct n'a pas de trajet du comma à exporter."
@@ -88,7 +88,7 @@ fixes:
   - q: "« Ce trajet est plus ancien que les 50 que liste le comma, il est donc introuvable pour la copie. »"
     a: "Votre comma liste ses 50 trajets les plus récents, et celui-ci est plus ancien : l'export ne peut donc pas le trouver."
   - q: "« Environ 2,2 GB libres requis. Libérez d'abord de l'espace. »"
-    a: "Supprimez les trajets dont vous n'avez plus besoin, ou choisissez un autre stockage dans **Paramètres › Enregistrements**, puis rouvrez la fenêtre."
+    a: "Supprimez les trajets dont vous n'avez plus besoin, ou choisissez un autre stockage dans **Paramètres › Enregistrement**, puis rouvrez la fenêtre."
   - q: "Le trajet complet indique « En attente de votre arrêt », « En attente du comma » ou « En attente pendant que Live View est ouvert »"
     a: "Il n'est copié que pendant que le comma est garé, à portée de votre téléphone, et n'affiche pas Live View. Il reprend tout seul dès que c'est possible."
   - q: "« Aucun lecteur vidéo trouvé »"
@@ -100,12 +100,12 @@ related: [record, live-copy, support-bundle]
 
 ## En partager plusieurs à la fois
 
-Appuyez longuement sur un trajet pour le sélectionner, puis touchez-en d'autres pour les ajouter. La barre du bas indique combien sont sélectionnés. Son menu **Plus** propose **Partager**, qui confie toutes les vidéos sélectionnées ensemble au menu de partage d'Android, et la barre propose **Supprimer**. Un trajet qui n'a pas encore de vidéo sur votre téléphone est laissé de côté, et l'action indique combien elle en prend.
+Appuyez longuement sur un trajet pour le sélectionner, puis touchez-en d'autres pour les ajouter. La barre du bas indique combien sont sélectionnés. Son menu **Plus** propose **Partager**, qui confie toutes les vidéos sélectionnées ensemble au menu de partage de votre téléphone, et la barre propose **Supprimer**. Un trajet qui n'a pas encore de vidéo sur votre téléphone est laissé de côté, et l'action indique combien elle en prend.
 
 ## Récupérer les nouveaux trajets automatiquement
 
-**Paramètres › Enregistrements › Récupérer les nouveaux trajets** rapatrie la caméra route de chaque nouveau trajet sans rien toucher : environ toutes les demi-heures, tant que votre téléphone et votre comma sont sur un Wi‑Fi que vous choisissez sous **Réseaux Wi-Fi** et que la voiture est garée. Chaque trajet récupéré est une ligne **Depuis le comma** dans Enregistrements, sans HUD, comme un trajet complet. **Espace pour les trajets récupérés** plafonne la place qu'ils prennent : 10, 20 ou 50 GB, ou **Aucune limite**. Ils ne sont jamais supprimés pour faire de la place.
+**Paramètres › Enregistrement › Récupérer les nouveaux trajets** rapatrie la caméra route de chaque nouveau trajet sans rien toucher : environ toutes les demi-heures, tant que votre téléphone et votre comma sont sur un Wi‑Fi que vous choisissez sous **Réseaux Wi-Fi** et que la voiture est garée. Chaque trajet récupéré est une ligne **Depuis le comma** dans Enregistrements, sans HUD, comme un trajet complet. **Espace pour les trajets récupérés** plafonne la place qu'ils prennent : 10, 20 ou 50 GB, ou **Aucune limite**. Ils ne sont jamais supprimés pour faire de la place.
 
 ## Où ils vont
 
-Les fichiers partagés ne vont que là où vous les envoyez. Les enregistrements restent sur votre téléphone, et la sauvegarde d'Android et le transfert vers un nouveau téléphone les laissent de côté.
+Les fichiers partagés ne vont que là où vous les envoyez. Les enregistrements restent sur votre téléphone. Sur Android, sa sauvegarde et le transfert vers un nouveau téléphone les laissent de côté. Sur iPhone et iPad, ils font partie de votre sauvegarde iCloud ou sur ordinateur tant que vous ne la désactivez pas pour CommaView, ils apparaissent dans l'app Fichiers, et chaque relecture que vous créez est aussi enregistrée dans Photos si vous l'autorisez.

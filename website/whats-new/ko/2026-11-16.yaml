@@ -15,7 +15,7 @@ out:
   - title: "CommaView 자동으로 열기"
     text: "헤드 유닛이 켜질 때, Bluetooth가 연결될 때 열리고, comma가 연결되면 바로 Live View로 들어갑니다. 모두 설정 › 디스플레이에서 켜기 전까지 꺼져 있습니다."
   - title: "내 포크 개발자와 공유…"
-    text: "그 구간의 클립, 요약, CommaView 로그를 Android 공유 시트로 포크가 보고를 받는 곳에 공유합니다. CommaView로는 아무것도 가지 않습니다."
+    text: "그 구간의 클립, 요약, CommaView 로그를 휴대폰의 공유 시트로 포크가 보고를 받는 곳에 공유합니다. CommaView로는 아무것도 가지 않습니다."
   - title: "Live View가 상황을 알려 줍니다"
     text: "comma에 필요한 재시작을 기다리고, 차량 데이터가 끊기거나 영상이 지연되면 알려 주고, 다시 연결하는 이유를 말하며, 다른 영상 디코더를 시도해 더 많은 헤드 유닛에서 재생합니다."
   - title: "CommaView 업데이트"

@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**Navegación** te guía a un lugar en Live View. Búscalo en Inicio con **¿Adónde vas?**, o compártelo desde Google Maps o Apple Maps, elige una ruta y toca **Iniciar**. Luego sigue la tarjeta de giros, las indicaciones por voz en tu idioma y las flechas que CommaView pinta en tu carril, con el mapa en la esquina del vídeo. Las rutas vienen de Stadia Maps, o de Mapbox con tráfico en directo, con tu propia clave, cifrada en tu teléfono. **Enviar al comma** pasa el lugar a la propia navegación de tu fork. Las indicaciones son solo informativas y nunca controlan el coche."
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-13
 needs:
   - title: "Sesión iniciada"
     text: "CommaView 0.0.167 o posterior, con la sesión iniciada con tu cuenta de la beta. La navegación no se ofrece sin la sesión iniciada."
@@ -83,7 +83,7 @@ steps:
     body: |
       Estacionado, toca **¿Adónde vas?** en Inicio, bajo la tarjeta de tu comma. Escribe un lugar o una dirección, o toca el micrófono para decirlo, en el idioma de la app: «llévame al trabajo» funciona, y «take me to work» también. Una vez guardados, **Casa** y **Trabajo** quedan a un toque en la tarjeta.
 
-      ¿Ya lo encontraste en Google Maps o Apple Maps? Compártelo y elige **Navegar con CommaView**: se abre su vista previa de la ruta en Inicio.
+      ¿Ya lo encontraste en Google Maps o Apple Maps? Compártelo y elige **Navegar con CommaView** (**CommaView** en iPhone y iPad): se abre su vista previa de la ruta en Inicio.
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -234,7 +234,7 @@ related: [live-view, car-screens, overlays]
 
 ## Un lugar desde otra app
 
-En Google Maps o Apple Maps, comparte un lugar y elige **Navegar con CommaView**. Su vista previa de la ruta se abre en Inicio, en la tarjeta de tu comma; una dirección sin posición abre la búsqueda con ella ya escrita. Los enlaces cortos (maps.app.goo.gl) se siguen primero hasta el lugar.
+En Google Maps o Apple Maps, comparte un lugar y elige **Navegar con CommaView** (**CommaView** en iPhone y iPad). Su vista previa de la ruta se abre en Inicio, en la tarjeta de tu comma; una dirección sin posición abre la búsqueda con ella ya escrita. Los enlaces cortos (maps.app.goo.gl) se siguen primero hasta el lugar.
 
 ## Mapbox
 

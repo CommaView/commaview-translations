@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "Live View 中的 **錄影** 會儲存一段行程。除非您另外選擇，它會產生 **回放**：停好車後，CommaView 會下載 comma 自己錄下的、您錄影那一段的影片，最長 10 分鐘，並在手機上把行車畫面畫上去。不會上傳任何東西：錄影會一直保存在您的手機上，直到您刪除為止。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Live View 可以正常使用"
     text: "手機上的 CommaView 已與您的 comma 配對。還沒有嗎？先[設定 CommaView](/zh-tw/guides/setup)，再[開啟 Live View](/zh-tw/guides/live-view)。"
@@ -114,7 +114,7 @@ related: [live-copy, export-share, live-view]
 
 ## 錄影保存在哪裡
 
-錄影保存在您的手機上。**設定 › 錄影 › 儲存空間** 會顯示它們占用的儲存空間和剩餘空間；如果手機有其他儲存空間，可以用 **變更** 選擇。Android 的備份和轉移到新手機時都不會包含它們。**傳送給 CommaView** 只會傳送 comma 自己的行程資料，而且只在您傳送時才會傳。
+錄影保存在您的手機上。**設定 › 錄影 › 儲存空間** 會顯示它們占用的儲存空間和剩餘空間；如果手機有其他儲存空間（Android 上的 SD 卡或 USB 儲存裝置），可以用 **變更** 選擇。在 Android 上，備份和轉移到新手機時都不會包含它們。在 iPhone 和 iPad 上，除非您為 CommaView 關閉備份，否則它們會包含在您的 iCloud 或電腦備份中，也會顯示在「檔案」App 裡；您製作的每段回放，在您允許的情況下還會儲存到「照片」。**傳送給 CommaView** 只會傳送 comma 自己的行程資料，而且只在您傳送時才會傳。
 
 ## 安全
 
