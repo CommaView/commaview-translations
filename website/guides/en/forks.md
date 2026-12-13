@@ -147,7 +147,7 @@ These forks’ screens can’t take CommaView’s view, so setup says so and cha
 
 ## Which comma devices
 
-The comma 3X and the comma four. The comma 3 isn’t supported, including the forks’ comma 3 builds such as xnor-c3: [why the comma 3 isn’t supported](/#faq-comma-3). The app runs on an Android phone, tablet or head unit.
+The comma 3X and the comma four. The comma 3 isn’t supported, including the forks’ comma 3 builds such as xnor-c3: [why the comma 3 isn’t supported](/#faq-comma-3). The app runs on an Android phone, tablet or head unit with Google Play, and on iPhone and iPad.
 
 ## Release and development branches
 

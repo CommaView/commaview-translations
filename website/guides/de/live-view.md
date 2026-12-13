@@ -9,7 +9,7 @@ parked: true
 updated: 2026-11-28
 needs:
   - title: "CommaView ist eingerichtet"
-    text: "CommaView auf einem Android-Handy, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
+    text: "CommaView auf Ihrem Handy, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
   - title: "Das Auto ist an"
     text: "openpilot sendet Video nur unterwegs. Bei ausgeschaltetem Auto wartet Live View und startet von selbst, sobald das Auto startet."
   - title: "Ein Netzwerk"

@@ -9,7 +9,7 @@ parked: true
 updated: 2026-11-28
 needs:
   - title: "CommaView налаштовано"
-    text: "CommaView на Android-телефоні, сполучений із вашим comma. Ще ні? [Налаштуйте CommaView](/uk/guides/setup)."
+    text: "CommaView на вашому телефоні, сполучений із вашим comma. Ще ні? [Налаштуйте CommaView](/uk/guides/setup)."
   - title: "Авто ввімкнене"
     text: "openpilot надсилає відео лише в дорозі. Коли авто вимкнене, Live View чекає й запускається сам, щойно авто заведеться."
   - title: "Одна мережа"

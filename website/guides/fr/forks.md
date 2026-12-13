@@ -147,7 +147,7 @@ Les écrans de ces forks ne peuvent pas recevoir la vue de CommaView : la conf
 
 ## Quels appareils comma
 
-Le comma 3X et le comma four. Le comma 3 n'est pas pris en charge, y compris les versions comma 3 des forks comme xnor-c3 : [pourquoi le comma 3 n'est pas pris en charge](/#faq-comma-3). L'application tourne sur un téléphone, une tablette ou un système multimédia Android.
+Le comma 3X et le comma four. Le comma 3 n'est pas pris en charge, y compris les versions comma 3 des forks comme xnor-c3 : [pourquoi le comma 3 n'est pas pris en charge](/#faq-comma-3). L'application tourne sur un téléphone, une tablette ou un système multimédia Android avec Google Play, et sur iPhone et iPad.
 
 ## Branches de version et de développement
 

@@ -9,7 +9,7 @@ parked: true
 updated: 2026-11-28
 needs:
   - title: "ตั้งค่า CommaView แล้ว"
-    text: "CommaView บนโทรศัพท์ Android ที่จับคู่กับ comma แล้ว ยังไม่ได้ทำใช่ไหม? [ตั้งค่า CommaView](/th/guides/setup)"
+    text: "CommaView บนโทรศัพท์ที่จับคู่กับ comma แล้ว ยังไม่ได้ทำใช่ไหม? [ตั้งค่า CommaView](/th/guides/setup)"
   - title: "เปิดรถอยู่"
     text: "openpilot ส่งวิดีโอเฉพาะขณะกำลังขับ เมื่อดับรถ Live View จะรอและเริ่มเองเมื่อสตาร์ทรถ"
   - title: "เครือข่ายเดียวกัน"

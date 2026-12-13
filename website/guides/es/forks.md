@@ -147,7 +147,7 @@ Las pantallas de estos forks no admiten la vista de CommaView, así que la confi
 
 ## Qué dispositivos comma
 
-El comma 3X y el comma four. El comma 3 no es compatible, tampoco las versiones de los forks para comma 3 como xnor-c3: [por qué el comma 3 no es compatible](/es#faq-comma-3). La app funciona en un teléfono, una tablet o una pantalla del coche Android.
+El comma 3X y el comma four. El comma 3 no es compatible, tampoco las versiones de los forks para comma 3 como xnor-c3: [por qué el comma 3 no es compatible](/es#faq-comma-3). La app funciona en un teléfono, una tablet o una pantalla del coche Android con Google Play, y en iPhone y iPad.
 
 ## Ramas de versión y de desarrollo
 

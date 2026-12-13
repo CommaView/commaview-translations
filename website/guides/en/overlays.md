@@ -10,7 +10,7 @@ parked: true
 updated: 2026-11-27
 needs:
   - title: "Live View works"
-    text: "CommaView on an Android phone, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
+    text: "CommaView on your phone, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
   - title: "Signed in, for the store"
     text: "Members browse CommaView’s packs. Signed out, you can still add a pack from a file or a link."
 steps:

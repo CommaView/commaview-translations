@@ -9,7 +9,7 @@ parked: true
 updated: 2026-11-28
 needs:
   - title: "CommaView is set up"
-    text: "CommaView on an Android phone, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
+    text: "CommaView on your phone, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
   - title: "The car is on"
     text: "openpilot sends video only onroad. With the car off, Live View waits and starts by itself once the car starts."
   - title: "One network"

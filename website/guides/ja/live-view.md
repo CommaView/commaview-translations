@@ -9,7 +9,7 @@ parked: true
 updated: 2026-11-28
 needs:
   - title: "CommaView のセットアップ済み"
-    text: "Android スマートフォンの CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
+    text: "スマートフォンの CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
   - title: "車の電源が入っている"
     text: "openpilot は走行中にだけ映像を送ります。車の電源が切れていると Live View は待機し、車が始動すると自動で始まります。"
   - title: "1 つのネットワーク"

@@ -147,7 +147,7 @@ CommaView 0.0.165 以降、そのランタイムが comma にあれば、セッ�
 
 ## 対応する comma デバイス
 
-comma 3X と comma four です。comma 3 には対応していません。xnor-c3 のようなフォークの comma 3 向けビルドも同様です：[comma 3 に対応していない理由](/ja/#faq-comma-3)。アプリは Android のスマートフォン、タブレット、カーナビで動きます。
+comma 3X と comma four です。comma 3 には対応していません。xnor-c3 のようなフォークの comma 3 向けビルドも同様です：[comma 3 に対応していない理由](/ja/#faq-comma-3)。アプリは Google Play が使える Android のスマートフォン、タブレット、カーナビと、iPhone、iPad で動きます。
 
 ## リリースブランチと開発ブランチ
 

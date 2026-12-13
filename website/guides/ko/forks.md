@@ -147,7 +147,7 @@ CommaView 0.0.165부터는 comma에 그 런타임이 있으면, 설정이 목록
 
 ## 지원하는 comma 장치
 
-comma 3X와 comma four입니다. comma 3는 지원하지 않으며, xnor-c3 같은 포크의 comma 3용 빌드도 마찬가지입니다: [comma 3를 지원하지 않는 이유](/ko/#faq-comma-3). 앱은 Android 휴대폰, 태블릿, 헤드 유닛에서 실행됩니다.
+comma 3X와 comma four입니다. comma 3는 지원하지 않으며, xnor-c3 같은 포크의 comma 3용 빌드도 마찬가지입니다: [comma 3를 지원하지 않는 이유](/ko/#faq-comma-3). 앱은 Google Play가 있는 Android 휴대폰, 태블릿, 헤드 유닛과 iPhone, iPad에서 실행됩니다.
 
 ## 릴리스 브랜치와 개발 브랜치
 

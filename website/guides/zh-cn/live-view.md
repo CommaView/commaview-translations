@@ -9,7 +9,7 @@ parked: true
 updated: 2026-11-28
 needs:
   - title: "已设置好 CommaView"
-    text: "Android 手机上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
+    text: "手机上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
   - title: "车辆已通电"
     text: "openpilot 只在行驶状态下发送视频。车辆熄火时，Live View 会等待，车辆启动后自行开始。"
   - title: "同一个网络"

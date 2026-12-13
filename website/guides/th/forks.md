@@ -147,7 +147,7 @@ carrotpilot เป็นฟอร์กของ openpilot สำหรับร
 
 ## อุปกรณ์ comma รุ่นใดบ้าง
 
-comma 3X และ comma four ไม่รองรับ comma 3 รวมถึงบิลด์สำหรับ comma 3 ของฟอร์กต่างๆ เช่น xnor-c3: [ทำไมไม่รองรับ comma 3](/#faq-comma-3) แอปทำงานบนโทรศัพท์ แท็บเล็ต หรือจอในรถที่ใช้ Android
+comma 3X และ comma four ไม่รองรับ comma 3 รวมถึงบิลด์สำหรับ comma 3 ของฟอร์กต่างๆ เช่น xnor-c3: [ทำไมไม่รองรับ comma 3](/#faq-comma-3) แอปทำงานบนโทรศัพท์ แท็บเล็ต หรือจอในรถที่ใช้ Android ที่มี Google Play และบน iPhone และ iPad
 
 ## สาขารุ่นเผยแพร่และสาขาพัฒนา
 

@@ -147,7 +147,7 @@ carrotpilot 的自動更新以及它網頁上的 Git 工具會移除 CommaView �
 
 ## 支援哪些 comma 裝置
 
-comma 3X 和 comma four。不支援 comma 3，包括各分支版本的 comma 3 版本，例如 xnor-c3：[為什麼不支援 comma 3](/#faq-comma-3)。App 可以在 Android 手機、平板或車機上執行。
+comma 3X 和 comma four。不支援 comma 3，包括各分支版本的 comma 3 版本，例如 xnor-c3：[為什麼不支援 comma 3](/#faq-comma-3)。App 可以在裝有 Google Play 的 Android 手機、平板或車機上執行，也可以在 iPhone 和 iPad 上執行。
 
 ## 正式版和開發分支
 

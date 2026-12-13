@@ -147,7 +147,7 @@ carrotpilot — форк openpilot для авто Hyundai, Kia і Genesis, що
 
 ## Які пристрої comma
 
-comma 3X і comma four. comma 3 не підтримується, зокрема збірки форків для comma 3, як-от xnor-c3: [чому comma 3 не підтримується](/#faq-comma-3). Застосунок працює на Android-телефоні, планшеті чи мультимедійній системі.
+comma 3X і comma four. comma 3 не підтримується, зокрема збірки форків для comma 3, як-от xnor-c3: [чому comma 3 не підтримується](/#faq-comma-3). Застосунок працює на телефоні, планшеті чи мультимедійній системі на Android із Google Play, а також на iPhone та iPad.
 
 ## Гілки випусків і розробки
 

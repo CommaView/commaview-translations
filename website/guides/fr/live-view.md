@@ -9,7 +9,7 @@ parked: true
 updated: 2026-11-28
 needs:
   - title: "CommaView est installé"
-    text: "CommaView sur un téléphone Android, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
+    text: "CommaView sur votre téléphone, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
   - title: "La voiture est allumée"
     text: "openpilot n'envoie de la vidéo qu'en route. Voiture éteinte, Live View attend et démarre tout seul quand la voiture démarre."
   - title: "Un seul réseau"

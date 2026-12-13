@@ -9,7 +9,7 @@ parked: true
 updated: 2026-11-28
 needs:
   - title: "CommaView kurulmuş"
-    text: "Bir Android telefonda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
+    text: "Telefonunuzda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
   - title: "Araç açık"
     text: "openpilot yalnızca sürüşteyken video gönderir. Araç kapalıyken Live View bekler ve araç çalışınca kendiliğinden başlar."
   - title: "Tek bir ağ"

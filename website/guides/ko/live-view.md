@@ -9,7 +9,7 @@ parked: true
 updated: 2026-11-28
 needs:
   - title: "CommaView 설정 완료"
-    text: "Android 휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
+    text: "휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
   - title: "차가 켜져 있음"
     text: "openpilot은 주행 중에만 영상을 보냅니다. 차가 꺼져 있으면 Live View는 기다렸다가 차가 켜지면 알아서 시작합니다."
   - title: "하나의 네트워크"

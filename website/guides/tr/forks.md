@@ -147,7 +147,7 @@ Bu fork'ların ekranları CommaView görünümünü alamaz; bu yüzden kurulum b
 
 ## Hangi comma cihazları
 
-comma 3X ve comma four. comma 3 desteklenmiyor; fork'ların xnor-c3 gibi comma 3 sürümleri de: [comma 3 neden desteklenmiyor](/#faq-comma-3). Uygulama bir Android telefonda, tablette veya multimedya ünitesinde çalışır.
+comma 3X ve comma four. comma 3 desteklenmiyor; fork'ların xnor-c3 gibi comma 3 sürümleri de: [comma 3 neden desteklenmiyor](/#faq-comma-3). Uygulama Google Play'li bir Android telefon, tablet veya multimedya ünitesinde ve iPhone ile iPad'de çalışır.
 
 ## Sürüm ve geliştirme dalları
 

@@ -9,7 +9,7 @@ parked: true
 updated: 2026-11-28
 needs:
   - title: "CommaView está configurado"
-    text: "CommaView en un teléfono Android, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
+    text: "CommaView en tu teléfono, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
   - title: "El coche está encendido"
     text: "openpilot solo envía vídeo en marcha. Con el coche apagado, Live View espera y empieza solo cuando arranca el coche."
   - title: "Una sola red"

@@ -10,7 +10,7 @@ parked: true
 updated: 2026-11-27
 needs:
   - title: "Live View 작동"
-    text: "Android 휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
+    text: "휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
   - title: "스토어는 로그인 필요"
     text: "CommaView의 팩은 회원만 둘러볼 수 있습니다. 로그아웃 상태에서도 파일이나 링크로 팩을 추가할 수 있습니다."
 steps:
