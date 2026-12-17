@@ -1,6 +1,6 @@
 ---
 title: "Passer en direct sur YouTube, X, Twitch, Kick, Facebook ou un autre serveur"
-description: "Diffusez ce que montre Live View, la route et son écran de conduite, sur YouTube, X, Twitch, Kick, Facebook ou tout serveur RTMP, en 720p ou 1080p. Configurez une fois, puis passez en direct depuis Live View."
+description: "Diffusez ce que montre Live View, la route et son écran de conduite, sur YouTube, X, Twitch, Kick, Facebook ou tout serveur RTMP, en 720p ou 1080p."
 topic: screens
 order: 5
 kind: walkthrough

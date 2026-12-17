@@ -1,6 +1,6 @@
 ---
 title: "YouTube, X, Twitch, Kick, Facebook'ta veya başka bir sunucuda yayına başlayın"
-description: "Live View'un gösterdiğini, yolu ve sürüş ekranını, YouTube, X, Twitch, Kick, Facebook'a veya herhangi bir RTMP sunucusuna 720p ya da 1080p yayınlayın. Bir kez kurun, sonra Live View'dan yayına başlayın."
+description: "Live View'un gösterdiğini, yolu ve sürüş ekranını, YouTube, X, Twitch, Kick, Facebook'a veya herhangi bir RTMP sunucusuna 720p ya da 1080p yayınlayın."
 topic: screens
 order: 5
 kind: walkthrough
