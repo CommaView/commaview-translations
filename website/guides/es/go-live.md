@@ -1,6 +1,6 @@
 ---
 title: "Transmitir en vivo a YouTube, X, Twitch, Kick, Facebook u otro servidor"
-description: "Transmite lo que muestra Live View, la carretera y su pantalla de conducción, a YouTube, X, Twitch, Kick, Facebook o a cualquier servidor RTMP, a 720p o 1080p. Configúralo una vez y transmite desde Live View."
+description: "Transmite lo que muestra Live View, la carretera y su pantalla de conducción, a YouTube, X, Twitch, Kick, Facebook o a cualquier servidor RTMP, a 720p o 1080p."
 topic: screens
 order: 5
 kind: walkthrough

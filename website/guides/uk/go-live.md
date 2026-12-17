@@ -1,6 +1,6 @@
 ---
 title: "Вихід в ефір на YouTube, X, Twitch, Kick, Facebook чи інший сервер"
-description: "Транслюйте те, що показує Live View, — дорогу й екран водіння — на YouTube, X, Twitch, Kick, Facebook чи будь-який RTMP-сервер у 720p або 1080p. Налаштуйте один раз, а потім виходьте в ефір з Live View."
+description: "Транслюйте те, що показує Live View, — дорогу й екран водіння — на YouTube, X, Twitch, Kick, Facebook чи будь-який RTMP-сервер у 720p або 1080p."
 topic: screens
 order: 5
 kind: walkthrough
