@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "Un paquet d'assistance est un petit zip de ce que l'application CommaView a vu sur votre téléphone, et de ce que son runtime a vu sur votre comma. Il nous permet de trouver un problème sans être dans votre voiture. Il ne contient que des journaux : pas de vidéo, pas de position."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Diagnostics activés"
     text: "**Conserver les diagnostics sur ce téléphone**, activé sauf si quelqu'un l'a désactivé. Vérifiez-le avant que le problème se reproduise."
@@ -28,9 +28,10 @@ steps:
     title: "Ouvrir Assistance et diagnostics"
     body: |
       Dans CommaView, touchez **Paramètres** dans la barre du bas. Sur une tablette ou un système multimédia, il est dans le rail sur le côté. Touchez **Assistance et diagnostics**, vers la fin, avant À propos.
-    screen: support-settings
+    screen: settings-support-row
     pins:
-      - text: "**Assistance et diagnostics**."
+      - target: support-row
+        text: "**Assistance et diagnostics**."
   - id: keep-diagnostics
     title: "Conserver les diagnostics sur ce téléphone"
     body: |
@@ -50,7 +51,7 @@ steps:
     body: |
       Dans **Assistance et diagnostics**, touchez **Signaler un problème ou proposer une idée**.
 
-      Ou partez du problème : là où l'application affiche un échec, touchez son **Signaler** ; pour un enregistrement, choisissez **Envoyer à CommaView…** dans ses **Actions de l'enregistrement**. Chacun ouvre la même fenêtre, avec ce qui est pertinent déjà rempli.
+      Ou partez du problème : là où l'application affiche un échec, touchez son **Signaler** ; pour un enregistrement, choisissez **Envoyer à…** › **CommaView** dans ses **Actions de l'enregistrement**. Chacun ouvre la même fenêtre, avec ce qui est pertinent déjà rempli.
     screen: support-diagnostics
     pins:
       - target: report
@@ -58,7 +59,7 @@ steps:
   - id: send
     title: "Choisir ce qui part, et envoyer"
     body: |
-      Choisissez **Problème** et dites ce qui s'est passé. Sous **Pièces jointes**, laissez **Ce téléphone : diagnostics** et les journaux de votre comma activés. **Voir** montre exactement ce que chacun contient. Sous les lignes, la fenêtre liste ce qui accompagne chaque rapport : la version de l'application, le modèle et la version d'Android de votre téléphone, et le logiciel de conduite et la configuration de votre comma.
+      Choisissez **Problème** et dites ce qui s'est passé. Sous **Pièces jointes**, laissez **Ce téléphone : diagnostics** et les journaux de votre comma activés. **Voir** montre exactement ce que chacun contient. Sous les lignes, la fenêtre liste ce qui accompagne chaque rapport : la version de l'application, le modèle et la version d'Android ou d'iOS de votre téléphone, et le logiciel de conduite et la configuration de votre comma.
 
       Touchez **Envoyer** : « Envoi en cours. Il se fait en arrière-plan et attend une connexion. »
     screen: support-send-feedback
@@ -72,7 +73,7 @@ steps:
   - id: save-file
     title: "Ou l'enregistrer dans un fichier"
     body: |
-      L'assistance a demandé le fichier lui-même, ou vous n'êtes pas connecté ? Touchez **Enregistrer dans un fichier** au lieu d'Envoyer. L'application crée le même paquet, un petit `.zip`, et ouvre le menu de partage d'Android. Envoyez-le là où l'assistance l'a demandé : un message privé sur Discord, un e-mail, ou un lien vers un stockage en ligne.
+      L'assistance a demandé le fichier lui-même, ou vous n'êtes pas connecté ? Touchez **Enregistrer dans un fichier** au lieu d'Envoyer. L'application crée le même paquet, un petit `.zip`, et ouvre le menu de partage de votre téléphone. Envoyez-le là où l'assistance l'a demandé : un message privé sur Discord, un e-mail, ou un lien vers un stockage en ligne.
     screen: support-share-bug-report
     pins:
       - target: save-file
@@ -94,7 +95,7 @@ fixes:
   - q: "« Les pièces jointes dépassent les 25 MB qu'un rapport peut contenir. Désactivez-en une, ou enregistrez dans un fichier. »"
     a: "Désactivez une pièce jointe dont vous n'avez pas besoin, ou touchez **Enregistrer dans un fichier** et envoyez le fichier là où l'assistance le demande."
   - q: "Rien ne se passe quand je touche Enregistrer dans un fichier"
-    a: "Android n'a aucune application sur cet appareil qui puisse recevoir un fichier. C'est courant sur les systèmes multimédias. [Envoyez-le](#step-send) plutôt à CommaView, ou enregistrez-le depuis un téléphone avec CommaView."
+    a: "Aucune application sur cet appareil ne peut recevoir un fichier. C'est courant sur les systèmes multimédias Android. [Envoyez-le](#step-send) plutôt à CommaView, ou enregistrez-le depuis un téléphone avec CommaView."
   - q: "« Impossible de préparer le rapport. Vérifiez le stockage local et réessayez. »"
     a: "L'application n'a pas pu écrire le paquet, généralement parce que l'appareil manque d'espace. Libérez de l'espace et réessayez."
 related: [setup-troubleshooting, comma-not-found, releases]
@@ -102,7 +103,7 @@ related: [setup-troubleshooting, comma-not-found, releases]
 
 ## Ce que contient un paquet d'assistance
 
-- **Ce téléphone : diagnostics.** Les journaux de diagnostic et compteurs de CommaView sur ce téléphone : erreurs de flux vidéo, d'affichage, de connexion et d'enregistrement, avec la version de l'application, le modèle du téléphone et sa version d'Android. Avec la navigation, aussi combien de recherches de lieux de chaque type ont réussi ou échoué, jamais ce que vous avez cherché.
+- **Ce téléphone : diagnostics.** Les journaux de diagnostic et compteurs de CommaView sur ce téléphone : erreurs de flux vidéo, d'affichage, de connexion et d'enregistrement, avec la version de l'application, le modèle du téléphone et sa version d'Android ou d'iOS. Avec la navigation, aussi combien de recherches de lieux de chaque type ont réussi ou échoué, jamais ce que vous avez cherché.
 - **Les journaux de votre comma.** Avec la ligne de votre comma activée : les journaux, compteurs et réglages du runtime CommaView, quels processus d'openpilot se sont arrêtés et pourquoi, et les lignes de manque de mémoire du noyau du comma.
 - **Jamais dans un paquet.** Pas de vidéo, pas de position GPS, pas de VIN et pas de télémétrie brute des trajets : un enregistrement que vous envoyez part à côté du paquet, pas dedans. Un runtime de comma à jour retire les coordonnées GPS, les VIN, les noms de Wi‑Fi, les adresses IP publiques, les jetons et l'identifiant complet du dongle avant d'envoyer ses journaux.
 - **Seulement quand vous envoyez.** Un paquet ne quitte votre téléphone que quand vous touchez Envoyer ou Enregistrer dans un fichier. Un fichier que vous enregistrez ne va que là où vous l'envoyez. Les adresses IP locales, les identifiants de session et les détails de version peuvent rester, alors ne partagez un paquet qu'avec des personnes de confiance.

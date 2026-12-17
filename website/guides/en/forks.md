@@ -5,12 +5,12 @@ topic: start
 order: 2
 kind: reference
 lede: "CommaView shows your comma’s road camera with the driving overlay of the software it runs. It works with openpilot and nine of its forks, on the comma 3X and comma four, and, best effort, with other openpilot forks. Setup checks which fork your comma runs before it changes anything."
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "A comma 3X or comma four"
     text: "The comma 3 isn’t supported, including the forks’ comma 3 builds such as xnor-c3. [Why the comma 3 isn’t supported](/#faq-comma-3)."
   - title: "Your fork, as it runs"
-    text: "Installed and running as usual. CommaView adds its runtime beside it and never changes how it drives."
+    text: "Installed and running as usual. CommaView adds its runtime beside it."
 steps:
   - id: unlisted
     title: "On a fork CommaView doesn’t list, setup asks you first"
@@ -23,8 +23,8 @@ steps:
         pins:
           - target: install-anyway
             text: "**Install anyway** adds CommaView’s view to this fork, best effort."
-      - label: "Video only (early access)"
-        body: "For FrogPilot and KisaPilot, whose screens can’t take CommaView’s view, testers with the Video only flag see **Video only on this fork**: CommaView streams the cameras and draws its own view from the driving data, changing nothing in the fork. It hasn’t been tried on a comma yet. Without the flag, setup says the fork isn’t supported and changes nothing."
+      - label: "Video only"
+        body: "For FrogPilot, KisaPilot and hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary), setup offers **Video only on this fork**: CommaView streams the cameras and draws its own view from the driving data, changing nothing in the fork. It hasn’t been tried on a comma yet."
         screen: setup-video-only
         pins:
           - target: install-video-only
@@ -57,7 +57,7 @@ related: [setup, overlays, uninstall]
 | **dragonpilot** | github.com/dragonpilot/dragonpilot | 0.0.166 |
 | **OPGM** | github.com/opgm/openpilot | 0.0.166 |
 
-On a fork it doesn’t list, setup checks whether CommaView can add its view and asks you first; where it can’t, setup stops and leaves your comma as it was.
+On a fork it doesn’t list, setup checks whether CommaView can add its view and asks you first.
 
 ## What each fork shows
 
@@ -110,7 +110,7 @@ Listed from CommaView 0.0.166 with its runtime. CommaView names each and draws i
 From CommaView 0.0.165, with its runtime on your comma, setup can add CommaView’s view to an openpilot fork it doesn’t list, best effort. Live View draws the fork in openpilot’s look, or sunnypilot’s when the fork builds on sunnypilot’s screen. To undo it, **Uninstall runtime** in Device settings puts the fork’s files back as they were.
 
 - **Best effort.** CommaView’s releases aren’t checked against your fork. If the fork updates itself into something CommaView can’t follow, CommaView’s view turns off and your fork drives and shows its own screen as usual, until a CommaView release handles the change.
-- **Not every fork.** Forks built on openpilot’s older native screen aren’t supported (below).
+- **Video only** Setup offers Video only for FrogPilot, KisaPilot and hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary).
 - **Your yes is for that fork.** If your comma switches to another fork CommaView doesn’t list, CommaView asks again in setup before it adds its view there.
 
 ### Forks that pass the install check (best effort)
@@ -134,20 +134,23 @@ Each of these **passes CommaView’s install check; best effort, not tested on a
 
 Your fork isn’t here? It may still work: setup checks it before it changes anything.
 
+### Video only
+
+- **FrogPilot** (github.com/FrogAi/FrogPilot). It runs openpilot’s older native (Qt) screen, which has no place for CommaView’s view. Setup offers Video only.
+- **KisaPilot** (github.com/kisapilot/openpilot). Its Python screen is switched off: it runs openpilot’s older native (Qt) screen. Setup offers Video only.
+- **hikee9123** (github.com/hikee9123/openpilot). It runs openpilot’s older native (Qt) screen. With commaviewd v0.0.65-beta (canary), Video only is available exclusively on the master branch on comma 3X.
+
+Live View shows the cameras with CommaView’s own overlay. The fork stays unchanged. It hasn’t been tried on a comma yet.
+
 ### Not supported
 
 These forks’ screens can’t take CommaView’s view, so setup says so and changes nothing on your comma:
 
-- **FrogPilot** (github.com/FrogAi/FrogPilot). It runs openpilot’s older native (Qt) screen, which has no place for CommaView’s view. Video only is in early access.
-- **KisaPilot** (github.com/kisapilot/openpilot). Its Python screen is switched off: it runs openpilot’s older native (Qt) screen. Video only is in early access.
 - **IQ.Pilot** (github.com/IQLvbs/iqpilot). Since October 2026 it runs on its own IQ.OS; support waits until CommaView can support it as a fork of its own.
-- **hikee9123** (github.com/hikee9123/openpilot). It runs openpilot’s older native (Qt) screen.
-
-**Early access: video only for FrogPilot and KisaPilot.** With the Video only flag, setup offers to play their cameras in Live View with CommaView’s own overlay in place of their own screens, changing nothing in the fork. It hasn’t been tried on a comma yet. Without the flag, setup still says they aren’t supported and changes nothing.
 
 ## Which comma devices
 
-The comma 3X and the comma four. The comma 3 isn’t supported, including the forks’ comma 3 builds such as xnor-c3: [why the comma 3 isn’t supported](/#faq-comma-3). The app runs on an Android phone, tablet or head unit.
+The comma 3X and the comma four. The comma 3 isn’t supported, including the forks’ comma 3 builds such as xnor-c3: [why the comma 3 isn’t supported](/#faq-comma-3). The app runs on an Android phone, tablet or head unit with Google Play, and on iPhone and iPad.
 
 ## Release and development branches
 
@@ -159,10 +162,10 @@ Try it best effort, and ask for it to be listed on the feature board at [my.comm
 
 ## Questions
 
-**Does CommaView change how my fork drives?** No. It adds a small runtime beside your fork and a small hook in its on-screen UI, so CommaView can draw the same path, lanes and alerts. How your car drives doesn’t change.
+**Does CommaView change how my fork drives?** Viewing the cameras and overlays doesn’t change how your fork drives. If you choose to send a destination, your fork may slow down for turns along the route.
 
 **Does CommaView work with StarPilot?** Yes, from CommaView 0.0.162. Live View shows StarPilot’s own colours, widgets and camera choice. Turn off StarPilot’s **Disable Logging** setting, which stops the video encoder CommaView streams from.
 
 **Does CommaView work with carrotpilot?** Yes, from CommaView 0.0.164. Live View draws openpilot’s screen for it; what carrotpilot adds to its own screen, such as its navigation and speed cameras, isn’t drawn yet. After carrotpilot updates itself, the app asks for a reboot that brings Live View back.
 
-**Does CommaView work with FrogPilot?** Not yet: it runs openpilot’s older native (Qt) screen, which has no place for CommaView’s view, so setup says it isn’t supported and changes nothing. Video only is in early access for FrogPilot and KisaPilot, for testers.
+**Does CommaView work with FrogPilot?** Setup offers Video only for FrogPilot, KisaPilot and hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary). Live View shows the cameras with CommaView’s own overlay. The fork stays unchanged.

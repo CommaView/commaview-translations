@@ -5,12 +5,12 @@ topic: start
 order: 2
 kind: reference
 lede: "CommaView는 comma의 도로 카메라를 comma가 실행하는 소프트웨어의 주행 오버레이와 함께 보여 줍니다. comma 3X와 comma four에서 openpilot과 9개 포크를 지원하며, 다른 openpilot 포크도 제한 지원합니다. 설정은 무언가를 바꾸기 전에 comma가 어떤 포크를 실행하는지 확인합니다."
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "comma 3X 또는 comma four"
     text: "comma 3는 지원하지 않으며, xnor-c3 같은 포크의 comma 3용 빌드도 마찬가지입니다. [comma 3를 지원하지 않는 이유](/ko/#faq-comma-3)."
   - title: "평소대로 실행되는 포크"
-    text: "평소처럼 설치되어 실행 중이어야 합니다. CommaView는 그 옆에 런타임을 추가할 뿐, 주행 방식은 절대 바꾸지 않습니다."
+    text: "평소처럼 설치되어 실행 중이어야 합니다. CommaView는 그 옆에 런타임을 추가합니다."
 steps:
   - id: unlisted
     title: "CommaView 목록에 없는 포크라면 설정이 먼저 묻습니다"
@@ -23,8 +23,8 @@ steps:
         pins:
           - target: install-anyway
             text: "**그래도 설치**: 이 포크에 CommaView 화면을 제한 지원으로 추가합니다."
-      - label: "영상 전용(얼리 액세스)"
-        body: "화면에 CommaView를 추가할 수 없는 FrogPilot과 KisaPilot에서는 영상 전용 플래그가 있는 테스터에게 **이 포크에서 영상 전용**이 표시됩니다. CommaView는 카메라를 스트리밍하고 주행 데이터로 자체 화면을 그리며, 포크는 전혀 바꾸지 않습니다. 아직 comma에서 시험해 보지 않았습니다. 플래그가 없으면 설정은 포크를 지원하지 않는다고 알리고 아무것도 바꾸지 않습니다."
+      - label: "영상 전용"
+        body: "FrogPilot, KisaPilot과 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)에서는 설정 중에 **이 포크에서 영상 전용**이 표시됩니다. CommaView는 카메라를 스트리밍하고 주행 데이터로 자체 화면을 그리며, 포크는 전혀 바꾸지 않습니다. 아직 comma에서 시험해 보지 않았습니다."
         screen: setup-video-only
         pins:
           - target: install-video-only
@@ -57,7 +57,7 @@ related: [setup, overlays, uninstall]
 | **dragonpilot** | github.com/dragonpilot/dragonpilot | 0.0.166 |
 | **OPGM** | github.com/opgm/openpilot | 0.0.166 |
 
-목록에 없는 포크라면 설정이 CommaView 화면을 추가할 수 있는지 확인하고 먼저 묻습니다. 추가할 수 없으면 설정이 멈추고 comma는 그대로 둡니다.
+목록에 없는 포크라면 설정이 CommaView 화면을 추가할 수 있는지 확인하고 먼저 묻습니다.
 
 ## 포크별 표시 내용
 
@@ -110,7 +110,7 @@ CommaView 0.0.166과 그 런타임부터 목록에 올랐습니다. CommaView는
 CommaView 0.0.165부터는 comma에 그 런타임이 있으면, 설정이 목록에 없는 openpilot 포크에도 CommaView 화면을 제한 지원으로 추가할 수 있습니다. Live View는 포크를 openpilot의 모습으로 그리며, sunnypilot 화면을 기반으로 한 포크라면 sunnypilot의 모습으로 그립니다. 되돌리려면 장치 설정의 **런타임 제거**로 포크의 파일을 원래대로 되돌리세요.
 
 - **제한 지원.** CommaView 릴리스는 사용 중인 포크에서 확인되지 않습니다. 포크가 CommaView가 따라갈 수 없는 방식으로 자동 업데이트되면, CommaView 릴리스가 그 변화를 처리할 때까지 CommaView 화면은 꺼지고 포크는 평소처럼 주행하며 자체 화면을 보여 줍니다.
-- **모든 포크는 아닙니다.** openpilot의 이전 네이티브 화면을 기반으로 한 포크는 지원하지 않습니다(아래 참고).
+- **영상 전용** FrogPilot, KisaPilot과 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)에서는 설정 중에 영상 전용을 선택할 수 있습니다.
 - **동의는 그 포크에만 적용됩니다.** comma가 목록에 없는 다른 포크로 바뀌면, CommaView는 그곳에 화면을 추가하기 전에 설정에서 다시 묻습니다.
 
 ### 설치 확인을 통과한 포크(제한 지원)
@@ -134,20 +134,23 @@ CommaView 0.0.165부터는 comma에 그 런타임이 있으면, 설정이 목록
 
 내 포크가 없나요? 그래도 작동할 수 있습니다. 설정은 무언가를 바꾸기 전에 포크를 확인합니다.
 
+### 영상 전용
+
+- **FrogPilot** (github.com/FrogAi/FrogPilot). openpilot의 이전 네이티브(Qt) 화면을 실행해 CommaView 화면이 들어갈 자리가 없습니다. 설정 중에 영상 전용을 선택할 수 있습니다.
+- **KisaPilot** (github.com/kisapilot/openpilot). Python 화면이 꺼져 있고 openpilot의 이전 네이티브(Qt) 화면을 실행합니다. 설정 중에 영상 전용을 선택할 수 있습니다.
+- **hikee9123** (github.com/hikee9123/openpilot). openpilot의 이전 네이티브(Qt) 화면을 실행합니다. commaviewd v0.0.65-beta(canary)에서는 comma 3X의 master 브랜치에서만 영상 전용 모드를 사용할 수 있습니다.
+
+Live View는 카메라 영상에 CommaView 자체 오버레이를 표시하며 포크는 변경하지 않습니다. 아직 comma에서 시험해 보지 않았습니다.
+
 ### 지원하지 않는 포크
 
 다음 포크는 화면에 CommaView를 추가할 수 없으므로, 설정이 그렇게 알리고 comma에서 아무것도 바꾸지 않습니다.
 
-- **FrogPilot** (github.com/FrogAi/FrogPilot). openpilot의 이전 네이티브(Qt) 화면을 실행해 CommaView 화면이 들어갈 자리가 없습니다. 영상 전용은 얼리 액세스 중입니다.
-- **KisaPilot** (github.com/kisapilot/openpilot). Python 화면이 꺼져 있고 openpilot의 이전 네이티브(Qt) 화면을 실행합니다. 영상 전용은 얼리 액세스 중입니다.
 - **IQ.Pilot** (github.com/IQLvbs/iqpilot). 2026년 10월부터 자체 IQ.OS에서 실행됩니다. CommaView가 별도의 포크로 지원할 수 있을 때까지 지원을 보류합니다.
-- **hikee9123** (github.com/hikee9123/openpilot). openpilot의 이전 네이티브(Qt) 화면을 실행합니다.
-
-**얼리 액세스: FrogPilot과 KisaPilot용 영상 전용.** 영상 전용 플래그가 있으면, 설정이 이 포크들의 카메라를 포크 고유 화면 대신 CommaView 자체 오버레이와 함께 Live View에서 재생하도록 제안하며, 포크는 전혀 바꾸지 않습니다. 아직 comma에서 시험해 보지 않았습니다. 플래그가 없으면 설정은 여전히 지원하지 않는다고 알리고 아무것도 바꾸지 않습니다.
 
 ## 지원하는 comma 장치
 
-comma 3X와 comma four입니다. comma 3는 지원하지 않으며, xnor-c3 같은 포크의 comma 3용 빌드도 마찬가지입니다: [comma 3를 지원하지 않는 이유](/ko/#faq-comma-3). 앱은 Android 휴대폰, 태블릿, 헤드 유닛에서 실행됩니다.
+comma 3X와 comma four입니다. comma 3는 지원하지 않으며, xnor-c3 같은 포크의 comma 3용 빌드도 마찬가지입니다: [comma 3를 지원하지 않는 이유](/ko/#faq-comma-3). 앱은 Google Play가 있는 Android 휴대폰, 태블릿, 헤드 유닛과 iPhone, iPad에서 실행됩니다.
 
 ## 릴리스 브랜치와 개발 브랜치
 
@@ -159,10 +162,10 @@ comma 3X와 comma four입니다. comma 3는 지원하지 않으며, xnor-c3 같�
 
 ## 자주 묻는 질문
 
-**CommaView가 포크의 주행 방식을 바꾸나요?** 아니요. 포크 옆에 작은 런타임을, 화면 UI에 작은 훅을 추가해 CommaView가 같은 경로, 차선, 알림을 그릴 수 있게 할 뿐입니다. 차량의 주행 방식은 바뀌지 않습니다.
+**CommaView가 포크의 주행 방식을 바꾸나요?** 카메라 영상과 오버레이를 보는 것만으로는 포크의 주행 방식이 바뀌지 않습니다. 목적지를 보내면 포크가 경로에서 좌회전이나 우회전을 하기 전에 속도를 줄일 수 있습니다.
 
 **CommaView는 StarPilot에서 작동하나요?** 네, CommaView 0.0.162부터 작동합니다. Live View에 StarPilot 고유의 색, 위젯, 카메라 선택이 표시됩니다. StarPilot의 **Disable Logging** 설정은 끄세요. CommaView가 스트리밍하는 비디오 인코더가 멈춥니다.
 
 **CommaView는 carrotpilot에서 작동하나요?** 네, CommaView 0.0.164부터 작동합니다. Live View는 openpilot 화면을 그립니다. carrotpilot이 자체 화면에 더하는 내비게이션이나 과속 단속 카메라 등은 아직 그리지 않습니다. carrotpilot이 자동 업데이트하면 앱이 재시작을 요청하고, 재시작하면 Live View가 돌아옵니다.
 
-**CommaView는 FrogPilot에서 작동하나요?** 아직은 아닙니다. openpilot의 이전 네이티브(Qt) 화면을 실행해 CommaView 화면이 들어갈 자리가 없으므로, 설정은 지원하지 않는다고 알리고 아무것도 바꾸지 않습니다. FrogPilot과 KisaPilot용 영상 전용은 테스터를 위한 얼리 액세스 중입니다.
+**CommaView는 FrogPilot에서 작동하나요?** FrogPilot, KisaPilot과 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)에서는 설정 중에 영상 전용을 선택할 수 있습니다. Live View는 카메라 영상에 CommaView 자체 오버레이를 표시하며 포크는 변경하지 않습니다.

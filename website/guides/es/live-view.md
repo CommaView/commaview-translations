@@ -6,10 +6,10 @@ order: 1
 kind: walkthrough
 lede: "**Live View** muestra en directo la cámara de carretera de tu comma, con la pantalla de conducción dibujada encima: la del comma four, la del comma 3X o la propia de CommaView. Llega directamente del comma por tu propia red, no por internet."
 parked: true
-updated: 2026-11-28
+updated: 2026-12-17
 needs:
   - title: "CommaView está configurado"
-    text: "CommaView en un teléfono Android, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
+    text: "CommaView en tu teléfono, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
   - title: "El coche está encendido"
     text: "openpilot solo envía vídeo en marcha. Con el coche apagado, Live View espera y empieza solo cuando arranca el coche."
   - title: "Una sola red"
@@ -27,14 +27,15 @@ steps:
   - id: controls
     title: "Conoce los controles bajo la imagen"
     body: |
-      Con el teléfono en vertical, los controles quedan bajo el vídeo:
+      En vertical, el vídeo ocupa todo el ancho disponible y los controles quedan debajo.
 
       - **Grabar** guarda este tramo del viaje. Consulta [Grabar un viaje](/es/guides/record).
-      - **Guardar** conserva los últimos 3 minutos y el minuto siguiente del viaje.
+      - **Guardar** conserva los últimos 3 minutos y el minuto siguiente del viaje. Puedes cambiar ambas duraciones en **Ajustes › Grabaciones**.
       - El selector de pantalla de conducción, con el nombre de la pantalla que muestra (**CommaView**, **comma 4**, **comma 3X**), pasa a la siguiente con cada toque. Consulta [Elegir la pantalla de conducción](/es/guides/overlays).
       - **Transmitir** emite lo que muestra Live View, una vez configurado. Consulta [Transmitir en vivo](/es/guides/go-live).
       - **Cámara int.** muestra la cámara del conductor en una esquina de la imagen.
-      - **Detalles** abre los datos y las tarjetas de Live View.
+      - **Detalles** abre los datos de Live View.
+      - En los iPhone y iPad compatibles, toca **Flotar** para ver Live View sobre otras apps en modo de imagen dentro de imagen.
 
       Lo que no cabe con el ancho y el tamaño de texto de tu teléfono va a **Más**. Nada se reduce ni se corta.
     screen: phone-live-view
@@ -52,7 +53,7 @@ steps:
   - id: details
     title: "Abre Detalles"
     body: |
-      Toca **Detalles**, o sube la hoja de la parte inferior de la pantalla. Muestra cómo va la transmisión, el vídeo, el entorno de ejecución, el software de tu comma y su dirección, si estás grabando o transmitiendo, y la tarjeta **Browser View**. Sus enlaces abren **Grabaciones** y los **Ajustes del dispositivo** de tu comma.
+      Toca **Detalles**, o sube la hoja de la parte inferior de la pantalla. Muestra cómo va la transmisión, el vídeo, el entorno de ejecución, el software de tu comma y su dirección y si estás transmitiendo. Toca la fila **Browser View** para abrir su hoja. Sus enlaces abren **Grabaciones** y los **Ajustes del dispositivo** de tu comma.
     screen: phone-live-view-details
     pins:
       - target: details
@@ -124,7 +125,7 @@ related: [navigation, overlays, record, browser-view, car-screens]
 
 ## Navegación en Live View
 
-Empieza un viaje desde **¿Adónde vas?** en Inicio y Live View te guía: la tarjeta de giros, las indicaciones por voz en tu idioma y, en la pantalla de conducción propia de CommaView, flechas pintadas en tu carril con el mapa fundido en la esquina del vídeo. Las rutas vienen de tu propia clave de Stadia Maps o Mapbox. [Navegar con CommaView](/es/guides/navigation) explica cada paso.
+Empieza un viaje desde **¿Adónde vas?** en Inicio y Live View te guía: el próximo giro, las indicaciones por voz en tu idioma y, en la pantalla de conducción propia de CommaView, flechas pintadas en tu carril con el mapa fundido en la esquina del vídeo. Las rutas vienen de tu propia clave de Stadia Maps o Mapbox. [Navegar con CommaView](/es/guides/navigation) explica cada paso.
 
 ## Seguridad
 

@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "A support bundle is a small zip of what the CommaView app saw on your phone, and what its runtime saw on your comma. It lets us find a problem without being in your car. It holds logs only: no video, no location."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Diagnostics on"
     text: "**Keep diagnostics on this phone**, on unless someone turned it off. Check it before the problem happens again."
@@ -28,9 +28,10 @@ steps:
     title: "Open Support & diagnostics"
     body: |
       In CommaView, tap **Settings** in the bar at the bottom. On a tablet or head unit it’s in the rail at the side. Tap **Support & diagnostics**, near the end, before About.
-    screen: support-settings
+    screen: settings-support-row
     pins:
-      - text: "**Support & diagnostics**."
+      - target: support-row
+        text: "**Support & diagnostics**."
   - id: keep-diagnostics
     title: "Keep diagnostics on this phone"
     body: |
@@ -50,7 +51,7 @@ steps:
     body: |
       On **Support & diagnostics**, tap **Report a problem or send an idea**.
 
-      Or start from the problem: where the app shows a failure, tap its **Report**; for a recording, choose **Send to CommaView…** in its **Recording actions**. Each opens the same sheet, with what’s relevant filled in.
+      Or start from the problem: where the app shows a failure, tap its **Report**; for a recording, choose **Send to…** › **CommaView** in its **Recording actions**. Each opens the same sheet, with what’s relevant filled in.
     screen: support-diagnostics
     pins:
       - target: report
@@ -58,7 +59,7 @@ steps:
   - id: send
     title: "Choose what goes, and send"
     body: |
-      Choose **Problem** and say what happened. Under **Attached**, leave **This phone’s diagnostics** and your comma’s logs on. **See** shows exactly what each one holds. Under the rows, the sheet lists what goes with every report: the app version, your phone’s model and Android version, and your comma’s driving software and setup.
+      Choose **Problem** and say what happened. Under **Attached**, leave **This phone’s diagnostics** and your comma’s logs on. **See** shows exactly what each one holds. Under the rows, the sheet lists what goes with every report: the app version, your phone’s model and Android or iOS version, and your comma’s driving software and setup.
 
       Tap **Send**: “Sending. It goes in the background and waits for a connection.”
     screen: support-send-feedback
@@ -72,7 +73,7 @@ steps:
   - id: save-file
     title: "Or save it as a file"
     body: |
-      Support asked for the file itself, or you’re not signed in? Tap **Save as a file** instead of Send. The app builds the same bundle, a small `.zip`, and opens Android’s share sheet. Send it wherever support asked for it: a direct message on Discord, an email, or a cloud drive link.
+      Support asked for the file itself, or you’re not signed in? Tap **Save as a file** instead of Send. The app builds the same bundle, a small `.zip`, and opens your phone’s share sheet. Send it wherever support asked for it: a direct message on Discord, an email, or a cloud drive link.
     screen: support-share-bug-report
     pins:
       - target: save-file
@@ -94,7 +95,7 @@ fixes:
   - q: "“The attachments come to more than the 25 MB a report can carry. Turn one off, or use Save as a file.”"
     a: "Turn off an attachment you don’t need, or tap **Save as a file** and send the file where support asks."
   - q: "Nothing happens when I tap Save as a file"
-    a: "Android has no app on this device that can take a file. That’s common on head units. [Send it](#step-send) to CommaView instead, or save it from a phone running CommaView."
+    a: "There’s no app on this device that can take a file. That’s common on Android head units. [Send it](#step-send) to CommaView instead, or save it from a phone running CommaView."
   - q: "“Couldn’t prepare the report. Check local storage and try again.”"
     a: "The app couldn’t write the bundle, usually because the device is short of storage. Free some space and try again."
 related: [setup-troubleshooting, comma-not-found, releases]
@@ -102,7 +103,7 @@ related: [setup-troubleshooting, comma-not-found, releases]
 
 ## What’s in a support bundle
 
-- **This phone’s diagnostics.** CommaView’s diagnostic logs and counters from this phone: the video stream, drawing, connection and recording errors, with the app version and the phone’s model and Android version. With Navigation, also how many place searches of each kind worked or failed, never what you searched for.
+- **This phone’s diagnostics.** CommaView’s diagnostic logs and counters from this phone: the video stream, drawing, connection and recording errors, with the app version and the phone’s model and Android or iOS version. With Navigation, also how many place searches of each kind worked or failed, never what you searched for.
 - **Your comma’s logs.** With your comma’s row on: the CommaView runtime’s logs, counters and settings, which openpilot processes stopped and why, and out-of-memory lines from the comma’s kernel.
 - **Never in a bundle.** No video, no GPS location, no VIN and no raw drive telemetry: a recording you send goes beside the bundle, not in it. An up-to-date comma runtime removes GPS coordinates, VINs, Wi‑Fi names, public IP addresses, tokens and the full dongle ID before it sends its logs.
 - **Only when you send.** A bundle leaves your phone only when you tap Send or Save as a file. A file you save goes only where you send it. Local IP addresses, session IDs and version details can remain, so share a bundle only with people you trust.

@@ -1,18 +1,18 @@
 ---
-title: "Passer en direct sur YouTube ou un autre serveur"
-description: "Diffusez ce que montre Live View, la route et son écran de conduite, sur votre chaîne YouTube ou tout serveur RTMP, en 720p ou 1080p. Configurez une fois, puis passez en direct depuis Live View."
+title: "Passer en direct sur YouTube, X, Twitch, Kick, Facebook ou un autre serveur"
+description: "Diffusez ce que montre Live View, la route et son écran de conduite, sur YouTube, X, Twitch, Kick, Facebook ou tout serveur RTMP, en 720p ou 1080p. Configurez une fois, puis passez en direct depuis Live View."
 topic: screens
 order: 5
 kind: walkthrough
-lede: "**Passer en direct** diffuse ce que montre Live View, la route et son écran de conduite, de votre téléphone vers votre chaîne YouTube ou tout serveur RTMP, en 720p ou 1080p. Configurez-le une fois dans Paramètres, puis lancez-le depuis Live View."
+lede: "**Passer en direct** diffuse ce que montre Live View, la route et son écran de conduite, de votre téléphone vers YouTube, X, Twitch, Kick, Facebook ou tout serveur RTMP, en 720p ou 1080p. Configurez-le une fois dans Paramètres, puis lancez-le depuis Live View."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View fonctionne"
-    text: "CommaView sur un téléphone Android, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
+    text: "CommaView sur votre téléphone Android, iPhone ou iPad, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
   - title: "Une destination"
-    text: "Une chaîne YouTube avec laquelle se connecter, ou une clé de flux de YouTube Studio ou d'un autre serveur RTMP."
+    text: "Connectez-vous avec YouTube ou obtenez une clé de flux auprès de YouTube, X, Twitch, Kick, Facebook ou d’un autre serveur RTMP."
   - title: "Internet sur le téléphone"
     text: "Quand le Wi‑Fi du comma n'a pas Internet, la diffusion utilise les données mobiles de votre téléphone : environ 1,4 GB par heure en 720p."
 howItWorks:
@@ -21,14 +21,14 @@ howItWorks:
   - title: "Votre téléphone"
     text: "Diffuse ce que dessine Live View : 20 images par seconde, 720p ou 1080p."
     edge: "Internet"
-  - title: "YouTube ou votre serveur"
+  - title: "YouTube, X, Twitch, Kick, Facebook ou votre serveur"
     text: "Le montre à qui vous laissez regarder."
 steps:
   - id: settings
     title: "Ouvrir Paramètres › Diffusion en direct"
     body: |
       Ouvrez **Paramètres** et touchez **Diffusion en direct**. Tant que vous ne l'avez pas configurée, sa ligne indique **Configurer**.
-    screen: support-settings
+    screen: settings-streaming-row
     pins:
       - target: live-streaming-row
         text: "**Diffusion en direct**."
@@ -45,7 +45,12 @@ steps:
         note: "Les pages de connexion de Google ne sont pas illustrées."
       - label: "Une clé de flux ou un serveur"
         body: |
-          Touchez **Utiliser une clé de flux** (ou **Configurer la destination**), choisissez la **Plateforme**, **YouTube** ou **Autre serveur**, et collez la clé de flux. Pour YouTube : dans YouTube Studio, Créer › Passer au direct › Diffusion, copiez la clé de flux, et activez-y le démarrage automatique pour que chaque diffusion démarre à l'arrivée de la vidéo. Pour un autre serveur, collez aussi son adresse `rtmp://` ou `rtmps://`. Touchez **Enregistrer la destination**.
+          Touchez **Utiliser une clé de flux** (ou **Configurer la destination**), choisissez la **Plateforme**, **YouTube**, **X**, **Twitch**, **Kick**, **Facebook** ou **Autre serveur**, et collez la clé de flux. Pour YouTube : dans YouTube Studio, Créer › Passer au direct › Diffusion, copiez la clé de flux, et activez-y le démarrage automatique pour que chaque diffusion démarre à l'arrivée de la vidéo. Pour un autre serveur, collez aussi son adresse `rtmp://` ou `rtmps://`. Touchez **Enregistrer la destination**.
+
+          - **X** — Copiez l’URL RTMPS et la clé de flux de la même source dans Media Studio Producer. Démarrez chaque diffusion dans Media Studio Producer une fois En direct en cours.
+          - **Twitch** — Sur Twitch, Tableau de bord des créateurs › Paramètres › Stream, puis copiez votre clé de stream principale. Twitch passe en direct à l'arrivée du flux.
+          - **Kick** — Dans le Creator Dashboard, copiez la Stream URL et la clé affichée à côté. Kick passe en direct à l'arrivée du flux.
+          - **Facebook** — Dans Live Producer de Facebook, choisissez le logiciel de streaming, activez une clé de stream permanente et copiez-la. Sans cela, la clé change après chaque diffusion. Passez en direct dans Live Producer de Facebook une fois le flux arrivé.
         screen: settings-live-streaming-destination
         pins:
           - target: platform
@@ -58,7 +63,7 @@ steps:
   - id: choices
     title: "Vérifier qui peut regarder, la qualité et le son"
     body: |
-      - **Qui peut regarder** (connecté à YouTube) : **Publique**, **Non répertoriée** ou **Privée**. Par défaut **Non répertoriée**. Avec une clé de flux, choisissez-le dans YouTube Studio. Toute personne qui regarde voit où vous roulez.
+      - **Qui peut regarder** (connecté à YouTube) : **Publique**, **Non répertoriée** ou **Privée**. Par défaut **Non répertoriée**. Avec une clé de flux YouTube, choisissez-le dans YouTube Studio. Toute personne qui regarde voit où vous roulez. Sur X, Twitch ou Kick, tout le monde peut regarder. Choisissez qui peut regarder dans Live Producer avant d'y passer en direct.
       - **Titre et description** (connecté à YouTube) : le nom de chaque diffusion, avec des puces pour la date, la voiture et plus.
       - **Qualité** : 720p ou 1080p, avec à peu près les données mobiles consommées par heure pour chacune.
       - **Son** : désactivé sauf si vous choisissez le micro de votre comma ou celui de ce téléphone. Tout le monde dans la voiture est entendu, passagers compris. Il ne va que dans votre diffusion et vos copies en direct, jamais à CommaView.
@@ -93,8 +98,8 @@ steps:
   - id: stop
     title: "Arrêter la diffusion une fois garé"
     body: |
-      Touchez à nouveau **En direct** pour arrêter. La diffusion s'arrête aussi quand vous quittez Live View, avec **Arrêter** dans sa notification, et toute seule une minute après l'arrêt de sa vidéo. Elle continue quand vous changez d'application ou verrouillez le téléphone.
-check: "**En direct** dans Live View affiche un minuteur qui défile dans les couleurs du direct, les Détails indiquent **Diffusion**, et votre diffusion se lit sur YouTube ou votre serveur."
+      Touchez à nouveau **En direct** pour arrêter. La diffusion s'arrête aussi quand vous quittez Live View, et toute seule une minute après l'arrêt de sa vidéo. Sur Android, elle continue quand vous changez d'application ou verrouillez le téléphone, et sa notification propose **Arrêter**. Sur iPhone et iPad, activez d'abord **Continuer écran éteint** dans Paramètres › Diffusion en direct : CommaView utilise alors la position du téléphone pendant la diffusion, et continue ainsi de fonctionner écran éteint ou avec une autre application au premier plan.
+check: "**En direct** dans Live View affiche un minuteur qui défile dans les couleurs du direct, les Détails indiquent **Diffusion**, et votre diffusion se lit sur YouTube, X, Twitch, Kick, Facebook ou votre serveur."
 fixes:
   - q: "Il n'y a pas d'En direct dans Live View"
     a: "La diffusion en direct n'est pas encore configurée : les Détails indiquent **Configurez la diffusion en direct dans Paramètres pour passer en direct d'ici**. Ou il est dans **Plus**, quand les commandes ne tiennent pas toutes."
@@ -102,6 +107,8 @@ fixes:
     a: "Le direct n'a nulle part où diffuser. Connectez-vous avec YouTube, ou ajoutez une clé de flux, dans **Paramètres › Diffusion en direct**."
   - q: "La diffusion YouTube ne démarre pas avec une clé de flux"
     a: "Avec une clé de flux, démarrez chaque diffusion avec Passer au direct dans YouTube Studio, ou activez-y le démarrage automatique. Connecté avec YouTube, elle démarre toute seule."
+  - q: "La diffusion sur X ou Facebook ne démarre pas"
+    a: "Démarrez chaque diffusion dans Media Studio Producer une fois En direct en cours. Passez en direct dans Live Producer de Facebook une fois le flux arrivé."
   - q: "« Cette clé contient un espace »"
     a: "Copiez à nouveau la clé depuis votre service de diffusion et collez-la."
   - q: "« Pas de son : Browser View tourne sans »"
@@ -114,7 +121,7 @@ blogPost: commaview-0-0-165-go-live-send-to-commaview
 
 ## Garder une copie de chaque diffusion
 
-**Paramètres › Enregistrements › Garder chaque diffusion en direct** garde un MP4 de chaque direct dans Enregistrements, tel qu'il a été envoyé, à la qualité de la diffusion. Il reste sur votre téléphone. Voyez [Garder une copie en direct](/fr/guides/live-copy).
+**Paramètres › Enregistrement › Garder chaque diffusion en direct** garde un MP4 de chaque direct dans Enregistrements, tel qu'il a été envoyé, à la qualité de la diffusion. Il reste sur votre téléphone. Voyez [Garder une copie en direct](/fr/guides/live-copy).
 
 ## Ce qui est dans la diffusion, et ce qui n'y est pas
 

@@ -4,9 +4,9 @@ description: "Compartilhe uma reprodução ou uma cópia ao vivo em Gravações,
 topic: recordings
 order: 3
 kind: walkthrough
-lede: "Cada gravação no seu celular é um MP4 que você pode compartilhar, salvar nos seus arquivos ou abrir em outro app, pelo menu **Ações da gravação** em Gravações. **Exportar viagem inteira…** também copia do seu comma para o celular o vídeo da via de uma viagem inteira, como o comma gravou."
+lede: "Cada gravação no seu celular é um MP4 que você pode compartilhar, salvar nos seus arquivos ou abrir em outro app, pelo menu **Ações da gravação** › **Salvar ou compartilhar…** em Gravações. **Exportar viagem inteira…** também copia do seu comma para o celular o vídeo da via de uma viagem inteira, como o comma gravou."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Uma gravação no seu celular"
     text: "Uma reprodução ou uma cópia ao vivo em Gravações. Ainda não? [Gravar uma viagem](/pt-br/guides/record) ou [gravar uma cópia ao vivo](/pt-br/guides/live-copy)."
@@ -24,6 +24,7 @@ steps:
         text: "Uma cópia ao vivo, marcada como **Cópia ao vivo**."
       - target: filter
         text: "**Filtrar**: **Prontas** mostra só as viagens com um vídeo para compartilhar."
+    note: "Se a criação de uma reprodução pausar em segundo plano no iPhone ou iPad, abra o CommaView novamente e toque em **Retomar** na linha da reprodução na fila. A renderização recomeça com o vídeo já baixado."
   - id: actions
     title: "Abra Ações da gravação"
     body: |
@@ -33,27 +34,35 @@ steps:
       - target: more
         text: "**Ações da gravação**."
       - text: "**Tela cheia** reproduz ocupando a tela."
+  - id: save-or-share
+    title: "Salvar ou compartilhar…"
+    body: |
+      Toque em **Salvar ou compartilhar…**.
+    screen: recordings-watch-menu
+    pins:
+      - target: save-or-share
+        text: "**Salvar ou compartilhar…**"
+      - target: send
+        text: "**Enviar para…** › **CommaView** · [Enviar um pacote de suporte](/pt-br/guides/support-bundle)"
   - id: share
     title: "Compartilhe ou abra em outro app"
     body: |
-      **Compartilhar** entrega o vídeo ao menu de compartilhamento do Android, onde você pode enviá-lo ou salvá-lo nos seus arquivos. **Abrir em outro app** reproduz em outro player de vídeo.
+      **Compartilhar** entrega o vídeo ao menu de compartilhamento do celular, onde você pode enviá-lo ou salvá-lo nos seus arquivos. **Abrir em outro app** reproduz em outro player de vídeo; no iPhone e no iPad, também abre o menu de compartilhamento, com os apps que podem abrir o vídeo.
 
-      **Arquivos**, quando uma viagem tem vários, lista cada arquivo para compartilhar separadamente, como cada parte de uma viagem inteira longa.
-    screen: recordings-watch-menu
+      **Detalhes** › **Arquivos**, quando uma viagem tem vários, lista cada arquivo para compartilhar separadamente, como cada parte de uma viagem inteira longa.
+    screen: recordings-save-or-share
     pins:
       - target: share
-        text: "**Compartilhar**: o menu de compartilhamento do Android."
+        text: "**Compartilhar**: o menu de compartilhamento do celular."
       - target: open-in
         text: "**Abrir em outro app**."
-      - target: send
-        text: "**Enviar ao CommaView…** envia ao CommaView um problema com esta viagem: [Enviar um pacote de suporte](/pt-br/guides/support-bundle)."
-    note: "O menu de compartilhamento do Android não aparece na imagem: ele é do Android e muda de celular para celular."
+    note: "O menu de compartilhamento não aparece na imagem: ele é do Android ou do iOS e muda de celular para celular."
     warn: "Um vídeo pode mostrar mais que a via: onde e quando você dirigiu, placas, rostos e lugares, e a câmera do motorista em uma cópia ao vivo feita com Câm. int. ativada. Confira antes de compartilhar."
   - id: export
     title: "Exporte uma viagem inteira"
     body: |
-      Para uma viagem que seu comma gravou, **Ações da gravação** tem **Exportar viagem inteira…**. Ele copia a câmera da via do comma da viagem inteira para um só MP4 no seu celular, exatamente como o comma gravou. Não tem HUD: **Gerar reprodução** desenha a tela de condução sobre as partes que você gravou.
-    screen: recordings-watch-menu
+      Para uma viagem que seu comma gravou, **Ações da gravação** › **Salvar ou compartilhar…** tem **Exportar viagem inteira…**. Ele copia a câmera da via do comma da viagem inteira para um só MP4 no seu celular, exatamente como o comma gravou. Não tem HUD: **Gerar reprodução** desenha a tela de condução sobre as partes que você gravou.
+    screen: recordings-save-or-share
     pins:
       - target: export-drive
         text: "**Exportar viagem inteira…**"
@@ -77,9 +86,9 @@ steps:
     pins:
       - text: "A linha **Viagem inteira**, com o título de quando a viagem começou."
     note: "Uma viagem com mais de cerca de 45 minutos de vídeo da via é salva em partes de 3,5 GB: **Arquivos** lista cada uma."
-check: "O menu de compartilhamento do Android abre com o vídeo. Para uma viagem inteira, a linha dela roda, e o dado **Salva** da tela de reprodução mostra **A viagem inteira · neste celular**."
+check: "O menu de compartilhamento do celular abre com o vídeo. Para uma viagem inteira, a linha dela roda, e o dado **Salva** da tela de reprodução mostra **A viagem inteira · neste celular**."
 fixes:
-  - q: "**Exportar viagem inteira…** não está no menu"
+  - q: "**Exportar viagem inteira…** não está em **Salvar ou compartilhar…**"
     a: "Ele aparece para uma viagem que seu comma gravou, enquanto esse comma está emparelhado com este celular e o runtime dele lista as viagens. [Atualize o runtime do comma](/pt-br/guides/update-runtime) se ele for mais antigo. Uma cópia ao vivo não tem uma viagem do comma para exportar."
   - q: "**Exportar viagem inteira…** está acinzentado: “Já exportada”, “Sendo exportada” ou “A cópia parou: Tentar salvar de novo na linha dela”"
     a: "A viagem já foi exportada, ou a exportação está a caminho. Se ela parou, abra a linha **Viagem inteira** e escolha **Tentar salvar de novo** no menu dela."
@@ -100,7 +109,7 @@ related: [record, live-copy, support-bundle]
 
 ## Compartilhar várias de uma vez
 
-Toque e segure uma viagem para selecioná-la, depois toque em outras para adicioná-las. A barra de baixo diz quantas estão selecionadas. O menu **Mais** dela tem **Compartilhar**, que entrega todos os vídeos selecionados juntos ao menu de compartilhamento do Android, e a barra tem **Excluir**. Uma viagem que ainda não tem vídeo no seu celular fica de fora, e a ação diz quantas inclui.
+Toque e segure uma viagem para selecioná-la, depois toque em outras para adicioná-las. A barra de baixo diz quantas estão selecionadas. O menu **Mais** dela tem **Compartilhar**, que entrega todos os vídeos selecionados juntos ao menu de compartilhamento do celular, e a barra tem **Excluir**. Uma viagem que ainda não tem vídeo no seu celular fica de fora, e a ação diz quantas inclui.
 
 ## Buscar viagens novas automaticamente
 
@@ -108,4 +117,4 @@ Toque e segure uma viagem para selecioná-la, depois toque em outras para adicio
 
 ## Para onde vão
 
-Os arquivos compartilhados vão só para onde você os envia. As gravações ficam no seu celular, e o backup do Android e a transferência para um celular novo as deixam de fora.
+Os arquivos compartilhados vão só para onde você os envia. As gravações ficam no seu celular. No Android, o backup e a transferência para um celular novo as deixam de fora. No iPhone e no iPad, elas fazem parte do seu backup do iCloud ou do computador, a menos que você o desative para o CommaView, aparecem no app Arquivos, e cada reprodução que você cria também é salva no app Fotos, se você permitir.

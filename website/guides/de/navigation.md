@@ -1,13 +1,13 @@
 ---
 title: "Mit CommaView navigieren"
-description: "Routen mit Ihrem eigenen Schlüssel für Stadia Maps oder Mapbox, Abbiegekarte, Sprachansagen und Winkel auf der Spur in Live View, und der Ort an die eigene Navigation Ihres comma."
+description: "Routen mit Ihrem eigenen Schlüssel für Stadia Maps oder Mapbox, Abbiegehinweis, Sprachansagen und Winkel auf der Spur in Live View, und der Ort an die eigene Navigation Ihres comma."
 topic: navigation
 order: 1
 kind: walkthrough
-lede: "**Navigation** führt Sie in Live View zu einem Ort. Suchen Sie ihn auf der Startseite mit **Wohin?** oder teilen Sie ihn aus Google Maps oder Apple Maps, wählen Sie eine Route und tippen Sie auf **Start**. Folgen Sie dann der Abbiegekarte, den Sprachansagen in Ihrer Sprache und den Winkeln, die CommaView auf Ihre Spur malt, mit der Karte in der Ecke des Videos. Routen kommen von Stadia Maps, oder von Mapbox mit Live-Verkehr, mit Ihrem eigenen Schlüssel, verschlüsselt auf Ihrem Handy. **An comma senden** übergibt den Ort an die eigene Navigation Ihres Forks. Die Führung ist nur eine Anzeige und steuert nie das Auto."
+lede: "**Navigation** führt Sie in Live View zu einem Ort. Suchen Sie ihn auf der Startseite mit **Wohin?** oder teilen Sie ihn aus Google Maps oder Apple Maps, wählen Sie eine Route und tippen Sie auf **Start**. Folgen Sie dann dem nächsten Abbiegehinweis, den Sprachansagen in Ihrer Sprache und den Winkeln, die CommaView auf Ihre Spur malt, mit der Karte neben dem Video oder in dessen Ecke. Routen kommen von Stadia Maps, oder von Mapbox mit Live-Verkehr, mit Ihrem eigenen Schlüssel, verschlüsselt auf Ihrem Handy. **An comma senden** übergibt den Ort an die eigene Navigation Ihres Forks. Die Führung ist nur eine Anzeige und steuert nie das Auto."
 appVersion: "0.0.167"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-13
 needs:
   - title: "Angemeldet"
     text: "CommaView 0.0.167 oder neuer, angemeldet mit Ihrem Beta-Konto. Abgemeldet wird Navigation nicht angeboten."
@@ -19,12 +19,12 @@ needs:
     text: "Für Suchen und Routen. Sie laufen über mobile Daten, wenn das WLAN des comma kein Internet hat."
 howItWorks:
   - title: "Wohin?"
-    text: "Findet Orte in der Nähe Ihres comma, aus den Daten von OpenStreetMap (Photon)."
+    text: "Die Standardsuche nutzt Photon in der Nähe Ihres comma. Ist **Mapbox-Navigation** eingeschaltet, geht die Suche an Mapbox Search Box."
     edge: "Ihr Schlüssel"
   - title: "Stadia Maps oder Mapbox"
     text: "Plant die Routen, angefragt von Ihrem Handy mit Ihrem Schlüssel: die von Mapbox mit Live-Verkehr. Nichts läuft über CommaView."
   - title: "Live View"
-    text: "Führt Sie ab der Position Ihres comma: Abbiegekarte, Winkel auf Ihrer Spur, Karte und Sprachansagen."
+    text: "Führt Sie ab der Position Ihres comma: Abbiegehinweis, Winkel auf Ihrer Spur, Karte und Sprachansagen."
 steps:
   - id: open
     title: "Karten & Navigation öffnen"
@@ -37,7 +37,7 @@ steps:
   - id: get-key
     title: "Stadia Maps oder Mapbox wählen und einen Schlüssel holen"
     body: |
-      Unter **Routenplanung** legt **Routen von** fest, wer Ihre Routen plant: **Stadia Maps** („OpenStreetMap-Routen, wie bisher“) oder **Mapbox** („Live-Verkehr, mit Ihrem eigenen Mapbox-Token“). Beide brauchen einen Schlüssel aus Ihrem eigenen Konto.
+      Verwenden Sie Ihren eigenen Stadia Maps-Schlüssel oder Ihr Mapbox-Token. Wenn Sie **Mapbox-Navigation** sehen, beginnen Sie dort mit der Einrichtung von Mapbox. Andernfalls wählen Sie unter **Routen von** **Mapbox**.
     tabs:
       - label: "Stadia Maps"
         body: |
@@ -53,9 +53,12 @@ steps:
         note: "Die Website von Stadia ist nicht abgebildet: Sie gehört Stadia. Ihr Dashboard zeigt Nutzung, Tarif und Limits Ihres Schlüssels."
       - label: "Mapbox"
         body: |
-          Wählen Sie **Mapbox** unter **Routen von**. Tippen Sie auf **Mapbox-Token holen**: Registrieren Sie sich bei mapbox.com und kopieren Sie dann ein Token aus Ihrem Mapbox-Konto. Ein **Öffentliches Token (pk.)** ist für Routen hier und für die Navigation von openpilot und carrot auf Ihrem comma. Ein **Geheimes Token (sk.)** ist für die Navigation von StarPilot auf Ihrem comma. Seine Bereiche müssen Directions enthalten.
+          Kopieren Sie ein öffentliches Token von account.mapbox.com. Ein **Öffentliches Token (pk.)** ist für Routen hier und für die Navigation von openpilot und carrot auf Ihrem comma. Nur die Navigation von StarPilot auf Ihrem comma braucht das optionale geheime Token (sk.). Seine Bereiche müssen Directions enthalten.
         screen: settings-maps-navigation-mapbox
-        note: "Bis Sie ein Mapbox-Token hinzufügen, kommen Routen von Stadia Maps. **Ihr Mapbox-Konto** öffnet account.mapbox.com, für Tokens, Nutzung und Abrechnung."
+        pins:
+          - target: get-token
+            text: "**Mapbox-Token holen**"
+        note: "**Ihr Mapbox-Konto** öffnet account.mapbox.com, für Tokens, Nutzung und Abrechnung."
   - id: add-key
     title: "Einfügen, dann „Prüfen und speichern“"
     body: |
@@ -75,15 +78,22 @@ steps:
             text: "**Prüfen und speichern**."
       - label: "Mapbox"
         body: |
-          Tippen Sie neben **Öffentliches Token (pk.)** oder **Geheimes Token (sk.)** auf **Hinzufügen**, fügen Sie es ein und lassen Sie es prüfen: „Mapbox hat Ihren Schlüssel akzeptiert.“ Ein öffentliches Token im Feld des geheimen, oder umgekehrt, wird abgelehnt, bevor etwas gesendet wird.
+          Tippen Sie neben **Mapbox-Navigation** oder neben **Mapbox-Token** / **Öffentliches Token (pk.)** auf **Hinzufügen**. Tippen Sie für das öffentliche Token auf **Einfügen** und dann auf **Prüfen und speichern**. Bei Aktivierung erhält Mapbox über Ihr Konto Suchanfragen, Ihren ungefähren Standort, Routen und Kartenanfragen. Wenn der Schalter sichtbar ist und Sie zustimmen, schalten Sie nach dem Speichern **Mapbox-Navigation** ein.
         screen: mapbox-token-dialog
-    note: "„Nur auf diesem Handy, verschlüsselt. Wird vor dem Speichern mit einer kurzen Route geprüft.“ Ihre Schlüssel sind nie in einem Support-Paket oder einem Absturzbericht und gehen nie an CommaView."
+        pins:
+          - target: token-field
+            text: "**Öffentliches Token (pk.)**"
+          - target: paste
+            text: "**Einfügen**"
+          - target: check-and-save
+            text: "**Prüfen und speichern**"
+    note: "Ihre Schlüssel sind nie in einem Support-Paket oder einem Absturzbericht und gehen nie an CommaView."
   - id: where-to
     title: "Auf der Startseite auf „Wohin?“ tippen"
     body: |
       Tippen Sie im Stand auf der Startseite unter der Karte Ihres comma auf **Wohin?**. Geben Sie einen Ort oder eine Adresse ein, oder tippen Sie aufs Mikrofon, um ihn zu sagen, in der Sprache der App: „bring mich zur Arbeit“ funktioniert, und „take me to work“ ebenso. Haben Sie sie gespeichert, sind **Zuhause** und **Arbeit** auf der Karte nur ein Tippen entfernt.
 
-      Schon in Google Maps oder Apple Maps gefunden? Teilen Sie ihn und wählen Sie **Mit CommaView navigieren**: Seine Routenvorschau öffnet sich auf der Startseite.
+      Schon in Google Maps oder Apple Maps gefunden? Teilen Sie ihn und wählen Sie **Mit CommaView navigieren** (auf iPhone und iPad **CommaView**): Seine Routenvorschau öffnet sich auf der Startseite.
     screen: home-where-to
     clip: navigation-search
     pins:
@@ -97,6 +107,8 @@ steps:
     title: "Den Ort wählen"
     body: |
       Die Ergebnisse liegen in der Nähe Ihres comma, jedes mit Adresse und Entfernung, danach Ihre gespeicherten und letzten Orte. Tippen Sie auf den gewünschten.
+
+      Schalten Sie **Mapbox-Navigation** ein, um Treffer auf der Karte zu sehen und nach **Jetzt geöffnet** zu filtern. Nur Ihre Suchbegriffe werden gespeichert. Wählen Sie jedes Mal einen Treffer. Diese Ergebnisse können nicht an Ihr comma gesendet werden.
     screen: navigation-search
     pins:
       - target: search-field
@@ -109,7 +121,7 @@ steps:
     body: |
       Die Routenvorschau zeigt die Route auf einer Karte, Fahrzeit, Entfernung und Ankunftszeit. Jede Route hat einen Chip: **Schnellste**, **Route 2** und so weiter. Tippen Sie auf **Start**: Die Führung beginnt und Live View öffnet sich.
 
-      **Als Zuhause speichern** und **Als Arbeit speichern** behalten den Ort für ein Tippen auf der Startseite.
+      Bei der Standardsuche: **Als Zuhause speichern** und **Als Arbeit speichern** behalten den Ort für ein Tippen auf der Startseite. Bei Mapbox-Treffern speichern diese Tasten nur die Suchbegriffe. Wählen Sie beim nächsten Mal erneut einen Treffer.
     screen: navigation-route-preview
     pins:
       - target: routes
@@ -121,7 +133,15 @@ steps:
   - id: follow
     title: "In Live View folgen"
     body: |
-      Die Abbiegekarte zeigt das nächste Abbiegen: den Pfeil, die Entfernung, die Anweisung und den Schritt danach, sowie die Ankunftszeit. Etwa 20 Sekunden vor jedem Abbiegen kommt eine Sprachansage, eine weitere kurz davor und eine bei der Ankunft, in der Sprache der App und in Ihren Entfernungseinheiten.
+      Oben auf der Karte sehen Sie Pfeil, Entfernung und Straße für das nächste Abbiegen. Unten stehen Ankunftszeit, Restzeit und Reststrecke neben den runden Tasten für den Lautsprecher und **Fahrt beenden**. In kleinen Bereichen steht der Hinweis in einer Zeile und die Reststrecke entfällt. Etwa 20 Sekunden vor jedem Abbiegen kommt eine Sprachansage, eine weitere kurz davor und eine bei der Ankunft, in der Sprache der App und in Ihren Entfernungseinheiten.
+
+      Tippen Sie auf die Standardkarte, um die ganze blaue Route zu sehen. Ein Pin markiert das Ziel, wenn es im Bild liegt. Mit **Zentrieren** oder nach zehn Sekunden folgt die Karte wieder dem blau umrandeten Auto.
+
+      Auf der Mapbox-Karte markieren orangegelbe Abschnitte langsameren Verkehr. Tippen Sie auf die Verzögerung für Verkehrsdaten und die aktuelle Schätzung. Fehlende Daten bedeuten keine freie Fahrt.
+
+      Kurz vor dem Ziel zeigt **Parken** oder **Laden** nummerierte Orte auf der Karte. Jede Suche kann bis zu sieben Anfragen über Ihr Mapbox-Konto auslösen. Vergleichen Sie die Fahrzeit zum jeweiligen Ort und den Fußweg von dort zum ursprünglichen Ziel. Die Luftlinie ist gesondert gekennzeichnet. Prüfen Sie selbst, ob Plätze frei sind und der Stecker passt.
+
+      Wählen Sie einen Ort und bestätigen Sie **Route nach …**, um das Fahrziel in der App zu ändern. **Nach dem Parken** zeigt das ursprüngliche Ziel. Mit **Rückgängig** kehren Sie während der Führung dorthin zurück. Die App speichert das Zwischenziel nicht und sendet es auch nicht ans comma.
 
       In der eigenen Fahransicht von CommaView wird die Route in die Straße selbst gezeichnet: Winkel auf Ihrer Spur und quer über die Ausfahrt der Abbiegung, mit der Karte in die Ecke des Videos eingeblendet.
 
@@ -140,33 +160,33 @@ steps:
             text: "Die Abbiegekarte."
       - label: "Handy"
         body: |
-          Hochkant liegen Abbiegekarte und Karte unter dem Video.
+          Im Hochformat liegt die Karte unter dem Video, der nächste Abbiegehinweis darüber auf der Karte.
         screen: phone-live-view-navigation
         pins:
           - target: turn-card
-            text: "Die Abbiegekarte."
+            text: "Der nächste Abbiegehinweis."
           - target: end
-            text: "**Navigation beenden**."
+            text: "**Fahrt beenden**"
           - target: mute
             text: "**Sprachansage stummschalten**."
           - target: map-button
             text: "**Karte** blendet die Karte für die Fahrt aus und wieder ein."
       - label: "Bildschirm im Auto"
         body: |
-          Auf einem Infotainment mit Platz neben dem Video liegen Karte und Abbiegekarte dort in einem eigenen Bereich. Wo kein Platz ist, blendet die CommaView-Ansicht die Karte in die Ecke des Videos ein. Ziehen Sie den Trenner, um die Breite des Bereichs zu ändern.
+          Bei genügend Platz erscheint die Karte mit dem nächsten Abbiegehinweis in einem eigenen Bereich neben dem Video. Wo kein Platz ist, blendet die CommaView-Ansicht die Karte in die Ecke des Videos ein. Ziehen Sie den Trenner, um die Breite des Bereichs zu ändern.
         screen: car-live-view-navigation
         pins:
           - target: turn-card
-            text: "Die Abbiegekarte."
+            text: "Der nächste Abbiegehinweis."
           - target: divider
             text: "Der Trenner, um die Breite der Karte zu ändern."
           - target: map-button
             text: "**Karte**."
-    warn: "Richten Sie die Fahrt im Stand ein. Tippen Sie während der Fahrt nicht in CommaView herum: Abbiegekarte und Stimme sind dafür da, dass Sie es nicht müssen, und die Warnungen von openpilot und Ihrem Auto haben Vorrang."
+    warn: "Richten Sie die Fahrt im Stand ein. Tippen Sie während der Fahrt nicht in CommaView herum: Abbiegehinweis und Stimme sind dafür da, dass Sie es nicht müssen, und die Warnungen von openpilot und Ihrem Auto haben Vorrang."
   - id: send
     title: "Den Ort an Ihr comma senden, wenn Ihr Fork einen annimmt"
     body: |
-      Unter **Start** bietet die Routenvorschau **An comma senden** für Forks an, deren eigene Navigation ein Ziel annimmt: StarPilot, carrotpilot und die Navigation (Alpha) von openpilot, mit der von sunnypilot darauf aufbauend. Andere Forks zeigen es nicht.
+      Unter **Start** bietet die Routenvorschau **An comma senden** für Forks an, deren eigene Navigation ein Ziel annimmt: StarPilot, carrotpilot und die Navigation (Alpha) von openpilot, mit der von sunnypilot darauf aufbauend. Andere Forks zeigen es nicht. Temporäre Mapbox-Treffer lassen sich auch automatisch nicht senden.
 
       Tippen Sie darauf. CommaView fragt zuerst und sagt, was der Fork mit seinen aktuellen Einstellungen am Fahren ändert, etwa vor Kurven abbremsen. Tippen Sie auf **Senden**: „An Ihren comma gesendet. StarPilot plant dort seine eigene Route.“ Der Fork plant mit seinem eigenen Dienst, seine Route kann also von der von CommaView abweichen. **Vom comma entfernen** nimmt das Ziel wieder herunter, und das Beenden der Fahrt entfernt es ebenfalls.
 
@@ -175,7 +195,7 @@ steps:
     pins:
       - target: send
         text: "**Senden**."
-    note: "**Jede Fahrt an dieses comma senden**, unter „An comma senden“, sendet jede Fahrt, wenn Sie auf „Start“ tippen. Es pausiert von selbst, wenn sich die Fahreinstellungen des Forks ändern, bis Sie erneut zustimmen."
+    note: "**Jede Fahrt an dieses comma senden**, unter „An comma senden“, sendet unterstützte Ziele, wenn Sie auf „Start“ tippen. Es pausiert von selbst, wenn sich die Fahreinstellungen des Forks ändern, bis Sie erneut zustimmen."
 check: "Unter **Karten & Navigation** erscheint Ihr Schlüssel maskiert, und die Routenvorschau meldet **Routen von Stadia Maps** oder **Routing von Mapbox**, dann **Die Führung ist nur Anzeige und steuert nie das Auto.**"
 fixes:
   - q: "„Fügen Sie Ihren eigenen Stadia-Maps- oder Mapbox-Schlüssel hinzu, um Routen zu erhalten: Einstellungen › Karten & Navigation.“"
@@ -197,19 +217,19 @@ fixes:
   - q: "„Ihr Mapbox-Schlüssel ist über seinem Limit (429)“"
     a: "Er hat zu oft angefragt, oder das Kontingent des Kontos ist aufgebraucht. Prüfen Sie es auf account.mapbox.com."
   - q: "„StarPilot braucht ein geheimes Mapbox-Token (sk.).“"
-    a: "Die Navigation von StarPilot liest ein geheimes Token. Fügen Sie unter Einstellungen › Karten & Navigation eines bei **Geheimes Token (sk.)** hinzu und tippen Sie dann erneut auf **Ihren Mapbox-Schlüssel senden**."
+    a: "Tippen Sie unter Einstellungen › Karten & Navigation neben **Mapbox-Token** auf **Ändern**. Tragen Sie das Token unter **Geheimes Token (sk.), optional** ein, tippen Sie auf **Prüfen und speichern** und dann erneut auf **Ihren Mapbox-Schlüssel senden**."
   - q: "„Ihr Mapbox-Schlüssel ist auf Ihrem comma. Starten Sie den comma neu, um ihn zu nutzen.“"
     a: "Der Fork liest den Schlüssel beim Start. Starten Sie das comma im Stand neu und senden Sie den Ort dann erneut."
   - q: "Auf der Startseite gibt es kein **Wohin?**"
     a: "Navigation gibt es ab CommaView 0.0.167 für angemeldete Mitglieder. Abgemeldet, oder mit einem Pass, der sich nicht bestätigen lässt, wird sie nicht angeboten. In Festlandchina ist sie aus."
-  - q: "Die Abbiegekarte meldet „Standort des Autos ist aus“"
+  - q: "Die Karte meldet „Standort des Autos ist aus“"
     a: "Die Führung braucht die Position Ihres comma. Schalten Sie auf der Startseite **Standort des Autos** für dieses comma ein."
-  - q: "Die Abbiegekarte meldet „Wartet auf GPS“"
+  - q: "Die Karte meldet „Wartet auf GPS“"
     a: "Die Führung beginnt mit der ersten Positionsbestimmung Ihres comma. Geben Sie ihm unter freiem Himmel einen Moment."
   - q: "„Zu weit für eine Fahrt“"
     a: "Die Navigation plant Routen zu Orten bis 1.500 km (930 Meilen) entfernt. Wählen Sie einen Zwischenstopp und fahren Sie von dort weiter."
   - q: "**An comma senden** fehlt"
-    a: "Es erscheint nur in der Routenvorschau und nur für einen Fork, dessen Navigation ein Ziel annimmt: StarPilot, carrotpilot oder die Navigation (Alpha) von openpilot oder sunnypilot."
+    a: "Es erscheint nur in der Routenvorschau und nur für einen Fork, dessen Navigation ein Ziel annimmt: StarPilot, carrotpilot oder die Navigation (Alpha) von openpilot oder sunnypilot. Temporäre Mapbox-Treffer lassen sich auch automatisch nicht senden."
   - q: "„Dein comma ist nicht erreichbar, um ihm diese Fahrt zu senden.“"
     a: "Verbinden Sie dieses Handy mit demselben Netz wie Ihr comma und tippen Sie dann auf **Erneut versuchen**."
   - q: "„Die Navigation (Alpha) von openpilot ist auf Ihrem comma aus.“"
@@ -228,22 +248,22 @@ related: [live-view, car-screens, overlays]
 
 ## Sprachansagen und Ihre Orte
 
-- **Sprachansagen** schaltet die Ansagen aus und ein. Der Lautsprecher der Abbiegekarte, **Sprachansage stummschalten**, ist dieselbe Einstellung.
-- **In Ihrer Sprache**: Abbiegekarte und Stimme folgen der Sprache der App, auf Deutsch, Spanisch, Französisch, Japanisch, Koreanisch, Portugiesisch, Türkisch, Ukrainisch oder vereinfachtem Chinesisch. Die Routendienste haben noch kein Thai und kein traditionelles Chinesisch, dort bleibt die Führung also auf Englisch. Ein Handy ohne Sprachausgabe-Stimme für die Sprache spricht mit seiner englischen; die Seite sagt, wie Sie eine hinzufügen.
+- **Sprachansagen** schaltet die Ansagen aus und ein. Der Lautsprecher neben der Karte, **Sprachansage stummschalten**, ist dieselbe Einstellung.
+- **In Ihrer Sprache**: Abbiegehinweis und Stimme folgen der Sprache der App, auf Deutsch, Spanisch, Französisch, Japanisch, Koreanisch, Portugiesisch, Türkisch, Ukrainisch oder vereinfachtem Chinesisch. Die Routendienste haben noch kein Thai und kein traditionelles Chinesisch, dort bleibt die Führung also auf Englisch. Ein Handy ohne Sprachausgabe-Stimme für die Sprache spricht mit seiner englischen; die Seite sagt, wie Sie eine hinzufügen.
 - **Ihre Orte**: **Zuhause** und **Arbeit** sowie **Letzte Orte**, auf diesem Handy gespeichert. **Löschen** entfernt die letzten Orte.
 
 ## Ein Ort aus einer anderen App
 
-Teilen Sie in Google Maps oder Apple Maps einen Ort und wählen Sie **Mit CommaView navigieren**. Seine Routenvorschau öffnet sich auf der Startseite, auf der Karte Ihres comma; eine Adresse ohne Position öffnet die Suche mit ihr bereits eingetippt. Kurzlinks (maps.app.goo.gl) werden zuerst bis zum Ort verfolgt.
+Teilen Sie in Google Maps oder Apple Maps einen Ort und wählen Sie **Mit CommaView navigieren** (auf iPhone und iPad **CommaView**). Seine Routenvorschau öffnet sich auf der Startseite, auf der Karte Ihres comma; eine Adresse ohne Position öffnet die Suche mit ihr bereits eingetippt. Kurzlinks (maps.app.goo.gl) werden zuerst bis zum Ort verfolgt.
 
 ## Mapbox
 
-**Routen von › Mapbox** plant Routen mit Live-Verkehr über Ihr eigenes Mapbox-Konto. Ihre Tokens bleiben verschlüsselt auf Ihrem Handy und gehen nur an Mapbox und an die Navigation Ihres eigenen comma, nie an CommaView. Ihre Nutzung zählt für Ihr Mapbox-Konto, unter den Bedingungen von Mapbox. Wenn Sie ein Token löschen, wird es vom Handy entfernt; ein Token, das Sie an Ihr comma gesendet haben, bleibt dort, bis Sie es vom comma löschen.
+**Mapbox-Navigation** plant Routen mit Live-Verkehr über Ihr eigenes Mapbox-Konto. Ihre Tokens bleiben verschlüsselt auf Ihrem Handy und gehen nur an Mapbox und an die Navigation Ihres eigenen comma, nie an CommaView. Ihre Nutzung zählt für Ihr Mapbox-Konto, unter den Bedingungen von Mapbox. **Löschen** entfernt beide Tokens vom Handy. Ein Token, das Sie an Ihr comma gesendet haben, bleibt dort, bis Sie es vom comma löschen.
 
 ## Datenschutz
 
-Ihr Schlüssel für Stadia Maps und Ihre Mapbox-Tokens bleiben nur auf diesem Handy, verschlüsselt, und werden nie protokolliert oder in ein Support-Paket gelegt. Routen gehen damit von Ihrem Handy an Stadia Maps oder Mapbox; nichts geht an den Kontodienst von CommaView. Suchen gehen an Photon, in der Nähe der Position Ihres comma. Wenn Sie Ihren Schlüssel löschen oder sich abmelden, wird er vom Handy entfernt.
+Ihr Schlüssel für Stadia Maps und Ihre Mapbox-Tokens bleiben auf diesem Handy, verschlüsselt, und werden nie protokolliert oder in ein Support-Paket gelegt. Routen gehen damit von Ihrem Handy an Stadia Maps oder Mapbox; nichts geht an den Kontodienst von CommaView. Die Standardsuche nutzt Photon in der Nähe Ihres comma. Ist **Mapbox-Navigation** eingeschaltet, geht die Suche an Mapbox Search Box. Für Search Box erhält Mapbox Suchtext und ungefähren Standort sowie Anfragen für die Karte. Bei **Parken** und **Laden** erhält Mapbox Kategorie und Koordinaten des ursprünglichen Ziels. Für die Fahrt werden aktuelle Position und vorgeschlagener Ort verwendet, für den Fußweg dieser Ort und das ursprüngliche Ziel. Wenn Sie Ihren Schlüssel löschen oder sich abmelden, wird er vom Handy entfernt.
 
 ## Sicherheit
 
-Richten Sie eine Fahrt im Stand ein und lassen Sie sich von Abbiegekarte und Stimme führen. Navigation ist nur eine Anzeige: Sie lenkt nie, bremst nie und ändert nichts an dem, was openpilot tut. Bedienen Sie CommaView nicht während der Fahrt: Behalten Sie die Augen auf der Straße und die Hände am Lenkrad, wie openpilot es verlangt.
+Richten Sie eine Fahrt im Stand ein und lassen Sie sich von Abbiegehinweis und Stimme führen. Die Navigation auf dem Handy lenkt und bremst nicht. Wenn Sie ein Ziel an Ihr comma senden, kann Ihr Fork vor Kurven abbremsen. Bedienen Sie CommaView nicht während der Fahrt: Behalten Sie die Augen auf der Straße und die Hände am Lenkrad, wie openpilot es verlangt.

@@ -5,12 +5,12 @@ topic: start
 order: 2
 kind: reference
 lede: "CommaView 会显示您 comma 的道路摄像头画面，并叠加它所运行软件的驾驶画面。它支持 comma 3X 和 comma four 上的 openpilot 及其九个分支版本，并尽力支持其他 openpilot 分支版本。设置在做出任何更改之前，会先检查您的 comma 运行的是哪个分支版本。"
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "一台 comma 3X 或 comma four"
     text: "不支持 comma 3，包括各分支版本的 comma 3 版本，例如 xnor-c3。[为什么不支持 comma 3](/#faq-comma-3)。"
   - title: "照常运行的分支版本"
-    text: "已安装并照常运行。CommaView 会在它旁边加入运行环境，绝不改变它的驾驶方式。"
+    text: "已安装并照常运行。CommaView 会在它旁边加入运行环境。"
 steps:
   - id: unlisted
     title: "在 CommaView 未列出的分支版本上，设置会先询问您"
@@ -23,8 +23,8 @@ steps:
         pins:
           - target: install-anyway
             text: "**仍要安装** 会以尽力支持的方式把 CommaView 的画面加入这个分支版本。"
-      - label: "仅视频模式（抢先体验）"
-        body: "FrogPilot 和 KisaPilot 的画面无法加入 CommaView 的画面，持有“仅视频”标记的测试人员会看到 **此分支版本仅视频模式**：CommaView 推流摄像头画面，并根据驾驶数据绘制自己的画面，不改动分支版本的任何内容。它还没有在 comma 上实际试过。没有该标记时，设置会说明此分支版本不受支持，并且不做任何更改。"
+      - label: "仅视频模式"
+        body: "对于 FrogPilot、KisaPilot 和 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)，设置会提供 **此分支版本仅视频模式**：CommaView 推流摄像头画面，并根据驾驶数据绘制自己的画面，不改动分支版本的任何内容。它还没有在 comma 上实际试过。"
         screen: setup-video-only
         pins:
           - target: install-video-only
@@ -57,7 +57,7 @@ related: [setup, overlays, uninstall]
 | **dragonpilot** | github.com/dragonpilot/dragonpilot | 0.0.166 |
 | **OPGM** | github.com/opgm/openpilot | 0.0.166 |
 
-在未列出的分支版本上，设置会检查 CommaView 能否加入它的画面，并先询问您；如果不能，设置会停止，让您的 comma 保持原样。
+在未列出的分支版本上，设置会检查 CommaView 能否加入它的画面，并先询问您。
 
 ## 每个分支版本显示什么
 
@@ -110,7 +110,7 @@ carrotpilot 的自动更新以及它网页上的 Git 工具会移除 CommaView �
 从 CommaView 0.0.165 起，只要您的 comma 上装有其运行环境，设置就能以尽力支持的方式把 CommaView 的画面加入它未列出的 openpilot 分支版本。Live View 会以 openpilot 的样式绘制该分支版本；如果分支版本基于 sunnypilot 的画面，则以 sunnypilot 的样式绘制。要撤销，设备设置中的 **卸载运行环境** 会把分支版本的文件恢复原状。
 
 - **尽力支持。** CommaView 的版本没有针对您的分支版本进行检查。如果分支版本自行更新成 CommaView 无法跟上的样子，CommaView 的画面会关闭，您的分支版本照常驾驶并显示自己的画面，直到有 CommaView 版本处理了这项变化。
-- **并非所有分支版本都可以。** 基于 openpilot 旧版原生画面的分支版本不受支持（见下文）。
+- **仅视频模式** 对于 FrogPilot、KisaPilot 和 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)，您可以在设置时选择“仅视频模式”。
 - **您的同意只针对该分支版本。** 如果您的 comma 换成了另一个 CommaView 未列出的分支版本，CommaView 会在设置中再次询问您，然后才把画面加入那里。
 
 ### 通过安装检查的分支版本（尽力支持）
@@ -134,20 +134,23 @@ carrotpilot 的自动更新以及它网页上的 Git 工具会移除 CommaView �
 
 您的分支版本不在这里？它仍可能可以使用：设置在做出任何更改之前都会先检查它。
 
+### 仅视频模式
+
+- **FrogPilot**（github.com/FrogAi/FrogPilot）。它运行 openpilot 旧版的原生（Qt）画面，没有加入 CommaView 画面的位置。设置时可选择“仅视频模式”。
+- **KisaPilot**（github.com/kisapilot/openpilot）。它的 Python 画面已关闭：运行的是 openpilot 旧版的原生（Qt）画面。设置时可选择“仅视频模式”。
+- **hikee9123**（github.com/hikee9123/openpilot）。它运行 openpilot 旧版的原生（Qt）画面。使用 commaviewd v0.0.65-beta（canary）时，只有 comma 3X 上的 master 分支支持“仅视频模式”。
+
+Live View 会在摄像头画面上显示 CommaView 自己的叠加图层，不改动分支版本。它还没有在 comma 上实际试过。
+
 ### 不受支持
 
 这些分支版本的画面无法加入 CommaView 的画面，所以设置会如实说明，并且不改动您 comma 上的任何内容：
 
-- **FrogPilot**（github.com/FrogAi/FrogPilot）。它运行 openpilot 旧版的原生（Qt）画面，没有加入 CommaView 画面的位置。仅视频模式正在抢先体验中。
-- **KisaPilot**（github.com/kisapilot/openpilot）。它的 Python 画面已关闭：运行的是 openpilot 旧版的原生（Qt）画面。仅视频模式正在抢先体验中。
 - **IQ.Pilot**（github.com/IQLvbs/iqpilot）。自 2026 年 10 月起，它运行在自己的 IQ.OS 上；要等 CommaView 能把它作为独立的分支版本来支持。
-- **hikee9123**（github.com/hikee9123/openpilot）。它运行 openpilot 旧版的原生（Qt）画面。
-
-**抢先体验：FrogPilot 和 KisaPilot 的仅视频模式。** 持有“仅视频”标记时，设置会提供在 Live View 中播放它们的摄像头画面，并用 CommaView 自己的叠加图层代替它们的画面，不改动分支版本的任何内容。它还没有在 comma 上实际试过。没有该标记时，设置仍会说明它们不受支持，并且不做任何更改。
 
 ## 支持哪些 comma 设备
 
-comma 3X 和 comma four。不支持 comma 3，包括各分支版本的 comma 3 版本，例如 xnor-c3：[为什么不支持 comma 3](/#faq-comma-3)。应用可在 Android 手机、平板或车机上运行。
+comma 3X 和 comma four。不支持 comma 3，包括各分支版本的 comma 3 版本，例如 xnor-c3：[为什么不支持 comma 3](/#faq-comma-3)。应用可在装有 Google Play 的 Android 手机、平板或车机上运行，也可在 iPhone 和 iPad 上运行。
 
 ## 正式版与开发分支
 
@@ -159,10 +162,10 @@ comma 3X 和 comma four。不支持 comma 3，包括各分支版本的 comma 3 �
 
 ## 常见问题
 
-**CommaView 会改变我的分支版本的驾驶方式吗？** 不会。它只是在您的分支版本旁加入一个小型运行环境，并在其屏幕界面中加入一个小钩子，好让 CommaView 绘制同样的路径、车道线和警报。您车辆的驾驶方式不会改变。
+**CommaView 会改变我的分支版本的驾驶方式吗？** 查看摄像头画面和叠加图层不会改变分支版本的驾驶方式。如果您选择发送目的地，分支版本可能会在路线上的转弯处提前减速。
 
 **CommaView 支持 StarPilot 吗？** 支持，从 CommaView 0.0.162 起。Live View 会显示 StarPilot 自己的颜色、小组件和摄像头选择。请关闭 StarPilot 的 **Disable Logging** 设置，它会停止 CommaView 推流所用的视频编码器。
 
 **CommaView 支持 carrotpilot 吗？** 支持，从 CommaView 0.0.164 起。Live View 会为它绘制 openpilot 的画面；carrotpilot 在自己画面上新增的内容，例如导航和测速摄像头，目前还不会绘制。carrotpilot 自行更新后，应用会提示重启，重启后 Live View 就会恢复。
 
-**CommaView 支持 FrogPilot 吗？** 暂时不支持：它运行 openpilot 旧版的原生（Qt）画面，没有加入 CommaView 画面的位置，所以设置会说明它不受支持，并且不做任何更改。FrogPilot 和 KisaPilot 的仅视频模式正在面向测试人员抢先体验。
+**CommaView 支持 FrogPilot 吗？** 对于 FrogPilot、KisaPilot 和 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)，您可以在设置时选择“仅视频模式”。Live View 会在摄像头画面上显示 CommaView 自己的叠加图层，不改动分支版本。

@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "Un paquete de soporte es un pequeño zip con lo que vio la app CommaView en tu teléfono y lo que vio su entorno de ejecución en tu comma. Nos permite encontrar un problema sin estar en tu coche. Solo contiene registros: ni vídeo ni ubicación."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Diagnóstico activado"
     text: "**Guardar diagnóstico en este teléfono**, activado salvo que alguien lo haya desactivado. Compruébalo antes de que el problema vuelva a ocurrir."
@@ -28,9 +28,10 @@ steps:
     title: "Abre Soporte y diagnóstico"
     body: |
       En CommaView, toca **Ajustes** en la barra inferior. En una tablet o una pantalla del coche está en la barra lateral. Toca **Soporte y diagnóstico**, casi al final, antes de Acerca de.
-    screen: support-settings
+    screen: settings-support-row
     pins:
-      - text: "**Soporte y diagnóstico**."
+      - target: support-row
+        text: "**Soporte y diagnóstico**."
   - id: keep-diagnostics
     title: "Guarda el diagnóstico en este teléfono"
     body: |
@@ -50,7 +51,7 @@ steps:
     body: |
       En **Soporte y diagnóstico**, toca **Informar de un problema o enviar una idea**.
 
-      O empieza desde el problema: donde la app muestra un fallo, toca su **Informar**; para una grabación, elige **Enviar a CommaView…** en sus **Acciones de la grabación**. Cada uno abre la misma hoja, con lo relevante ya rellenado.
+      O empieza desde el problema: donde la app muestra un fallo, toca su **Informar**; para una grabación, elige **Enviar a…** › **CommaView** en sus **Acciones de la grabación**. Cada uno abre la misma hoja, con lo relevante ya rellenado.
     screen: support-diagnostics
     pins:
       - target: report
@@ -58,7 +59,7 @@ steps:
   - id: send
     title: "Elige qué se envía y envía"
     body: |
-      Elige **Problema** y cuenta qué pasó. En **Adjuntos**, deja activados **Este teléfono: diagnóstico** y los registros de tu comma. **Ver** muestra exactamente qué contiene cada uno. Bajo las filas, la hoja enumera lo que va con cada informe: la versión de la app, el modelo de tu teléfono y su versión de Android, y el software de conducción y la configuración de tu comma.
+      Elige **Problema** y cuenta qué pasó. En **Adjuntos**, deja activados **Este teléfono: diagnóstico** y los registros de tu comma. **Ver** muestra exactamente qué contiene cada uno. Bajo las filas, la hoja enumera lo que va con cada informe: la versión de la app, el modelo de tu teléfono y su versión de Android o iOS, y el software de conducción y la configuración de tu comma.
 
       Toca **Enviar**: «Enviando. Se envía en segundo plano y espera a tener conexión.»
     screen: support-send-feedback
@@ -72,7 +73,7 @@ steps:
   - id: save-file
     title: "O guárdalo como archivo"
     body: |
-      ¿Soporte te pidió el archivo en sí, o no has iniciado sesión? Toca **Guardar como archivo** en lugar de Enviar. La app crea el mismo paquete, un pequeño `.zip`, y abre el menú para compartir de Android. Envíalo adonde te pidió soporte: un mensaje directo en Discord, un correo o un enlace a una nube.
+      ¿Soporte te pidió el archivo en sí, o no has iniciado sesión? Toca **Guardar como archivo** en lugar de Enviar. La app crea el mismo paquete, un pequeño `.zip`, y abre el menú para compartir de tu teléfono. Envíalo adonde te pidió soporte: un mensaje directo en Discord, un correo o un enlace a una nube.
     screen: support-share-bug-report
     pins:
       - target: save-file
@@ -94,7 +95,7 @@ fixes:
   - q: "«Los adjuntos superan los 25 MB que admite un informe. Desactiva uno o usa Guardar como archivo.»"
     a: "Desactiva un adjunto que no necesites, o toca **Guardar como archivo** y envía el archivo adonde te pida soporte."
   - q: "No pasa nada al tocar Guardar como archivo"
-    a: "Android no tiene en este dispositivo ninguna app que acepte un archivo. Es habitual en las pantallas del coche. [Envíalo](#step-send) a CommaView en su lugar, o guárdalo desde un teléfono con CommaView."
+    a: "En este dispositivo no hay ninguna app que acepte un archivo. Es habitual en las pantallas del coche Android. [Envíalo](#step-send) a CommaView en su lugar, o guárdalo desde un teléfono con CommaView."
   - q: "«No se pudo preparar el informe. Revisa el almacenamiento local y vuelve a intentarlo.»"
     a: "La app no pudo escribir el paquete, normalmente porque al dispositivo le falta almacenamiento. Libera espacio y vuelve a intentarlo."
 related: [setup-troubleshooting, comma-not-found, releases]
@@ -102,7 +103,7 @@ related: [setup-troubleshooting, comma-not-found, releases]
 
 ## Qué hay en un paquete de soporte
 
-- **El diagnóstico de este teléfono.** Los registros y contadores de diagnóstico de CommaView en este teléfono: la transmisión de vídeo, el dibujo, la conexión y los errores de grabación, con la versión de la app y el modelo del teléfono y su versión de Android. Con Navegación, también cuántas búsquedas de lugares de cada tipo funcionaron o fallaron, nunca qué buscaste.
+- **El diagnóstico de este teléfono.** Los registros y contadores de diagnóstico de CommaView en este teléfono: la transmisión de vídeo, el dibujo, la conexión y los errores de grabación, con la versión de la app y el modelo del teléfono y su versión de Android o iOS. Con Navegación, también cuántas búsquedas de lugares de cada tipo funcionaron o fallaron, nunca qué buscaste.
 - **Los registros de tu comma.** Con la fila de tu comma activada: los registros, contadores y ajustes del entorno de ejecución de CommaView, qué procesos de openpilot se detuvieron y por qué, y las líneas de falta de memoria del kernel del comma.
 - **Nunca en un paquete.** Ni vídeo, ni ubicación GPS, ni VIN, ni telemetría de conducción sin procesar: una grabación que envías va junto al paquete, no dentro. Un entorno de ejecución del comma al día quita las coordenadas GPS, los VIN, los nombres de Wi‑Fi, las direcciones IP públicas, los tokens y el ID completo del dongle antes de enviar sus registros.
 - **Solo cuando envías.** Un paquete solo sale de tu teléfono cuando tocas Enviar o Guardar como archivo. Un archivo que guardas solo va adonde lo envías. Pueden quedar direcciones IP locales, identificadores de sesión y detalles de versiones, así que comparte un paquete solo con personas de confianza.

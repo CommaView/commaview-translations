@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "Destek paketi, CommaView uygulamasının telefonunuzda ve çalışma ortamının comma'nızda gördüklerinin küçük bir zip'idir. Aracınızda olmadan bir sorunu bulmamızı sağlar. Yalnızca günlük içerir: video yok, konum yok."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Tanılama açık"
     text: "**Tanılamayı sakla (bu telefon)**, biri kapatmadıysa açıktır. Sorun yeniden olmadan önce kontrol edin."
@@ -28,9 +28,10 @@ steps:
     title: "Destek ve tanılama'yı açın"
     body: |
       CommaView'da alttaki çubukta **Ayarlar**'a dokunun. Tablette veya multimedya ünitesinde yandaki şerittedir. Sona yakın, Hakkında'dan önce **Destek ve tanılama**'ya dokunun.
-    screen: support-settings
+    screen: settings-support-row
     pins:
-      - text: "**Destek ve tanılama**."
+      - target: support-row
+        text: "**Destek ve tanılama**."
   - id: keep-diagnostics
     title: "Tanılamayı bu telefonda saklayın"
     body: |
@@ -50,7 +51,7 @@ steps:
     body: |
       **Destek ve tanılama**'da **Sorun bildirin veya fikir gönderin**'e dokunun.
 
-      Ya da sorundan başlayın: uygulamanın bir hata gösterdiği yerde **Bildir**'e dokunun; bir kayıt için **Kayıt işlemleri**'nde **CommaView'a gönder…**'i seçin. Her biri, ilgili bilgiler doldurulmuş aynı sayfayı açar.
+      Ya da sorundan başlayın: uygulamanın bir hata gösterdiği yerde **Bildir**'e dokunun; bir kayıt için **Kayıt işlemleri**'nde **Gönder…** › **CommaView**'u seçin. Her biri, ilgili bilgiler doldurulmuş aynı sayfayı açar.
     screen: support-diagnostics
     pins:
       - target: report
@@ -58,7 +59,7 @@ steps:
   - id: send
     title: "Neyin gideceğini seçin ve gönderin"
     body: |
-      **Sorun**'u seçin ve ne olduğunu anlatın. **Ekler** altında **Bu telefondaki tanılama verileri**'ni ve comma'nızın günlüklerini açık bırakın. **Gör**, her birinin tam olarak ne içerdiğini gösterir. Satırların altında sayfa her raporla gidenleri listeler: uygulama sürümü, telefonunuzun modeli ve Android sürümü, comma'nızın sürüş yazılımı ve kurulumu.
+      **Sorun**'u seçin ve ne olduğunu anlatın. **Ekler** altında **Bu telefondaki tanılama verileri**'ni ve comma'nızın günlüklerini açık bırakın. **Gör**, her birinin tam olarak ne içerdiğini gösterir. Satırların altında sayfa her raporla gidenleri listeler: uygulama sürümü, telefonunuzun modeli ve Android veya iOS sürümü, comma'nızın sürüş yazılımı ve kurulumu.
 
       **Gönder**'e dokunun: “Gönderiliyor. Arka planda gider ve bağlantı bekler.”
     screen: support-send-feedback
@@ -72,7 +73,7 @@ steps:
   - id: save-file
     title: "Ya da dosya olarak kaydedin"
     body: |
-      Destek dosyanın kendisini mi istedi, yoksa giriş yapmadınız mı? Gönder yerine **Dosya olarak kaydet**'e dokunun. Uygulama aynı paketi, küçük bir `.zip` olarak oluşturur ve Android'in paylaşım sayfasını açar. Desteğin istediği yere gönderin: Discord'da doğrudan mesaj, e-posta veya bulut sürücü bağlantısı.
+      Destek dosyanın kendisini mi istedi, yoksa giriş yapmadınız mı? Gönder yerine **Dosya olarak kaydet**'e dokunun. Uygulama aynı paketi, küçük bir `.zip` olarak oluşturur ve telefonunuzun paylaşım sayfasını açar. Desteğin istediği yere gönderin: Discord'da doğrudan mesaj, e-posta veya bulut sürücü bağlantısı.
     screen: support-share-bug-report
     pins:
       - target: save-file
@@ -102,7 +103,7 @@ related: [setup-troubleshooting, comma-not-found, releases]
 
 ## Bir destek paketinde neler var
 
-- **Bu telefondaki tanılama verileri.** Bu telefondan CommaView'un tanılama günlükleri ve sayaçları: video akışı, çizim, bağlantı ve kayıt hataları; uygulama sürümü, telefonun modeli ve Android sürümüyle. Navigasyon ile ayrıca her türden kaç yer aramasının çalıştığı veya başarısız olduğu; asla ne aradığınız değil.
+- **Bu telefondaki tanılama verileri.** Bu telefondan CommaView'un tanılama günlükleri ve sayaçları: video akışı, çizim, bağlantı ve kayıt hataları; uygulama sürümü, telefonun modeli ve Android veya iOS sürümüyle. Navigasyon ile ayrıca her türden kaç yer aramasının çalıştığı veya başarısız olduğu; asla ne aradığınız değil.
 - **comma'nızın günlükleri.** comma'nızın satırı açıkken: CommaView çalışma ortamının günlükleri, sayaçları ve ayarları, hangi openpilot süreçlerinin neden durduğu ve comma'nın çekirdeğinden bellek yetersizliği satırları.
 - **Bir pakette asla.** Video yok, GPS konumu yok, VIN yok ve ham sürüş telemetrisi yok: gönderdiğiniz bir kayıt paketin içinde değil, yanında gider. Güncel bir comma çalışma ortamı, günlüklerini göndermeden önce GPS koordinatlarını, VIN'leri, Wi‑Fi adlarını, genel IP adreslerini, belirteçleri ve tam dongle ID'yi çıkarır.
 - **Yalnızca siz gönderdiğinizde.** Bir paket telefonunuzdan yalnızca Gönder'e veya Dosya olarak kaydet'e dokunduğunuzda çıkar. Kaydettiğiniz bir dosya yalnızca gönderdiğiniz yere gider. Yerel IP adresleri, oturum kimlikleri ve sürüm ayrıntıları kalabilir; bu yüzden bir paketi yalnızca güvendiğiniz kişilerle paylaşın.

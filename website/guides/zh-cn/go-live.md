@@ -1,18 +1,18 @@
 ---
-title: "直播到 YouTube 或其他服务器"
-description: "把 Live View 显示的道路和行车画面，以 720p 或 1080p 推流到您的 YouTube 频道或任何 RTMP 服务器。设置一次，之后从 Live View 开始直播。"
+title: "直播到 YouTube、X、Twitch、Kick、Facebook 或其他服务器"
+description: "把 Live View 显示的道路和行车画面，以 720p 或 1080p 推流到YouTube、X、Twitch、Kick、Facebook或任何 RTMP 服务器。设置一次，之后从 Live View 开始直播。"
 topic: screens
 order: 5
 kind: walkthrough
-lede: "**直播** 会把 Live View 显示的内容，也就是道路及其行车画面，从您的手机以 720p 或 1080p 推流到您的 YouTube 频道或任何 RTMP 服务器。在“设置”中设置一次，之后从 Live View 开始。"
+lede: "**直播** 会把 Live View 显示的内容，也就是道路及其行车画面，从您的手机以 720p 或 1080p 推流到YouTube、X、Twitch、Kick、Facebook或任何 RTMP 服务器。在“设置”中设置一次，之后从 Live View 开始。"
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View 可以正常使用"
-    text: "Android 手机上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
+    text: "您的 Android 手机、iPhone 或 iPad 上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
   - title: "推流的去处"
-    text: "一个可以登录的 YouTube 频道，或从 YouTube 工作室或其他 RTMP 服务器获取的推流密钥。"
+    text: "使用 YouTube 登录，或从 YouTube、X、Twitch、Kick、Facebook 或其他 RTMP 服务器获取推流密钥。"
   - title: "手机能上网"
     text: "comma 的 Wi‑Fi 无法上网时，推流会使用手机的移动数据：720p 下每小时约 1.4 GB。"
 howItWorks:
@@ -21,14 +21,14 @@ howItWorks:
   - title: "您的手机"
     text: "推流 Live View 绘制的内容：每秒 20 帧，720p 或 1080p。"
     edge: "互联网"
-  - title: "YouTube 或您的服务器"
+  - title: "YouTube、X、Twitch、Kick、Facebook 或您的服务器"
     text: "播给您允许观看的人。"
 steps:
   - id: settings
     title: "打开设置 › 直播"
     body: |
       打开 **设置**，点按 **直播**。在您设置好之前，这一行会显示 **需设置**。
-    screen: support-settings
+    screen: settings-streaming-row
     pins:
       - target: live-streaming-row
         text: "**直播**。"
@@ -45,7 +45,12 @@ steps:
         note: "Google 自己的登录页没有配图。"
       - label: "推流密钥或服务器"
         body: |
-          点按 **使用推流密钥**（或 **设置直播目的地**），选择 **平台**：**YouTube** 或 **其他服务器**，然后粘贴推流密钥。对于 YouTube：在 YouTube 工作室中依次选择“创建 › 进行直播 › 直播”，复制推流密钥，并在那里开启“自动开始”，这样每场直播都会在视频到达时开始。对于其他服务器，还要粘贴它的 `rtmp://` 或 `rtmps://` 地址。点按 **保存直播目的地**。
+          点按 **使用推流密钥**（或 **设置直播目的地**），选择 **平台**：**YouTube**、**X**、**Twitch**、**Kick**、**Facebook** 或 **其他服务器**，然后粘贴推流密钥。对于 YouTube：在 YouTube 工作室中依次选择“创建 › 进行直播 › 直播”，复制推流密钥，并在那里开启“自动开始”，这样每场直播都会在视频到达时开始。对于其他服务器，还要粘贴它的 `rtmp://` 或 `rtmps://` 地址。点按 **保存直播目的地**。
+
+          - **X** — 在 Media Studio Producer 中复制同一来源的 RTMPS 网址和推流密钥。 “开始直播”开始推流后，请在 Media Studio Producer 中开始每场直播。
+          - **Twitch** — 在 Twitch 上前往 Creator Dashboard › Settings › Stream，然后复制您的主推流密钥。 Twitch 收到推流时就会开始直播。
+          - **Kick** — 在 Creator Dashboard 中复制 Stream URL 和旁边的推流密钥。 Kick 收到推流时就会开始直播。
+          - **Facebook** — 在 Facebook 的 Live Producer 中选择“直播软件”，开启永久推流密钥并复制。如果不使用永久密钥，每次推流后密钥都会改变。 推流送达后，请在 Facebook 的 Live Producer 中开始直播。
         screen: settings-live-streaming-destination
         pins:
           - target: platform
@@ -58,7 +63,7 @@ steps:
   - id: choices
     title: "检查谁可以观看、画质和声音"
     body: |
-      - **谁可以观看**（使用 YouTube 登录时）：**公开**、**不公开列出** 或 **私享**。默认为 **不公开列出**。使用推流密钥时，请在 YouTube 工作室中选择。观看的人都能看到您开到了哪里。
+      - **谁可以观看**（使用 YouTube 登录时）：**公开**、**不公开列出** 或 **私享**。默认为 **不公开列出**。使用 YouTube 推流密钥时，请在 YouTube 工作室中选择。观看的人都能看到您开到了哪里。 X、Twitch 或 Kick 上的任何人都能观看。 在 Live Producer 开始直播前，请先选择谁可以观看。
       - **标题与说明**（使用 YouTube 登录时）：每场直播的名称，可以用标签插入日期、车辆等信息。
       - **画质**：720p 或 1080p，并显示各自每小时大约使用多少移动数据。
       - **声音**：默认关闭，除非您选择 comma 的麦克风或这部手机的麦克风。车内所有人的声音都会被录进去，包括乘客。声音只会进入您的推流和实时副本，绝不会发送给 CommaView。
@@ -93,8 +98,8 @@ steps:
   - id: stop
     title: "停车后停止推流"
     body: |
-      再次点按 **直播** 即可停止。离开 Live View、点按通知中的 **停止**，或视频中断一分钟后，推流也会停止。切换应用或锁屏时，推流会继续。
-check: "Live View 的 **直播** 按钮以直播配色显示正在计时，详细信息显示 **直播中**，您的直播在 YouTube 或您的服务器上播放。"
+      再次点按 **直播** 即可停止。离开 Live View，或视频中断一分钟后，推流也会停止。在 Android 上，切换应用或锁屏时推流会继续，它的通知中有 **停止**。在 iPhone 和 iPad 上，请先在 设置 › 直播 中开启 **熄屏时继续运行**：直播期间 CommaView 会使用手机的位置信息，这样在熄屏或其他应用位于前台时也能继续运行。
+check: "Live View 的 **直播** 按钮以直播配色显示正在计时，详细信息显示 **直播中**，您的直播在 YouTube、X、Twitch、Kick、Facebook 或您的服务器上播放。"
 fixes:
   - q: "Live View 中没有“直播”"
     a: "直播尚未设置：详细信息会显示 **在‘设置’中设置直播后，即可从这里开始直播**。或者它在 **更多** 里，因为控件放不下。"
@@ -102,6 +107,8 @@ fixes:
     a: "直播没有可推流的地方。请在 **设置 › 直播** 中使用 YouTube 登录，或添加推流密钥。"
   - q: "使用推流密钥时，YouTube 直播没有开始"
     a: "使用推流密钥时，请在 YouTube 工作室中手动开始每场直播，或在那里开启“自动开始”。使用 YouTube 登录时，直播会自动开始。"
+  - q: "X 或 Facebook 直播没有开始"
+    a: "“开始直播”开始推流后，请在 Media Studio Producer 中开始每场直播。 推流送达后，请在 Facebook 的 Live Producer 中开始直播。"
   - q: "“此密钥含有空格”"
     a: "请从您的推流服务重新复制密钥并粘贴。"
   - q: "“没有声音：Browser View 正在无声运行”"

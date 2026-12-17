@@ -1,18 +1,18 @@
 ---
-title: "Auf YouTube oder einem anderen Server live gehen"
-description: "Streamen Sie, was Live View zeigt, die Straße und ihre Fahransicht, auf Ihren YouTube-Kanal oder einen RTMP-Server, in 720p oder 1080p. Einmal einrichten, dann aus Live View live gehen."
+title: "Auf YouTube, X, Twitch, Kick, Facebook oder einem anderen Server live gehen"
+description: "Streamen Sie, was Live View zeigt, die Straße und ihre Fahransicht, auf YouTube, X, Twitch, Kick, Facebook oder einen RTMP-Server, in 720p oder 1080p. Einmal einrichten, dann aus Live View live gehen."
 topic: screens
 order: 5
 kind: walkthrough
-lede: "**Live gehen** streamt, was Live View zeigt, die Straße und ihre Fahransicht, von Ihrem Handy auf Ihren YouTube-Kanal oder einen beliebigen RTMP-Server, in 720p oder 1080p. Richten Sie es einmal in den Einstellungen ein und starten Sie es dann aus Live View."
+lede: "**Live gehen** streamt, was Live View zeigt, die Straße und ihre Fahransicht, von Ihrem Handy auf YouTube, X, Twitch, Kick, Facebook oder einen beliebigen RTMP-Server, in 720p oder 1080p. Richten Sie es einmal in den Einstellungen ein und starten Sie es dann aus Live View."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View funktioniert"
-    text: "CommaView auf einem Android-Handy, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
+    text: "CommaView auf Ihrem Android-Handy, iPhone oder iPad, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
   - title: "Ein Ziel zum Streamen"
-    text: "Ein YouTube-Kanal zum Anmelden, oder ein Streamschlüssel aus YouTube Studio oder von einem anderen RTMP-Server."
+    text: "Melden Sie sich bei YouTube an oder holen Sie sich einen Streamschlüssel von YouTube, X, Twitch, Kick, Facebook oder einem anderen RTMP-Server."
   - title: "Internet auf dem Handy"
     text: "Hat das WLAN des comma kein Internet, nutzt der Stream die mobilen Daten Ihres Handys: etwa 1,4 GB pro Stunde bei 720p."
 howItWorks:
@@ -21,14 +21,14 @@ howItWorks:
   - title: "Ihr Handy"
     text: "Streamt, was Live View zeichnet: 20 Bilder pro Sekunde, 720p oder 1080p."
     edge: "Internet"
-  - title: "YouTube oder Ihr Server"
+  - title: "YouTube, X, Twitch, Kick, Facebook oder Ihr Server"
     text: "Zeigt es allen, die Sie zusehen lassen."
 steps:
   - id: settings
     title: "Einstellungen › Livestream öffnen"
     body: |
       Öffnen Sie **Einstellungen** und tippen Sie auf **Livestream**. Bis Sie ihn eingerichtet haben, steht in der Zeile **Einrichten**.
-    screen: support-settings
+    screen: settings-streaming-row
     pins:
       - target: live-streaming-row
         text: "**Livestream**."
@@ -45,7 +45,12 @@ steps:
         note: "Die Anmeldeseiten von Google sind nicht abgebildet."
       - label: "Ein Streamschlüssel oder Server"
         body: |
-          Tippen Sie auf **Streamschlüssel nutzen** (oder **Ziel einrichten**), wählen Sie die **Plattform**, **YouTube** oder **Anderer Server**, und fügen Sie den Streamschlüssel ein. Für YouTube: In YouTube Studio auf Erstellen › Livestream starten › Stream gehen, den Streamschlüssel kopieren und dort Autostart einschalten, damit jede Übertragung startet, sobald das Video ankommt. Für einen anderen Server fügen Sie auch seine `rtmp://`- oder `rtmps://`-Adresse ein. Tippen Sie auf **Ziel speichern**.
+          Tippen Sie auf **Streamschlüssel nutzen** (oder **Ziel einrichten**), wählen Sie die **Plattform**, **YouTube**, **X**, **Twitch**, **Kick**, **Facebook** oder **Anderer Server**, und fügen Sie den Streamschlüssel ein. Für YouTube: In YouTube Studio auf Erstellen › Livestream starten › Stream gehen, den Streamschlüssel kopieren und dort Autostart einschalten, damit jede Übertragung startet, sobald das Video ankommt. Für einen anderen Server fügen Sie auch seine `rtmp://`- oder `rtmps://`-Adresse ein. Tippen Sie auf **Ziel speichern**.
+
+          - **X** — Kopieren Sie die RTMPS-URL und den Streamschlüssel derselben Quelle in Media Studio Producer. Starten Sie jede Übertragung in Media Studio Producer, sobald „Live gehen“ streamt.
+          - **Twitch** — Bei Twitch unter Creator Dashboard › Einstellungen › Stream den primären Streamschlüssel kopieren. Twitch geht live, sobald der Stream ankommt.
+          - **Kick** — Kopieren Sie im Creator Dashboard die Stream-URL und den Schlüssel daneben. Kick geht live, sobald der Stream ankommt.
+          - **Facebook** — Wählen Sie in Live Producer von Facebook „Streaming-Software“, aktivieren Sie einen dauerhaften Streamschlüssel und kopieren Sie ihn. Ohne ändert sich der Schlüssel nach jedem Stream. Gehen Sie in Live Producer von Facebook live, sobald der Stream dort ankommt.
         screen: settings-live-streaming-destination
         pins:
           - target: platform
@@ -58,7 +63,7 @@ steps:
   - id: choices
     title: "Zuschauer, Qualität und Ton prüfen"
     body: |
-      - **Wer zusehen kann** (bei YouTube angemeldet): **Öffentlich**, **Nicht gelistet** oder **Privat**. Voreingestellt ist **Nicht gelistet**. Mit einem Streamschlüssel wählen Sie es in YouTube Studio. Wer zusieht, sieht, wo Sie fahren.
+      - **Wer zusehen kann** (bei YouTube angemeldet): **Öffentlich**, **Nicht gelistet** oder **Privat**. Voreingestellt ist **Nicht gelistet**. Mit einem YouTube-Streamschlüssel wählen Sie es in YouTube Studio. Wer zusieht, sieht, wo Sie fahren. Auf X, Twitch oder Kick können alle zusehen. Wählen Sie in Live Producer, wer zusehen kann, bevor Sie dort live gehen.
       - **Titel und Beschreibung** (bei YouTube angemeldet): wie jede Übertragung heißt, mit Chips für Datum, Auto und mehr.
       - **Qualität**: 720p oder 1080p, jeweils mit den ungefähren mobilen Daten pro Stunde.
       - **Ton**: aus, wenn Sie nicht das Mikrofon Ihres comma oder dieses Handys wählen. Alle im Auto sind zu hören, auch Beifahrer. Der Ton geht nur in Ihren Stream und Ihre Live-Kopien, nie an CommaView.
@@ -93,8 +98,8 @@ steps:
   - id: stop
     title: "Den Stream nach dem Parken stoppen"
     body: |
-      Tippen Sie erneut auf **Live gehen**, um zu stoppen. Der Stream stoppt auch, wenn Sie Live View verlassen, über **Stoppen** in seiner Benachrichtigung und von selbst eine Minute, nachdem sein Video stoppt. Er läuft weiter, wenn Sie die App wechseln oder das Handy sperren.
-check: "**Live gehen** in Live View zeigt einen laufenden Timer in den Live-Farben, Details meldet **Live**, und Ihre Übertragung läuft auf YouTube oder Ihrem Server."
+      Tippen Sie erneut auf **Live gehen**, um zu stoppen. Der Stream stoppt auch, wenn Sie Live View verlassen, und von selbst eine Minute, nachdem sein Video stoppt. Unter Android läuft er weiter, wenn Sie die App wechseln oder das Handy sperren, und seine Benachrichtigung hat **Stoppen**. Auf iPhone und iPad schalten Sie zuerst **Bei ausgeschaltetem Bildschirm weiterlaufen** unter Einstellungen › Livestream ein: CommaView nutzt dann den Standort des Handys, solange Sie streamen, und läuft so bei ausgeschaltetem Bildschirm oder mit einer anderen App im Vordergrund weiter.
+check: "**Live gehen** in Live View zeigt einen laufenden Timer in den Live-Farben, Details meldet **Live**, und Ihre Übertragung läuft auf YouTube, X, Twitch, Kick, Facebook oder Ihrem Server."
 fixes:
   - q: "In Live View gibt es kein „Live gehen“"
     a: "Der Livestream ist noch nicht eingerichtet: Details meldet **Richten Sie den Livestream in den Einstellungen ein, um von hier live zu gehen**. Oder es steht unter **Mehr**, wenn nicht alle Bedienelemente passen."
@@ -102,6 +107,8 @@ fixes:
     a: "„Live gehen“ hat kein Ziel. Melden Sie sich unter **Einstellungen › Livestream** bei YouTube an oder fügen Sie dort einen Streamschlüssel hinzu."
   - q: "Die YouTube-Übertragung startet mit einem Streamschlüssel nicht"
     a: "Mit einem Streamschlüssel starten Sie jede Übertragung in YouTube Studio mit „Live gehen“, oder schalten Sie dort Autostart ein. Mit YouTube angemeldet startet sie von selbst."
+  - q: "Die Übertragung auf X oder Facebook startet nicht"
+    a: "Starten Sie jede Übertragung in Media Studio Producer, sobald „Live gehen“ streamt. Gehen Sie in Live Producer von Facebook live, sobald der Stream dort ankommt."
   - q: "„Der Schlüssel enthält ein Leerzeichen“"
     a: "Kopieren Sie den Schlüssel erneut aus Ihrem Streamingdienst und fügen Sie ihn ein."
   - q: "„Kein Ton: Browser View läuft ohne“"

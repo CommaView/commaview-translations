@@ -6,10 +6,10 @@ order: 1
 kind: walkthrough
 lede: "**Live View**, comma'nızın yol kamerasını canlı olarak, üzerine çizilmiş sürüş ekranıyla gösterir: comma four'unki, comma 3X'inki veya CommaView'un kendisi. Görüntü internetten değil, kendi ağınız üzerinden doğrudan comma'dan gelir."
 parked: true
-updated: 2026-11-28
+updated: 2026-12-17
 needs:
   - title: "CommaView kurulmuş"
-    text: "Bir Android telefonda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
+    text: "Telefonunuzda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
   - title: "Araç açık"
     text: "openpilot yalnızca sürüşteyken video gönderir. Araç kapalıyken Live View bekler ve araç çalışınca kendiliğinden başlar."
   - title: "Tek bir ağ"
@@ -27,14 +27,15 @@ steps:
   - id: controls
     title: "Görüntünün altındaki kontrolleri öğrenin"
     body: |
-      Dik tutulduğunda kontroller videonun altındadır:
+      Dikey konumda video kullanılabilir genişliği doldurur. Kontroller videonun altındadır.
 
       - **Kayıt**, sürüşün bu bölümünü kaydeder. [Bir sürüşü kaydedin](/tr/guides/record) sayfasına bakın.
-      - **Kaydet**, sürüşün son 3 dakikasını ve sonraki dakikasını tutar.
+      - **Kaydet**, sürüşün son 3 dakikasını ve sonraki dakikasını tutar. Her iki süreyi de **Ayarlar › Kayıtlar** bölümünden değiştirebilirsiniz.
       - Gösterdiği ekranın adını taşıyan sürüş ekranı anahtarı (**CommaView**, **comma 4**, **comma 3X**), her dokunuşta bir sonrakine geçer. [Sürüş ekranını seçin](/tr/guides/overlays) sayfasına bakın.
       - **Yayına başla**, ayarladıktan sonra Live View'un gösterdiğini yayınlar. [Yayına başlayın](/tr/guides/go-live) sayfasına bakın.
       - **Sürücü kamerası**, sürücü kamerasını görüntünün bir köşesinde gösterir.
-      - **Ayrıntılar**, Live View'un bilgilerini ve kartlarını açar.
+      - **Ayrıntılar**, Live View'un bilgilerini açar.
+      - Desteklenen iPhone ve iPad modellerinde Live View’u Resim İçinde Resim modunda diğer uygulamaların üzerinde görmek için **Yüzdür** düğmesine dokunun.
 
       Telefonunuzun genişliğine ve yazı boyutuna sığmayanlar **Daha fazla**'ya gider. Hiçbir şey küçültülmez veya kesilmez.
     screen: phone-live-view
@@ -52,7 +53,7 @@ steps:
   - id: details
     title: "Ayrıntılar'ı açın"
     body: |
-      **Ayrıntılar**'a dokunun veya ekranın altındaki sayfayı yukarı kaldırın. Akışın durumunu, videoyu, çalışma ortamını, comma'nızın yazılımını ve adresini, kayıt veya yayın yapıp yapmadığınızı ve **Browser View** kartını gösterir. Bağlantıları **Kayıtlar**'ı ve comma'nızın **Cihaz ayarları**'nı açar.
+      **Ayrıntılar**'a dokunun veya ekranın altındaki sayfayı yukarı kaldırın. Akışın durumunu, videoyu, çalışma ortamını, comma'nızın yazılımını ve adresini, yayın yapıp yapmadığınızı gösterir. **Browser View** panelini açmak için ilgili satıra dokunun. Bağlantıları **Kayıtlar**'ı ve comma'nızın **Cihaz ayarları**'nı açar.
     screen: phone-live-view-details
     pins:
       - target: details
@@ -124,7 +125,7 @@ related: [navigation, overlays, record, browser-view, car-screens]
 
 ## Live View'da navigasyon
 
-Ana sayfa'da **Nereye?** ile bir yolculuk başlatın, Live View size yol göstersin: dönüş kartı, kendi dilinizde sesli komutlar ve CommaView'un kendi sürüş ekranında, harita videonun köşesine harmanlanmış olarak şeridinize çizilen oklar. Rotalar kendi Stadia Maps veya Mapbox anahtarınızla gelir. Her adım için [CommaView ile yol tarifi alın](/tr/guides/navigation) sayfasına bakın.
+Ana sayfa'da **Nereye?** ile bir yolculuk başlatın, Live View size yol göstersin: bir sonraki dönüş, kendi dilinizde sesli komutlar ve CommaView'un kendi sürüş ekranında, harita videonun köşesine harmanlanmış olarak şeridinize çizilen oklar. Rotalar kendi Stadia Maps veya Mapbox anahtarınızla gelir. Her adım için [CommaView ile yol tarifi alın](/tr/guides/navigation) sayfasına bakın.
 
 ## Güvenlik
 

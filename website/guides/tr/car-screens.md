@@ -6,10 +6,10 @@ order: 3
 kind: walkthrough
 lede: "comma 3X'in ve comma four'un ekranları küçüktür. CommaView, comma'nızın Live View'unu daha büyük bir ekranda gösterir: bir Android multimedya ünitesi, aracın kendi ekranındaki bir Android AI box veya tutucudaki bir telefon ya da tablet. Araç ekranı, comma'nızla eşleştirilmiş kendi CommaView kopyasını çalıştırır."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-17
 needs:
-  - title: "Android 8 veya üstü"
-    text: "Android 8 veya üstü çalıştıran ve uygulama yüklemenize izin veren bir multimedya ünitesi, AI box, telefon veya tablet."
+  - title: "Android 8 veya üstü ya da bir iPad"
+    text: "Android 8 veya üstü çalıştıran ve uygulama yüklemenize izin veren bir multimedya ünitesi, AI box, telefon veya tablet. Tutucudaki bir iPad veya iPhone da olur."
   - title: "Davetiniz"
     text: "my.commaview.com'da ve uygulamada giriş yapmak için CommaView davetinizin geldiği e-posta adresi."
   - title: "Telefonunuzda CommaView"
@@ -84,7 +84,7 @@ steps:
           - target: open-live-view
             text: "**Live View'u aç**."
       - label: "Multimedya ünitesi"
-        body: "Aynı gösterge paneli, gösterge paneline gömülü bir ekran için boyutlandırılmış."
+        body: "Yer varsa ana ekranda haftalık toplamların altında her gün katettiğiniz mesafeyi görürsünüz. Tekrar oynatmayı oluşturmadan önce ilk kare ve sürüş bilgileri oynatma düğmelerinin yanında görünür."
         screen: car-home
         pins:
           - target: home-tab
@@ -137,6 +137,8 @@ steps:
       - **Bluetooth bağlandığında CommaView'u aç**: seçtiğiniz cihaz bağlandığında; aracınız veya bir multimedya ünitesinde telefonunuz.
 
       **Diğer uygulamaların üzerinde göster** izni verildiğinde CommaView kendiliğinden açılır. Aksi hâlde bir bildirim açmayı önerir.
+
+      Son ikisi yalnızca Android'dedir: iOS bir uygulamanın kendiliğinden açılmasına izin vermez. Bir iPad veya iPhone'da onların yerinde **Live View'u Kestirmeler ile aç** ve **Bağlanınca bildir** bulunur.
     screen: settings-display-opening-live-view
     pins:
       - target: open-live-view-when-connected
@@ -160,11 +162,11 @@ related: [ai-box, browser-view, another-phone, connect-in-the-car]
 
 ## Sürerken neler çalışır
 
-CommaView bir Android uygulamasıdır, bu yüzden önünüzde bir Android cihaz gerekir. Bunlardan herhangi biri sürerken onu çalıştırabilir:
+CommaView Android, iPhone ve iPad'de çalışır, bu yüzden önünüzde bunlardan biri gerekir. Bunlardan herhangi biri sürerken onu çalıştırabilir:
 
 - **Bir Android multimedya ünitesi.** Android 8 veya üstü çalıştıran sonradan takılan bir multimedya ünitesi: CommaView bir telefondaki gibi yüklenir ve sürerken aracın ekranında çalışır.
 - **Bir Android “AI box”.** Aracın kablolu CarPlay veya Android Auto bağlantı noktasına takılan ve orada kendi Android ekranını çizen küçük bir Android bilgisayar. CommaView telefonunuzda değil, kutuda çalışır. [CommaView'u bir Android AI box'ta çalıştırın](/tr/guides/ai-box) sayfasına bakın.
-- **Tutucudaki bir telefon veya tablet.** Görüşünüzü engellemeyen bir torpido veya havalandırma tutucusunda herhangi bir Android telefon veya tablet. En basit yol ve çoğu kişinin kullandığı.
+- **Tutucudaki bir telefon veya tablet.** Görüşünüzü engellemeyen bir torpido veya havalandırma tutucusunda herhangi bir Android telefon veya tablet, bir iPhone ya da bir iPad. En basit yol ve çoğu kişinin kullandığı.
 
 Tesla gibi web tarayıcısı olan bir araç bunun yerine Live View'u tarayıcıda gösterebilir: [Live View'u aracınızın tarayıcısında gösterin](/tr/guides/browser-view) sayfasına bakın.
 

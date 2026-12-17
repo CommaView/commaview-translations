@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**Canlı kopya**, Live View'un gösterdiğini, yolu ve sürüş ekranını, siz sürerken telefonunuza kaydeder. Durduğunuz anda Kayıtlar'da hazırdır: oluşturulacak tekrar oynatma ve 10 dakika sınırı yok. Canlı kopyalar telefonunuzda kalır ve asla yüklenmez."
 appVersion: "0.0.164"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View çalışıyor"
     text: "Telefonunuzda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
@@ -49,15 +49,13 @@ steps:
   - id: record
     title: "Live View'da Kayıt'a dokunun"
     body: |
-      Araç açık ve hâlâ P konumundayken **Live View**'u açın ve **Kayıt**'a dokunun. Zamanlayıcısı işler ve **Ayrıntılar**, her kayıtta olduğu gibi **Kaydediliyor ·** ile süreyi yazar. Durdurmak için Kayıt'a yeniden dokunun.
+      Araç açık ve hâlâ P konumundayken **Live View**'u açın ve **Kayıt**'a dokunun. Sayaç başlar. Durdurmak için Kayıt'a yeniden dokunun.
 
-      Uygulama değiştirdiğinizde veya telefonu kilitlediğinizde de zamanlayıcısı ve **Durdur** olan **Canlı kopya kaydı yapılıyor** bildirimiyle kaydetmeye devam eder. Live View'u kapatmak onu sonlandırır.
+      Android'de uygulama değiştirdiğinizde veya telefonu kilitlediğinizde de zamanlayıcısı ve **Durdur** olan **Canlı kopya kaydı yapılıyor** bildirimiyle kaydetmeye devam eder. iPhone ve iPad'de önce Ayarlar › Kayıtlar'da **Ekran kapalıyken çalışmaya devam et**'i açın: CommaView kayıt yaparken telefonun konumunu kullanır ve böylece ekran kapalıyken veya başka bir uygulama öndeyken çalışmayı sürdürür. Live View'u kapatmak onu sonlandırır.
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
         text: "Zamanlayıcısıyla Kayıt. Durdurmak için yeniden dokunun."
-      - target: recording
-        text: "**Ayrıntılar**'da **Kaydediliyor ·** süre."
     warn: "Kaydı yola çıkmadan önce başlatın veya bir yolcuya bırakın. Sürerken CommaView'da dokunarak gezinmeyin."
   - id: find
     title: "Kayıtlar'da bulun"
@@ -73,11 +71,11 @@ steps:
   - id: watch
     title: "İzleyin, paylaşın veya silin"
     body: |
-      İzlemek için kopyaya dokunun. Bilgilerine **Sürüm** (**Canlı kopya** veya İkisi de ile **Canlı kopya · tekrar oynatması da var**), **Kalite** ve **Ses** eklenir. **Kayıt işlemleri**'nde **Paylaş**, **Başka bir uygulamada aç**, **Seç** ve **Sil** bulunur.
+      İzlemek için kopyaya dokunun. Bilgilerine **Sürüm** (**Canlı kopya** veya İkisi de ile **Canlı kopya · tekrar oynatması da var**), **Kalite** ve **Ses** eklenir. **Kayıt işlemleri**'nde **Kaydet veya paylaş…** (**Paylaş**, **Başka bir uygulamada aç**), **Seç** ve **Sil** bulunur.
     screen: recordings-watch
     pins:
       - target: more
-        text: "**Kayıt işlemleri**: Paylaş, Başka bir uygulamada aç, Seç ve Sil."
+        text: "**Kaydet veya paylaş…** (**Paylaş** / **Başka bir uygulamada aç**) · **Seç** · **Sil**"
       - text: "**Tam ekran**."
 check: "Kopya kaydedilir kaydedilmez Kayıtlar'da oynar ve izleme ekranındaki **Sürüm** **Canlı kopya** der."
 fixes:
@@ -98,7 +96,7 @@ fixes:
   - q: "**Kaydedildi** bilgisi “Uygulama kapandıktan sonra kurtarıldı: son dakikası eksik olabilir” diyor"
     a: "Uygulama kayıt sırasında kapandı, bu yüzden kopya yazılanlardan bir araya getirildi: son dakikaya kadarı hariç her şey."
   - q: "“CommaView yalnızca ekrandayken yayın ve kayıt yapmaya devam edebilir: Android arka planda çalışmasına izin vermedi.”"
-    a: "Android, CommaView'un arka planda çalışmasını engelledi. Kayıt yaparken Live View'u ekranda tutun."
+    a: "Bu Android'in mesajıdır: Android, CommaView'un arka planda çalışmasını engelledi. Kayıt yaparken Live View'u ekranda tutun."
 related: [record, export-share, go-live]
 blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 ---

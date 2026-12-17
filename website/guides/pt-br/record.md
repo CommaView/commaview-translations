@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Gravar** no Live View salva uma viagem. A menos que você escolha outra coisa, ele gera uma **reprodução**: quando você estaciona, o CommaView baixa o próprio vídeo do comma do que você gravou, até 10 minutos, e desenha a tela de condução por cima no seu celular. Nada é enviado: as gravações ficam no seu celular até você excluí-las."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "O Live View funciona"
     text: "O CommaView no seu celular, emparelhado com seu comma. Ainda não? [Configurar o CommaView](/pt-br/guides/setup) e depois [abrir o Live View](/pt-br/guides/live-view)."
@@ -47,15 +47,13 @@ steps:
   - id: recording
     title: "Deixe gravar"
     body: |
-      Enquanto grava, Gravar mostra o tempo e **Detalhes** mostra **Gravando ·** e o tempo. Toque em Gravar de novo para parar. Uma reprodução também para sozinha aos 10 minutos e quando o Live View fecha.
+      Enquanto grava, Gravar mostra o tempo. Toque em Gravar de novo para parar. Uma reprodução também para sozinha aos 10 minutos e quando o Live View fecha.
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
         text: "Gravar, com o cronômetro. Toque de novo para parar."
-      - target: recording
-        text: "**Gravando ·** o tempo, em **Detalhes**."
-      - text: "**Salvar** guarda os últimos 3 minutos e o próximo minuto, sem Gravar. É copiado para o seu celular quando você estaciona."
-    note: "**Salvar** só aparece onde o runtime do seu comma lista as viagens. Um toque dentro desse próximo minuto guarda mais um minuto, até 10 minutos. Deixe isso com um passageiro enquanto você dirige."
+      - text: "**Salvar** guarda os últimos 3 minutos e o próximo minuto ou os intervalos escolhidos em **Configurações › Gravações › Salvar este momento**, sem usar Gravar. É copiado para o seu celular quando você estaciona."
+    note: "**Salvar** só aparece onde o runtime do seu comma lista as viagens. Se você tocar de novo antes de terminar o intervalo após o toque inicial, o trecho ganha mais um minuto, até 10 minutos. Deixe isso com um passageiro enquanto você dirige."
   - id: make-replay
     title: "Estacione e gere a reprodução"
     body: |
@@ -114,7 +112,7 @@ related: [live-copy, export-share, live-view]
 
 ## Onde as gravações ficam
 
-As gravações ficam no seu celular. **Configurações › Gravações › Armazenamento** mostra o armazenamento usado e o espaço livre, e **Alterar** escolhe outro quando o celular tem. O backup do Android e a transferência para um celular novo as deixam de fora. **Enviar ao CommaView** envia só os dados do próprio comma de uma viagem, e só quando você envia.
+As gravações ficam no seu celular. **Configurações › Gravações › Armazenamento** mostra o armazenamento usado e o espaço livre, e **Alterar** escolhe outro quando o celular tem (um cartão SD ou uma unidade USB, no Android). No Android, o backup e a transferência para um celular novo as deixam de fora. No iPhone e no iPad, elas fazem parte do seu backup do iCloud ou do computador, a menos que você o desative para o CommaView, aparecem no app Arquivos, e cada reprodução que você cria também é salva no app Fotos, se você permitir. **Enviar ao CommaView** envia só os dados do próprio comma de uma viagem, e só quando você envia.
 
 ## Segurança
 

@@ -6,10 +6,10 @@ order: 3
 kind: walkthrough
 lede: "comma 3X 和 comma four 的螢幕都很小。CommaView 可以把您 comma 的 Live View 顯示在更大的螢幕上：Android 車機、接在車輛原廠螢幕上的 Android AI 盒，或架在支架上的手機或平板。車用螢幕會執行自己的一份 CommaView，並與您的 comma 配對。"
 parked: true
-updated: 2026-12-08
+updated: 2026-12-17
 needs:
-  - title: "Android 8 以上版本"
-    text: "執行 Android 8 以上版本、並允許安裝 App 的車機、AI 盒、手機或平板。"
+  - title: "Android 8 以上版本，或 iPad"
+    text: "執行 Android 8 以上版本、並允許安裝 App 的車機、AI 盒、手機或平板。架在支架上的 iPad 或 iPhone 也可以。"
   - title: "您的邀請"
     text: "收到 CommaView 邀請的電子郵件地址，用來登入 my.commaview.com 和 App。"
   - title: "手機上的 CommaView"
@@ -84,7 +84,7 @@ steps:
           - target: open-live-view
             text: "**開啟 Live View**。"
       - label: "車機"
-        body: "同樣的儀表板，尺寸適合中控螢幕。"
+        body: "空間足夠時，首頁會在本週總計下方顯示每天的行駛距離。製作回放前，觀看畫面會在回放控制項旁顯示第一個影格和行程詳細資訊。"
         screen: car-home
         pins:
           - target: home-tab
@@ -137,6 +137,8 @@ steps:
       - **藍牙連線時開啟 CommaView**：在您選擇的裝置連線時開啟，可以是您的車輛，在車機上也可以是您的手機。
 
       允許 **顯示在其他應用程式上層** 後，CommaView 就能自動開啟；否則會改用通知提醒您開啟。
+
+      後兩項只有 Android 上有：iOS 不允許 App 自動開啟。iPad 或 iPhone 在那裡提供的是 **用捷徑開啟 Live View** 和 **連線時通知**。
     screen: settings-display-opening-live-view
     pins:
       - target: open-live-view-when-connected
@@ -160,11 +162,11 @@ related: [ai-box, browser-view, another-phone, connect-in-the-car]
 
 ## 開車時可以使用的裝置
 
-CommaView 是 Android App，所以您面前需要有一部 Android 裝置。以下任何一種都能在開車時執行它：
+CommaView 可在 Android、iPhone 和 iPad 上執行，所以您面前需要有其中一種裝置。以下任何一種都能在開車時執行它：
 
 - **Android 車機。** 執行 Android 8 以上版本的副廠車機：CommaView 可以像在手機上一樣安裝，開車時在車上的螢幕執行。
 - **Android「AI 盒」。** 一台小型 Android 電腦，插在車輛的有線 CarPlay 或 Android Auto 連接埠上，在那裡顯示自己的 Android 畫面。CommaView 在盒子上執行，而不是在您的手機上。請看[在 Android AI 盒上執行 CommaView](/zh-tw/guides/ai-box)。
-- **架在支架上的手機或平板。** 任何 Android 手機或平板，裝在不擋視線的儀表板或冷氣出風口支架上。這是最簡單的方式，也是大多數人使用的方式。
+- **架在支架上的手機或平板。** 任何 Android 手機或平板、iPhone 或 iPad，裝在不擋視線的儀表板或冷氣出風口支架上。這是最簡單的方式，也是大多數人使用的方式。
 
 有網頁瀏覽器的車輛（例如 Tesla）也可以改在瀏覽器中顯示 Live View：請看[在車上的瀏覽器中顯示 Live View](/zh-tw/guides/browser-view)。
 
