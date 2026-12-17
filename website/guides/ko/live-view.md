@@ -6,10 +6,10 @@ order: 1
 kind: walkthrough
 lede: "**Live View**는 comma의 도로 카메라를 실시간으로, 주행 화면(comma four, comma 3X 또는 CommaView 자체 화면)을 겹쳐서 보여 줍니다. 영상은 인터넷이 아니라 내 네트워크를 통해 comma에서 바로 옵니다."
 parked: true
-updated: 2026-11-28
+updated: 2026-12-17
 needs:
   - title: "CommaView 설정 완료"
-    text: "Android 휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
+    text: "휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
   - title: "차가 켜져 있음"
     text: "openpilot은 주행 중에만 영상을 보냅니다. 차가 꺼져 있으면 Live View는 기다렸다가 차가 켜지면 알아서 시작합니다."
   - title: "하나의 네트워크"
@@ -27,14 +27,15 @@ steps:
   - id: controls
     title: "화면 아래의 조작 버튼 알아보기"
     body: |
-      세로로 들면 조작 버튼이 영상 아래에 있습니다.
+      세로 모드에서는 영상이 화면의 가용 너비를 채우고 그 아래에 조작 버튼이 표시됩니다.
 
       - **녹화**는 주행의 이 구간을 저장합니다. [주행 녹화하기](/ko/guides/record)를 보세요.
-      - **저장**은 주행의 직전 3분과 다음 1분을 남깁니다.
+      - **저장**은 주행의 직전 3분과 다음 1분을 남깁니다. 앞뒤 시간은 **설정 › 녹화**에서 변경할 수 있습니다.
       - 주행 화면 전환 버튼에는 보여 주는 화면의 이름(**CommaView**, **comma 4**, **comma 3X**)이 붙어 있으며, 누를 때마다 다음 화면으로 바뀝니다. [주행 화면 고르기](/ko/guides/overlays)를 보세요.
       - **라이브 시작**은 설정해 두면 Live View에 보이는 화면을 방송합니다. [라이브 방송하기](/ko/guides/go-live)를 보세요.
       - **운전자 카메라**는 화면 모서리에 운전자 카메라를 보여 줍니다.
-      - **세부 정보**는 Live View의 정보와 카드를 엽니다.
+      - **세부 정보**는 Live View의 정보를 엽니다.
+      - 지원되는 iPhone과 iPad에서 **플로팅**을 누르면 화면 속 화면으로 다른 앱 위에 Live View가 표시됩니다.
 
       휴대폰의 너비와 글자 크기에 들어가지 않는 것은 **더 보기**에 들어갑니다. 줄어들거나 잘리는 것은 없습니다.
     screen: phone-live-view
@@ -52,7 +53,7 @@ steps:
   - id: details
     title: "세부 정보 열기"
     body: |
-      **세부 정보**를 누르거나 화면 아래쪽의 시트를 끌어 올리세요. 스트림 상태, 영상, 런타임, comma의 소프트웨어와 주소, 녹화나 방송 중인지, 그리고 **Browser View** 카드가 표시됩니다. 링크로 **녹화**와 comma의 **장치 설정**을 열 수 있습니다.
+      **세부 정보**를 누르거나 화면 아래쪽의 시트를 끌어 올리세요. 스트림 상태, 영상, 런타임, comma의 소프트웨어와 주소, 방송 중인지가 표시됩니다. **Browser View** 행을 누르면 전용 시트가 열립니다. 링크로 **녹화**와 comma의 **장치 설정**을 열 수 있습니다.
     screen: phone-live-view-details
     pins:
       - target: details
@@ -124,7 +125,7 @@ related: [navigation, overlays, record, browser-view, car-screens]
 
 ## Live View의 내비게이션
 
-홈의 **어디로 갈까요?**에서 경로를 시작하면 Live View가 안내합니다. 회전 카드, 내 언어로 나오는 음성 안내, 그리고 CommaView 자체 주행 화면에서는 차선에 그려지는 화살표와 영상 모서리에 겹쳐지는 지도입니다. 경로는 내 Stadia Maps 또는 Mapbox 키로 받습니다. 단계별 안내는 [CommaView로 길 안내 받기](/ko/guides/navigation)를 보세요.
+홈의 **어디로 갈까요?**에서 경로를 시작하면 Live View가 안내합니다. 다음 회전 방향, 내 언어로 나오는 음성 안내, 그리고 CommaView 자체 주행 화면에서는 차선에 그려지는 화살표와 영상 모서리에 겹쳐지는 지도입니다. 경로는 내 Stadia Maps 또는 Mapbox 키로 받습니다. 단계별 안내는 [CommaView로 길 안내 받기](/ko/guides/navigation)를 보세요.
 
 ## 안전
 

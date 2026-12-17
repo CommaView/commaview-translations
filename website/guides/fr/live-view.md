@@ -6,10 +6,10 @@ order: 1
 kind: walkthrough
 lede: "**Live View** affiche la caméra route de votre comma, en direct, avec l'écran de conduite dessiné par-dessus : celui du comma four, celui du comma 3X ou celui de CommaView. L'image vient directement du comma par votre propre réseau, pas par Internet."
 parked: true
-updated: 2026-11-28
+updated: 2026-12-17
 needs:
   - title: "CommaView est installé"
-    text: "CommaView sur un téléphone Android, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
+    text: "CommaView sur votre téléphone, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
   - title: "La voiture est allumée"
     text: "openpilot n'envoie de la vidéo qu'en route. Voiture éteinte, Live View attend et démarre tout seul quand la voiture démarre."
   - title: "Un seul réseau"
@@ -27,14 +27,15 @@ steps:
   - id: controls
     title: "Découvrir les commandes sous l'image"
     body: |
-      En position verticale, les commandes sont sous la vidéo :
+      En mode portrait, la vidéo occupe toute la largeur disponible. Les commandes sont en dessous.
 
       - **Enregistrer** garde ce passage du trajet. Voyez [Enregistrer un trajet](/fr/guides/record).
-      - **Garder** conserve les 3 dernières minutes et la minute suivante du trajet.
+      - **Garder** conserve les 3 dernières minutes et la minute suivante du trajet. Modifiez ces deux durées dans **Paramètres › Enregistrement**.
       - Le sélecteur d'écran de conduite, nommé d'après l'écran qu'il affiche (**CommaView**, **comma 4**, **comma 3X**), passe au suivant à chaque toucher. Voyez [Choisir l'écran de conduite](/fr/guides/overlays).
       - **En direct** diffuse ce que montre Live View, une fois configuré. Voyez [Passer en direct](/fr/guides/go-live).
       - **Caméra cond.** affiche la caméra conducteur dans un coin de l'image.
-      - **Détails** ouvre les informations et les cartes de Live View.
+      - **Détails** ouvre les informations de Live View.
+      - Sur les iPhone et iPad compatibles, touchez **Flotter** pour garder Live View au-dessus des autres apps en mode Image dans l’image.
 
       Ce qui ne tient pas à la largeur et à la taille de texte de votre téléphone va dans **Plus**. Rien n'est réduit ni coupé.
     screen: phone-live-view
@@ -52,7 +53,7 @@ steps:
   - id: details
     title: "Ouvrir les Détails"
     body: |
-      Touchez **Détails**, ou remontez le volet en bas de l'écran. Il montre l'état du flux, la vidéo, le runtime, le logiciel et l'adresse de votre comma, si vous enregistrez ou diffusez, et la carte **Browser View**. Ses liens ouvrent **Enregistrements** et les **Paramètres de l'appareil** de votre comma.
+      Touchez **Détails**, ou remontez le volet en bas de l'écran. Il montre l'état du flux, la vidéo, le runtime, le logiciel et l'adresse de votre comma et indique si vous diffusez en direct. Touchez la ligne **Browser View** pour ouvrir son volet. Ses liens ouvrent **Enregistrements** et les **Paramètres de l'appareil** de votre comma.
     screen: phone-live-view-details
     pins:
       - target: details
@@ -124,7 +125,7 @@ related: [navigation, overlays, record, browser-view, car-screens]
 
 ## La navigation dans Live View
 
-Lancez un trajet depuis **Où allez-vous ?** sur l'accueil et Live View vous guide : la carte de direction, les annonces vocales dans votre langue et, sur l'écran de conduite de CommaView, des chevrons peints dans votre voie avec la carte fondue dans le coin de la vidéo. Les itinéraires viennent de votre propre clé Stadia Maps ou Mapbox. [Naviguer avec CommaView](/fr/guides/navigation) détaille chaque étape.
+Lancez un trajet depuis **Où allez-vous ?** sur l'accueil et Live View vous guide : le prochain changement de direction, les annonces vocales dans votre langue et, sur l'écran de conduite de CommaView, des chevrons peints dans votre voie avec la carte fondue dans le coin de la vidéo. Les itinéraires viennent de votre propre clé Stadia Maps ou Mapbox. [Naviguer avec CommaView](/fr/guides/navigation) détaille chaque étape.
 
 ## Sécurité
 

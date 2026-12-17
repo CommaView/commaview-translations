@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "Ein Support-Paket ist eine kleine ZIP-Datei mit dem, was die CommaView-App auf Ihrem Handy und ihre Runtime auf Ihrem comma gesehen haben. Damit finden wir ein Problem, ohne in Ihrem Auto zu sitzen. Es enthält nur Logs: kein Video, keinen Standort."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Diagnose an"
     text: "**Diagnose auf diesem Handy speichern** ist an, sofern niemand es ausgeschaltet hat. Prüfen Sie das, bevor das Problem erneut auftritt."
@@ -28,9 +28,10 @@ steps:
     title: "Support & Diagnose öffnen"
     body: |
       Tippen Sie in CommaView unten in der Leiste auf **Einstellungen**. Auf einem Tablet oder Infotainment ist es in der Leiste an der Seite. Tippen Sie auf **Support & Diagnose**, weit unten, vor „Über“.
-    screen: support-settings
+    screen: settings-support-row
     pins:
-      - text: "**Support & Diagnose**."
+      - target: support-row
+        text: "**Support & Diagnose**."
   - id: keep-diagnostics
     title: "Diagnose auf diesem Handy speichern"
     body: |
@@ -50,7 +51,7 @@ steps:
     body: |
       Tippen Sie unter **Support & Diagnose** auf **Problem melden oder Idee senden**.
 
-      Oder beginnen Sie beim Problem: Wo die App einen Fehler zeigt, tippen Sie auf **Melden**; bei einer Aufnahme wählen Sie unter **Aktionen für Aufnahmen** den Punkt **An CommaView senden…**. Jedes öffnet dasselbe Blatt, mit dem Passenden schon ausgefüllt.
+      Oder beginnen Sie beim Problem: Wo die App einen Fehler zeigt, tippen Sie auf **Melden**; bei einer Aufnahme wählen Sie unter **Aktionen für Aufnahmen** den Punkt **Senden an…** › **CommaView**. Jedes öffnet dasselbe Blatt, mit dem Passenden schon ausgefüllt.
     screen: support-diagnostics
     pins:
       - target: report
@@ -58,7 +59,7 @@ steps:
   - id: send
     title: "Auswählen, was mitgeht, und senden"
     body: |
-      Wählen Sie **Problem** und beschreiben Sie, was passiert ist. Lassen Sie unter **Angehängt** die Einträge **Dieses Handy: Diagnose** und die Logs Ihres comma eingeschaltet. **Ansehen** zeigt genau, was jeder enthält. Unter den Zeilen listet das Blatt, was mit jedem Bericht mitgeht: die App-Version, Modell und Android-Version Ihres Handys sowie Fahrsoftware und Einrichtung Ihres comma.
+      Wählen Sie **Problem** und beschreiben Sie, was passiert ist. Lassen Sie unter **Angehängt** die Einträge **Dieses Handy: Diagnose** und die Logs Ihres comma eingeschaltet. **Ansehen** zeigt genau, was jeder enthält. Unter den Zeilen listet das Blatt, was mit jedem Bericht mitgeht: die App-Version, Modell und Android- oder iOS-Version Ihres Handys sowie Fahrsoftware und Einrichtung Ihres comma.
 
       Tippen Sie auf **Senden**: „Wird gesendet. Läuft im Hintergrund und wartet auf eine Verbindung.“
     screen: support-send-feedback
@@ -72,7 +73,7 @@ steps:
   - id: save-file
     title: "Oder als Datei speichern"
     body: |
-      Hat der Support um die Datei selbst gebeten, oder sind Sie nicht angemeldet? Tippen Sie statt auf Senden auf **Als Datei speichern**. Die App erstellt dasselbe Paket, eine kleine `.zip`, und öffnet das Teilen-Menü von Android. Senden Sie es dorthin, wo der Support es haben möchte: als Direktnachricht auf Discord, per E-Mail oder als Link zu einem Cloud-Speicher.
+      Hat der Support um die Datei selbst gebeten, oder sind Sie nicht angemeldet? Tippen Sie statt auf Senden auf **Als Datei speichern**. Die App erstellt dasselbe Paket, eine kleine `.zip`, und öffnet das Teilen-Menü Ihres Handys. Senden Sie es dorthin, wo der Support es haben möchte: als Direktnachricht auf Discord, per E-Mail oder als Link zu einem Cloud-Speicher.
     screen: support-share-bug-report
     pins:
       - target: save-file
@@ -94,7 +95,7 @@ fixes:
   - q: "„Die Anhänge sind größer als die 25 MB, die ein Bericht tragen kann. Schalten Sie einen aus oder nutzen Sie „Als Datei speichern“.“"
     a: "Schalten Sie einen Anhang aus, den Sie nicht brauchen, oder tippen Sie auf **Als Datei speichern** und senden Sie die Datei dorthin, wo der Support es wünscht."
   - q: "Beim Tippen auf „Als Datei speichern“ passiert nichts"
-    a: "Android hat auf diesem Gerät keine App, die eine Datei annehmen kann. Auf Infotainments ist das häufig. [Senden Sie es](#step-send) stattdessen an CommaView, oder speichern Sie es von einem Handy mit CommaView."
+    a: "Auf diesem Gerät gibt es keine App, die eine Datei annehmen kann. Auf Android-Infotainments ist das häufig. [Senden Sie es](#step-send) stattdessen an CommaView, oder speichern Sie es von einem Handy mit CommaView."
   - q: "„Der Bericht ließ sich nicht vorbereiten. Prüfen Sie den lokalen Speicher und versuchen Sie es erneut.“"
     a: "Die App konnte das Paket nicht schreiben, meist weil das Gerät zu wenig Speicher hat. Geben Sie Platz frei und versuchen Sie es erneut."
 related: [setup-troubleshooting, comma-not-found, releases]
@@ -102,7 +103,7 @@ related: [setup-troubleshooting, comma-not-found, releases]
 
 ## Was ein Support-Paket enthält
 
-- **Dieses Handy: Diagnose.** Die Diagnose-Logs und Zähler von CommaView auf diesem Handy: Fehler bei Videostream, Darstellung, Verbindung und Aufnahme, mit App-Version, Modell und Android-Version des Handys. Mit Navigation auch, wie viele Ortssuchen jeder Art geklappt haben oder gescheitert sind, nie wonach Sie gesucht haben.
+- **Dieses Handy: Diagnose.** Die Diagnose-Logs und Zähler von CommaView auf diesem Handy: Fehler bei Videostream, Darstellung, Verbindung und Aufnahme, mit App-Version, Modell und Android- oder iOS-Version des Handys. Mit Navigation auch, wie viele Ortssuchen jeder Art geklappt haben oder gescheitert sind, nie wonach Sie gesucht haben.
 - **Die Logs Ihres comma.** Ist die Zeile Ihres comma an: Logs, Zähler und Einstellungen der CommaView-Runtime, welche openpilot-Prozesse gestoppt sind und warum, und Zeilen zu Speichermangel aus dem Kernel des comma.
 - **Nie in einem Paket.** Kein Video, kein GPS-Standort, keine FIN und keine rohen Fahrtdaten: Eine Aufnahme, die Sie senden, geht neben dem Paket mit, nicht darin. Eine aktuelle comma-Runtime entfernt GPS-Koordinaten, FINs, WLAN-Namen, öffentliche IP-Adressen, Tokens und die vollständige Dongle-ID, bevor sie ihre Logs sendet.
 - **Nur wenn Sie senden.** Ein Paket verlässt Ihr Handy nur, wenn Sie auf Senden oder „Als Datei speichern“ tippen. Eine gespeicherte Datei geht nur dorthin, wohin Sie sie schicken. Lokale IP-Adressen, Sitzungs-IDs und Versionsangaben können enthalten bleiben, teilen Sie ein Paket also nur mit Menschen, denen Sie vertrauen.

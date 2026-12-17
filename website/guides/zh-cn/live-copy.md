@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**实时副本** 会在您开车时把 Live View 显示的内容，也就是道路及其行车画面，保存到手机上。停止录制的那一刻它就出现在“录像”中：无需制作回放，也没有 10 分钟的限制。实时副本只保存在您的手机上，绝不上传。"
 appVersion: "0.0.164"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View 可以正常使用"
     text: "手机上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
@@ -49,15 +49,13 @@ steps:
   - id: record
     title: "在 Live View 中点按“录制”"
     body: |
-      在车辆通电且仍挂在 P 挡时，打开 **Live View** 并点按 **录制**。计时器开始走动，**详细信息** 会显示 **录制中 ·** 和时间，与任何录像相同。再次点按“录制”即可停止。
+      在车辆通电且仍挂在 P 挡时，打开 **Live View** 并点按 **录制**。计时器开始计时。再次点按“录制”即可停止。
 
-      切换应用或锁屏时，它会继续录制，并显示一条 **正在录制实时副本** 通知，其中有计时器和 **停止**。关闭 Live View 会结束录制。
+      在 Android 上，切换应用或锁屏时，它会继续录制，并显示一条 **正在录制实时副本** 通知，其中有计时器和 **停止**。在 iPhone 和 iPad 上，请先在 设置 › 录像 中开启 **熄屏时继续运行**：录制期间 CommaView 会使用手机的位置信息，这样在熄屏或其他应用位于前台时也能继续运行。关闭 Live View 会结束录制。
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
         text: "带计时器的“录制”按钮。再次点按即可停止。"
-      - target: recording
-        text: "**详细信息** 中的 **录制中 ·** 和时间。"
     warn: "请在出发前开始录制，或交给乘客操作。行驶中请勿操作 CommaView。"
   - id: find
     title: "在“录像”中找到它"
@@ -73,11 +71,11 @@ steps:
   - id: watch
     title: "观看、分享或删除"
     body: |
-      点按副本即可观看。它的信息中会多出 **版本**（**实时副本**，选择“两者”时为 **实时副本 · 另有回放**）、**画质** 和 **声音**。**录像操作** 中有 **分享**、**在其他应用中打开**、**选择** 和 **删除**。
+      点按副本即可观看。它的信息中会多出 **版本**（**实时副本**，选择“两者”时为 **实时副本 · 另有回放**）、**画质** 和 **声音**。**录像操作** 中有 **保存或分享…** (**分享**、**在其他应用中打开**)、**选择** 和 **删除**。
     screen: recordings-watch
     pins:
       - target: more
-        text: "**录像操作**：分享、在其他应用中打开、选择和删除。"
+        text: "**保存或分享…** (**分享** / **在其他应用中打开**) · **选择** · **删除**"
       - text: "**全屏**。"
 check: "副本保存后立即可以在“录像”中播放，观看页的 **版本** 显示 **实时副本**。"
 fixes:
@@ -98,7 +96,7 @@ fixes:
   - q: "它的 **保存情况** 显示“应用关闭后恢复：最后一分钟可能丢失”"
     a: "录制时应用关闭了，所以副本是用已写入的内容拼合的：除了最多最后一分钟，其余都在。"
   - q: "“CommaView 只能在显示于屏幕上时持续推流和录制：Android 不允许它在后台运行。”"
-    a: "Android 阻止了 CommaView 在后台运行。录制时请让 Live View 保持在屏幕上。"
+    a: "这是 Android 上的提示：Android 阻止了 CommaView 在后台运行。录制时请让 Live View 保持在屏幕上。"
 related: [record, export-share, go-live]
 blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 ---

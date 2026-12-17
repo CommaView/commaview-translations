@@ -6,10 +6,10 @@ order: 1
 kind: walkthrough
 lede: "**Live View** は、comma の道路カメラをライブで、走行画面（comma four、comma 3X、または CommaView 独自のもの）を重ねて表示します。映像はインターネットではなく、あなた自身のネットワークを通って comma から直接届きます。"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-17
 needs:
   - title: "CommaView のセットアップ済み"
-    text: "Android スマートフォンの CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
+    text: "スマートフォンの CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
   - title: "車の電源が入っている"
     text: "openpilot は走行中にだけ映像を送ります。車の電源が切れていると Live View は待機し、車が始動すると自動で始まります。"
   - title: "1 つのネットワーク"
@@ -27,14 +27,15 @@ steps:
   - id: controls
     title: "映像の下の操作ボタンを覚える"
     body: |
-      縦向きでは、操作ボタンは映像の下に並びます。
+      縦向きでは、映像が表示領域の横幅いっぱいに広がり、その下に操作ボタンが並びます。
 
       - **録画** は、ドライブのこの区間を保存します。[ドライブを録画する](/ja/guides/record)をご覧ください。
-      - **保存** は、ドライブの直前 3 分と次の 1 分を残します。
+      - **保存** は、ドライブの直前 3 分と次の 1 分を残します。 前後の時間は **設定 › 録画** で変更できます。
       - 走行画面の切り替えボタンは、表示中の画面の名前（**CommaView**、**comma 4**、**comma 3X**）が付いていて、タップするたびに次の画面に切り替わります。[走行画面を選ぶ](/ja/guides/overlays)をご覧ください。
       - **配信を開始** は、設定済みなら Live View に表示される内容を配信します。[ライブ配信する](/ja/guides/go-live)をご覧ください。
       - **ドライバーカメラ** は、映像の隅にドライバーカメラを表示します。
-      - **詳細** は、Live View の情報とカードを開きます。
+      - **詳細** は、Live View の情報を開きます。
+      - 対応する iPhone や iPad では、**フロート** をタップすると、ピクチャ・イン・ピクチャでほかのアプリの上に Live View を表示できます。
 
       スマートフォンの幅と文字サイズで収まらないものは **その他** に入ります。縮小されたり切れたりするものはありません。
     screen: phone-live-view
@@ -52,7 +53,7 @@ steps:
   - id: details
     title: "詳細を開く"
     body: |
-      **詳細** をタップするか、画面下端のシートを引き上げます。配信の状態、映像、ランタイム、comma のソフトウェアとアドレス、録画中か配信中か、そして **Browser View** カードが表示されます。リンクから **録画** と comma の **デバイス設定** を開けます。
+      **詳細** をタップするか、画面下端のシートを引き上げます。配信の状態、映像、ランタイム、comma のソフトウェアとアドレス、配信中かどうかが表示されます。**Browser View** の行をタップすると専用のシートが開きます。リンクから **録画** と comma の **デバイス設定** を開けます。
     screen: phone-live-view-details
     pins:
       - target: details
@@ -124,7 +125,7 @@ related: [navigation, overlays, record, browser-view, car-screens]
 
 ## Live View でのナビ
 
-ホームの **どこへ行きますか？** から案内を始めると、Live View が案内します。ターンカード、あなたの言語の音声案内、そして CommaView 独自の走行画面では、走行車線に描かれる矢印と、映像の隅に溶け込む地図です。ルートは、ご自身の Stadia Maps または Mapbox のキーで取得します。各ステップは [CommaView でナビを使う](/ja/guides/navigation) をご覧ください。
+ホームの **どこへ行きますか？** から案内を始めると、Live View が案内します。次に曲がる方向、あなたの言語の音声案内、そして CommaView 独自の走行画面では、走行車線に描かれる矢印と、映像の隅に溶け込む地図です。ルートは、ご自身の Stadia Maps または Mapbox のキーで取得します。各ステップは [CommaView でナビを使う](/ja/guides/navigation) をご覧ください。
 
 ## 安全のために
 

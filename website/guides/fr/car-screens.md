@@ -6,10 +6,10 @@ order: 3
 kind: walkthrough
 lede: "Les écrans du comma 3X et du comma four sont petits. CommaView affiche le Live View de votre comma sur un plus grand : un système multimédia Android, un boîtier IA Android branché sur l'écran de la voiture, ou un téléphone ou une tablette sur un support. L'écran de voiture exécute sa propre copie de CommaView, associée à votre comma."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-17
 needs:
-  - title: "Android 8 ou ultérieur"
-    text: "Un système multimédia, un boîtier IA, un téléphone ou une tablette sous Android 8 ou ultérieur, qui vous laisse installer une application."
+  - title: "Android 8 ou ultérieur, ou un iPad"
+    text: "Un système multimédia, un boîtier IA, un téléphone ou une tablette sous Android 8 ou ultérieur, qui vous laisse installer une application. Un iPad ou un iPhone sur un support convient aussi."
   - title: "Votre invitation"
     text: "L'adresse e-mail à laquelle votre invitation CommaView est arrivée, pour vous connecter sur my.commaview.com et dans l'application."
   - title: "CommaView sur votre téléphone"
@@ -84,7 +84,7 @@ steps:
           - target: open-live-view
             text: "**Ouvrir Live View**."
       - label: "Système multimédia"
-        body: "Le même tableau de bord, à la taille d'un écran intégré au tableau de bord."
+        body: "S’il y a assez de place, l’accueil affiche la distance par jour sous les totaux de la semaine. Avant de créer une relecture, vous voyez la première image et les données du trajet à côté des commandes de relecture."
         screen: car-home
         pins:
           - target: home-tab
@@ -137,6 +137,8 @@ steps:
       - **Ouvrir CommaView à la connexion Bluetooth** : quand l'appareil que vous choisissez se connecte, votre voiture ou, sur un système multimédia, votre téléphone.
 
       Avec **Superposition sur d'autres applis** autorisé, CommaView s'ouvre tout seul. Sinon, une notification propose de l'ouvrir.
+
+      Les deux dernières n'existent que sur Android : iOS ne laisse pas une application s'ouvrir toute seule. Un iPad ou un iPhone y propose à la place **Ouvrir Live View avec Raccourcis** et **Notifier à la connexion**.
     screen: settings-display-opening-live-view
     pins:
       - target: open-live-view-when-connected
@@ -160,11 +162,11 @@ related: [ai-box, browser-view, another-phone, connect-in-the-car]
 
 ## Ce qui fonctionne pendant la conduite
 
-CommaView est une application Android : il lui faut donc un appareil Android devant vous. Chacun de ceux-ci peut la faire tourner pendant que vous roulez :
+CommaView fonctionne sur Android, iPhone et iPad : il vous faut donc l'un d'eux devant vous. Chacun de ceux-ci peut la faire tourner pendant que vous roulez :
 
 - **Un système multimédia Android.** Un système multimédia de seconde monte sous Android 8 ou ultérieur : CommaView s'y installe comme sur un téléphone, et tourne sur l'écran de la voiture pendant que vous roulez.
 - **Un « boîtier IA » Android.** Un petit ordinateur Android qui se branche sur le port CarPlay ou Android Auto filaire de la voiture et y affiche son propre écran Android. CommaView tourne sur le boîtier, pas sur votre téléphone. Voyez [Faire tourner CommaView sur un boîtier IA Android](/fr/guides/ai-box).
-- **Un téléphone ou une tablette sur un support.** N'importe quel téléphone ou tablette Android, sur un support de tableau de bord ou de grille d'aération qui ne gêne pas votre vue. La solution la plus simple, et celle que la plupart des gens utilisent.
+- **Un téléphone ou une tablette sur un support.** N'importe quel téléphone ou tablette Android, un iPhone ou un iPad, sur un support de tableau de bord ou de grille d'aération qui ne gêne pas votre vue. La solution la plus simple, et celle que la plupart des gens utilisent.
 
 Une voiture avec un navigateur web, comme une Tesla, peut plutôt y afficher Live View : voyez [Afficher Live View dans le navigateur de votre voiture](/fr/guides/browser-view).
 

@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Browser View** は、Live View に表示される内容を車の Web ブラウザに表示します。スマートフォンがテザリングや Wi‑Fi 経由で車に配信するので、車には何もインストールしません。ブラウザはあっても CarPlay や Android Auto がない Tesla のような車のために作りましたが、スマートフォンに届くブラウザならどれでも使えます。"
 appVersion: "0.0.166"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View が使えること"
-    text: "Android スマートフォンの CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
+    text: "Android スマートフォン、iPhone、または iPad の CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
   - title: "車内のブラウザ"
     text: "Tesla、Web ブラウザのあるほかの車、または車内のタブレットやノートパソコン。"
   - title: "1 つのネットワーク"
@@ -32,12 +32,14 @@ steps:
   - id: start
     title: "Live View の詳細から Browser View を開始する"
     body: |
-      スマートフォンで **Live View** を開き、**詳細** を開きます。終わり近くにある **Browser View** カードに、何をするのか、CommaView に何を伝えるのかが書かれています。**開始** をタップします。
+      **Live View** → **詳細** → **Browser View**
+
+      **詳細** で **Browser View** をタップします。開いたパネルのカードを読み、下部の **開始** をタップします。
     screen: live-view-browser-view
     clip: browser-view-start
     pins:
       - target: browser-view-card
-        text: "**詳細** の終わり近くにある **Browser View** カード。"
+        text: "カードには Browser View が CommaView に送信する情報が表示されます。"
       - target: start-button
         text: "**開始**。初回は、スマートフォンが証明書を取得するまで数秒待ってください。"
       - target: privacy-policy
@@ -47,14 +49,14 @@ steps:
     tabs:
       - label: "Tesla"
         body: |
-          Tesla のブラウザは、テザリングが割り当てるアドレスを開きません。カードの **VPN アドレスをオン** をタップし、CommaView が VPN を設定することを Android が尋ねたら許可します。スマートフォンに Tesla が開けるアドレス `169.254.99.1` が割り当てられます。通信は一切通さず、オンの間はほかの VPN アプリがオフになります。
+          Tesla のブラウザは、テザリングが割り当てるアドレスを開きません。カードの **VPN アドレスをオン** をタップし、スマートフォンが尋ねたら許可します。Android は CommaView が VPN を設定することを、iOS は VPN 構成を追加することを尋ねます。スマートフォンに Tesla が開けるアドレス `169.254.99.1` が割り当てられます。通信は一切通さず、オンの間はほかの VPN アプリがオフになります。
         screen: live-view-browser-view-vpn
         pins:
           - target: short-link
             text: "Tesla でも使える短いリンク：**車のブラウザ（Tesla を含む）で開く**。"
           - target: vpn-address
             text: "VPN アドレス上のスマートフォンのアドレス、`169.254.99.1`。"
-        note: "VPN についての Android 自身の確認画面は載せていません。Android のものなので、スマートフォンごとに見た目が異なります。"
+        note: "VPN についてのスマートフォン自身の確認画面は載せていません。Android や iOS のものなので、スマートフォンごとに見た目が異なります。"
       - label: "ほかの車"
         body: |
           ここでは何もする必要はありません。ほかの車のブラウザはテザリングのアドレスを開けます。次のステップに進んでください。
@@ -114,7 +116,8 @@ VPN アドレスがオンのときは、代わりにそのアドレス `https://
 
 ## 実行中
 
-- **Browser View はスマートフォンをロックしても続きます。** ほかのアプリに切り替えても同様です。通知に「Browser View で Live View を表示中」と表示され、その **停止** で終了します。
+- **Android では、Browser View はスマートフォンをロックしても続きます。** ほかのアプリに切り替えても同様です。通知に「Browser View で Live View を表示中」と表示され、その **停止** で終了します。
+- **iPhone と iPad では、Browser View は CommaView が画面に表示されている間動きます。** スマートフォンをロックしたりほかのアプリに切り替えたりしても続けるには、設定 › ライブ配信 で **画面オフでも動作を続ける** をオンにします。Browser View が動いている間、CommaView がスマートフォンの位置情報を使います。
 - **Live View を離れると終了します。** ライブ配信やライブコピーと同じです。
 - **Browser View と並行してライブ配信** すると、同じ映像を共有します。Browser View だけが動いているときに配信を始めると、音声は入りません。音声が必要なら先に Browser View を停止してください。
 

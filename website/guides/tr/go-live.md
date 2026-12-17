@@ -1,18 +1,18 @@
 ---
-title: "YouTube'da veya başka bir sunucuda yayına başlayın"
-description: "Live View'un gösterdiğini, yolu ve sürüş ekranını, YouTube kanalınıza veya herhangi bir RTMP sunucusuna 720p ya da 1080p yayınlayın. Bir kez kurun, sonra Live View'dan yayına başlayın."
+title: "YouTube, X, Twitch, Kick, Facebook'ta veya başka bir sunucuda yayına başlayın"
+description: "Live View'un gösterdiğini, yolu ve sürüş ekranını, YouTube, X, Twitch, Kick, Facebook'a veya herhangi bir RTMP sunucusuna 720p ya da 1080p yayınlayın. Bir kez kurun, sonra Live View'dan yayına başlayın."
 topic: screens
 order: 5
 kind: walkthrough
-lede: "**Yayına başla**, Live View'un gösterdiğini, yolu ve sürüş ekranını, telefonunuzdan YouTube kanalınıza veya herhangi bir RTMP sunucusuna 720p ya da 1080p olarak yayınlar. Ayarlar'da bir kez kurun, ardından Live View'dan başlatın."
+lede: "**Yayına başla**, Live View'un gösterdiğini, yolu ve sürüş ekranını, telefonunuzdan YouTube, X, Twitch, Kick, Facebook'a veya herhangi bir RTMP sunucusuna 720p ya da 1080p olarak yayınlar. Ayarlar'da bir kez kurun, ardından Live View'dan başlatın."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View çalışıyor"
-    text: "Bir Android telefonda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
+    text: "Android telefonunuzda, iPhone'unuzda veya iPad'inizde, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
   - title: "Yayın yapılacak bir yer"
-    text: "Giriş yapılacak bir YouTube kanalı veya YouTube Studio'dan ya da başka bir RTMP sunucusundan bir yayın anahtarı."
+    text: "YouTube ile giriş yapın veya YouTube, X, Twitch, Kick, Facebook ya da başka bir RTMP sunucusundan yayın anahtarı alın."
   - title: "Telefonda internet"
     text: "comma'nın Wi‑Fi'ında internet yoksa yayın telefonunuzun mobil verisini kullanır: 720p'de saatte yaklaşık 1,4 GB."
 howItWorks:
@@ -21,14 +21,14 @@ howItWorks:
   - title: "Telefonunuz"
     text: "Live View'un çizdiğini yayınlar: saniyede 20 kare, 720p veya 1080p."
     edge: "internet"
-  - title: "YouTube veya sunucunuz"
+  - title: "YouTube, X, Twitch, Kick, Facebook veya sunucunuz"
     text: "İzlemesine izin verdiğiniz kişilere gösterir."
 steps:
   - id: settings
     title: "Ayarlar › Canlı yayın'ı açın"
     body: |
       **Ayarlar**'ı açın ve **Canlı yayın**'a dokunun. Kurana kadar satırı **Kur** der.
-    screen: support-settings
+    screen: settings-streaming-row
     pins:
       - target: live-streaming-row
         text: "**Canlı yayın**."
@@ -45,7 +45,12 @@ steps:
         note: "Google'ın kendi giriş sayfaları gösterilmiyor."
       - label: "Bir yayın anahtarı veya sunucu"
         body: |
-          **Yayın anahtarı kullan**'a (veya **Yayın hedefini kur**'a) dokunun, **Platform** olarak **YouTube** ya da **Diğer sunucu**'yu seçin ve yayın anahtarını yapıştırın. YouTube için: YouTube Studio'da Oluştur › Canlı yayına geç › Yayın'a gidin, yayın anahtarını kopyalayın ve her yayının video geldiğinde başlaması için orada Otomatik başlat'ı açın. Başka bir sunucu için `rtmp://` veya `rtmps://` adresini de yapıştırın. **Yayın hedefini kaydet**'e dokunun.
+          **Yayın anahtarı kullan**'a (veya **Yayın hedefini kur**'a) dokunun, **Platform** olarak **YouTube**, **X**, **Twitch**, **Kick**, **Facebook** ya da **Diğer sunucu**'yu seçin ve yayın anahtarını yapıştırın. YouTube için: YouTube Studio'da Oluştur › Canlı yayına geç › Yayın'a gidin, yayın anahtarını kopyalayın ve her yayının video geldiğinde başlaması için orada Otomatik başlat'ı açın. Başka bir sunucu için `rtmp://` veya `rtmps://` adresini de yapıştırın. **Yayın hedefini kaydet**'e dokunun.
+
+          - **X** — Media Studio Producer’da aynı kaynağın RTMPS URL’sini ve yayın anahtarını kopyalayın. Yayına başla yayın yapmaya başladığında her yayını Media Studio Producer'da başlatın.
+          - **Twitch** — Twitch'te Creator Dashboard › Settings › Stream'e gidin, sonra birincil yayın anahtarınızı kopyalayın. Twitch, yayın geldiğinde canlıya geçer.
+          - **Kick** — Creator Dashboard’da Stream URL’yi ve yanındaki yayın anahtarını kopyalayın. Kick, yayın geldiğinde canlıya geçer.
+          - **Facebook** — Facebook'un Live Producer'ında Streaming software'i seçin, kalıcı bir yayın anahtarı açın ve kopyalayın. Kalıcı anahtar olmadan anahtar her yayından sonra değişir. Yayın oraya ulaştığında Facebook'un Live Producer'ında canlıya geçin.
         screen: settings-live-streaming-destination
         pins:
           - target: platform
@@ -58,7 +63,7 @@ steps:
   - id: choices
     title: "Kimlerin izleyebileceğini, kaliteyi ve sesi kontrol edin"
     body: |
-      - **Kimler izleyebilir** (YouTube'a giriş yapılmışsa): **Herkese açık**, **Liste dışı** veya **Gizli**. **Liste dışı** ile başlar. Yayın anahtarıyla bunu YouTube Studio'da seçin. İzleyen herkes nerede sürdüğünüzü görür.
+      - **Kimler izleyebilir** (YouTube'a giriş yapılmışsa): **Herkese açık**, **Liste dışı** veya **Gizli**. **Liste dışı** ile başlar. YouTube yayın anahtarıyla bunu YouTube Studio'da seçin. İzleyen herkes nerede sürdüğünüzü görür. X, Twitch veya Kick üzerinde herkes izleyebilir. Orada canlıya geçmeden önce Live Producer'da kimlerin izleyebileceğini seçin.
       - **Başlık ve açıklama** (YouTube'a giriş yapılmışsa): her yayının adı; tarih, araç ve daha fazlası için etiketlerle.
       - **Kalite**: 720p veya 1080p; her birinin saatte yaklaşık ne kadar mobil veri kullandığıyla.
       - **Ses**: comma'nızın veya bu telefonun mikrofonunu seçmedikçe kapalı. Araçtaki herkes, yolcular da duyulur. Yalnızca yayınınıza ve canlı kopyalarınıza gider, asla CommaView'a değil.
@@ -93,8 +98,8 @@ steps:
   - id: stop
     title: "Park ettikten sonra yayını durdurun"
     body: |
-      Durdurmak için **Yayına başla**'ya yeniden dokunun. Yayın, Live View'dan çıktığınızda, bildiriminin **Durdur**'una dokunduğunuzda ve videosu durduktan bir dakika sonra kendiliğinden de durur. Uygulama değiştirdiğinizde veya telefonu kilitlediğinizde devam eder.
-check: "Live View'daki **Yayına başla** canlı renklerde işleyen bir zamanlayıcı gösterir, Ayrıntılar **Yayında** der ve yayınınız YouTube'da veya sunucunuzda oynar."
+      Durdurmak için **Yayına başla**'ya yeniden dokunun. Yayın, Live View'dan çıktığınızda ve videosu durduktan bir dakika sonra kendiliğinden de durur. Android'de uygulama değiştirdiğinizde veya telefonu kilitlediğinizde devam eder ve bildiriminde **Durdur** vardır. iPhone ve iPad'de önce Ayarlar › Canlı yayın'da **Ekran kapalıyken çalışmaya devam et**'i açın: CommaView yayın yaparken telefonun konumunu kullanır ve böylece ekran kapalıyken veya başka bir uygulama öndeyken çalışmayı sürdürür.
+check: "Live View'daki **Yayına başla** canlı renklerde işleyen bir zamanlayıcı gösterir, Ayrıntılar **Yayında** der ve yayınınız YouTube, X, Twitch, Kick, Facebook'ta veya sunucunuzda oynar."
 fixes:
   - q: "Live View'da Yayına başla yok"
     a: "Canlı yayın henüz kurulmadı: Ayrıntılar **Buradan yayına başlamak için Ayarlar'da canlı yayını kurun** der. Ya da kontrollerin hepsinin sığmadığı yerde **Daha fazla** içindedir."
@@ -102,6 +107,8 @@ fixes:
     a: "Yayına başla'nın yayın yapacağı bir yer yok. **Ayarlar › Canlı yayın**'da YouTube ile giriş yapın veya bir yayın anahtarı ekleyin."
   - q: "YouTube yayını bir yayın anahtarıyla başlamıyor"
     a: "Yayın anahtarıyla her yayını YouTube Studio'da Canlı yayına geç ile başlatın veya orada Otomatik başlat'ı açın. YouTube ile giriş yapılmışsa kendiliğinden başlar."
+  - q: "X veya Facebook yayını başlamıyor"
+    a: "Yayına başla yayın yapmaya başladığında her yayını Media Studio Producer'da başlatın. Yayın oraya ulaştığında Facebook'un Live Producer'ında canlıya geçin."
   - q: "“Bu anahtarda boşluk var”"
     a: "Anahtarı yayın hizmetinizden yeniden kopyalayın ve yapıştırın."
   - q: "“Ses yok: Browser View sessiz çalışıyor”"

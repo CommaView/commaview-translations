@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Browser View** 会在车辆自带的网页浏览器中显示 Live View 的画面。由您的手机通过热点或 Wi‑Fi 提供给车辆，所以车上无需安装任何东西。它是为 Tesla 这类有浏览器、却没有 CarPlay 或 Android Auto 的车辆设计的，任何能连接到您手机的浏览器都可以使用。"
 appVersion: "0.0.166"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View 可以正常使用"
-    text: "Android 手机上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
+    text: "您的 Android 手机、iPhone 或 iPad 上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
   - title: "车上有浏览器"
     text: "Tesla、其他带网页浏览器的车辆，或车上的平板、笔记本电脑。"
   - title: "同一个网络"
@@ -32,12 +32,14 @@ steps:
   - id: start
     title: "从 Live View 的“详细信息”中开始 Browser View"
     body: |
-      在手机上打开 **Live View**，然后点按 **详细信息**。靠近底部的 **Browser View** 卡片会说明它的作用以及它会告诉 CommaView 什么。点按 **开始**。
+      **Live View** → **详细信息** → **Browser View**
+
+      在 **详细信息** 中点按 **Browser View**。阅读弹出面板中的卡片，然后点按底部的 **开始**。
     screen: live-view-browser-view
     clip: browser-view-start
     pins:
       - target: browser-view-card
-        text: "**Browser View** 卡片，靠近 **详细信息** 的底部。"
+        text: "卡片说明 Browser View 会向 CommaView 发送哪些信息。"
       - target: start-button
         text: "**开始**。第一次使用时，请给手机几秒钟获取证书。"
       - target: privacy-policy
@@ -47,14 +49,14 @@ steps:
     tabs:
       - label: "Tesla"
         body: |
-          Tesla 的浏览器无法打开热点分配的地址。在卡片上点按 **开启 VPN 地址**，并在 Android 询问是否允许 CommaView 设置 VPN 时允许。您的手机会获得一个 Tesla 能打开的地址：`169.254.99.1`。它不传输任何流量，开启期间其他 VPN 应用都会关闭。
+          Tesla 的浏览器无法打开热点分配的地址。在卡片上点按 **开启 VPN 地址**，并在手机询问时允许：Android 会询问是否允许 CommaView 设置 VPN，iOS 会询问是否允许它添加 VPN 配置。您的手机会获得一个 Tesla 能打开的地址：`169.254.99.1`。它不传输任何流量，开启期间其他 VPN 应用都会关闭。
         screen: live-view-browser-view-vpn
         pins:
           - target: short-link
             text: "短链接，Tesla 也能用：**在车上的浏览器（包括 Tesla 的）中打开**。"
           - target: vpn-address
             text: "手机在 VPN 地址上的地址：`169.254.99.1`。"
-        note: "Android 关于 VPN 的询问没有配图：那是 Android 自己的界面，每部手机看起来都不一样。"
+        note: "手机关于 VPN 的询问没有配图：那是 Android 或 iOS 自己的界面，每部手机看起来都不一样。"
       - label: "其他车辆"
         body: |
           这一步无需操作：其他车辆的浏览器可以打开热点的地址。请直接进行下一步。
@@ -114,7 +116,8 @@ blogPost: commaview-0-0-166-languages-browser-view
 
 ## 运行期间
 
-- **手机锁屏后 Browser View 仍会继续运行**，切换到其他应用时也一样。它的通知会显示“正在 Browser View 中显示 Live View”，通知中的 **停止** 可结束它。
+- **在 Android 上，手机锁屏后 Browser View 仍会继续运行**，切换到其他应用时也一样。它的通知会显示“正在 Browser View 中显示 Live View”，通知中的 **停止** 可结束它。
+- **在 iPhone 和 iPad 上，CommaView 在屏幕上时 Browser View 才会运行。** 要让它在手机锁屏或切换到其他应用时继续运行，请在 设置 › 直播 中开启 **熄屏时继续运行**：Browser View 运行期间，CommaView 会使用手机的位置信息。
 - **离开 Live View 就会结束它**，就像会结束直播和实时副本一样。
 - **在 Browser View 运行时直播** 会共用它的画面。如果在 Browser View 单独运行时开始直播，推流将没有声音：如需声音，请先停止 Browser View。
 

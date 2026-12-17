@@ -1,18 +1,18 @@
 ---
-title: "Go live to YouTube or another server"
-description: "Stream what Live View shows, the road and its onroad screen, to your YouTube channel or any RTMP server, at 720p or 1080p. Set it up once, then go live from Live View."
+title: "Go live to YouTube, X, Twitch, Kick, Facebook or another server"
+description: "Stream what Live View shows, the road and its onroad screen, to YouTube, X, Twitch, Kick, Facebook or any RTMP server, at 720p or 1080p. Set it up once, then go live from Live View."
 topic: screens
 order: 5
 kind: walkthrough
-lede: "**Go live** streams what Live View shows, the road and its onroad screen, from your phone to your YouTube channel or any RTMP server, at 720p or 1080p. Set it up once in Settings, then start it from Live View."
+lede: "**Go live** streams what Live View shows, the road and its onroad screen, from your phone to YouTube, X, Twitch, Kick, Facebook or any RTMP server, at 720p or 1080p. Set it up once in Settings, then start it from Live View."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View works"
-    text: "CommaView on an Android phone, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
+    text: "CommaView on your Android phone, iPhone or iPad, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
   - title: "Somewhere to stream"
-    text: "A YouTube channel to sign in with, or a stream key from YouTube Studio or another RTMP server."
+    text: "Sign in with YouTube or get a stream key from YouTube, X, Twitch, Kick, Facebook or another RTMP server."
   - title: "Internet on the phone"
     text: "When the comma’s Wi‑Fi has no internet, the stream uses your phone’s mobile data: about 1.4 GB an hour at 720p."
 howItWorks:
@@ -21,14 +21,14 @@ howItWorks:
   - title: "Your phone"
     text: "Streams what Live View draws: 20 frames a second, 720p or 1080p."
     edge: "internet"
-  - title: "YouTube or your server"
+  - title: "YouTube, X, Twitch, Kick, Facebook or your server"
     text: "Shows it to whoever you let watch."
 steps:
   - id: settings
     title: "Open Settings › Live streaming"
     body: |
       Open **Settings** and tap **Live streaming**. Until you’ve set it up, its row says **Set up**.
-    screen: support-settings
+    screen: settings-streaming-row
     pins:
       - target: live-streaming-row
         text: "**Live streaming**."
@@ -45,7 +45,12 @@ steps:
         note: "Google’s own sign-in pages aren’t pictured."
       - label: "A stream key or server"
         body: |
-          Tap **Use a stream key** (or **Set up destination**), choose the **Platform**, **YouTube** or **Other server**, and paste the stream key. For YouTube: in YouTube Studio, Create › Go live › Stream, then copy the stream key, and turn on Auto-start there so each broadcast starts when the video arrives. For another server, paste its `rtmp://` or `rtmps://` address too. Tap **Save destination**.
+          Tap **Use a stream key** (or **Set up destination**), choose the **Platform**, **YouTube**, **X**, **Twitch**, **Kick**, **Facebook** or **Other server**, and paste the stream key. For YouTube: in YouTube Studio, Create › Go live › Stream, then copy the stream key, and turn on Auto-start there so each broadcast starts when the video arrives. For another server, paste its `rtmp://` or `rtmps://` address too. Tap **Save destination**.
+
+          - **X** — Copy the RTMPS URL and stream key from the same source in Media Studio Producer. Once Go live is streaming, start the broadcast in Producer.
+          - **Twitch** — Copy your primary stream key from Creator Dashboard › Settings › Stream. Twitch goes live when the stream arrives.
+          - **Kick** — Paste both the Stream URL and the key beside it from Creator Dashboard. Kick goes live when the stream arrives.
+          - **Facebook** — In Live Producer, choose Streaming software and copy a persistent stream key. Otherwise the key changes after every stream. Start the broadcast in Live Producer once the stream arrives.
         screen: settings-live-streaming-destination
         pins:
           - target: platform
@@ -58,7 +63,7 @@ steps:
   - id: choices
     title: "Check who can watch, the quality and the sound"
     body: |
-      - **Who can watch** (signed in to YouTube): **Public**, **Unlisted** or **Private**. It starts at **Unlisted**. With a stream key, choose it in YouTube Studio. Anyone watching sees where you drive.
+      - **Who can watch** (signed in to YouTube): **Public**, **Unlisted** or **Private**. It starts at **Unlisted**. With a YouTube stream key, choose it in YouTube Studio. Anyone watching sees where you drive. Anyone on X, Twitch or Kick can watch. Choose who can watch in Live Producer before you go live there.
       - **Title and description** (signed in to YouTube): what each broadcast is called, with chips for the date, the car and more.
       - **Quality**: 720p or 1080p, with about how much mobile data an hour each uses.
       - **Sound**: off unless you choose your comma’s microphone or this phone’s. Everyone in the car is heard, passengers too. It goes only into your stream and your live copies, never to CommaView.
@@ -93,8 +98,8 @@ steps:
   - id: stop
     title: "Stop the stream once you’ve parked"
     body: |
-      Tap **Go live** again to stop. The stream also stops when you leave Live View, from its notification’s **Stop**, and by itself a minute after its video does. It keeps going when you switch apps or lock the phone.
-check: "Live View’s **Go live** shows a running timer in the live colours, Details says **Streaming**, and your broadcast plays on YouTube or your server."
+      Tap **Go live** again to stop. The stream also stops when you leave Live View, and by itself a minute after its video does. On Android it keeps going when you switch apps or lock the phone, and its notification has **Stop**. On iPhone and iPad, turn on **Keep running with the screen off** in Settings › Live streaming first: CommaView then uses the phone’s location while you stream, so it keeps running with the screen off or another app in front.
+check: "Live View’s **Go live** shows a running timer in the live colours, Details says **Streaming**, and your broadcast plays on YouTube, X, Twitch, Kick, Facebook or your server."
 fixes:
   - q: "There’s no Go live in Live View"
     a: "Live streaming isn’t set up yet: Details says **Set up live streaming in Settings to go live from here**. Or it’s in **More**, where the controls don’t all fit."
@@ -102,6 +107,8 @@ fixes:
     a: "Go live has nowhere to stream to. Sign in with YouTube, or add a stream key, in **Settings › Live streaming**."
   - q: "The YouTube broadcast doesn’t start with a stream key"
     a: "With a stream key, start each broadcast with Go live in YouTube Studio, or turn on Auto-start there. Signed in with YouTube, it starts by itself."
+  - q: "My broadcast hasn’t started on X or Facebook"
+    a: "Start each broadcast in Media Studio Producer once Go live is streaming. Go live in Facebook’s Live Producer once the stream arrives there."
   - q: "“That key has a space in it”"
     a: "Copy the key again from your streaming service and paste it."
   - q: "“No sound: Browser View is running without it”"

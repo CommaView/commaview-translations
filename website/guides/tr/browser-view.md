@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Browser View**, Live View'un gösterdiğini aracınızın kendi web tarayıcısında gösterir. Telefonunuz onu hotspot'u veya Wi‑Fi üzerinden araca sunar; bu yüzden araca yüklenecek bir şey yoktur. Tarayıcısı olup CarPlay veya Android Auto'su olmayan Tesla gibi araçlar için yapıldı ve telefonunuza ulaşabilen her tarayıcıda çalışır."
 appVersion: "0.0.166"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View çalışıyor"
-    text: "Bir Android telefonda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
+    text: "Android telefonunuzda, iPhone'unuzda veya iPad'inizde, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
   - title: "Araçta bir tarayıcı"
     text: "Bir Tesla, web tarayıcısı olan başka bir araç veya araçtaki bir tablet ya da dizüstü bilgisayar."
   - title: "Tek bir ağ"
@@ -32,12 +32,14 @@ steps:
   - id: start
     title: "Browser View'u Live View'un Ayrıntılar'ından başlatın"
     body: |
-      Telefonda **Live View**'u, ardından **Ayrıntılar**'ı açın. Sona yakın **Browser View** kartı ne yaptığını ve CommaView'a neyi bildirdiğini söyler. **Başlat**'a dokunun.
+      **Live View** → **Ayrıntılar** → **Browser View**
+
+      **Ayrıntılar** bölümünde **Browser View** satırına dokunun. Açılan paneldeki kartı okuyup alttaki **Başlat** düğmesine dokunun.
     screen: live-view-browser-view
     clip: browser-view-start
     pins:
       - target: browser-view-card
-        text: "**Ayrıntılar**'ın sonuna yakın **Browser View** kartı."
+        text: "Kart, Browser View'un CommaView ile hangi bilgileri paylaştığını açıklar."
       - target: start-button
         text: "**Başlat**. İlk seferde telefona sertifikasını alması için birkaç saniye verin."
       - target: privacy-policy
@@ -47,14 +49,14 @@ steps:
     tabs:
       - label: "Tesla"
         body: |
-          Bir Tesla'nın tarayıcısı, hotspot'un verdiği adresleri açmaz. Kartta **VPN adresini aç**'a dokunun ve Android CommaView'un bir VPN kurmasına izin vermenizi istediğinde izin verin. Telefonunuz Tesla'nın açacağı bir adres alır: `169.254.99.1`. Hiçbir trafik taşımaz ve açıkken başka bir VPN uygulaması kapalıdır.
+          Bir Tesla'nın tarayıcısı, hotspot'un verdiği adresleri açmaz. Kartta **VPN adresini aç**'a dokunun ve telefonunuz sorduğunda izin verin: Android CommaView'un bir VPN kurmasına, iOS ise VPN yapılandırmaları eklemesine izin vermenizi ister. Telefonunuz Tesla'nın açacağı bir adres alır: `169.254.99.1`. Hiçbir trafik taşımaz ve açıkken başka bir VPN uygulaması kapalıdır.
         screen: live-view-browser-view-vpn
         pins:
           - target: short-link
             text: "Tesla için de kısa bağlantı: **Aracın tarayıcısında (Tesla dahil) açın**."
           - target: vpn-address
             text: "Telefonun VPN adresindeki adresleri, `169.254.99.1`."
-        note: "Android'in VPN hakkındaki kendi sorusu gösterilmiyor: Android'e aittir ve her telefonda farklı görünür."
+        note: "Telefonunuzun VPN hakkındaki kendi sorusu gösterilmiyor: Android'e veya iOS'e aittir ve her telefonda farklı görünür."
       - label: "Başka bir araç"
         body: |
           Burada yapılacak bir şey yok: diğer araçların tarayıcıları hotspot'un adresini açar. Sonraki adıma geçin.
@@ -114,7 +116,8 @@ Telefonunuzun hotspot adresi örnekten farklı olabilir; kart her zaman doğrusu
 
 ## Çalışırken
 
-- **Browser View, telefon kilitliyken** veya başka bir uygulamadayken devam eder. Bildirimi “Live View, Browser View'da gösteriliyor” der ve **Durdur**'u onu sonlandırır.
+- **Android'de Browser View, telefon kilitliyken** veya başka bir uygulamadayken devam eder. Bildirimi “Live View, Browser View'da gösteriliyor” der ve **Durdur**'u onu sonlandırır.
+- **iPhone ve iPad'de Browser View, CommaView ekrandayken çalışır.** Telefon kilitliyken veya başka bir uygulamadayken de sürmesi için Ayarlar › Canlı yayın'da **Ekran kapalıyken çalışmaya devam et**'i açın: CommaView, Browser View çalışırken telefonun konumunu kullanır.
 - **Live View'dan çıkmak onu sonlandırır**; canlı yayını ve canlı kopyaları sonlandırdığı gibi.
 - **Browser View'un yanında Yayına başla** onun görüntüsünü paylaşır. Browser View tek başına çalışırken başlatılan bir yayının sesi olmaz: ses için önce Browser View'u durdurun.
 

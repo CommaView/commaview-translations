@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "**即時副本** 會在您開車時，把 Live View 顯示的內容，也就是道路和它的行車畫面，存到手機上。您一停止錄影，它就出現在「錄影」中：不必製作回放，也沒有 10 分鐘的限制。即時副本只保存在您的手機上，絕不上傳。"
 appVersion: "0.0.164"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View 可以正常使用"
     text: "手機上的 CommaView 已與您的 comma 配對。還沒有嗎？[設定 CommaView](/zh-tw/guides/setup)。"
@@ -49,15 +49,13 @@ steps:
   - id: record
     title: "在 Live View 中輕觸「錄影」"
     body: |
-      在車輛發動且仍打在 P 檔時，開啟 **Live View** 並輕觸 **錄影**。計時器開始跑，**詳細資訊** 會顯示 **錄影中 ·** 和時間，和任何錄影一樣。再輕觸一次「錄影」即可停止。
+      在車輛發動且仍打在 P 檔時，開啟 **Live View** 並輕觸 **錄影**。計時器開始計時。再輕觸一次「錄影」即可停止。
 
-      切換 App 或鎖定手機時，它會繼續錄影，並顯示 **正在錄製即時副本** 通知，裡面有計時器和 **停止**。關閉 Live View 會結束錄影。
+      在 Android 上，切換 App 或鎖定手機時，它會繼續錄影，並顯示 **正在錄製即時副本** 通知，裡面有計時器和 **停止**。在 iPhone 和 iPad 上，請先在 設定 › 錄影 中開啟 **關閉螢幕時繼續執行**：錄影期間 CommaView 會使用手機的位置資訊，這樣在螢幕關閉或其他 App 位於前景時也能繼續執行。關閉 Live View 會結束錄影。
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
         text: "附計時器的「錄影」按鈕。再輕觸一次即可停止。"
-      - target: recording
-        text: "**詳細資訊** 中的 **錄影中 ·** 和時間。"
     warn: "請在出發前開始錄影，或交給乘客操作。開車時請勿操作 CommaView。"
   - id: find
     title: "在「錄影」中找到它"
@@ -73,11 +71,11 @@ steps:
   - id: watch
     title: "觀看、分享或刪除"
     body: |
-      輕觸副本即可觀看。它的資訊中會多出 **版本**（**即時副本**，選擇「兩者」時為 **即時副本 · 另有回放**）、**畫質** 和 **聲音**。**錄影動作** 中有 **分享**、**在其他應用程式中開啟**、**選取** 和 **刪除**。
+      輕觸副本即可觀看。它的資訊中會多出 **版本**（**即時副本**，選擇「兩者」時為 **即時副本 · 另有回放**）、**畫質** 和 **聲音**。**錄影動作** 中有 **儲存或分享…** (**分享**、**在其他應用程式中開啟**)、**選取** 和 **刪除**。
     screen: recordings-watch
     pins:
       - target: more
-        text: "**錄影動作**：分享、在其他應用程式中開啟、選取和刪除。"
+        text: "**儲存或分享…** (**分享** / **在其他應用程式中開啟**) · **選取** · **刪除**"
       - text: "**全螢幕**。"
 check: "副本儲存後立即可以在「錄影」中播放，觀看畫面的 **版本** 顯示 **即時副本**。"
 fixes:
@@ -98,7 +96,7 @@ fixes:
   - q: "它的 **儲存情形** 顯示「應用程式關閉後救回：最後一分鐘可能遺失」"
     a: "錄影時 App 關閉了，所以副本是用已寫入的內容拼起來的：除了最多最後一分鐘，其他都在。"
   - q: "「CommaView 只能在顯示於螢幕上時持續串流和錄影：Android 不允許它在背景執行。」"
-    a: "Android 阻止了 CommaView 在背景執行。錄影時請讓 Live View 留在螢幕上。"
+    a: "這是 Android 上的訊息：Android 阻止了 CommaView 在背景執行。錄影時請讓 Live View 留在螢幕上。"
 related: [record, export-share, go-live]
 blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 ---

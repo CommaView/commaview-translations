@@ -1,18 +1,18 @@
 ---
-title: "Transmitir en vivo a YouTube u otro servidor"
-description: "Transmite lo que muestra Live View, la carretera y su pantalla de conducción, a tu canal de YouTube o a cualquier servidor RTMP, a 720p o 1080p. Configúralo una vez y transmite desde Live View."
+title: "Transmitir en vivo a YouTube, X, Twitch, Kick, Facebook u otro servidor"
+description: "Transmite lo que muestra Live View, la carretera y su pantalla de conducción, a YouTube, X, Twitch, Kick, Facebook o a cualquier servidor RTMP, a 720p o 1080p. Configúralo una vez y transmite desde Live View."
 topic: screens
 order: 5
 kind: walkthrough
-lede: "**Transmitir** emite lo que muestra Live View, la carretera y su pantalla de conducción, desde tu teléfono a tu canal de YouTube o a cualquier servidor RTMP, a 720p o 1080p. Configúralo una vez en Ajustes y luego inícialo desde Live View."
+lede: "**Transmitir** emite lo que muestra Live View, la carretera y su pantalla de conducción, desde tu teléfono a YouTube, X, Twitch, Kick, Facebook o a cualquier servidor RTMP, a 720p o 1080p. Configúralo una vez en Ajustes y luego inícialo desde Live View."
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View funciona"
-    text: "CommaView en un teléfono Android, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
+    text: "CommaView en tu teléfono Android, iPhone o iPad, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
   - title: "Un sitio al que transmitir"
-    text: "Un canal de YouTube con el que iniciar sesión, o una clave de transmisión de YouTube Studio o de otro servidor RTMP."
+    text: "Inicia sesión con YouTube o consigue una clave de transmisión de YouTube, X, Twitch, Kick, Facebook u otro servidor RTMP."
   - title: "Internet en el teléfono"
     text: "Cuando el Wi‑Fi del comma no tiene internet, la transmisión usa los datos móviles de tu teléfono: unos 1,4 GB por hora a 720p."
 howItWorks:
@@ -21,14 +21,14 @@ howItWorks:
   - title: "Tu teléfono"
     text: "Transmite lo que dibuja Live View: 20 fotogramas por segundo, 720p o 1080p."
     edge: "internet"
-  - title: "YouTube o tu servidor"
+  - title: "YouTube, X, Twitch, Kick, Facebook o tu servidor"
     text: "Lo muestra a quien dejes verlo."
 steps:
   - id: settings
     title: "Abre Ajustes › Transmisión en vivo"
     body: |
       Abre **Ajustes** y toca **Transmisión en vivo**. Hasta que la configures, su fila dice **Configurar**.
-    screen: support-settings
+    screen: settings-streaming-row
     pins:
       - target: live-streaming-row
         text: "**Transmisión en vivo**."
@@ -45,7 +45,12 @@ steps:
         note: "Las páginas de inicio de sesión de Google no aparecen en la imagen."
       - label: "Una clave de transmisión o un servidor"
         body: |
-          Toca **Usar una clave de transmisión** (o **Configurar destino**), elige la **Plataforma**, **YouTube** u **Otro servidor**, y pega la clave de transmisión. Para YouTube: en YouTube Studio, Crear › Emitir en directo › Emisión, copia la clave de transmisión y activa ahí el inicio automático para que cada emisión empiece cuando llegue el vídeo. Para otro servidor, pega también su dirección `rtmp://` o `rtmps://`. Toca **Guardar destino**.
+          Toca **Usar una clave de transmisión** (o **Configurar destino**), elige la **Plataforma**, **YouTube**, **X**, **Twitch**, **Kick**, **Facebook** u **Otro servidor**, y pega la clave de transmisión. Para YouTube: en YouTube Studio, Crear › Emitir en directo › Emisión, copia la clave de transmisión y activa ahí el inicio automático para que cada emisión empiece cuando llegue el vídeo. Para otro servidor, pega también su dirección `rtmp://` o `rtmps://`. Toca **Guardar destino**.
+
+          - **X** — Copia la URL RTMPS y la clave de transmisión de la misma fuente en Media Studio Producer. Inicia cada emisión en Media Studio Producer cuando Transmitir esté enviando.
+          - **Twitch** — En Twitch, Panel de control del creador › Configuración › Transmisión, y copia tu clave de transmisión principal. Twitch se pone en directo cuando llega la transmisión.
+          - **Kick** — Copia la Stream URL y la clave que aparece a su lado en el Creator Dashboard. Kick se pone en directo cuando llega la transmisión.
+          - **Facebook** — En Live Producer de Facebook, elige software de streaming, activa una clave de transmisión persistente y cópiala. Sin ella, la clave cambia tras cada transmisión. Emite en directo en Live Producer de Facebook cuando llegue allí la transmisión.
         screen: settings-live-streaming-destination
         pins:
           - target: platform
@@ -58,7 +63,7 @@ steps:
   - id: choices
     title: "Revisa quién puede verla, la calidad y el sonido"
     body: |
-      - **Quién puede verla** (con la sesión iniciada en YouTube): **Público**, **No listado** o **Privado**. Empieza en **No listado**. Con una clave de transmisión, elígelo en YouTube Studio. Quien la vea sabe por dónde conduces.
+      - **Quién puede verla** (con la sesión iniciada en YouTube): **Público**, **No listado** o **Privado**. Empieza en **No listado**. Con una clave de transmisión de YouTube, elígelo en YouTube Studio. Quien la vea sabe por dónde conduces. En X, Twitch o Kick cualquiera puede verla. Elige quién puede verla en Live Producer antes de emitir allí.
       - **Título y descripción** (con la sesión iniciada en YouTube): cómo se llama cada emisión, con fichas para la fecha, el coche y más.
       - **Calidad**: 720p o 1080p, con los datos móviles aproximados que usa cada una por hora.
       - **Sonido**: desactivado salvo que elijas el micrófono de tu comma o el de este teléfono. Se oye a todos en el coche, pasajeros incluidos. Solo va a tu transmisión y a tus copias en vivo, nunca a CommaView.
@@ -93,8 +98,8 @@ steps:
   - id: stop
     title: "Detén la transmisión cuando hayas estacionado"
     body: |
-      Toca **Transmitir** de nuevo para detenerla. La transmisión también se detiene al salir de Live View, con **Detener** en su notificación, y sola un minuto después de que se detenga su vídeo. Sigue cuando cambias de app o bloqueas el teléfono.
-check: "**Transmitir** en Live View muestra un temporizador en marcha con los colores de en vivo, Detalles dice **Transmitiendo** y tu emisión se reproduce en YouTube o en tu servidor."
+      Toca **Transmitir** de nuevo para detenerla. La transmisión también se detiene al salir de Live View, y sola un minuto después de que se detenga su vídeo. En Android sigue cuando cambias de app o bloqueas el teléfono, y su notificación tiene **Detener**. En iPhone y iPad, activa antes **Seguir funcionando con la pantalla apagada** en Ajustes › Transmisión en vivo: CommaView usa entonces la ubicación del teléfono mientras transmites, y así sigue funcionando con la pantalla apagada o con otra app delante.
+check: "**Transmitir** en Live View muestra un temporizador en marcha con los colores de en vivo, Detalles dice **Transmitiendo** y tu emisión se reproduce en YouTube, X, Twitch, Kick, Facebook o en tu servidor."
 fixes:
   - q: "No hay Transmitir en Live View"
     a: "La transmisión en vivo aún no está configurada: Detalles dice **Configura la transmisión en vivo en Ajustes para transmitir desde aquí**. O está en **Más**, donde no caben todos los controles."
@@ -102,6 +107,8 @@ fixes:
     a: "Transmitir no tiene adónde emitir. Inicia sesión con YouTube, o añade una clave de transmisión, en **Ajustes › Transmisión en vivo**."
   - q: "La emisión de YouTube no empieza con una clave de transmisión"
     a: "Con una clave de transmisión, inicia cada emisión con Emitir en directo en YouTube Studio, o activa ahí el inicio automático. Con la sesión iniciada con YouTube, empieza sola."
+  - q: "La emisión en X o Facebook no empieza"
+    a: "Inicia cada emisión en Media Studio Producer cuando Transmitir esté enviando. Emite en directo en Live Producer de Facebook cuando llegue allí la transmisión."
   - q: "«Esa clave tiene un espacio»"
     a: "Vuelve a copiar la clave de tu servicio de streaming y pégala."
   - q: "«Sin sonido: Browser View funciona sin él»"

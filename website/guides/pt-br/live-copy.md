@@ -7,7 +7,7 @@ kind: walkthrough
 lede: "Uma **cópia ao vivo** salva no seu celular, enquanto você dirige, o que o Live View mostra: a via e a tela de condução. Ela fica pronta em Gravações no momento em que você para: nenhuma reprodução para gerar e sem limite de 10 minutos. As cópias ao vivo ficam no seu celular e nunca são enviadas."
 appVersion: "0.0.164"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "O Live View funciona"
     text: "O CommaView no seu celular, emparelhado com seu comma. Ainda não? [Configurar o CommaView](/pt-br/guides/setup)."
@@ -49,15 +49,13 @@ steps:
   - id: record
     title: "Toque em Gravar no Live View"
     body: |
-      Com o carro ligado e ainda em P, abra o **Live View** e toque em **Gravar**. O cronômetro corre, e **Detalhes** mostra **Gravando ·** e o tempo, como em qualquer gravação. Toque em Gravar de novo para parar.
+      Com o carro ligado e ainda em P, abra o **Live View** e toque em **Gravar**. O cronômetro começa a contar. Toque em Gravar de novo para parar.
 
-      A gravação continua enquanto você troca de app ou bloqueia o celular, com uma notificação, **Gravando uma cópia ao vivo**, que tem o cronômetro e **Parar**. Fechar o Live View a encerra.
+      No Android, a gravação continua enquanto você troca de app ou bloqueia o celular, com uma notificação, **Gravando uma cópia ao vivo**, que tem o cronômetro e **Parar**. No iPhone e no iPad, ative antes **Continuar com a tela apagada** em Configurações › Gravações: o CommaView passa a usar a localização do celular enquanto você grava, e assim continua funcionando com a tela apagada ou com outro app na frente. Fechar o Live View a encerra.
     screen: phone-live-view-recording
     pins:
       - target: stop-recording
         text: "Gravar, com o cronômetro. Toque de novo para parar."
-      - target: recording
-        text: "**Gravando ·** o tempo, em **Detalhes**."
     warn: "Comece a gravar antes de sair, ou deixe um passageiro cuidar disso. Não mexa no CommaView enquanto dirige."
   - id: find
     title: "Encontre em Gravações"
@@ -73,11 +71,11 @@ steps:
   - id: watch
     title: "Assista, compartilhe ou exclua"
     body: |
-      Toque na cópia para assistir. Os dados dela incluem **Versão** (**Cópia ao vivo**, ou **Cópia ao vivo · e uma reprodução** com Ambas), **Qualidade** e **Som**. **Ações da gravação** tem **Compartilhar**, **Abrir em outro app**, **Selecionar** e **Excluir**.
+      Toque na cópia para assistir. Os dados dela incluem **Versão** (**Cópia ao vivo**, ou **Cópia ao vivo · e uma reprodução** com Ambas), **Qualidade** e **Som**. **Ações da gravação** tem **Salvar ou compartilhar…** (**Compartilhar**, **Abrir em outro app**), **Selecionar** e **Excluir**.
     screen: recordings-watch
     pins:
       - target: more
-        text: "**Ações da gravação**: Compartilhar, Abrir em outro app, Selecionar e Excluir."
+        text: "**Salvar ou compartilhar…** (**Compartilhar** / **Abrir em outro app**) · **Selecionar** · **Excluir**"
       - text: "**Tela cheia**."
 check: "A cópia roda em Gravações assim que é salva, e a **Versão** da tela de reprodução mostra **Cópia ao vivo**."
 fixes:
@@ -98,7 +96,7 @@ fixes:
   - q: "O dado **Salva** mostra “Recuperada depois que o app fechou: o último minuto pode estar faltando”"
     a: "O app fechou durante a gravação, então a cópia foi montada com o que foi gravado: tudo, menos até o último minuto."
   - q: "“O CommaView só consegue continuar transmitindo e gravando enquanto está na tela: o Android não permitiu que ele rodasse em segundo plano.”"
-    a: "O Android impediu o CommaView de rodar em segundo plano. Mantenha o Live View na tela enquanto grava."
+    a: "Esta mensagem é do Android: o Android impediu o CommaView de rodar em segundo plano. Mantenha o Live View na tela enquanto grava."
 related: [record, export-share, go-live]
 blogPost: commaview-0-0-164-carrotpilot-teslahw1-live-copies
 ---

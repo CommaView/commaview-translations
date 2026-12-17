@@ -1,18 +1,18 @@
 ---
-title: "直播到 YouTube 或其他伺服器"
-description: "把 Live View 顯示的道路和行車畫面，以 720p 或 1080p 串流到您的 YouTube 頻道或任何 RTMP 伺服器。設定一次，之後從 Live View 開始直播。"
+title: "直播到 YouTube、X、Twitch、Kick、Facebook 或其他伺服器"
+description: "把 Live View 顯示的道路和行車畫面，以 720p 或 1080p 串流到YouTube、X、Twitch、Kick、Facebook或任何 RTMP 伺服器。設定一次，之後從 Live View 開始直播。"
 topic: screens
 order: 5
 kind: walkthrough
-lede: "**直播** 會把 Live View 顯示的內容，也就是道路和它的行車畫面，從您的手機以 720p 或 1080p 串流到您的 YouTube 頻道或任何 RTMP 伺服器。在「設定」中設定一次，之後從 Live View 開始。"
+lede: "**直播** 會把 Live View 顯示的內容，也就是道路和它的行車畫面，從您的手機以 720p 或 1080p 串流到YouTube、X、Twitch、Kick、Facebook或任何 RTMP 伺服器。在「設定」中設定一次，之後從 Live View 開始。"
 appVersion: "0.0.165"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View 可以正常使用"
-    text: "Android 手機上的 CommaView 已與您的 comma 配對。還沒有嗎？[設定 CommaView](/zh-tw/guides/setup)。"
+    text: "您的 Android 手機、iPhone 或 iPad 上的 CommaView 已與您的 comma 配對。還沒有嗎？[設定 CommaView](/zh-tw/guides/setup)。"
   - title: "串流的目的地"
-    text: "一個可以登入的 YouTube 頻道，或從 YouTube 工作室或其他 RTMP 伺服器取得的串流金鑰。"
+    text: "使用 YouTube 登入，或從 YouTube、X、Twitch、Kick、Facebook 或其他 RTMP 伺服器取得串流金鑰。"
   - title: "手機能上網"
     text: "comma 的 Wi‑Fi 無法上網時，串流會使用手機的行動數據：720p 每小時約 1.4 GB。"
 howItWorks:
@@ -21,14 +21,14 @@ howItWorks:
   - title: "您的手機"
     text: "串流 Live View 繪製的內容：每秒 20 格，720p 或 1080p。"
     edge: "網際網路"
-  - title: "YouTube 或您的伺服器"
+  - title: "YouTube、X、Twitch、Kick、Facebook 或您的伺服器"
     text: "播給您允許觀看的人。"
 steps:
   - id: settings
     title: "開啟設定 › 直播"
     body: |
       開啟 **設定**，輕觸 **直播**。在您設定好之前，這一列會顯示 **需設定**。
-    screen: support-settings
+    screen: settings-streaming-row
     pins:
       - target: live-streaming-row
         text: "**直播**。"
@@ -45,7 +45,12 @@ steps:
         note: "Google 自己的登入頁面沒有附圖。"
       - label: "串流金鑰或伺服器"
         body: |
-          輕觸 **使用串流金鑰**（或 **設定直播目的地**），選擇 **平台**：**YouTube** 或 **其他伺服器**，再貼上串流金鑰。如果是 YouTube：在 YouTube 工作室中依序選擇「建立 › 進行直播 › 串流」，複製串流金鑰，並在那裡開啟「自動開始」，讓每場直播都在影像送達時開始。如果是其他伺服器，還要貼上它的 `rtmp://` 或 `rtmps://` 位址。輕觸 **儲存直播目的地**。
+          輕觸 **使用串流金鑰**（或 **設定直播目的地**），選擇 **平台**：**YouTube**、**X**、**Twitch**、**Kick**、**Facebook** 或 **其他伺服器**，再貼上串流金鑰。如果是 YouTube：在 YouTube 工作室中依序選擇「建立 › 進行直播 › 串流」，複製串流金鑰，並在那裡開啟「自動開始」，讓每場直播都在影像送達時開始。如果是其他伺服器，還要貼上它的 `rtmp://` 或 `rtmps://` 位址。輕觸 **儲存直播目的地**。
+
+          - **X** — 在 Media Studio Producer 中複製同一個來源的 RTMPS 網址和串流金鑰。 「開始直播」開始串流後，請在 Media Studio Producer 中開始每場直播。
+          - **Twitch** — 在 Twitch 上前往 Creator Dashboard › Settings › Stream，然後複製您的主要串流金鑰。 Twitch 收到串流時就會開始直播。
+          - **Kick** — 在 Creator Dashboard 中複製 Stream URL 和旁邊的串流金鑰。 Kick 收到串流時就會開始直播。
+          - **Facebook** — 在 Facebook 的 Live Producer 中選擇「串流軟體」，開啟永久串流金鑰並複製。若未使用永久金鑰，每次串流後金鑰都會改變。 串流送達後，請在 Facebook 的 Live Producer 中開始直播。
         screen: settings-live-streaming-destination
         pins:
           - target: platform
@@ -58,7 +63,7 @@ steps:
   - id: choices
     title: "確認誰可以觀看、畫質和聲音"
     body: |
-      - **誰可以觀看**（使用 YouTube 登入時）：**公開**、**不公開** 或 **私人**。預設為 **不公開**。使用串流金鑰時，請在 YouTube 工作室中選擇。觀看的人都會看到您開到哪裡。
+      - **誰可以觀看**（使用 YouTube 登入時）：**公開**、**不公開** 或 **私人**。預設為 **不公開**。使用 YouTube 串流金鑰時，請在 YouTube 工作室中選擇。觀看的人都會看到您開到哪裡。 X、Twitch 或 Kick 上的任何人都能觀看。 在 Live Producer 開始直播前，請先選擇誰可以觀看。
       - **標題與說明**（使用 YouTube 登入時）：每場直播的名稱，可以用標籤插入日期、車輛等資訊。
       - **畫質**：720p 或 1080p，並顯示各自每小時大約會用掉多少行動數據。
       - **聲音**：預設關閉，除非您選擇 comma 的麥克風或這支手機的麥克風。車上每個人的聲音都會被收進去，包括乘客。聲音只會進入您的串流和即時副本，絕不會傳給 CommaView。
@@ -93,8 +98,8 @@ steps:
   - id: stop
     title: "停好車後停止串流"
     body: |
-      再輕觸一次 **直播** 即可停止。離開 Live View、輕觸通知中的 **停止**，或影像中斷一分鐘後，串流也會停止。切換 App 或鎖定手機時，串流會繼續。
-check: "Live View 的 **直播** 按鈕以直播配色顯示正在計時，詳細資訊顯示 **直播中**，您的直播在 YouTube 或您的伺服器上播放。"
+      再輕觸一次 **直播** 即可停止。離開 Live View，或影像中斷一分鐘後，串流也會停止。在 Android 上，切換 App 或鎖定手機時串流會繼續，它的通知中有 **停止**。在 iPhone 和 iPad 上，請先在 設定 › 直播 中開啟 **關閉螢幕時繼續執行**：直播期間 CommaView 會使用手機的位置資訊，這樣在螢幕關閉或其他 App 位於前景時也能繼續執行。
+check: "Live View 的 **直播** 按鈕以直播配色顯示正在計時，詳細資訊顯示 **直播中**，您的直播在 YouTube、X、Twitch、Kick、Facebook 或您的伺服器上播放。"
 fixes:
   - q: "Live View 中沒有「直播」"
     a: "直播還沒設定：詳細資訊會顯示 **在『設定』中設定直播後，即可從這裡開始直播**。或者它在 **更多** 裡，因為控制項放不下。"
@@ -102,6 +107,8 @@ fixes:
     a: "直播沒有可以串流的地方。請在 **設定 › 直播** 中使用 YouTube 登入，或新增串流金鑰。"
   - q: "使用串流金鑰時，YouTube 直播沒有開始"
     a: "使用串流金鑰時，請在 YouTube 工作室中手動開始每場直播，或在那裡開啟「自動開始」。使用 YouTube 登入時，直播會自動開始。"
+  - q: "X 或 Facebook 直播沒有開始"
+    a: "「開始直播」開始串流後，請在 Media Studio Producer 中開始每場直播。 串流送達後，請在 Facebook 的 Live Producer 中開始直播。"
   - q: "「這組金鑰含有空格」"
     a: "請從您的串流服務重新複製金鑰再貼上。"
   - q: "「沒有聲音：Browser View 正在無聲執行」"

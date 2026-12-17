@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Browser View** muestra lo que muestra Live View en el propio navegador web de tu coche. Tu teléfono lo sirve al coche por su punto de acceso o su Wi‑Fi, así que no hay nada que instalar en el coche. Se creó para coches como un Tesla, que tienen navegador pero no CarPlay ni Android Auto, y funciona en cualquier navegador que pueda alcanzar tu teléfono."
 appVersion: "0.0.166"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View funciona"
-    text: "CommaView en un teléfono Android, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
+    text: "CommaView en tu teléfono Android, iPhone o iPad, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
   - title: "Un navegador en el coche"
     text: "Un Tesla, otro coche con navegador web, o una tablet o un portátil en el coche."
   - title: "Una sola red"
@@ -32,12 +32,14 @@ steps:
   - id: start
     title: "Inicia Browser View desde Detalles en Live View"
     body: |
-      Abre **Live View** en el teléfono y luego **Detalles**. Casi al final, la tarjeta **Browser View** explica qué hace y qué le comunica a CommaView. Toca **Iniciar**.
+      **Live View** → **Detalles** → **Browser View**
+
+      En **Detalles**, toca **Browser View**. Lee la tarjeta del panel que se abre y toca **Iniciar** abajo.
     screen: live-view-browser-view
     clip: browser-view-start
     pins:
       - target: browser-view-card
-        text: "La tarjeta **Browser View**, casi al final de **Detalles**."
+        text: "La tarjeta explica qué información comparte Browser View con CommaView."
       - target: start-button
         text: "**Iniciar**. La primera vez, dale al teléfono unos segundos para obtener su certificado."
       - target: privacy-policy
@@ -47,14 +49,14 @@ steps:
     tabs:
       - label: "Tesla"
         body: |
-          El navegador de un Tesla no abre las direcciones que reparte un punto de acceso. En la tarjeta, toca **Activar dirección VPN** y acepta cuando Android pregunte si CommaView puede configurar una VPN. Tu teléfono obtiene una dirección que el Tesla sí abre, `169.254.99.1`. No lleva tráfico, y cualquier otra app de VPN queda desactivada mientras está activa.
+          El navegador de un Tesla no abre las direcciones que reparte un punto de acceso. En la tarjeta, toca **Activar dirección VPN** y acepta cuando tu teléfono pregunte: Android pregunta si CommaView puede configurar una VPN, e iOS si puede añadir configuraciones de VPN. Tu teléfono obtiene una dirección que el Tesla sí abre, `169.254.99.1`. No lleva tráfico, y cualquier otra app de VPN queda desactivada mientras está activa.
         screen: live-view-browser-view-vpn
         pins:
           - target: short-link
             text: "El enlace corto, también para el Tesla: **En el navegador del coche, también en un Tesla, abre**."
           - target: vpn-address
             text: "Las direcciones del teléfono en la dirección VPN, `169.254.99.1`."
-        note: "La propia pregunta de Android sobre la VPN no aparece en la imagen: es de Android y se ve distinta en cada teléfono."
+        note: "La propia pregunta de tu teléfono sobre la VPN no aparece en la imagen: es de Android o de iOS y se ve distinta en cada teléfono."
       - label: "Otro coche"
         body: |
           Aquí no hay nada que hacer: los navegadores de otros coches abren la dirección del punto de acceso. Pasa al siguiente paso.
@@ -114,7 +116,8 @@ La dirección del punto de acceso de tu teléfono puede ser distinta de la del e
 
 ## Mientras funciona
 
-- **Browser View sigue funcionando con el teléfono bloqueado** o en otra app. Su notificación dice «Mostrando Live View en Browser View», y su **Detener** lo termina.
+- **En Android, Browser View sigue funcionando con el teléfono bloqueado** o en otra app. Su notificación dice «Mostrando Live View en Browser View», y su **Detener** lo termina.
+- **En iPhone y iPad, Browser View funciona mientras CommaView está en pantalla.** Para que siga con el teléfono bloqueado o en otra app, activa **Seguir funcionando con la pantalla apagada** en Ajustes › Transmisión en vivo: CommaView usa entonces la ubicación del teléfono mientras Browser View funciona.
 - **Salir de Live View lo termina**, igual que termina Transmitir y las copias en vivo.
 - **Transmitir junto a Browser View** comparte su imagen. Si se inicia mientras Browser View funciona solo, la transmisión no tiene sonido: detén Browser View primero para tener sonido.
 

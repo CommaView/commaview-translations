@@ -6,10 +6,10 @@ order: 1
 kind: walkthrough
 lede: "**Live View** 会实时显示您 comma 的道路摄像头画面，并在上面绘制行车画面：comma four 的、comma 3X 的，或 CommaView 自己的。画面通过您自己的网络直接从 comma 传来，不经过互联网。"
 parked: true
-updated: 2026-11-28
+updated: 2026-12-17
 needs:
   - title: "已设置好 CommaView"
-    text: "Android 手机上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
+    text: "手机上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
   - title: "车辆已通电"
     text: "openpilot 只在行驶状态下发送视频。车辆熄火时，Live View 会等待，车辆启动后自行开始。"
   - title: "同一个网络"
@@ -27,14 +27,15 @@ steps:
   - id: controls
     title: "认识画面下方的控件"
     body: |
-      竖着拿手机时，控件位于视频下方：
+      竖屏时，视频占满可用宽度，控件位于视频下方。
 
       - **录制** 会保存这一段行程。请看[录制行程](/zh-cn/guides/record)。
-      - **保存** 会保留行程中刚过去的 3 分钟和接下来的 1 分钟。
+      - **保存** 会保留行程中刚过去的 3 分钟和接下来的 1 分钟。 您可以在 **设置 › 录像** 中分别调整前后的时长。
       - 行车画面切换按钮以当前显示的画面命名（**CommaView**、**comma 4**、**comma 3X**），每点按一次就切换到下一个。请看[选择行车画面](/zh-cn/guides/overlays)。
       - **直播** 会推流 Live View 显示的内容，需要先完成设置。请看[直播](/zh-cn/guides/go-live)。
       - **车内摄像头** 会在画面一角显示车内摄像头画面。
-      - **详细信息** 会打开 Live View 的各项信息和卡片。
+      - **详细信息** 会打开 Live View 的各项信息。
+      - 在支持画中画的 iPhone 和 iPad 上，点按 **悬浮** 即可在其他 App 上方显示 Live View。
 
       在您手机的宽度和文字大小下放不下的控件会收进 **更多**。不会缩小或裁掉任何内容。
     screen: phone-live-view
@@ -52,7 +53,7 @@ steps:
   - id: details
     title: "打开详细信息"
     body: |
-      点按 **详细信息**，或向上拉起屏幕底部的面板。它会显示推流状况、视频、运行环境、comma 的软件和地址、是否正在录制或推流，以及 **Browser View** 卡片。其中的链接可以打开 **录像** 和 comma 的 **设备设置**。
+      点按 **详细信息**，或向上拉起屏幕底部的面板。它会显示推流状况、视频、运行环境、comma 的软件和地址、以及是否正在推流。点按 **Browser View** 这一行即可打开对应的面板。其中的链接可以打开 **录像** 和 comma 的 **设备设置**。
     screen: phone-live-view-details
     pins:
       - target: details
@@ -124,7 +125,7 @@ related: [navigation, overlays, record, browser-view, car-screens]
 
 ## Live View 中的导航
 
-在首页从 **要去哪里？** 开始行程，Live View 就会为您导航：转向卡片、用您的语言播报的语音提示，以及在 CommaView 自己的行车画面中画在您车道上的箭头，地图则融入视频的角落。路线来自您自己的 Stadia Maps 或 Mapbox 密钥。每一步请看[使用 CommaView 导航](/zh-cn/guides/navigation)。
+在首页从 **要去哪里？** 开始行程，Live View 就会为您导航：下一处转向、用您的语言播报的语音提示，以及在 CommaView 自己的行车画面中画在您车道上的箭头，地图则融入视频的角落。路线来自您自己的 Stadia Maps 或 Mapbox 密钥。每一步请看[使用 CommaView 导航](/zh-cn/guides/navigation)。
 
 ## 安全
 

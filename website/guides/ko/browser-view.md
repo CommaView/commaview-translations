@@ -7,10 +7,10 @@ kind: walkthrough
 lede: "**Browser View**는 Live View에 보이는 화면을 차량 자체 웹 브라우저에 보여 줍니다. 휴대폰이 핫스팟이나 Wi‑Fi로 차에 제공하므로 차에 설치할 것이 없습니다. 브라우저는 있지만 CarPlay나 Android Auto가 없는 Tesla 같은 차를 위해 만들었으며, 휴대폰에 연결할 수 있는 브라우저라면 어디서든 작동합니다."
 appVersion: "0.0.166"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-17
 needs:
   - title: "Live View 작동"
-    text: "Android 휴대폰의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
+    text: "Android 휴대폰, iPhone 또는 iPad의 CommaView가 comma와 페어링되어 있어야 합니다. 아직이라면 [CommaView를 설정하세요](/ko/guides/setup)."
   - title: "차 안의 브라우저"
     text: "Tesla, 웹 브라우저가 있는 다른 차, 또는 차 안의 태블릿이나 노트북."
   - title: "하나의 네트워크"
@@ -32,12 +32,14 @@ steps:
   - id: start
     title: "Live View의 세부 정보에서 Browser View 시작하기"
     body: |
-      휴대폰에서 **Live View**를 열고 **세부 정보**를 여세요. 끝부분 가까이에 있는 **Browser View** 카드에 무엇을 하는지, CommaView에 무엇을 알리는지가 적혀 있습니다. **시작**을 누르세요.
+      **Live View** → **세부 정보** → **Browser View**
+
+      **세부 정보**에서 **Browser View**를 누르세요. 열린 패널의 카드를 읽고 하단의 **시작**을 누르세요.
     screen: live-view-browser-view
     clip: browser-view-start
     pins:
       - target: browser-view-card
-        text: "**세부 정보** 끝부분 가까이에 있는 **Browser View** 카드."
+        text: "카드에서 Browser View가 CommaView에 보내는 정보를 확인할 수 있습니다."
       - target: start-button
         text: "**시작**. 처음에는 휴대폰이 인증서를 받을 때까지 몇 초 기다리세요."
       - target: privacy-policy
@@ -47,14 +49,14 @@ steps:
     tabs:
       - label: "Tesla"
         body: |
-          Tesla의 브라우저는 핫스팟이 나눠 주는 주소를 열지 않습니다. 카드에서 **VPN 주소 켜기**를 누르고, Android가 CommaView의 VPN 설정을 허용할지 물으면 허용하세요. 휴대폰이 Tesla가 열 수 있는 주소 `169.254.99.1`을 받습니다. 이 VPN은 트래픽을 전혀 전달하지 않으며, 켜져 있는 동안 다른 VPN 앱은 꺼집니다.
+          Tesla의 브라우저는 핫스팟이 나눠 주는 주소를 열지 않습니다. 카드에서 **VPN 주소 켜기**를 누르고, 휴대폰이 물으면 허용하세요. Android는 CommaView의 VPN 설정을 허용할지, iOS는 VPN 구성 추가를 허용할지 묻습니다. 휴대폰이 Tesla가 열 수 있는 주소 `169.254.99.1`을 받습니다. 이 VPN은 트래픽을 전혀 전달하지 않으며, 켜져 있는 동안 다른 VPN 앱은 꺼집니다.
         screen: live-view-browser-view-vpn
         pins:
           - target: short-link
             text: "Tesla에서도 쓰는 짧은 링크: **Tesla를 포함한 차량 브라우저에서 열기**."
           - target: vpn-address
             text: "VPN 주소에서 휴대폰의 주소, `169.254.99.1`."
-        note: "VPN에 관한 Android의 확인 화면은 싣지 않았습니다. Android의 화면이며 휴대폰마다 모양이 다릅니다."
+        note: "VPN에 관한 휴대폰의 확인 화면은 싣지 않았습니다. Android나 iOS의 화면이며 휴대폰마다 모양이 다릅니다."
       - label: "다른 차"
         body: |
           여기서는 할 일이 없습니다. 다른 차의 브라우저는 핫스팟의 주소를 엽니다. 다음 단계로 가세요.
@@ -114,7 +116,8 @@ VPN 주소가 켜져 있으면 대신 그 주소 `https://169.254.99.1:8443/<cod
 
 ## 실행 중에는
 
-- **Browser View는 휴대폰이 잠겨 있어도 계속됩니다.** 다른 앱을 써도 마찬가지입니다. 알림에 “Browser View에서 Live View 표시 중”이 나오며, 알림의 **중지**로 끝낼 수 있습니다.
+- **Android에서는 Browser View가 휴대폰이 잠겨 있어도 계속됩니다.** 다른 앱을 써도 마찬가지입니다. 알림에 “Browser View에서 Live View 표시 중”이 나오며, 알림의 **중지**로 끝낼 수 있습니다.
+- **iPhone과 iPad에서는 CommaView가 화면에 있는 동안 Browser View가 실행됩니다.** 휴대폰을 잠그거나 다른 앱을 써도 계속되게 하려면 설정 › 라이브 방송에서 **화면이 꺼져도 계속 실행**을 켜세요. 그러면 Browser View가 실행되는 동안 CommaView가 휴대폰의 위치를 사용합니다.
 - **Live View를 나가면 끝납니다.** 라이브 방송과 실시간 사본도 마찬가지입니다.
 - **Browser View와 함께 라이브 방송**을 하면 같은 화면을 공유합니다. Browser View만 실행 중일 때 시작한 방송에는 소리가 없습니다. 소리를 넣으려면 먼저 Browser View를 중지하세요.
 
