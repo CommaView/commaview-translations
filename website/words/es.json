@@ -402,5 +402,6 @@
   "car.found": "Hemos encontrado tu teléfono.",
   "car.foundVpn": "Hemos encontrado tu teléfono. Abre su dirección VPN:",
   "car.vpnOff": "Hemos encontrado tu teléfono, pero su dirección VPN está desactivada. Un Tesla la necesita: actívala en Browser View en el teléfono y vuelve a cargar esta página.",
+  "car.checkCode": "Ahora mismo ningún teléfono que ejecute Browser View tiene este código. Comprueba el código en tu teléfono (Live View › Detalles › Browser View).",
   "car.notFound": "Ahora mismo ningún teléfono que ejecute Browser View tiene este código. Comprueba el código en tu teléfono (Live View › Detalles › Browser View). Si su dirección VPN está activada, puedes abrirla directamente:"
 }

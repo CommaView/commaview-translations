@@ -402,5 +402,6 @@
   "car.found": "Ihr Handy wurde gefunden.",
   "car.foundVpn": "Ihr Handy wurde gefunden. Öffnen Sie seine VPN-Adresse:",
   "car.vpnOff": "Ihr Handy wurde gefunden, aber seine VPN-Adresse ist aus. Ein Tesla braucht sie: Schalten Sie sie auf dem Handy in Browser View ein und laden Sie diese Seite dann neu.",
+  "car.checkCode": "Gerade läuft auf keinem Handy Browser View mit diesem Code. Prüfen Sie den Code auf Ihrem Handy (Live View › Details › Browser View).",
   "car.notFound": "Gerade läuft auf keinem Handy Browser View mit diesem Code. Prüfen Sie den Code auf Ihrem Handy (Live View › Details › Browser View). Ist seine VPN-Adresse an, können Sie sie direkt öffnen:"
 }
