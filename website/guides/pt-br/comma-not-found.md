@@ -6,7 +6,7 @@ order: 2
 kind: fixes
 lede: "O CommaView fala com seu comma diretamente pela sua rede local, sem nenhum serviço de nuvem no meio. Quando ele não o encontra, quase sempre o celular e o comma estão em redes diferentes, o comma está dormindo com o carro desligado ou o endereço dele mudou. Verifique isso primeiro e depois o emparelhamento."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "O carro ligado"
     text: "O comma dorme quando o carro está desligado. Ligue o carro, em P."
@@ -43,7 +43,8 @@ steps:
       - Um celular que saiu de um Wi-Fi sem internet para usar dados móveis não alcança o comma. Conecte de novo.
       - Uma VPN no celular pode mandar o tráfego para outro lugar. Desative e tente de novo.
       - Alguns pontos de acesso impedem que os dispositivos conectados se alcancem. Tente outra rede, como o ponto de acesso do próprio comma.
-    note: "As configurações de Wi-Fi e de ponto de acesso do Android não aparecem na imagem: elas mudam de celular para celular."
+      - No iPhone e no iPad, o iOS pergunta se o CommaView pode encontrar dispositivos na sua rede local. Se você não permitiu, ative **Rede Local** para o CommaView no app Ajustes.
+    note: "As configurações de Wi-Fi e de ponto de acesso do celular não aparecem na imagem: elas mudam de celular para celular."
   - id: address
     title: "Verifique o endereço do comma"
     body: |

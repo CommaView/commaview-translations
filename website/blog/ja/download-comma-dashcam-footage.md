@@ -2,7 +2,7 @@
 title: "comma デバイスからドライブレコーダー映像をダウンロードする方法"
 description: "comma の映像ファイル、comma 3 / 3X / four の違い、そしてルートの映像をいちばん安全に書き出す方法を解説する実践ガイド。"
 date: 2026-05-14
-updatedDate: 2026-10-22
+updatedDate: 2026-12-13
 slug: download-comma-dashcam-footage
 tags:
   - comma device video
@@ -164,7 +164,7 @@ SSH/SFTP の手順をすべて手作業でこなさずに、もっと扱いや�
 
 ## CommaView の位置付け
 
-CommaView は、comma デバイスのカメラ配信、オーバーレイ、ランタイムのセットアップ、録画、リプレイのための、ローカルファーストの Android アプリです。
+CommaView は、comma デバイスのカメラ配信、オーバーレイ、ランタイムのセットアップ、録画、リプレイのための、ローカルファーストの、Android、iPhone、iPad 向けのアプリです。
 
 ローカルでのカメラアクセスという同じ領域に重なりますが、comma connect でも Openpilot Toolkit でも、従来のドライブレコーダーでもありません。運転支援として、あるいは車内で唯一の証拠記録システムとして使うべきではありません。
 

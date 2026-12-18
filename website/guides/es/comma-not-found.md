@@ -6,7 +6,7 @@ order: 2
 kind: fixes
 lede: "CommaView habla con tu comma directamente por tu red local, sin ningún servicio en la nube de por medio. Cuando no lo encuentra, casi siempre es que tu teléfono y el comma están en redes distintas, que el comma duerme con el coche apagado o que su dirección cambió. Revisa eso primero y luego su emparejamiento."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "El coche encendido"
     text: "El comma duerme cuando el coche está apagado. Enciende el coche, en P."
@@ -43,7 +43,8 @@ steps:
       - Un teléfono que dejó un Wi‑Fi sin internet para usar datos móviles no alcanza el comma. Vuelve a conectarlo.
       - Una VPN en tu teléfono puede enviar su tráfico a otra parte. Desactívala y vuelve a intentarlo.
       - Algunos puntos de acceso impiden que los dispositivos conectados se alcancen entre sí. Prueba otra red, como el punto de acceso del propio comma.
-    note: "Los ajustes de Wi‑Fi y de punto de acceso de Android no aparecen en la imagen: se ven distintos en cada teléfono."
+      - En iPhone y iPad, iOS pregunta si CommaView puede buscar dispositivos en tu red local. Si no lo permitiste, activa **Red local** para CommaView en la app Ajustes.
+    note: "Los ajustes de Wi‑Fi y de punto de acceso de tu teléfono no aparecen en la imagen: se ven distintos en cada teléfono."
   - id: address
     title: "Revisa la dirección del comma"
     body: |

@@ -2,6 +2,7 @@
 title: "Android에서 comma 카메라 로컬 스트리밍: CommaView가 하는 일"
 description: "CommaView는 comma의 도로 카메라를 주행 오버레이와 함께 내 네트워크로 Android에 스트리밍합니다. Live View, 녹화, 라이브 방송, 그리고 하지 않는 일."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: local-comma-camera-streaming-android
 tags:
   - comma camera streaming
@@ -54,7 +55,7 @@ Live View와 녹화에는 필요 없습니다. 같은 로컬 네트워크에서 
 
 comma 3X와 comma four에서 openpilot, sunnypilot, StarPilot, xnor-tech의 openpilot, AdventurePilot, SunnyPilot-TeslaHW1, carrotpilot을 지원합니다. 다른 openpilot 포크는 제한 지원으로 작동합니다. 설정이 포크를 점검하고 설치하기 전에 묻습니다. comma 3는 지원하지 않습니다. comma 3는 업데이트가 멈춘 openpilot 릴리스에서 실행되며, CommaView는 그 화면에서 오버레이를 그릴 수 없습니다. [지원하는 포크](/forks).
 
-Android 8 이상의 Android 휴대폰, 태블릿, 헤드 유닛이 필요합니다.
+Android 8 이상의 Android 휴대폰, 태블릿, 헤드 유닛이 필요합니다. CommaView는 TestFlight를 통해 iPhone과 iPad에서도 실행됩니다.
 
 ## CommaView가 아닌 것
 

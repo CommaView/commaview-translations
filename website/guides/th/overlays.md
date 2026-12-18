@@ -10,7 +10,7 @@ parked: true
 updated: 2026-11-27
 needs:
   - title: "Live View ใช้งานได้"
-    text: "CommaView บนโทรศัพท์ Android ที่จับคู่กับ comma แล้ว ยังไม่ได้ทำใช่ไหม? [ตั้งค่า CommaView](/th/guides/setup)"
+    text: "CommaView บนโทรศัพท์ที่จับคู่กับ comma แล้ว ยังไม่ได้ทำใช่ไหม? [ตั้งค่า CommaView](/th/guides/setup)"
   - title: "ลงชื่อเข้าใช้ สำหรับร้านแพ็ก"
     text: "สมาชิกเรียกดูแพ็กของ CommaView ได้ ถ้าไม่ได้ลงชื่อเข้าใช้ ยังเพิ่มแพ็กจากไฟล์หรือลิงก์ได้"
 steps:

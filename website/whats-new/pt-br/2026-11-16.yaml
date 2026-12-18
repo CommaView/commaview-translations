@@ -15,7 +15,7 @@ out:
   - title: Abrir o CommaView sozinho
     text: "Quando uma central multimídia liga, quando o Bluetooth conecta, e direto no Live View quando o seu comma conecta. Cada opção fica desligada até você ativá-la em Configurações › Tela."
   - title: Compartilhar com o desenvolvedor do meu fork…
-    text: "Um clipe, um resumo e o log do CommaView desse trecho, compartilhados pelo menu de compartilhamento do Android para onde o seu fork recebe relatos. Nada vai para o CommaView."
+    text: "Um clipe, um resumo e o log do CommaView desse trecho, compartilhados pelo menu de compartilhamento do celular para onde o seu fork recebe relatos. Nada vai para o CommaView."
   - title: O Live View diz o que está acontecendo
     text: "Ele espera uma reinicialização de que o comma precisa, avisa quando os dados do carro param ou a imagem atrasa, diz por que está reconectando, e toca em mais centrais multimídia tentando outro decodificador de vídeo."
   - title: Atualizar o CommaView

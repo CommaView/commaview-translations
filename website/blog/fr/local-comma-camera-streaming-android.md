@@ -2,6 +2,7 @@
 title: "Diffuser la caméra du comma en local sur Android : ce que fait CommaView"
 description: "CommaView diffuse la caméra route de votre comma et ses surimpressions vers Android, sur votre propre réseau : Live View, Enregistrements, le direct, et ce qu'il ne fait pas."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: local-comma-camera-streaming-android
 tags:
   - comma camera streaming
@@ -54,7 +55,7 @@ Live View et les enregistrements, non : ils vont directement du comma à votre
 
 Le comma 3X et le comma four, sous openpilot, sunnypilot, StarPilot, l'openpilot de xnor-tech, AdventurePilot, SunnyPilot-TeslaHW1 et carrotpilot. Les autres forks d'openpilot fonctionnent au mieux : l'installation vérifie le fork et vous demande avant d'installer. Le comma 3 n'est pas pris en charge : il est sur une version figée d'openpilot dont CommaView ne peut pas tirer ses surimpressions. [Forks pris en charge](/fr/forks).
 
-Il vous faut un téléphone, une tablette ou un système multimédia sous Android 8 ou plus récent.
+Il vous faut un téléphone, une tablette ou un système multimédia sous Android 8 ou plus récent. CommaView fonctionne aussi sur iPhone et iPad, via TestFlight.
 
 ## Ce que CommaView n'est pas
 

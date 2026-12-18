@@ -2,6 +2,7 @@
 title: "Ist ein comma eine Dashcam? Nützlich, aber kein Ersatz"
 description: "Ein Blick auf comma-Aufnahmen nach openpilot 0.11.2, Sicherheit zuerst: Routendateien, Aufbewahrung und Clips in connect, lokaler Speicher, Unfallaufnahmen, Parkmodus und Dashcams."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: is-comma-a-dashcam
 tags:
   - comma dashcam
@@ -136,7 +137,7 @@ Die Kombination ist nicht seltsam. Ein comma kann für openpilot großartig sein
 
 ## Wo CommaView dazupasst
 
-CommaView ist eine Android-App und eine kleine Runtime auf dem comma. Es zeigt die Straßenkamera des comma mit den Einblendungen Ihres Forks live auf Ihrem Handy, Tablet oder Android-Infotainment, über Ihr eigenes Netzwerk, und speichert, was Sie aufnehmen, auf Ihrem Handy. Tippen Sie in Live View auf Aufnehmen, und sobald Sie parken, lädt es das eigene Video des comma für diesen Abschnitt herunter, bis zu 10 Minuten, und zeichnet die Einblendungen darüber; oder speichern Sie eine Live-Kopie dessen, was Live View zeigt, ohne 10-Minuten-Grenze. Nichts wird hochgeladen, und Aufnahmen bleiben auf Ihrem Handy, bis Sie sie löschen. Es nimmt auf, wenn Sie auf Aufnehmen tippen, nicht von selbst, und hilft daher nicht bei einem Ereignis, das Sie nicht kommen sahen.
+CommaView ist eine App für Android, iPhone und iPad und eine kleine Runtime auf dem comma. Es zeigt die Straßenkamera des comma mit den Einblendungen Ihres Forks live auf Ihrem Handy, Tablet oder Android-Infotainment, über Ihr eigenes Netzwerk, und speichert, was Sie aufnehmen, auf Ihrem Handy. Tippen Sie in Live View auf Aufnehmen, und sobald Sie parken, lädt es das eigene Video des comma für diesen Abschnitt herunter, bis zu 10 Minuten, und zeichnet die Einblendungen darüber; oder speichern Sie eine Live-Kopie dessen, was Live View zeigt, ohne 10-Minuten-Grenze. Nichts wird hochgeladen, und Aufnahmen bleiben auf Ihrem Handy, bis Sie sie löschen. Es nimmt auf, wenn Sie auf Aufnehmen tippen, nicht von selbst, und hilft daher nicht bei einem Ereignis, das Sie nicht kommen sahen.
 
 So ist ein Clip dessen, was Sie gesehen haben, viel leichter zu bekommen. Ein comma wird dadurch nicht zu einer sicherheitskritischen Dashcam.
 

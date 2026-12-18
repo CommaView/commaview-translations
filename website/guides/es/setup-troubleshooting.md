@@ -6,7 +6,7 @@ order: 1
 kind: fixes
 lede: "La configuración va por orden: entra en tu comma por SSH, instala el entorno de ejecución de CommaView y después empareja tu teléfono con él. Cuando se detiene, su mensaje dice qué parte falló, así que corrige primero esa parte. Que SSH funcione solo demuestra la primera: un código de emparejamiento no puede funcionar si el entorno nunca arrancó."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-18
 needs:
   - title: "En P"
     text: "El coche en P con openpilot desactivado, y encendido: sin un arnés de alimentación, apagarlo también apaga el comma."
@@ -95,7 +95,7 @@ fixes:
   - q: "«Ya hay otra instalación, actualización o reparación de CommaView en curso en tu comma.»"
     a: "Espera unos minutos a que termine y vuelve a intentarlo."
   - q: "«Tu comma no pudo descargar CommaView.»"
-    a: "El comma descarga el entorno de ejecución por sí mismo. Comprueba que tiene internet, por Wi‑Fi o por su propia SIM, y vuelve a intentarlo. Sirve el punto de acceso de un teléfono con datos móviles."
+    a: "Ni el comma ni tu teléfono pudieron descargar el entorno de ejecución. Comprueba que el teléfono tenga internet incluso cuando esté conectado al Wi‑Fi del comma, o conecta el comma a internet. Vuelve a intentarlo."
   - q: "«La descarga de CommaView llegó a tu comma incompleta o dañada.»"
     a: "Vuelve a intentarlo. Si vuelve a pasar, copia los detalles y envíalos a support@commaview.com."
   - q: "«Tu comma se quedó sin espacio de almacenamiento durante la instalación.»"
@@ -124,7 +124,7 @@ related: [setup, comma-not-found, support-bundle]
 Cada parte necesita la anterior, así que revísalas en este orden:
 
 1. **SSH**, puerto 22: cómo entra la configuración en el comma para instalar. Necesita tu clave en GitHub, tu usuario de GitHub en el comma y SSH activado.
-2. **La instalación**: el comma descarga el entorno de ejecución y lo instala. Lee su resultado antes de pasar a lo siguiente.
+2. **La instalación**: El comma descarga el entorno de ejecución y lo instala. Si falla la descarga, el teléfono lo descarga y lo envía al comma para que lo instale. Lee su resultado antes de pasar a lo siguiente.
 3. **El entorno de ejecución**, puerto 5002 en el comma: la configuración comprueba que responde y luego se empareja con él.
 4. **El emparejamiento**: un código de emparejamiento de un solo uso da a tu teléfono su propia clave para el comma.
 5. **El vídeo**, puertos 8200 a 8202: las cámaras de Live View.

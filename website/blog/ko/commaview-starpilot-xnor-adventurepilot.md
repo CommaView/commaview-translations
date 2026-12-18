@@ -2,6 +2,7 @@
 title: "CommaView가 StarPilot, xnor, AdventurePilot을 지원합니다"
 description: "CommaView 0.0.163은 0.0.162의 StarPilot에 이어 xnor-tech의 openpilot과 AdventurePilot을 지원합니다. 각 openpilot 포크가 comma 3X와 comma four의 Live View에서 보여 주는 것."
 date: 2026-10-12
+updatedDate: 2026-12-13
 slug: commaview-starpilot-xnor-adventurepilot
 tags:
   - openpilot forks
@@ -14,7 +15,7 @@ heroLabel: "릴리스 노트"
 draft: false
 ---
 
-이제 CommaView는 다섯 가지 openpilot 빌드에서 작동합니다. **openpilot**, **sunnypilot**, **StarPilot**, **xnor-tech의 openpilot**(xnor와 rx 빌드), 그리고 **AdventurePilot**입니다. StarPilot은 CommaView 0.0.162에서 추가되었고, 0.0.163 베타에서 xnor와 AdventurePilot이 추가되었습니다. 어느 포크에서든 Live View는 그 포크 고유의 화면을, 포크가 더한 요소까지 Android 휴대폰, 태블릿, 헤드 유닛에 그립니다.
+이제 CommaView는 다섯 가지 openpilot 빌드에서 작동합니다. **openpilot**, **sunnypilot**, **StarPilot**, **xnor-tech의 openpilot**(xnor와 rx 빌드), 그리고 **AdventurePilot**입니다. StarPilot은 CommaView 0.0.162에서 추가되었고, 0.0.163 베타에서 xnor와 AdventurePilot이 추가되었습니다. 어느 포크에서든 Live View는 그 포크 고유의 화면을, 포크가 더한 요소까지 휴대폰, 태블릿, 헤드 유닛에 그립니다.
 
 지금까지 이 포크들에서는 설정이 “unsupported upstream remote”에서 멈췄습니다. 0.0.163 앱과 그 런타임이라면 openpilot에서와 똑같이 설치하고 페어링할 수 있습니다.
 

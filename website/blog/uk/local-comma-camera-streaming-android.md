@@ -2,6 +2,7 @@
 title: "Локальна трансляція камери comma на Android: що робить CommaView"
 description: "CommaView транслює дорожню камеру comma з накладкою водіння на Android вашою власною мережею: Live View, Записи, трансляції й те, чого він не робить."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: local-comma-camera-streaming-android
 tags:
   - comma camera streaming
@@ -54,7 +55,7 @@ Live View і записи — ні: вони йдуть прямо з comma на
 
 comma 3X і comma four на openpilot, sunnypilot, StarPilot, openpilot від xnor-tech, AdventurePilot, SunnyPilot-TeslaHW1 і carrotpilot. Інші форки openpilot працюють без гарантій: налаштування перевіряє форк і запитує вас перед встановленням. comma 3 не підтримується: він на замороженому випуску openpilot, з екрана якого CommaView не може малювати свою накладку. [Підтримувані форки](/uk/forks).
 
-Потрібен телефон, планшет чи мультимедійна система на Android 8 або новіших.
+Потрібен телефон, планшет чи мультимедійна система на Android 8 або новіших. CommaView також працює на iPhone та iPad, через TestFlight.
 
 ## Чим CommaView не є
 

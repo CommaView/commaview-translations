@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "El entorno de ejecución de CommaView en tu comma se actualiza desde la app, nunca solo. Actualiza primero CommaView y luego el entorno cuando la app lo ofrezca. Si el coche está en marcha, **Actualización segura** pone la actualización en cola en el comma y la instala cuando el coche esté en P con openpilot desactivado."
-updated: 2026-12-08
+updated: 2026-12-13
 needs:
   - title: "El teléfono y el comma juntos"
     text: "En el mismo Wi‑Fi que el comma, o en su punto de acceso."
@@ -65,7 +65,7 @@ steps:
   - id: progress
     title: "Deja que avance"
     body: |
-      El comma descarga la versión, comprueba que está completa y sin alterar, la instala y reinicia CommaView, y la app muestra cada paso. Puedes cambiar de app o bloquear el teléfono: la actualización sigue, y su notificación muestra cuánto lleva.
+      El comma descarga la versión, comprueba que está completa y sin alterar, la instala y reinicia CommaView, y la app muestra cada paso. En Android puedes cambiar de app o bloquear el teléfono: la actualización sigue, y su notificación muestra cuánto lleva. En iPhone y iPad, iOS solo mantiene un rato una app que no está en pantalla, así que deja CommaView abierto; si la actualización termina mientras no está en pantalla, una notificación lo dice.
 
       Hasta que el comma empieza a instalar, **Cancelar actualización** la detiene, y no cambia nada en tu comma.
     screen: runtime-update-progress

@@ -10,7 +10,7 @@ parked: true
 updated: 2026-11-27
 needs:
   - title: "Live View 可以正常使用"
-    text: "Android 手机上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
+    text: "手机上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
   - title: "使用商店需要登录"
     text: "成员可以浏览 CommaView 的叠加包。未登录时，仍可以从文件或链接添加叠加包。"
 steps:

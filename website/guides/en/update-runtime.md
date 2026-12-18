@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "The CommaView runtime on your comma updates from the app, never on its own. Update CommaView first, then the runtime when the app offers it. If the car is being driven, **Safe Update** queues the update on the comma and installs it once the car is in Park with openpilot disengaged."
-updated: 2026-12-08
+updated: 2026-12-13
 needs:
   - title: "The phone and the comma together"
     text: "On the same Wi‑Fi as the comma, or on its hotspot."
@@ -65,7 +65,7 @@ steps:
   - id: progress
     title: "Let it run"
     body: |
-      The comma downloads the release, checks it is complete and unaltered, installs it and restarts CommaView, and the app shows each step. You can switch apps or lock your phone: the update carries on, and its notification shows how far it is.
+      The comma downloads the release, checks it is complete and unaltered, installs it and restarts CommaView, and the app shows each step. On Android you can switch apps or lock your phone: the update carries on, and its notification shows how far it is. On iPhone and iPad, iOS keeps an app going off screen only for a while, so keep CommaView open; if the update ends while it’s off screen, a notification says so.
 
       Until the comma starts installing, **Cancel update** stops it, and nothing on your comma changes.
     screen: runtime-update-progress

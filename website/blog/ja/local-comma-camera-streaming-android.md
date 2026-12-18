@@ -2,6 +2,7 @@
 title: "Android での comma カメラのローカル配信：CommaView ができること"
 description: "CommaView は、comma の道路カメラを運転オーバーレイ付きで、自分のネットワーク経由で Android に配信します。Live View、録画、ライブ配信、そしてできないこと。"
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: local-comma-camera-streaming-android
 tags:
   - comma camera streaming
@@ -54,7 +55,7 @@ Live View と録画には不要です。同じローカルネットワーク上�
 
 comma 3X と comma four で、openpilot、sunnypilot、StarPilot、xnor-tech の openpilot、AdventurePilot、SunnyPilot-TeslaHW1、carrotpilot に対応しています。そのほかの openpilot フォークはベストエフォートで動きます。セットアップがフォークを確認し、インストールする前に確認を求めます。comma 3 には対応していません。comma 3 は更新の止まった openpilot リリースで動いており、その画面から CommaView はオーバーレイを描けないためです。[対応フォーク](/forks)。
 
-Android 8 以降の Android スマートフォン、タブレット、カーナビが必要です。
+Android 8 以降の Android スマートフォン、タブレット、カーナビが必要です。CommaView は、TestFlight を通じて iPhone と iPad でも動きます。
 
 ## CommaView ではないもの
 

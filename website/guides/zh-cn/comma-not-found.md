@@ -6,7 +6,7 @@ order: 2
 kind: fixes
 lede: "CommaView 通过本地网络直接与您的 comma 通信，中间没有任何云服务。找不到它时，几乎总是因为手机和 comma 不在同一个网络中、车辆熄火后 comma 进入了休眠，或者它的地址变了。请先检查这几项，再检查配对。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "车辆已通电"
     text: "车辆熄火时 comma 会进入休眠。请让车辆通电并挂入 P 挡。"
@@ -43,7 +43,8 @@ steps:
       - 手机如果因为某个 Wi‑Fi 不能上网而改用移动数据，就无法连接 comma。请重新连接那个 Wi‑Fi。
       - 手机上的 VPN 可能会把流量转发到别处。请关闭它再试一次。
       - 有些热点会阻止连接的设备互相访问。请换一个网络试试，例如 comma 自己的热点。
-    note: "Android 的 Wi‑Fi 和热点设置没有配图：每部手机看起来都不一样。"
+      - 在 iPhone 和 iPad 上，iOS 会询问是否允许 CommaView 查找本地网络上的设备。如果您当时没有允许，请在“设置”应用中为 CommaView 开启 **本地网络**。
+    note: "手机的 Wi‑Fi 和热点设置没有配图：每部手机看起来都不一样。"
   - id: address
     title: "检查 comma 的地址"
     body: |

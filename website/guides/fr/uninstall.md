@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "**Désinstaller le runtime** retire CommaView de votre comma : il annule les hooks de CommaView, arrête son runtime et supprime `/data/commaview`. Votre fork continue de conduire comme toujours. Utilisez-le pour retirer CommaView, ou pour relancer la configuration guidée depuis le début."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Le téléphone et le comma ensemble"
     text: "Sur le même Wi‑Fi que le comma, ou sur son point d'accès. Paramètres de l'appareil a besoin du comma pour gérer les mises à jour et la suppression."
@@ -42,7 +42,7 @@ steps:
   - id: forget
     title: "Oublier le comma sur votre téléphone, si vous le souhaitez"
     body: |
-      Paramètres de l'appareil indique maintenant que le runtime a été supprimé. Pour retirer aussi le comma de votre téléphone, touchez **Oublier ce comma** à la fin de Paramètres de l'appareil : CommaView n'affiche plus ce comma et supprime sa clé d'association. Pour supprimer l'application elle-même, désinstallez CommaView depuis les paramètres d'Android comme n'importe quelle application.
+      Paramètres de l'appareil indique maintenant que le runtime a été supprimé. Pour retirer aussi le comma de votre téléphone, touchez **Oublier ce comma** à la fin de Paramètres de l'appareil : CommaView n'affiche plus ce comma et supprime sa clé d'association. Pour supprimer l'application elle-même, désinstallez CommaView de votre téléphone comme n'importe quelle application.
     screen: device-settings-forget
     pins:
       - target: forget-row

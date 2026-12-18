@@ -6,7 +6,7 @@ order: 1
 kind: fixes
 lede: "A configuração segue uma ordem: entra no seu comma por SSH, instala o runtime do CommaView e depois emparelha seu celular com ele. Quando ela para, a mensagem diz qual parte falhou, então corrija essa parte primeiro. O SSH funcionar só prova a primeira: um código de emparelhamento não funciona se o runtime nunca iniciou."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-18
 needs:
   - title: "Em P"
     text: "O carro em P com o openpilot desativado, e ligado: sem um chicote de alimentação, desligá-lo também desliga o comma."
@@ -95,7 +95,7 @@ fixes:
   - q: "“Outra instalação, atualização ou reparo do CommaView já está em andamento no seu comma.”"
     a: "Espere alguns minutos até terminar e tente de novo."
   - q: "“Seu comma não conseguiu baixar o CommaView.”"
-    a: "O comma baixa o runtime por conta própria. Confira se ele está conectado à internet, por Wi-Fi ou pelo próprio chip, e tente de novo. O ponto de acesso de um celular com dados móveis funciona."
+    a: "Nem o comma nem o celular conseguiram baixar o runtime. Confira se o celular tem acesso à internet mesmo conectado ao Wi‑Fi do comma ou conecte o comma à internet. Tente de novo."
   - q: "“O download do CommaView chegou ao seu comma incompleto ou corrompido.”"
     a: "Tente de novo. Se acontecer outra vez, copie os detalhes e envie para support@commaview.com."
   - q: "“Seu comma ficou sem espaço de armazenamento durante a instalação.”"
@@ -124,7 +124,7 @@ related: [setup, comma-not-found, support-bundle]
 Cada parte precisa da anterior, então verifique nesta ordem:
 
 1. **SSH**, porta 22: como a configuração entra no comma para instalar. Precisa da sua chave no GitHub, do seu usuário do GitHub no comma e do SSH ativado.
-2. **A instalação**: o comma baixa o runtime e o instala. Leia o resultado antes de qualquer coisa posterior.
+2. **A instalação**: O comma baixa e instala o runtime. Se o download falhar, o celular baixa o runtime e o envia ao comma para instalação. Leia o resultado antes de qualquer coisa posterior.
 3. **O runtime**, porta 5002 no comma: a configuração verifica se ele responde e depois emparelha com ele.
 4. **O emparelhamento**: um código de emparelhamento de uso único dá ao seu celular uma chave própria para o comma.
 5. **O vídeo**, portas 8200 a 8202: as câmeras do Live View.

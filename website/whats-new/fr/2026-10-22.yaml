@@ -5,7 +5,7 @@ out:
   - title: "carrotpilot"
     text: "CommaView s'installe sur ce fork d'openpilot pour les Hyundai, Kia et Genesis et dessine pour lui l'écran d'openpilot. Ce que carrotpilot ajoute à son propre écran, comme sa navigation et ses radars, n'est pas encore dessiné. Après une mise à jour automatique de carrotpilot, l'application demande un redémarrage qui ramène Live View."
   - title: "Copies en direct"
-    text: "Paramètres › Enregistrements › Enregistrer dans Live View choisit ce que produit Enregistrer : une relecture après le trajet (la meilleure image, jusqu'à 10 minutes, comme avant), une copie en direct de ce que montre Live View, prête dès que vous vous arrêtez, sans limite de 10 minutes, ou les deux. Une copie en direct est en 720p ou 1080p, continue téléphone verrouillé, s'arrête proprement avant que le stockage soit plein, et reste sur votre téléphone."
+    text: "Paramètres › Enregistrement › Enregistrer dans Live View choisit ce que produit Enregistrer : une relecture après le trajet (la meilleure image, jusqu'à 10 minutes, comme avant), une copie en direct de ce que montre Live View, prête dès que vous vous arrêtez, sans limite de 10 minutes, ou les deux. Une copie en direct est en 720p ou 1080p, continue téléphone verrouillé, s'arrête proprement avant que le stockage soit plein, et reste sur votre téléphone."
   - title: "Des paramètres qui occupent tout l'écran"
     text: "Enregistrements, Affichage et Diffusion en direct occupent tout l'écran, sur deux colonnes quand elles tiennent, la liste des Paramètres dit ce que contient chaque page, et chaque page s'aligne sur les tablettes, les systèmes multimédias et les téléphones tenus à l'horizontale."
   - title: "Actualiser l'accès"

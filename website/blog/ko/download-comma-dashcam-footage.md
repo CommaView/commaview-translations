@@ -2,7 +2,7 @@
 title: "comma 장치에서 블랙박스 영상을 내려받는 방법"
 description: "comma 영상 파일, comma 3 / 3X / four의 차이, 그리고 경로 영상을 가장 안전하게 내보내는 방법을 다룬 실용 가이드."
 date: 2026-05-14
-updatedDate: 2026-10-22
+updatedDate: 2026-12-13
 slug: download-comma-dashcam-footage
 tags:
   - comma device video
@@ -164,7 +164,7 @@ SSH/SFTP 단계를 모두 손으로 하지 않고 더 편한 로컬 작업 방�
 
 ## CommaView의 자리
 
-CommaView는 comma 장치의 카메라 스트리밍, 오버레이, 런타임 설정, 녹화, 다시 보기를 위한 로컬 우선 Android 앱입니다.
+CommaView는 comma 장치의 카메라 스트리밍, 오버레이, 런타임 설정, 녹화, 다시 보기를 위한 로컬 우선 Android, iPhone, iPad용 앱입니다.
 
 로컬 카메라 접근이라는 같은 영역에 겹치지만, comma connect도 Openpilot Toolkit도 일반적인 블랙박스도 아닙니다. 운전 보조 장치나 차량의 유일한 증거 기록 시스템으로 써서는 안 됩니다.
 

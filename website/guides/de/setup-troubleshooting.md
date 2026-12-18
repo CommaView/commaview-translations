@@ -6,7 +6,7 @@ order: 1
 kind: fixes
 lede: "Die Einrichtung geht der Reihe nach vor: Sie meldet sich per SSH auf Ihrem comma an, installiert die Runtime von CommaView und koppelt dann Ihr Handy damit. Hält sie an, sagt ihre Meldung, welcher Teil gescheitert ist. Beheben Sie zuerst diesen Teil. Dass SSH funktioniert, beweist nur den ersten: Ein Kopplungscode kann nicht funktionieren, solange die Runtime nie gestartet ist."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-18
 needs:
   - title: "In P"
     text: "Das Auto in P mit deaktiviertem openpilot, und eingeschaltet: Ohne Dauerstrom-Kabel schaltet sich mit dem Auto auch das comma aus."
@@ -95,7 +95,7 @@ fixes:
   - q: "„Auf Ihrem comma läuft schon eine andere Installation, Aktualisierung oder Reparatur von CommaView.“"
     a: "Warten Sie ein paar Minuten, bis sie fertig ist, und versuchen Sie es dann erneut."
   - q: "„Ihr comma konnte CommaView nicht herunterladen.“"
-    a: "Das comma lädt die Runtime selbst herunter. Prüfen Sie, ob es mit dem Internet verbunden ist, per WLAN oder eigener SIM-Karte, und versuchen Sie es erneut. Ein Handy-Hotspot mit mobilen Daten funktioniert."
+    a: "Weder das comma noch Ihr Handy konnte die Runtime herunterladen. Prüfen Sie, ob Ihr Handy auch im WLAN des comma Internetzugang hat, oder verbinden Sie das comma mit dem Internet. Versuchen Sie es erneut."
   - q: "„Der Download von CommaView kam unvollständig oder beschädigt auf Ihrem comma an.“"
     a: "Versuchen Sie es erneut. Passiert es wieder, kopieren Sie die Details und senden Sie sie an support@commaview.com."
   - q: "„Ihrem comma ging während der Installation der Speicher aus.“"
@@ -124,7 +124,7 @@ related: [setup, comma-not-found, support-bundle]
 Jeder Teil braucht den davor, also prüfen Sie sie in dieser Reihenfolge:
 
 1. **SSH**, Port 22: So kommt die Einrichtung zum Installieren auf das comma. Es braucht Ihren GitHub-Schlüssel, Ihren GitHub-Benutzernamen auf dem comma und eingeschaltetes SSH.
-2. **Die Installation**: Das comma lädt die Runtime herunter und installiert sie. Lesen Sie ihr Ergebnis, bevor Sie etwas Späteres prüfen.
+2. **Die Installation**: Das comma lädt die Runtime herunter und installiert sie. Schlägt der Download fehl, lädt Ihr Handy die Runtime herunter und sendet sie zur Installation an das comma. Lesen Sie ihr Ergebnis, bevor Sie etwas Späteres prüfen.
 3. **Die Runtime**, Port 5002 auf dem comma: Die Einrichtung prüft, ob sie antwortet, und koppelt dann mit ihr.
 4. **Kopplung**: Ein einmaliger Kopplungscode gibt Ihrem Handy einen eigenen Schlüssel für das comma.
 5. **Video**, Ports 8200 bis 8202: die Kameras von Live View.

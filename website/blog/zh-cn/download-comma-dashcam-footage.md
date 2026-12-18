@@ -2,7 +2,7 @@
 title: "如何从 comma 设备下载行车录像"
 description: "一份实用指南：comma 的视频文件、comma 3/3X/four 之间的差异，以及导出路线录像最稳妥的方法。"
 date: 2026-05-14
-updatedDate: 2026-10-22
+updatedDate: 2026-12-13
 slug: download-comma-dashcam-footage
 tags:
   - comma 设备视频
@@ -164,7 +164,7 @@ Openpilot Toolkit 是一款社区工具，可以让本地导出没那么痛苦�
 
 ## CommaView 的定位
 
-CommaView 是一款本地优先的 Android 应用，用于 comma 设备的摄像头推流、叠加图层、运行环境设置、录像和回放流程。
+CommaView 是一款本地优先的应用，适用于 Android、iPhone 和 iPad，用于 comma 设备的摄像头推流、叠加图层、运行环境设置、录像和回放流程。
 
 它与本地摄像头访问属于同一领域，但它不是 comma connect，不是 Openpilot Toolkit，也不是传统的行车记录仪。它不应被用作驾驶辅助工具，也不应作为车上唯一的取证系统。
 

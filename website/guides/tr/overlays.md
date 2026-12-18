@@ -10,7 +10,7 @@ parked: true
 updated: 2026-11-27
 needs:
   - title: "Live View çalışıyor"
-    text: "Bir Android telefonda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
+    text: "Telefonunuzda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
   - title: "Mağaza için giriş yapılmış"
     text: "Üyeler CommaView'un paketlerine göz atar. Giriş yapmadan da bir dosyadan veya bağlantıdan paket ekleyebilirsiniz."
 steps:

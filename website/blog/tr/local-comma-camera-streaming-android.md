@@ -2,6 +2,7 @@
 title: "Android'de yerel comma kamera yayını: CommaView ne yapar"
 description: "CommaView, comma'nızın yol kamerasını sürüş katmanıyla kendi ağınız üzerinden Android'e yayınlar: Live View, Kayıtlar, canlı yayın ve yapmadıkları."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: local-comma-camera-streaming-android
 tags:
   - comma camera streaming
@@ -54,7 +55,7 @@ Live View ve kayıtlar gerektirmez: aynı yerel ağ üzerinden doğrudan comma'd
 
 comma 3X ve comma four; openpilot, sunnypilot, StarPilot, xnor-tech'in openpilot'u, AdventurePilot, SunnyPilot-TeslaHW1 ve carrotpilot üzerinde. Diğer openpilot fork'ları sınırlı destekle çalışır: kurulum fork'u kontrol eder ve yüklemeden önce size sorar. comma 3 desteklenmiyor: ekranından CommaView'un katmanını çizemediği, dondurulmuş bir openpilot sürümünde. [Desteklenen fork'lar](/tr/forks).
 
-Android 8 veya sonrasını çalıştıran bir Android telefon, tablet veya multimedya ünitesi gerekir.
+Android 8 veya sonrasını çalıştıran bir Android telefon, tablet veya multimedya ünitesi gerekir. CommaView, TestFlight üzerinden iPhone ve iPad'de de çalışır.
 
 ## CommaView ne değildir
 
