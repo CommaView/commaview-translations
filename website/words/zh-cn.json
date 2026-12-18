@@ -402,6 +402,7 @@
   "car.found": "已找到您的手机。",
   "car.foundVpn": "已找到您的手机。请打开它的 VPN 地址：",
   "car.vpnOff": "已找到您的手机，但它的 VPN 地址未开启。Tesla 需要这个地址：请在手机上的 Browser View 中开启它，然后重新加载此页面。",
+  "car.joinNetwork": "已找到手机。请将车辆连接到手机热点或同一 Wi-Fi 网络，然后重新加载此页面。",
   "car.checkCode": "目前没有运行 Browser View 的手机使用此代码。请在手机上核对代码（Live View › 详细信息 › Browser View）。",
   "car.notFound": "目前没有运行 Browser View 的手机使用此代码。请在手机上核对代码（Live View › 详细信息 › Browser View）。如果它的 VPN 地址已开启，您可以直接打开："
 }

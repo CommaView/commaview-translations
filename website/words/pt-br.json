@@ -402,6 +402,7 @@
   "car.found": "Encontramos o seu celular.",
   "car.foundVpn": "Encontramos o seu celular. Abra o endereço VPN dele:",
   "car.vpnOff": "Encontramos o seu celular, mas o endereço VPN dele está desativado. Um Tesla precisa dele: ative-o no Browser View no celular e recarregue esta página.",
+  "car.joinNetwork": "Encontramos seu celular. Conecte o carro ao ponto de acesso do celular ou à mesma rede Wi-Fi e recarregue esta página.",
   "car.checkCode": "Nenhum celular rodando o Browser View tem este código agora. Confira o código no seu celular (Live View › Detalhes › Browser View).",
   "car.notFound": "Nenhum celular rodando o Browser View tem este código agora. Confira o código no seu celular (Live View › Detalhes › Browser View). Se o endereço VPN dele estiver ativado, você pode abri-lo diretamente:"
 }

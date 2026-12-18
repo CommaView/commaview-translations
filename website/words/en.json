@@ -402,6 +402,7 @@
   "car.found": "Found your phone.",
   "car.foundVpn": "Found your phone. Open its VPN address:",
   "car.vpnOff": "Found your phone, but its VPN address is off. A Tesla needs it: turn it on in Browser View on the phone, then reload this page.",
+  "car.joinNetwork": "Found your phone. Connect the car to its hotspot or join the same Wi-Fi network, then reload this page.",
   "car.checkCode": "No phone running Browser View has this code right now. Check the code on your phone (Live View › Details › Browser View).",
   "car.notFound": "No phone running Browser View has this code right now. Check the code on your phone (Live View › Details › Browser View). If its VPN address is on, you can open it directly:"
 }

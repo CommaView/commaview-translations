@@ -402,6 +402,7 @@
   "car.found": "Votre téléphone a été trouvé.",
   "car.foundVpn": "Votre téléphone a été trouvé. Ouvrez son adresse VPN :",
   "car.vpnOff": "Votre téléphone a été trouvé, mais son adresse VPN est désactivée. Une Tesla en a besoin : activez-la dans Browser View sur le téléphone, puis rechargez cette page.",
+  "car.joinNetwork": "Téléphone trouvé. Connectez la voiture au point d’accès du téléphone ou au même réseau Wi-Fi, puis rechargez cette page.",
   "car.checkCode": "Aucun téléphone ne fait tourner Browser View avec ce code en ce moment. Vérifiez le code sur votre téléphone (Live View › Détails › Browser View).",
   "car.notFound": "Aucun téléphone ne fait tourner Browser View avec ce code en ce moment. Vérifiez le code sur votre téléphone (Live View › Détails › Browser View). Si son adresse VPN est activée, vous pouvez l'ouvrir directement :"
 }
