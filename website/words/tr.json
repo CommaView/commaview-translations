@@ -402,5 +402,7 @@
   "car.found": "Telefonunuz bulundu.",
   "car.foundVpn": "Telefonunuz bulundu. VPN adresini açın:",
   "car.vpnOff": "Telefonunuz bulundu, ama VPN adresi kapalı. Tesla için gerekli: telefondaki Browser View'da açın, sonra bu sayfayı yeniden yükleyin.",
+  "car.joinNetwork": "Telefonunuz bulundu. Aracı telefonun erişim noktasına veya aynı Wi-Fi ağına bağlayıp bu sayfayı yenileyin.",
+  "car.checkCode": "Şu anda bu kodla Browser View çalıştıran bir telefon yok. Telefonunuzdaki kodu kontrol edin (Live View › Ayrıntılar › Browser View).",
   "car.notFound": "Şu anda bu kodla Browser View çalıştıran bir telefon yok. Telefonunuzdaki kodu kontrol edin (Live View › Ayrıntılar › Browser View). VPN adresi açıksa doğrudan açabilirsiniz:"
 }

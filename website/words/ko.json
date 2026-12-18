@@ -402,5 +402,7 @@
   "car.found": "휴대폰을 찾았습니다.",
   "car.foundVpn": "휴대폰을 찾았습니다. VPN 주소를 여세요:",
   "car.vpnOff": "휴대폰을 찾았지만 VPN 주소가 꺼져 있습니다. Tesla에는 필요합니다. 휴대폰의 Browser View에서 켠 다음 이 페이지를 새로고침하세요.",
+  "car.joinNetwork": "휴대폰을 찾았습니다. 차량을 휴대폰 핫스팟이나 같은 Wi-Fi 네트워크에 연결한 다음 이 페이지를 새로고침하세요.",
+  "car.checkCode": "지금 이 코드로 Browser View를 실행 중인 휴대폰이 없습니다. 휴대폰에서 코드를 확인하세요(Live View › 세부 정보 › Browser View).",
   "car.notFound": "지금 이 코드로 Browser View를 실행 중인 휴대폰이 없습니다. 휴대폰에서 코드를 확인하세요(Live View › 세부 정보 › Browser View). VPN 주소가 켜져 있다면 바로 열 수도 있습니다:"
 }
