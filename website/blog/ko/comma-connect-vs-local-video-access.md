@@ -2,6 +2,7 @@
 title: "comma connect와 로컬 영상: 필요한 일을 해 주는 쪽은?"
 description: "openpilot 0.11.2 이후의 comma connect, SSH, CommaView 비교: 주차 중 실시간 스트리밍, 클립, 주행 보관 기간, 화질, 개인정보, 그리고 각각의 용도."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: comma-connect-vs-local-video-access
 tags:
   - comma connect
@@ -51,9 +52,9 @@ comma의 자체 웹 앱인 comma connect는 대부분의 사용자가 주행을 
 
 openpilot의 모든 주행은 comma에 1분 단위 세그먼트로 저장되며, 세그먼트마다 파일이 따로 있습니다. `fcamera.hevc`(도로), `ecamera.hevc`(광각 도로), `dcamera.hevc`(운전자), `qcamera.ts`(작은 미리 보기), 그리고 로그입니다. SSH로는 comma에 남아 있는 동안 무엇이든 복사할 수 있습니다. comma는 공간이 부족하면 가장 오래된 주행부터 지웁니다. 개발이나 개인 보관용으로 원본 해상도 영상을 얻는 방법이지만, 받는 것은 1분 단위 HEVC 파일이지 바로 공유할 수 있는 클립이 아닙니다. [comma 영상 다운로드](/ko/blog/download-comma-dashcam-footage) 가이드에서 방법을 설명합니다.
 
-### CommaView: Android에서 Live View와 녹화
+### CommaView: 휴대폰에서 Live View와 녹화
 
-CommaView는 Android 앱과 comma의 작은 런타임 `commaviewd`로 이루어지며, 카메라와 주행 데이터를 내 로컬 네트워크를 통해 휴대폰으로 보냅니다. 그 네트워크는 Wi-Fi일 수도, 차 안의 핫스팟(휴대폰, 헤드 유닛, comma 중 어느 것이든)일 수도 있습니다.
+CommaView는 Android, iPhone, iPad용 앱과 comma의 작은 런타임 `commaviewd`로 이루어지며, 카메라와 주행 데이터를 내 로컬 네트워크를 통해 휴대폰으로 보냅니다. 그 네트워크는 Wi-Fi일 수도, 차 안의 핫스팟(휴대폰, 헤드 유닛, comma 중 어느 것이든)일 수도 있습니다.
 
 - **운전 중 Live View.** 도로 카메라 위에 사용하는 포크 고유의 화면을 comma four나 comma 3X가 그리는 대로, 또는 CommaView 고유 화면을 그려 휴대폰, 대시보드의 태블릿, Android 헤드 유닛에 보여 줍니다. comma four의 화면은 1.9인치이고, 휴대폰 화면은 훨씬 큽니다.
 - **휴대폰에 녹화.** Live View에서 녹화를 탭하면, 주차한 뒤 CommaView가 그 구간의 comma 원본 영상을 최대 10분까지 내려받고 휴대폰에서 포크 화면을 그 위에 그립니다. 또는 Live View가 보여 주는 것을 720p나 1080p로, 10분 제한 없이 실시간 사본으로 저장할 수 있습니다. 재생하거나, 공유하거나, 다른 앱에서 열 수 있습니다.
@@ -69,7 +70,7 @@ comma 3X와 comma four에서 openpilot, sunnypilot, StarPilot, xnor, AdventurePi
 | 실시간 영상 | 도로 카메라와 운전자 카메라, 주차 중 | 도로 카메라, 운전 중 |
 | 주행 오버레이 | 없음 | 포크의 화면 또는 CommaView의 화면 |
 | 영상이 가는 곳 | 인터넷을 통해 connect에서 시청 | 내 로컬 네트워크(Wi-Fi 또는 핫스팟)를 통해 페어링한 휴대폰으로 |
-| 필요한 것 | 인터넷, 실시간 스트리밍에는 comma power | 같은 네트워크의 Android 휴대폰, 태블릿, 헤드 유닛 |
+| 필요한 것 | 인터넷, 실시간 스트리밍에는 comma power | 같은 네트워크의 Android 휴대폰, 태블릿, 헤드 유닛, 또는 iPhone이나 iPad |
 | 클립 | 주행의 원하는 부분을 comma에서 MP4로 잘라 connect에서 내려받기 | Live View에서 녹화한 것: 최대 10분의 다시 보기 또는 실시간 사본, 오버레이 포함 |
 | 주행 보관 기간 | 3일, prime이 있으면 1년 | 삭제할 때까지 휴대폰에 |
 | 비용 | 무료, 또는 prime 월 24달러 / lite 월 14달러 | 구독 없음. CommaView는 초대제 베타 |

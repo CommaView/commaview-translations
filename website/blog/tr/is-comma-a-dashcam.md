@@ -2,6 +2,7 @@
 title: "comma cihazı bir araç kamerası mı? İşe yarar, ama yerini tutmaz"
 description: "openpilot 0.11.2 sonrası comma görüntülerine güvenlik odaklı bir bakış: rota dosyaları, connect'te saklama ve klipler, yerel depolama, kaza görüntüsü, park modu ve araç kameraları."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: is-comma-a-dashcam
 tags:
   - comma dashcam
@@ -136,7 +137,7 @@ Bu ikili tuhaf değil. Bir comma cihazı openpilot işleri için harika olabilir
 
 ## CommaView nereye oturuyor
 
-CommaView, bir Android uygulaması ve comma'da küçük bir çalışma ortamıdır. comma'nın yol kamerasını fork'unuzun sürüş katmanıyla telefonunuzda, tabletinizde veya Android multimedya ünitenizde, kendi ağınız üzerinden canlı gösterir ve kaydettiklerinizi telefonunuza kaydeder. Live View'da Kayıt'a dokunun; park ettiğinizde o bölüm için comma'nın kendi videosunu, en fazla 10 dakika, indirir ve katmanı üzerine çizer. Ya da Live View'un gösterdiğinin bir canlı kopyasını 10 dakika sınırı olmadan kaydedin. Hiçbir şey yüklenmez ve kayıtlar siz silene kadar telefonunuzda kalır. Siz Kayıt'a dokunduğunuzda kaydeder, kendiliğinden değil; yani gelmesini görmediğiniz bir olayda yardımcı olmaz.
+CommaView, Android, iPhone ve iPad için bir uygulama ve comma'da küçük bir çalışma ortamıdır. comma'nın yol kamerasını fork'unuzun sürüş katmanıyla telefonunuzda, tabletinizde veya Android multimedya ünitenizde, kendi ağınız üzerinden canlı gösterir ve kaydettiklerinizi telefonunuza kaydeder. Live View'da Kayıt'a dokunun; park ettiğinizde o bölüm için comma'nın kendi videosunu, en fazla 10 dakika, indirir ve katmanı üzerine çizer. Ya da Live View'un gösterdiğinin bir canlı kopyasını 10 dakika sınırı olmadan kaydedin. Hiçbir şey yüklenmez ve kayıtlar siz silene kadar telefonunuzda kalır. Siz Kayıt'a dokunduğunuzda kaydeder, kendiliğinden değil; yani gelmesini görmediğiniz bir olayda yardımcı olmaz.
 
 Bu, gördüğünüzün klibini almayı çok kolaylaştırır. Bir comma cihazını güvenlik açısından kritik bir araç kamerasına dönüştürmez.
 

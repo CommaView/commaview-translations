@@ -15,7 +15,7 @@ out:
   - title: "CommaView von selbst öffnen"
     text: "Wenn ein Infotainment startet, wenn Bluetooth sich verbindet, und direkt in Live View, wenn sich Ihr comma verbindet. Jedes davon ist aus, bis Sie es unter Einstellungen › Anzeige einschalten."
   - title: "Mit dem Entwickler meines Forks teilen…"
-    text: "Ein Clip, eine Zusammenfassung und das Log von CommaView für diesen Abschnitt, geteilt über das Teilen-Menü von Android, dorthin, wo Ihr Fork Berichte annimmt. Nichts geht an CommaView."
+    text: "Ein Clip, eine Zusammenfassung und das Log von CommaView für diesen Abschnitt, geteilt über das Teilen-Menü Ihres Handys, dorthin, wo Ihr Fork Berichte annimmt. Nichts geht an CommaView."
   - title: "Live View sagt, was passiert"
     text: "Es wartet auf einen Neustart, den das comma braucht, sagt, wenn die Fahrzeugdaten ausfallen oder das Bild verzögert ist, sagt, warum es sich neu verbindet, und spielt auf mehr Infotainments ab, indem es einen anderen Video-Decoder versucht."
   - title: "CommaView aktualisieren"

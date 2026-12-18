@@ -2,6 +2,7 @@
 title: "Is a comma device a dashcam? Useful, but not a replacement"
 description: "A safety-first look at comma footage after openpilot 0.11.2: route files, connect retention and clips, local storage, crash footage, parking mode and dashcams."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: is-comma-a-dashcam
 tags:
   - comma dashcam
@@ -136,7 +137,7 @@ The combo is not weird. A comma device can be great for openpilot workflows whil
 
 ## Where CommaView fits
 
-CommaView is an Android app and a small runtime on the comma. It shows the comma's road camera with your fork's driving overlay live on your phone, tablet or Android head unit, over your own network, and it saves what you record to your phone. Tap Record in Live View, and once you park it downloads the comma's own video for that stretch, up to 10 minutes, and draws the overlay over it; or save a live copy of what Live View shows, with no 10-minute limit. Nothing uploads, and recordings stay on your phone until you delete them. It records when you tap Record, not by itself, so it's no help with an event you didn't see coming.
+CommaView is an app for Android, iPhone and iPad and a small runtime on the comma. It shows the comma's road camera with your fork's driving overlay live on your phone, tablet or Android head unit, over your own network, and it saves what you record to your phone. Tap Record in Live View, and once you park it downloads the comma's own video for that stretch, up to 10 minutes, and draws the overlay over it; or save a live copy of what Live View shows, with no 10-minute limit. Nothing uploads, and recordings stay on your phone until you delete them. It records when you tap Record, not by itself, so it's no help with an event you didn't see coming.
 
 That makes getting a clip of what you saw a lot easier. It does not turn a comma device into a safety-critical dashcam.
 

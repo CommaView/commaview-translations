@@ -1,7 +1,8 @@
 ---
 title: "CommaView stellt sich vor: lokales Kamera-Streaming für comma-Geräte"
-description: "CommaView ist eine Android-App für lokales Kamera-Streaming vom comma, Einblendungen im MICI-Stil, die Einrichtung der Runtime, Aufnahmen und Wiedergaben von Fahrten."
+description: "CommaView ist eine App für Android, iPhone und iPad: lokales Kamera-Streaming vom comma, Einblendungen im MICI-Stil, Einrichtung der Runtime, Aufnahmen und Wiedergaben."
 date: 2026-05-02
+updatedDate: 2026-12-13
 slug: introducing-commaview
 tags:
   - CommaView
@@ -14,7 +15,7 @@ draft: false
 
 CommaView gibt es, weil der lokale Zugriff auf die Kamera eines comma sich wie ein echtes Produkt anfühlen sollte, nicht wie ein Haufen Skripte, die an einer SSH-Sitzung kleben.
 
-Das Ziel ist einfach: ein Android-Gerät mit Ihrem comma koppeln, die Straßenkamera lokal streamen, nützliche Einblendungen zur Fahrt zeigen und die Einrichtung im besten Sinne langweilig machen.
+Das Ziel ist einfach: Ihr Android-Gerät, iPhone oder iPad mit Ihrem comma koppeln, die Straßenkamera lokal streamen, nützliche Einblendungen zur Fahrt zeigen und die Einrichtung im besten Sinne langweilig machen.
 
 ## Warum lokal zuerst?
 
@@ -26,17 +27,17 @@ Das ist wichtig, weil eine App, die die Kamera des comma lokal streamt, schnell,
 
 Die aktuelle Alpha konzentriert sich auf das, was das Testen im Alltag weniger lästig macht:
 
-- lokales Streaming der Straßenkamera auf Android
+- lokales Streaming der Straßenkamera auf Android, iPhone und iPad
 - Einblendungen im MICI-Stil für Fahrpfad, Spuren, Status und Fahrerüberwachung
 - geführte Einrichtung der Runtime für den Dienst `commaviewd` auf dem comma
 - Aufnahmen von Fahrten und Export von Wiedergaben
 - passende Versionen von App und Runtime, damit Tester zueinander passende Builds installieren
 
-## Warum zuerst Android?
+## Zuerst Android, dann iPhone und iPad
 
-CommaView gibt es nur für Android, weil Android für diese Arbeit das praktische Ziel ist: Handys, Tablets, Sideloading, lokale Netzwerke und autotaugliche Hardware passen dort besser zusammen.
+CommaView begann auf Android, weil Android für diese Arbeit das praktische Ziel war: Handys, Tablets, lokale Netzwerke und autotaugliche Hardware passen dort gut zusammen.
 
-Dieser Fokus hält die App scharf, statt sie für jede denkbare Plattform zu verwässern.
+Seit CommaView 0.1.0 läuft dieselbe App auch auf iPhone und iPad, über TestFlight, gebaut aus demselben gemeinsamen Code.
 
 ## Wie es weitergeht
 

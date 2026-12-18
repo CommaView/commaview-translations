@@ -2,6 +2,7 @@
 title: "在 Android 上本地推流 comma 摄像头：CommaView 能做什么"
 description: "CommaView 通过您自己的网络，把 comma 的道路摄像头画面连同驾驶叠加图层推流到 Android：Live View、录像、直播，以及它不做的事。"
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: local-comma-camera-streaming-android
 tags:
   - comma 摄像头推流
@@ -54,7 +55,7 @@ Live View 和录像不需要：它们在同一个本地网络上，直接从 com
 
 comma 3X 和 comma four，运行 openpilot、sunnypilot、StarPilot、xnor-tech 的 openpilot、AdventurePilot、SunnyPilot-TeslaHW1 或 carrotpilot。其他 openpilot 分支版本以尽力支持的方式运行：设置会先检查分支版本，并在安装前征求您的同意。comma 3 不受支持：它运行的是一个已冻结的 openpilot 版本，CommaView 无法从它的画面绘制叠加图层。[支持的分支版本](/forks)。
 
-您需要一部运行 Android 8 或更高版本的 Android 手机、平板或车机。
+您需要一部运行 Android 8 或更高版本的 Android 手机、平板或车机。CommaView 也可以通过 TestFlight 在 iPhone 和 iPad 上运行。
 
 ## CommaView 不是什么
 

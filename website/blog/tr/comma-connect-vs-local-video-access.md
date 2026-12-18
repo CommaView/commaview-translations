@@ -2,6 +2,7 @@
 title: "comma connect mi, yerel video mu: hangisi ihtiyacınızı karşılar?"
 description: "openpilot 0.11.2 sonrası comma connect, SSH ve CommaView karşılaştırması: park hâlinde canlı yayın, klipler, sürüşlerin saklanması, video kalitesi, gizlilik ve her birinin işi."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: comma-connect-vs-local-video-access
 tags:
   - comma connect
@@ -51,9 +52,9 @@ Yerel erişim, videoyu comma'nın sunucularından değil, aynı ağdaki comma'n�
 
 Her openpilot sürüşü comma'da birer dakikalık segmentler hâlinde, her biri kendi dosyalarıyla saklanır: `fcamera.hevc` (yol), `ecamera.hevc` (geniş açı yol), `dcamera.hevc` (sürücü), `qcamera.ts` (küçük önizleme) ve günlükler. comma onları sakladığı sürece SSH üzerinden herhangi birini kopyalayabilirsiniz; yer azaldığında en eski sürüşleri siler. Geliştirme veya kendi arşiviniz için tam çözünürlüklü video almanın yolu bu, ama sonuç paylaşılabilir bir klip değil, birer dakikalık HEVC dosyalarıdır. [comma görüntülerini indirme](/tr/blog/download-comma-dashcam-footage) rehberimiz bunu adım adım anlatıyor.
 
-### CommaView: Android'de Live View ve Kayıtlar
+### CommaView: Telefonunuzda Live View ve Kayıtlar
 
-CommaView, bir Android uygulaması ve comma'da küçük bir çalışma ortamı olan `commaviewd`'den oluşur; kamerayı ve sürüş verilerini kendi yerel ağınız üzerinden telefonunuza gönderir: Wi‑Fi'ınız ya da araçtaki bir hotspot, ister telefonunuzun, ister multimedya ünitenizin, ister comma'nınki olsun.
+CommaView, Android, iPhone ve iPad için bir uygulama ve comma'da küçük bir çalışma ortamı olan `commaviewd`'den oluşur; kamerayı ve sürüş verilerini kendi yerel ağınız üzerinden telefonunuza gönderir: Wi‑Fi'ınız ya da araçtaki bir hotspot, ister telefonunuzun, ister multimedya ünitenizin, ister comma'nınki olsun.
 
 - **Sürerken Live View.** Üzerine fork'unuzun kendi ekranı çizilmiş yol kamerası, comma four'un veya comma 3X'in çizdiği gibi ya da CommaView'un kendi ekranı; bir telefonda, torpidodaki bir tablette veya bir Android multimedya ünitesinde. comma four'un ekranı 1,9 inç; telefonunuzunki çok daha büyük.
 - **Telefonunuzda kayıtlar.** Live View'da Kayıt'a dokunun; park ettiğinizde CommaView o bölüm için comma'nın kendi videosunu, en fazla 10 dakika, indirir ve fork'unuzun ekranını telefonda üzerine çizer. Ya da Live View'un gösterdiğinin bir canlı kopyasını 720p veya 1080p olarak, 10 dakika sınırı olmadan kaydedin. Oynatın, paylaşın veya başka bir uygulamada açın.
@@ -69,7 +70,7 @@ comma 3X ve comma four'da; openpilot, sunnypilot, StarPilot, xnor, AdventurePilo
 | Canlı video | Yol ve sürücü kameraları, park hâlinde | Yol kamerası, sürerken |
 | Sürüş katmanı | Yok | Fork'unuzun ekranı veya CommaView'unki |
 | Video nereye gider | İnternet üzerinden, connect'te izlenir | Kendi yerel ağınız (Wi‑Fi veya hotspot) üzerinden eşleşmiş telefonlarınıza |
-| Gerekenler | İnternet, canlı yayın için bir comma power | Aynı ağda bir Android telefon, tablet veya multimedya ünitesi |
+| Gerekenler | İnternet, canlı yayın için bir comma power | Aynı ağda bir Android telefon, tablet veya multimedya ünitesi ya da bir iPhone veya iPad |
 | Klipler | Sürüşün herhangi bir bölümü; comma'da kesilen ve connect'ten indirilen bir MP4 | Live View'da kaydettikleriniz: en fazla 10 dakikalık bir tekrar oynatma veya bir canlı kopya, katmanıyla |
 | Sürüşler ne kadar kalır | 3 gün, prime ile bir yıl | Siz silene kadar telefonunuzda |
 | Ücret | Ücretsiz ya da ayda prime 24 $ / lite 14 $ | Abonelik yok; CommaView yalnızca davetle katılınan bir Beta'da |

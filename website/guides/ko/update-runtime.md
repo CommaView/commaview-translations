@@ -5,7 +5,7 @@ topic: account
 order: 1
 kind: walkthrough
 lede: "comma의 CommaView 런타임은 앱에서 업데이트하며, 절대 알아서 업데이트되지 않습니다. 먼저 CommaView를 업데이트하고, 앱이 제안하면 런타임을 업데이트하세요. 차가 주행 중이면 **안전 업데이트**가 comma에 업데이트를 대기시키고, openpilot이 해제된 상태로 차가 P단에 있으면 설치합니다."
-updated: 2026-12-08
+updated: 2026-12-13
 needs:
   - title: "휴대폰과 comma가 함께 있음"
     text: "comma와 같은 Wi‑Fi나 comma의 핫스팟에 연결되어 있어야 합니다."
@@ -65,7 +65,7 @@ steps:
   - id: progress
     title: "진행되게 두기"
     body: |
-      comma가 릴리스를 내려받고, 완전하고 변조되지 않았는지 확인하고, 설치한 다음 CommaView를 재시작하며, 앱에 각 단계가 표시됩니다. 다른 앱으로 전환하거나 휴대폰을 잠가도 업데이트가 계속되며, 알림에 진행 정도가 나옵니다.
+      comma가 릴리스를 내려받고, 완전하고 변조되지 않았는지 확인하고, 설치한 다음 CommaView를 재시작하며, 앱에 각 단계가 표시됩니다. Android에서는 다른 앱으로 전환하거나 휴대폰을 잠가도 업데이트가 계속되며, 알림에 진행 정도가 나옵니다. iPhone과 iPad에서는 화면에 없는 앱을 iOS가 잠시만 실행해 두므로 CommaView를 열어 두세요. 화면에 없는 동안 업데이트가 끝나면 알림으로 알려 줍니다.
 
       comma가 설치를 시작하기 전까지는 **업데이트 취소**로 멈출 수 있으며, comma에서는 아무것도 바뀌지 않습니다.
     screen: runtime-update-progress

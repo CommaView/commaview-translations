@@ -10,7 +10,7 @@ parked: true
 updated: 2026-11-27
 needs:
   - title: "Live View が使えること"
-    text: "Android スマートフォンの CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
+    text: "スマートフォンの CommaView が comma とペアリング済みであること。まだの場合は [CommaView をセットアップ](/ja/guides/setup)してください。"
   - title: "ストアにはログイン"
     text: "CommaView のパックを見られるのはメンバーです。ログアウト中でも、ファイルやリンクからパックを追加できます。"
 steps:

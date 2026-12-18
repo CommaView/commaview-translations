@@ -2,6 +2,7 @@
 title: "CommaView 现已支持 StarPilot、xnor 和 AdventurePilot"
 description: "继 0.0.162 支持 StarPilot 之后，CommaView 0.0.163 新增 xnor-tech 的 openpilot 和 AdventurePilot。各个 openpilot 分支版本在 comma 3X 和 comma four 的 Live View 中显示什么。"
 date: 2026-10-12
+updatedDate: 2026-12-13
 slug: commaview-starpilot-xnor-adventurepilot
 tags:
   - openpilot 分支版本
@@ -14,7 +15,7 @@ heroLabel: "版本说明"
 draft: false
 ---
 
-CommaView 现在支持五种 openpilot 版本：**openpilot**、**sunnypilot**、**StarPilot**、**xnor-tech 的 openpilot**（它的 xnor 和 rx 版本）以及 **AdventurePilot**。StarPilot 在 CommaView 0.0.162 中加入，0.0.163 Beta 又加入了 xnor 和 AdventurePilot。在每一种上，Live View 都会在您的 Android 手机、平板或车机上绘制该分支版本自己的画面，连同它新增的内容。
+CommaView 现在支持五种 openpilot 版本：**openpilot**、**sunnypilot**、**StarPilot**、**xnor-tech 的 openpilot**（它的 xnor 和 rx 版本）以及 **AdventurePilot**。StarPilot 在 CommaView 0.0.162 中加入，0.0.163 Beta 又加入了 xnor 和 AdventurePilot。在每一种上，Live View 都会在您的手机、平板或车机上绘制该分支版本自己的画面，连同它新增的内容。
 
 此前，在这些分支版本上进行设置会停在“unsupported upstream remote”。有了 0.0.163 的应用和配套的运行环境，安装和配对都和在 openpilot 上一样。
 

@@ -10,7 +10,7 @@ parked: true
 updated: 2026-11-27
 needs:
   - title: "Live View funktioniert"
-    text: "CommaView auf einem Android-Handy, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
+    text: "CommaView auf Ihrem Handy, gekoppelt mit Ihrem comma. Noch nicht? [CommaView einrichten](/de/guides/setup)."
   - title: "Für den Store angemeldet"
     text: "Mitglieder sehen die Pakete von CommaView. Abgemeldet können Sie trotzdem ein Paket aus einer Datei oder über einen Link hinzufügen."
 steps:

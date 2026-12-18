@@ -6,7 +6,7 @@ order: 1
 kind: fixes
 lede: "Setup goes in order: it signs in to your comma over SSH, installs CommaView’s runtime, then pairs your phone with it. When it stops, its message says which part failed, so fix that part first. SSH working only proves the first: a pair code can’t work while the runtime never started."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-18
 needs:
   - title: "In Park"
     text: "The car in Park with openpilot disengaged, and on: without a power harness, switching it off switches the comma off too."
@@ -95,7 +95,7 @@ fixes:
   - q: "“Another CommaView install, update or repair is already running on your comma.”"
     a: "Wait a few minutes for it to finish, then try again."
   - q: "“Your comma couldn’t download CommaView.”"
-    a: "The comma downloads the runtime itself. Check it’s connected to the internet, over Wi‑Fi or its own SIM, then try again. A phone hotspot with mobile data works."
+    a: "Check that your phone has internet access, even while connected to the comma’s Wi-Fi, or connect the comma to the internet. Then try again."
   - q: "“CommaView’s download reached your comma incomplete or damaged.”"
     a: "Try again. If it happens again, copy the details and send them to support@commaview.com."
   - q: "“Your comma ran out of storage space during the install.”"
@@ -124,7 +124,7 @@ related: [setup, comma-not-found, support-bundle]
 Each part needs the one before it, so check them in this order:
 
 1. **SSH**, port 22: how setup gets onto the comma to install. It needs your GitHub key, your GitHub username on the comma, and SSH on.
-2. **The install**: the comma downloads the runtime and installs it. Read its result before anything later.
+2. **The install**: The comma downloads and installs the runtime. If the download fails, your phone downloads it and sends it to the comma for installation. Read its result before anything later.
 3. **The runtime**, port 5002 on the comma: setup checks it answers, then pairs with it.
 4. **Pairing**: a one-time pair code gives your phone a key of its own for the comma.
 5. **Video**, ports 8200 to 8202: Live View’s cameras.

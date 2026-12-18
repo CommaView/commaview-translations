@@ -6,7 +6,7 @@ order: 2
 kind: fixes
 lede: "CommaView comma'nızla arada bulut hizmeti olmadan, doğrudan yerel ağınız üzerinden konuşur. Onu bulamadığında, neredeyse her zaman telefonunuz ve comma farklı ağlardadır, araç kapalı olduğu için comma uyuyordur ya da adresi değişmiştir. Önce bunları, sonra eşleştirmeyi kontrol edin."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "Araç açık"
     text: "Araç kapalıyken comma uyur. Aracı P konumunda çalıştırın."
@@ -43,7 +43,8 @@ steps:
       - İnternetsiz bir Wi‑Fi'dan mobil veriye geçen bir telefon comma'ya ulaşamaz. Yeniden katılın.
       - Telefonunuzdaki bir VPN trafiği başka yere gönderebilir. Kapatıp yeniden deneyin.
       - Bazı hotspot'lar bağlı cihazların birbirine ulaşmasını engeller. comma'nın kendi hotspot'u gibi başka bir ağ deneyin.
-    note: "Android'in Wi‑Fi ve hotspot ayarları gösterilmiyor: her telefonda farklı görünürler."
+      - iPhone ve iPad'de iOS, CommaView'un yerel ağınızdaki cihazları bulmasına izin verip vermediğinizi sorar. İzin vermediyseniz Ayarlar uygulamasında CommaView için **Yerel Ağ**'ı açın.
+    note: "Telefonunuzun Wi‑Fi ve hotspot ayarları gösterilmiyor: her telefonda farklı görünürler."
   - id: address
     title: "comma'nın adresini kontrol edin"
     body: |

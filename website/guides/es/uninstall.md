@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "**Desinstalar entorno** quita CommaView de tu comma: revierte los hooks de CommaView, detiene su entorno de ejecución y quita `/data/commaview`. Tu fork sigue conduciendo como siempre. Úsalo para quitar CommaView o para volver a hacer la configuración guiada desde el principio."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "El teléfono y el comma juntos"
     text: "En el mismo Wi‑Fi que el comma, o en su punto de acceso. Ajustes del dispositivo necesita el comma para gestionar las actualizaciones y la desinstalación."
@@ -42,7 +42,7 @@ steps:
   - id: forget
     title: "Olvida el comma en tu teléfono, si quieres"
     body: |
-      Ajustes del dispositivo indica ahora que se quitó el entorno. Para quitar también el comma de tu teléfono, toca **Olvidar este comma** al final de Ajustes del dispositivo: CommaView deja de mostrar este comma y elimina su clave de emparejamiento. Para quitar la propia app, desinstala CommaView desde los ajustes de Android como cualquier otra app.
+      Ajustes del dispositivo indica ahora que se quitó el entorno. Para quitar también el comma de tu teléfono, toca **Olvidar este comma** al final de Ajustes del dispositivo: CommaView deja de mostrar este comma y elimina su clave de emparejamiento. Para quitar la propia app, desinstala CommaView de tu teléfono como cualquier otra app.
     screen: device-settings-forget
     pins:
       - target: forget-row

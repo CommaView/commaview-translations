@@ -15,7 +15,7 @@ out:
   - title: "自動開啟 CommaView"
     text: "在車機啟動時、藍牙連線時自動開啟，並在 comma 連線時直接進入 Live View。每一項在您於 設定 › 顯示 開啟之前都保持關閉。"
   - title: "分享給我的分支版本開發者…"
-    text: "那一段的片段影片、摘要和 CommaView 記錄，透過 Android 的分享面板傳到您分支版本接收回報的地方。不會傳送任何內容給 CommaView。"
+    text: "那一段的片段影片、摘要和 CommaView 記錄，透過手機的分享面板傳到您分支版本接收回報的地方。不會傳送任何內容給 CommaView。"
   - title: "Live View 會說明發生了什麼事"
     text: "它會等待 comma 需要的重新啟動，在車輛資料中斷或畫面延遲時告訴您，說明重新連線的原因，並透過嘗試另一個影像解碼器在更多車機上播放。"
   - title: "更新 CommaView"

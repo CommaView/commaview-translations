@@ -6,7 +6,7 @@ order: 2
 kind: fixes
 lede: "CommaView parle directement à votre comma sur votre réseau local, sans service cloud entre les deux. Quand il ne le trouve pas, c'est presque toujours que votre téléphone et le comma sont sur des réseaux différents, que le comma est en veille avec la voiture éteinte, ou que son adresse a changé. Vérifiez cela d'abord, puis son association."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "La voiture allumée"
     text: "Le comma se met en veille quand la voiture est éteinte. Allumez la voiture, en position P."
@@ -43,7 +43,8 @@ steps:
       - Un téléphone qui a quitté un Wi‑Fi sans Internet pour les données mobiles ne joint pas le comma. Reconnectez-le.
       - Un VPN sur votre téléphone peut envoyer son trafic ailleurs. Désactivez-le et réessayez.
       - Certains points d'accès empêchent les appareils connectés de se joindre. Essayez un autre réseau, comme le point d'accès du comma.
-    note: "Les paramètres Wi‑Fi et de point d'accès d'Android ne sont pas illustrés : ils diffèrent d'un téléphone à l'autre."
+      - Sur iPhone et iPad, iOS demande si CommaView peut rechercher des appareils sur votre réseau local. Si vous ne l'avez pas autorisé, activez **Réseau local** pour CommaView dans l'app Réglages.
+    note: "Les paramètres Wi‑Fi et de point d'accès de votre téléphone ne sont pas illustrés : ils diffèrent d'un téléphone à l'autre."
   - id: address
     title: "Vérifier l'adresse du comma"
     body: |

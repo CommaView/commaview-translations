@@ -37,7 +37,7 @@ Deux limites, pour l'instant :
 
 Jusqu'ici, Enregistrer produisait une relecture : une fois garé, l'application télécharge la vidéo du comma et dessine le HUD par-dessus. C'est toujours la meilleure image, mais cela prend un moment après le trajet et s'arrête à 10 minutes par enregistrement.
 
-Paramètres › Enregistrements › **Enregistrer dans Live View** vous permet maintenant de choisir ce que produit Enregistrer :
+Paramètres › Enregistrement › **Enregistrer dans Live View** vous permet maintenant de choisir ce que produit Enregistrer :
 
 | Choix | Ce que vous obtenez |
 | --- | --- |

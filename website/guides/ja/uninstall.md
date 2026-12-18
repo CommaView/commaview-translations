@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "**ランタイムをアンインストール** は comma から CommaView を削除します。CommaView のフックを元に戻し、ランタイムを止め、`/data/commaview` を削除します。フォークはこれまでどおり運転を続けます。CommaView を削除するときや、ガイド付きセットアップを最初からやり直すときに使います。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "スマートフォンと comma が一緒にあること"
     text: "comma と同じ Wi‑Fi か、comma のテザリングにつながっていること。デバイス設定でアップデートや削除を行うには comma が必要です。"
@@ -42,7 +42,7 @@ steps:
   - id: forget
     title: "必要ならスマートフォンから comma を削除する"
     body: |
-      デバイス設定に、ランタイムが削除されたことが表示されます。スマートフォンからも comma を外すには、デバイス設定の最後にある **この comma を削除** をタップします。CommaView にこの comma が表示されなくなり、ペアリングの鍵が削除されます。アプリ自体を削除するには、ほかのアプリと同じように Android の設定から CommaView をアンインストールしてください。
+      デバイス設定に、ランタイムが削除されたことが表示されます。スマートフォンからも comma を外すには、デバイス設定の最後にある **この comma を削除** をタップします。CommaView にこの comma が表示されなくなり、ペアリングの鍵が削除されます。アプリ自体を削除するには、ほかのアプリと同じようにスマートフォンから CommaView をアンインストールしてください。
     screen: device-settings-forget
     pins:
       - target: forget-row

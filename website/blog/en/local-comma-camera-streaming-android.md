@@ -2,6 +2,7 @@
 title: "Local comma camera streaming on Android: what CommaView does"
 description: "CommaView streams your comma's road camera with its driving overlay to Android over your own network: Live View, Recordings, Go live, and what it doesn't do."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: local-comma-camera-streaming-android
 tags:
   - comma camera streaming
@@ -54,7 +55,7 @@ Live View and recordings don't: they go straight from the comma to your phone, o
 
 The comma 3X and comma four, on openpilot, sunnypilot, StarPilot, xnor-tech's openpilot, AdventurePilot, SunnyPilot-TeslaHW1 and carrotpilot. Other openpilot forks work best effort: setup checks the fork and asks you before it installs. The comma 3 isn't supported: it's on a frozen openpilot release whose screen CommaView can't draw its overlay from. [Supported forks](/forks).
 
-You need an Android phone, tablet or head unit on Android 8 or later.
+You need an Android phone, tablet or head unit on Android 8 or later. CommaView also runs on iPhone and iPad, through TestFlight.
 
 ## What CommaView isn't
 

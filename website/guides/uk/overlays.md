@@ -10,7 +10,7 @@ parked: true
 updated: 2026-11-27
 needs:
   - title: "Live View працює"
-    text: "CommaView на Android-телефоні, сполучений із вашим comma. Ще ні? [Налаштуйте CommaView](/uk/guides/setup)."
+    text: "CommaView на вашому телефоні, сполучений із вашим comma. Ще ні? [Налаштуйте CommaView](/uk/guides/setup)."
   - title: "Вхід виконано — для магазину"
     text: "Учасники переглядають пакети CommaView. Без входу можна додати пакет із файлу чи за посиланням."
 steps:

@@ -2,6 +2,7 @@
 title: "¿Es un comma una dashcam? Útil, pero no un sustituto"
 description: "Una mirada prudente a las imágenes del comma tras openpilot 0.11.2: archivos de ruta, retención y clips de connect, almacenamiento local, accidentes, modo aparcamiento y dashcams."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: is-comma-a-dashcam
 tags:
   - comma dashcam
@@ -136,7 +137,7 @@ La combinación no tiene nada de raro. Un comma puede ser genial para openpilot 
 
 ## Dónde encaja CommaView
 
-CommaView es una app de Android y un pequeño entorno de ejecución en el comma. Muestra en vivo la cámara de carretera del comma con la superposición de conducción de tu fork en tu teléfono, tablet o pantalla del coche Android, por tu propia red, y guarda en tu teléfono lo que grabas. Toca **Grabar** en Live View y, cuando aparques, descarga el vídeo del propio comma de ese tramo, hasta 10 minutos, y dibuja la superposición encima; o guarda una copia en vivo de lo que muestra Live View, sin límite de 10 minutos. No se sube nada, y las grabaciones se quedan en tu teléfono hasta que las eliminas. Graba cuando tocas **Grabar**, no por sí sola, así que no sirve de nada ante un incidente que no viste venir.
+CommaView es una app para Android, iPhone y iPad y un pequeño entorno de ejecución en el comma. Muestra en vivo la cámara de carretera del comma con la superposición de conducción de tu fork en tu teléfono, tablet o pantalla del coche Android, por tu propia red, y guarda en tu teléfono lo que grabas. Toca **Grabar** en Live View y, cuando aparques, descarga el vídeo del propio comma de ese tramo, hasta 10 minutos, y dibuja la superposición encima; o guarda una copia en vivo de lo que muestra Live View, sin límite de 10 minutos. No se sube nada, y las grabaciones se quedan en tu teléfono hasta que las eliminas. Graba cuando tocas **Grabar**, no por sí sola, así que no sirve de nada ante un incidente que no viste venir.
 
 Eso hace mucho más fácil conseguir un clip de lo que viste. No convierte un comma en una dashcam crítica para la seguridad.
 

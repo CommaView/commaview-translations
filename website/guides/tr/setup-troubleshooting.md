@@ -6,7 +6,7 @@ order: 1
 kind: fixes
 lede: "Kurulum sırayla ilerler: comma'nıza SSH ile girer, CommaView'un çalışma ortamını yükler, ardından telefonunuzu onunla eşleştirir. Durduğunda mesajı hangi bölümün başarısız olduğunu söyler; önce o bölümü düzeltin. SSH'nin çalışması yalnızca ilkini kanıtlar: çalışma ortamı hiç başlamadıysa bir eşleştirme kodu işe yaramaz."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-18
 needs:
   - title: "P konumunda"
     text: "Araç P konumunda, openpilot devre dışı ve araç çalışır durumda: güç kablo demeti yoksa aracı kapatmak comma'yı da kapatır."
@@ -95,7 +95,7 @@ fixes:
   - q: "“comma'nızda başka bir CommaView yükleme, güncelleme veya onarım işlemi zaten çalışıyor.”"
     a: "Bitmesi için birkaç dakika bekleyin, ardından yeniden deneyin."
   - q: "“comma'nız CommaView'u indiremedi.”"
-    a: "comma çalışma ortamını kendisi indirir. Wi‑Fi veya kendi SIM'i üzerinden internete bağlı olduğunu kontrol edin, ardından yeniden deneyin. Mobil verili bir telefon hotspot'u işe yarar."
+    a: "Telefonunuzun comma’nın Wi‑Fi ağına bağlıyken de internete erişebildiğini kontrol edin veya comma’yı internete bağlayın. Ardından yeniden deneyin."
   - q: "“CommaView indirmesi comma'nıza eksik veya bozuk ulaştı.”"
     a: "Yeniden deneyin. Tekrar olursa ayrıntıları kopyalayıp support@commaview.com adresine gönderin."
   - q: "“yükleme işlemi sırasında comma'nızın depolama alanı doldu.”"
@@ -124,7 +124,7 @@ related: [setup, comma-not-found, support-bundle]
 Her bölüm bir öncekine ihtiyaç duyar, bu yüzden bu sırayla kontrol edin:
 
 1. **SSH**, port 22: kurulumun yüklemek için comma'ya nasıl girdiği. GitHub anahtarınıza, comma'daki GitHub kullanıcı adınıza ve açık SSH'ye ihtiyaç duyar.
-2. **Yükleme**: comma çalışma ortamını indirir ve yükler. Sonraki bir şeye bakmadan önce sonucunu okuyun.
+2. **Yükleme**: comma çalışma ortamını indirip yükler. İndirme başarısız olursa telefonunuz çalışma ortamını indirir ve yüklenmesi için comma’ya gönderir. Sonraki bir şeye bakmadan önce sonucunu okuyun.
 3. **Çalışma ortamı**, comma'da port 5002: kurulum yanıt verdiğini denetler, ardından onunla eşleştirir.
 4. **Eşleştirme**: tek kullanımlık bir eşleştirme kodu telefonunuza comma için kendi anahtarını verir.
 5. **Video**, port 8200 ile 8202 arası: Live View'un kameraları.

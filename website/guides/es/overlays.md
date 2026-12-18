@@ -10,7 +10,7 @@ parked: true
 updated: 2026-11-27
 needs:
   - title: "Live View funciona"
-    text: "CommaView en un teléfono Android, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
+    text: "CommaView en tu teléfono, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
   - title: "Sesión iniciada, para la tienda"
     text: "Los miembros exploran los paquetes de CommaView. Sin la sesión iniciada, puedes añadir un paquete desde un archivo o un enlace."
 steps:

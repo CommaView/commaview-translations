@@ -6,7 +6,7 @@ order: 2
 kind: fixes
 lede: "CommaView 透過區域網路直接和您的 comma 溝通，中間沒有任何雲端服務。找不到它時，幾乎都是因為手機和 comma 不在同一個網路、車輛熄火後 comma 進入休眠，或它的位址變了。請先檢查這幾項，再檢查配對。"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "車輛已發動"
     text: "車輛熄火時 comma 會進入休眠。請發動車輛並打入 P 檔。"
@@ -43,7 +43,8 @@ steps:
       - 手機如果因為某個 Wi‑Fi 沒有網路而改用行動數據，就連不到 comma。請重新連上那個 Wi‑Fi。
       - 手機上的 VPN 可能會把流量導到別處。請關閉後再試一次。
       - 有些熱點會阻止連上的裝置彼此連線。請換一個網路試試，例如 comma 自己的熱點。
-    note: "Android 的 Wi‑Fi 和熱點設定沒有附圖：每支手機看起來都不一樣。"
+      - 在 iPhone 和 iPad 上，iOS 會詢問是否允許 CommaView 尋找區域網路上的裝置。如果您當時沒有允許，請在「設定」App 中為 CommaView 開啟 **區域網路**。
+    note: "手機的 Wi‑Fi 和熱點設定沒有附圖：每支手機看起來都不一樣。"
   - id: address
     title: "檢查 comma 的位址"
     body: |

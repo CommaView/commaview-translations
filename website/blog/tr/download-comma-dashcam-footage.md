@@ -2,7 +2,7 @@
 title: "comma cihazından araç kamerası görüntüleri nasıl indirilir"
 description: "comma video dosyaları, comma 3/3X/four arasındaki farklar ve rota görüntülerini dışa aktarmanın en güvenli yolları için uygulamalı bir rehber."
 date: 2026-05-14
-updatedDate: 2026-10-22
+updatedDate: 2026-12-13
 slug: download-comma-dashcam-footage
 tags:
   - comma device video
@@ -164,7 +164,7 @@ Ham dosyalara, eski yerel dosyalara, eksiksiz rota arşivlerine ya da neyin kopy
 
 ## CommaView nereye oturuyor
 
-CommaView; comma kamera yayını, katmanlar, çalışma ortamı kurulumu, kayıtlar ve tekrar oynatma için önce yerel çalışan bir Android uygulamasıdır.
+CommaView; comma kamera yayını, katmanlar, çalışma ortamı kurulumu, kayıtlar ve tekrar oynatma için önce yerel çalışan bir Android, iPhone ve iPad uygulamasıdır.
 
 Yerel kamera erişiminin aynı dünyasında yer alır, ama comma connect değildir, Openpilot Toolkit değildir ve geleneksel bir araç kamerası da değildir. Bir sürüş yardımcısı olarak ya da bir araçtaki tek delil kayıt sistemi olarak kullanılmamalıdır.
 

@@ -18,7 +18,7 @@ out:
   - title: Open CommaView by itself
     text: When a head unit starts, when Bluetooth connects, and straight into Live View when your comma connects. Each is off until you turn it on in Settings › Display.
   - title: Share with my fork’s developer…
-    text: A clip, a summary and CommaView’s log for that stretch, shared through Android’s share sheet to wherever your fork takes reports. Nothing goes to CommaView.
+    text: A clip, a summary and CommaView’s log for that stretch, shared through your phone’s share sheet to wherever your fork takes reports. Nothing goes to CommaView.
   - title: Live View says what’s happening
     text: It waits for a reboot the comma needs, says when the car’s data stops or the picture is delayed, says why it’s reconnecting, and plays on more head units by trying another video decoder.
   - title: Updating CommaView

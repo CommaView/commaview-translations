@@ -6,7 +6,7 @@ order: 2
 kind: fixes
 lede: "CommaView talks to your comma directly over your local network, with no cloud service in between. When it can’t find it, your phone and the comma are almost always on different networks, the comma is asleep with the car off, or its address changed. Check those first, then its pairing."
 parked: true
-updated: 2026-11-27
+updated: 2026-12-13
 needs:
   - title: "The car on"
     text: "The comma sleeps when the car is off. Switch the car on, in Park."
@@ -43,7 +43,8 @@ steps:
       - A phone that left a Wi‑Fi without internet for mobile data can’t reach the comma. Join it again.
       - A VPN on your phone can send its traffic elsewhere. Turn it off and try again.
       - Some hotspots keep the devices on them from reaching each other. Try another network, such as the comma’s own hotspot.
-    note: "Android’s Wi‑Fi and hotspot settings aren’t pictured: they look different on each phone."
+      - On iPhone and iPad, iOS asks whether CommaView may find devices on your local network. If you didn’t allow it, turn on **Local Network** for CommaView in the Settings app.
+    note: "Your phone’s Wi‑Fi and hotspot settings aren’t pictured: they look different on each phone."
   - id: address
     title: "Check the comma’s address"
     body: |

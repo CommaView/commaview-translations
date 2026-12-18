@@ -2,6 +2,7 @@
 title: "O CommaView agora funciona com StarPilot, xnor e AdventurePilot"
 description: "O CommaView 0.0.163 adiciona o openpilot da xnor-tech e o AdventurePilot, após o StarPilot no 0.0.162. O que cada fork do openpilot mostra no Live View no comma 3X e no comma four."
 date: 2026-10-12
+updatedDate: 2026-12-13
 slug: commaview-starpilot-xnor-adventurepilot
 tags:
   - openpilot forks
@@ -14,7 +15,7 @@ heroLabel: "Notas de versão"
 draft: false
 ---
 
-O CommaView agora funciona com cinco versões do openpilot: **openpilot**, **sunnypilot**, **StarPilot**, **o openpilot da xnor-tech** (suas versões xnor e rx) e **AdventurePilot**. O StarPilot chegou no CommaView 0.0.162, e o beta 0.0.163 adiciona o xnor e o AdventurePilot. Em cada um, o Live View desenha a tela do próprio fork no seu celular, tablet ou central multimídia Android, com o que esse fork acrescenta.
+O CommaView agora funciona com cinco versões do openpilot: **openpilot**, **sunnypilot**, **StarPilot**, **o openpilot da xnor-tech** (suas versões xnor e rx) e **AdventurePilot**. O StarPilot chegou no CommaView 0.0.162, e o beta 0.0.163 adiciona o xnor e o AdventurePilot. Em cada um, o Live View desenha a tela do próprio fork no seu celular, tablet ou central multimídia, com o que esse fork acrescenta.
 
 Até agora, a configuração nesses forks parava com "unsupported upstream remote". Com o app 0.0.163 e o seu runtime, ela instala e emparelha como no openpilot.
 

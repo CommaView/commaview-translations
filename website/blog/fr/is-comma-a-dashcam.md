@@ -2,6 +2,7 @@
 title: "Un comma est-il une dashcam ? Utile, mais pas un remplaçant"
 description: "Les images du comma après openpilot 0.11.2, la sécurité d'abord : fichiers de parcours, conservation et extraits connect, stockage local, accidents, mode parking et dashcams."
 date: 2026-11-06
+updatedDate: 2026-12-13
 slug: is-comma-a-dashcam
 tags:
   - comma dashcam
@@ -136,7 +137,7 @@ Ce duo n'a rien de bizarre. Un comma peut être excellent pour openpilot pendant
 
 ## La place de CommaView
 
-CommaView est une application Android et un petit runtime sur le comma. Il montre en direct la caméra route du comma, avec les surimpressions de votre fork, sur votre téléphone, votre tablette ou votre système multimédia Android, sur votre propre réseau, et il garde sur votre téléphone ce que vous enregistrez. Touchez Enregistrer dans Live View et, une fois garé, il télécharge la vidéo du comma pour ce passage, jusqu'à 10 minutes, et dessine les surimpressions par-dessus ; ou gardez une copie en direct de ce que montre Live View, sans limite de 10 minutes. Rien n'est envoyé en ligne, et les enregistrements restent sur votre téléphone jusqu'à ce que vous les supprimiez. Il enregistre quand vous touchez Enregistrer, pas tout seul : il n'aide donc pas pour un événement que vous n'avez pas vu venir.
+CommaView est une application pour Android, iPhone et iPad et un petit runtime sur le comma. Il montre en direct la caméra route du comma, avec les surimpressions de votre fork, sur votre téléphone, votre tablette ou votre système multimédia Android, sur votre propre réseau, et il garde sur votre téléphone ce que vous enregistrez. Touchez Enregistrer dans Live View et, une fois garé, il télécharge la vidéo du comma pour ce passage, jusqu'à 10 minutes, et dessine les surimpressions par-dessus ; ou gardez une copie en direct de ce que montre Live View, sans limite de 10 minutes. Rien n'est envoyé en ligne, et les enregistrements restent sur votre téléphone jusqu'à ce que vous les supprimiez. Il enregistre quand vous touchez Enregistrer, pas tout seul : il n'aide donc pas pour un événement que vous n'avez pas vu venir.
 
 Obtenir un extrait de ce que vous avez vu devient ainsi bien plus simple. Cela ne transforme pas un comma en dashcam critique pour la sécurité.
 
