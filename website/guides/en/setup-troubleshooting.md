@@ -95,7 +95,7 @@ fixes:
   - q: "“Another CommaView install, update or repair is already running on your comma.”"
     a: "Wait a few minutes for it to finish, then try again."
   - q: "“Your comma couldn’t download CommaView.”"
-    a: "Neither your comma nor your phone could download the runtime. Check that your phone has internet access, even while connected to the comma’s Wi-Fi, or connect the comma to the internet. Then try again."
+    a: "Check that your phone has internet access, even while connected to the comma’s Wi-Fi, or connect the comma to the internet. Then try again."
   - q: "“CommaView’s download reached your comma incomplete or damaged.”"
     a: "Try again. If it happens again, copy the details and send them to support@commaview.com."
   - q: "“Your comma ran out of storage space during the install.”"

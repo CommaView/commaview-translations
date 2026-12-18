@@ -95,7 +95,7 @@ fixes:
   - q: "“comma'nızda başka bir CommaView yükleme, güncelleme veya onarım işlemi zaten çalışıyor.”"
     a: "Bitmesi için birkaç dakika bekleyin, ardından yeniden deneyin."
   - q: "“comma'nız CommaView'u indiremedi.”"
-    a: "Ne comma ne de telefonunuz çalışma ortamını indirebildi. Telefonunuzun comma’nın Wi‑Fi ağına bağlıyken de internete erişebildiğini kontrol edin veya comma’yı internete bağlayın. Ardından yeniden deneyin."
+    a: "Telefonunuzun comma’nın Wi‑Fi ağına bağlıyken de internete erişebildiğini kontrol edin veya comma’yı internete bağlayın. Ardından yeniden deneyin."
   - q: "“CommaView indirmesi comma'nıza eksik veya bozuk ulaştı.”"
     a: "Yeniden deneyin. Tekrar olursa ayrıntıları kopyalayıp support@commaview.com adresine gönderin."
   - q: "“yükleme işlemi sırasında comma'nızın depolama alanı doldu.”"

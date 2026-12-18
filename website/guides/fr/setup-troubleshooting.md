@@ -95,7 +95,7 @@ fixes:
   - q: "« Une autre installation, mise à jour ou réparation de CommaView est déjà en cours sur votre comma. »"
     a: "Attendez quelques minutes qu'elle se termine, puis réessayez."
   - q: "« Votre comma n'a pas pu télécharger CommaView. »"
-    a: "Ni le comma ni votre téléphone n’ont pu télécharger le runtime. Vérifiez que votre téléphone a accès à Internet même sur le Wi‑Fi du comma, ou connectez le comma à Internet. Réessayez."
+    a: "Vérifiez que votre téléphone a accès à Internet même sur le Wi‑Fi du comma, ou connectez le comma à Internet. Réessayez."
   - q: "« Le téléchargement de CommaView est arrivé incomplet ou endommagé sur votre comma. »"
     a: "Réessayez. Si cela se reproduit, copiez les détails et envoyez-les à support@commaview.com."
   - q: "« Votre comma a manqué d'espace de stockage pendant l'installation. »"

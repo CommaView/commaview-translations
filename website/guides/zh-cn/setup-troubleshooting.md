@@ -95,7 +95,7 @@ fixes:
   - q: "“您的 comma 上已有另一项 CommaView 安装、更新或修复正在进行。”"
     a: "请等几分钟让它完成，然后重试。"
   - q: "“您的 comma 无法下载 CommaView。”"
-    a: "comma 和手机都没能下载运行环境。请确认手机连接 comma 的 Wi‑Fi 时仍能上网，或将 comma 接入互联网，然后重试。"
+    a: "请确认手机连接 comma 的 Wi‑Fi 时仍能上网，或将 comma 接入互联网，然后重试。"
   - q: "“您的 comma 收到的 CommaView 下载内容不完整或已损坏。”"
     a: "请重试。如果再次发生，请复制详细信息并发送到 support@commaview.com。"
   - q: "“您的 comma 在安装期间存储空间不足。”"

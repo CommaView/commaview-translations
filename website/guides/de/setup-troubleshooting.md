@@ -95,7 +95,7 @@ fixes:
   - q: "„Auf Ihrem comma läuft schon eine andere Installation, Aktualisierung oder Reparatur von CommaView.“"
     a: "Warten Sie ein paar Minuten, bis sie fertig ist, und versuchen Sie es dann erneut."
   - q: "„Ihr comma konnte CommaView nicht herunterladen.“"
-    a: "Weder das comma noch Ihr Handy konnte die Runtime herunterladen. Prüfen Sie, ob Ihr Handy auch im WLAN des comma Internetzugang hat, oder verbinden Sie das comma mit dem Internet. Versuchen Sie es erneut."
+    a: "Prüfen Sie, ob Ihr Handy auch im WLAN des comma Internetzugang hat, oder verbinden Sie das comma mit dem Internet. Versuchen Sie es erneut."
   - q: "„Der Download von CommaView kam unvollständig oder beschädigt auf Ihrem comma an.“"
     a: "Versuchen Sie es erneut. Passiert es wieder, kopieren Sie die Details und senden Sie sie an support@commaview.com."
   - q: "„Ihrem comma ging während der Installation der Speicher aus.“"

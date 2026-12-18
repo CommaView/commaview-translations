@@ -95,7 +95,7 @@ fixes:
   - q: "“Outra instalação, atualização ou reparo do CommaView já está em andamento no seu comma.”"
     a: "Espere alguns minutos até terminar e tente de novo."
   - q: "“Seu comma não conseguiu baixar o CommaView.”"
-    a: "Nem o comma nem o celular conseguiram baixar o runtime. Confira se o celular tem acesso à internet mesmo conectado ao Wi‑Fi do comma ou conecte o comma à internet. Tente de novo."
+    a: "Confira se o celular tem acesso à internet mesmo conectado ao Wi‑Fi do comma ou conecte o comma à internet. Tente de novo."
   - q: "“O download do CommaView chegou ao seu comma incompleto ou corrompido.”"
     a: "Tente de novo. Se acontecer outra vez, copie os detalhes e envie para support@commaview.com."
   - q: "“Seu comma ficou sem espaço de armazenamento durante a instalação.”"
