@@ -30,4 +30,15 @@
     <string name="liveview_components_add_comma">新增 comma</string>
     <string name="liveview_snackbar_dismiss">關閉</string>
     <string name="liveview_window_checking_beta">正在檢查 Beta 存取權限</string>
+    <string name="liveview_car_screen_registering">正在註冊代碼… %1$d 秒</string>
+    <string name="liveview_car_screen_issuing">正在申請安全性憑證… %1$d 秒</string>
+    <string name="liveview_car_screen_ready">安全連結已就緒</string>
+    <string name="liveview_car_screen_certificate_unavailable">無法取得受信任的憑證。請檢查網路連線後再試一次。</string>
+    <string name="liveview_car_screen_link_unavailable">無法註冊代碼。請檢查網路連線後再試一次。</string>
+    <string name="liveview_car_screen_restart_required">請重新啟動 Browser View 以啟用安全連結。代碼會維持不變，目前觀看者的連線將會中斷。</string>
+    <string name="liveview_car_screen_restart">重新啟動 Browser View</string>
+    <string name="liveview_car_screen_retry">重試安全連結</string>
+    <string name="liveview_car_screen_open_caption">在瀏覽器中開啟</string>
+    <string name="liveview_car_screen_best_caption">此直連位址使用自我簽署憑證。如果瀏覽器封鎖此位址，請使用基本畫質。</string>
+    <string name="liveview_car_screen_new_code_done">Browser View 代碼已更新。請在瀏覽器中開啟新位址。</string>
 </resources>

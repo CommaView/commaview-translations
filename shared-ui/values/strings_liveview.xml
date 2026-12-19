@@ -30,4 +30,15 @@
     <string name="liveview_components_add_comma">Add a comma</string>
     <string name="liveview_snackbar_dismiss">Dismiss</string>
     <string name="liveview_window_checking_beta">Checking beta access</string>
+    <string name="liveview_car_screen_registering">Registering code… %1$d s</string>
+    <string name="liveview_car_screen_issuing">Requesting security certificate… %1$d s</string>
+    <string name="liveview_car_screen_ready">Secure link ready</string>
+    <string name="liveview_car_screen_certificate_unavailable">Couldn’t get a trusted certificate. Check your internet connection and retry.</string>
+    <string name="liveview_car_screen_link_unavailable">Couldn’t register the code. Check your internet connection and retry.</string>
+    <string name="liveview_car_screen_restart_required">Restart Browser View to enable the secure link. This keeps your code and disconnects current viewers.</string>
+    <string name="liveview_car_screen_restart">Restart Browser View</string>
+    <string name="liveview_car_screen_retry">Retry secure link</string>
+    <string name="liveview_car_screen_open_caption">Open in your browser</string>
+    <string name="liveview_car_screen_best_caption">This direct address uses a self-signed certificate. If the browser blocks it, use the basic picture.</string>
+    <string name="liveview_car_screen_new_code_done">New Browser View code. Open the new address in your browser.</string>
 </resources>
