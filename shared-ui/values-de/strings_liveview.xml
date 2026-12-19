@@ -30,4 +30,15 @@
     <string name="liveview_components_add_comma">comma hinzufügen</string>
     <string name="liveview_snackbar_dismiss">Schließen</string>
     <string name="liveview_window_checking_beta">Beta-Zugang wird geprüft</string>
+    <string name="liveview_car_screen_registering">Code wird registriert… %1$d s</string>
+    <string name="liveview_car_screen_issuing">Sicherheitszertifikat wird angefordert… %1$d s</string>
+    <string name="liveview_car_screen_ready">Sicherer Link bereit</string>
+    <string name="liveview_car_screen_certificate_unavailable">Kein vertrauenswürdiges Zertifikat erhalten. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.</string>
+    <string name="liveview_car_screen_link_unavailable">Code konnte nicht registriert werden. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.</string>
+    <string name="liveview_car_screen_restart_required">Starten Sie Browser View neu, um den sicheren Link zu aktivieren. Ihr Code bleibt erhalten. Aktuelle Zuschauer werden getrennt.</string>
+    <string name="liveview_car_screen_restart">Browser View neu starten</string>
+    <string name="liveview_car_screen_retry">Sicheren Link erneut versuchen</string>
+    <string name="liveview_car_screen_open_caption">Im Browser öffnen</string>
+    <string name="liveview_car_screen_best_caption">Diese direkte Adresse verwendet ein selbstsigniertes Zertifikat. Falls der Browser sie blockiert, verwenden Sie das einfache Bild.</string>
+    <string name="liveview_car_screen_new_code_done">Neuer Browser View-Code. Öffnen Sie die neue Adresse im Browser.</string>
 </resources>

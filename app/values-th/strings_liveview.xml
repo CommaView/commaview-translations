@@ -159,7 +159,6 @@
     <string name="liveview_car_screen_start_with_live_view_subtitle">Browser View จะเริ่มทุกครั้งที่เปิด Live View พร้อมที่อยู่ VPN เมื่อเปิดอยู่</string>
     <string name="liveview_car_screen_show_addresses">ไม่มีอินเทอร์เน็ตในรถ? แสดงที่อยู่</string>
     <string name="liveview_car_screen_hide_addresses">ซ่อนที่อยู่</string>
-    <string name="liveview_car_screen_best_caption">ภาพดีที่สุด: เบราว์เซอร์จะเตือนก่อน ให้ยอมรับเพื่อดำเนินการต่อ เบราว์เซอร์ของ Tesla ไม่ให้ผ่านขั้นนี้</string>
     <string name="liveview_car_screen_basic_caption">ภาพพื้นฐาน: ไม่มีคำเตือนในเบราว์เซอร์ใด รวมถึง Tesla แต่คุณภาพต่ำกว่า</string>
     <string name="liveview_car_screen_tesla_open_caption">ในเบราว์เซอร์ของรถ รวมถึง Tesla ให้เปิด</string>
     <string name="liveview_car_screen_other_open_caption">เบราว์เซอร์อื่นเปิดได้ที่</string>
@@ -169,7 +168,6 @@
     <string name="liveview_car_screen_off_caption">แสดงสิ่งที่ Live View แสดง รวมถึงกล้องฝั่งคนขับขณะเปิด “กล้องคนขับ” ในเบราว์เซอร์ของรถบน Wi-Fi หรือฮอตสปอตของ%1$s</string>
     <string name="liveview_car_screen_privacy_caption">Browser View ให้ชื่อแบบสุ่มใน commaview.app พร้อมใบรับรองสาธารณะแก่%1$s ซึ่งอยู่ในบันทึกสาธารณะ และชื่อนี้จะอยู่กับ%2$sต่อไป ขณะทำงาน จะส่งรหัส พอร์ต และที่อยู่ส่วนตัวเพื่อให้ commaview.app/&lt;code&gt; หาเจอ และข้อมูลเหล่านี้จะถูกลบเมื่อครบ 30 วันหลังจากทำงานครั้งล่าสุด</string>
     <string name="liveview_car_screen_privacy_policy">นโยบายความเป็นส่วนตัว</string>
-    <string name="liveview_car_screen_open_caption">ในเบราว์เซอร์ของรถ ให้เปิด</string>
     <string name="liveview_car_screen_no_network_caption">เปิดฮอตสปอตของ%1$sแล้วให้รถเชื่อมต่อ หรือให้%1$sเชื่อมต่อ Wi-Fi ของรถ</string>
     <string name="liveview_car_screen_address_clip_label">ที่อยู่ Browser View</string>
     <string name="liveview_car_screen_address_copied">คัดลอกที่อยู่แล้ว</string>
@@ -294,7 +292,6 @@
     <string name="liveview_recording_unable_to_start">เริ่มบันทึกไม่ได้</string>
     <string name="liveview_recording_live_copy_only">บันทึกเฉพาะสำเนาสด การเล่นซ้ำเริ่มไม่ได้: %1$s</string>
     <string name="liveview_recording_report">รายงาน</string>
-    <string name="liveview_car_screen_new_code_done">รหัส Browser View ใหม่ เปิดที่อยู่ใหม่ในเบราว์เซอร์ของรถ</string>
     <string name="liveview_share_live_stream">แชร์การถ่ายทอดสด</string>
 
     <!-- Why Browser View's VPN address is off (CarScreenVpn). -->
