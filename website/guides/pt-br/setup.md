@@ -60,6 +60,8 @@ steps:
       - target: pair-runs
         text: "Já roda o CommaView a partir de outro celular? Use **Emparelhar um comma que já roda o CommaView**: [Adicionar outro celular ou tablet](/pt-br/guides/another-phone)."
   - id: setup-path
+    body: |
+      **Parear instalação existente** → [Escolha seu comma](#step-choose-comma)
     title: "Escolha um caminho de configuração"
     tabs:
       - label: "Configuração guiada"
@@ -71,7 +73,7 @@ steps:
           - target: continue
             text: "**Continuar para a configuração guiada**."
       - label: "Configuração manual"
-        body: "Só se o SSH já funcionar do seu computador para o comma como usuário `comma`. Escolha **Configuração manual**, depois **Continuar para a configuração manual**, e rode o comando no seu terminal. Quando o instalador mostrar um código de emparelhamento de uso único, toque em **Executei o comando**, digite o IP do seu comma e o código, e toque em **Adicionar um comma**. [Configuração manual pelo terminal](#configuração-manual-pelo-terminal) tem cada passo."
+        body: "Só se o SSH já funcionar do seu computador para o comma como usuário `comma`. Escolha **Configuração manual**, depois **Continuar para a configuração manual**, e rode o comando no seu terminal. Quando o instalador mostrar um código de emparelhamento de uso único, toque em **Executei o comando**, digite o IP do seu comma e o código, e toque em **Adicionar um comma**. [Configuração manual pelo terminal](#configuração-manual-pelo-terminal) tem cada passo. Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma."
   - id: ssh-key
     title: "Adicione a chave SSH ao GitHub"
     body: |
@@ -109,7 +111,9 @@ steps:
 
       Você encontra o IP no comma em **Configurações → Rede**: abaixo do nome da rede no botão de Wi-Fi em um comma four, ou em **Avançado** em um comma 3X.
 
-      **Parear instalação existente** · Use o convite de 12 caracteres da instalação ou de um celular pareado. Sem convite, use SSH. Uma versão compatível mais recente será mantida. [Adicionar outro celular ou tablet](/guides/another-phone)
+      **Parear instalação existente** · Use o convite de 12 caracteres da instalação ou de um celular pareado. Sem convite, use SSH. Uma versão compatível mais recente será mantida. [Adicionar outro celular ou tablet](/pt-br/guides/another-phone)
+
+      Após parear, pule a instalação e vá para [O CommaView está pronto](#step-ready)
   - id: safe-install
     title: "Inicie a Instalação segura"
     body: |
@@ -175,7 +179,7 @@ Só se o SSH já funcionar do seu computador para o comma como usuário `comma`.
    ```
 
 2. Rode o comando em um computador na mesma rede Wi-Fi que o seu comma, trocando `COMMA_IP` pelo endereço IP do comma (**Configurações → Rede** no comma: abaixo do nome da rede no botão de Wi-Fi em um comma four, ou em **Avançado** em um comma 3X). Seu computador baixa o instalador, e o SSH o executa no comma como usuário `comma`.
-3. Quando o instalador termina, o CommaView inicia no comma e mostra um código de emparelhamento de uso único.
+3. Quando o instalador termina, o CommaView inicia no comma e mostra um código de emparelhamento de uso único. Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma.
 4. De volta ao CommaView, toque em **Executei o comando**. Em **Adicionar seu comma**, selecione seu comma ou digite o IP dele, digite o código de emparelhamento e toque em **Adicionar um comma**. O app verifica o runtime e salva o comma.
 
 ## Antes da primeira viagem

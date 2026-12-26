@@ -43,11 +43,11 @@ steps:
   - id: pair-code
     title: "Yeni bir kodla eşleştirin"
     body: |
-      Eşleştirme kodları kısa ömürlüdür ve bir kez çalışır. Biri reddedilirse yeniden yazmayın: yenisini alın. Manuel yüklemeden sonra yükleyici bir tane gösterir; comma ile zaten eşleştirilmiş bir telefon **Cihaz ayarları › Başka bir telefon veya tablet eşleştir** altında bir tane gösterir.
+      Davet kodunun 12 karakterini de 10 dakika içinde, comma yeniden başlamadan önce girin. Kısa çizgiler isteğe bağlıdır. Yeni bir davet için comma üzerinde SSH ile `/data/commaview/commaviewd phones screen-invite` komutunu çalıştırın.
   - id: runs
     title: "Zaten yüklü mü? Bunun yerine eşleştirin"
     body: |
-      comma başka bir telefondan veya önceki bir kurulumdan zaten CommaView çalıştırıyorsa yeniden yüklemeniz gerekmez. Ana sayfa'da **comma ekle**'ye, ardından **Adres ve kod girin**'e dokunun ve comma'nın IP'si ile bir eşleştirme kodu veya davetle eşleştirin.
+      comma başka bir telefondan veya önceki bir kurulumdan zaten CommaView çalıştırıyorsa yeniden yüklemeniz gerekmez. Ana sayfa'da **comma ekle**'ye, ardından **Adres ve kod girin**'e dokunun ve comma'nın IP'si ile 12 karakterlik davet koduyla eşleştirin.
   - id: no-video
     title: "Yüklendi ve eşleştirildi ama video yok"
     body: |

@@ -60,6 +60,8 @@ steps:
       - target: pair-runs
         text: "Already runs CommaView from another phone? **Pair a comma that runs CommaView** instead: [Add another phone or tablet](/guides/another-phone)."
   - id: setup-path
+    body: |
+      Already set up? Choose **Pair existing installation** if offered, then [pair with an invitation](#step-choose-comma).
     title: "Pick a setup path"
     tabs:
       - label: "Guided setup"
@@ -110,6 +112,8 @@ steps:
       You’ll find the IP on the comma under **Settings → Network**: under the network’s name on the Wi‑Fi button on a comma four, or under **Advanced** on a comma 3X.
 
       If you see **Pair existing installation**, enter the 12-character invitation from setup or [a paired phone](/guides/another-phone). Without an invitation, choose **Reinstall or repair with SSH**. A newer compatible runtime stays installed.
+
+      If pairing succeeds, skip Safe Install and go to [CommaView is ready](#step-ready)
   - id: safe-install
     title: "Start the Safe Install"
     body: |

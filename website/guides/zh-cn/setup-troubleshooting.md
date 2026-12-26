@@ -43,11 +43,11 @@ steps:
   - id: pair-code
     title: "用新的配对码配对"
     body: |
-      配对码有效时间很短，且只能使用一次。如果被拒绝，不要再输入同一个：请获取新的。手动安装后，安装程序会显示一个；已与 comma 配对的手机也可以在 **设备设置 › 配对另一部手机或平板** 下显示一个。
+      请在 10 分钟内、comma 重启前输入邀请码的全部 12 个字符。可以省略连字符。要获取新邀请码，请通过 SSH 在 comma 上运行 `/data/commaview/commaviewd phones screen-invite`。
   - id: runs
     title: "已经安装过？直接配对"
     body: |
-      如果 comma 已经在运行 CommaView（来自另一部手机或之前的设置），就不需要重新安装。在首页点按 **添加 comma**，然后点按 **输入地址和配对码**，用 comma 的 IP 和配对码或邀请码配对。
+      如果 comma 已经在运行 CommaView（来自另一部手机或之前的设置），就不需要重新安装。在首页点按 **添加 comma**，然后点按 **输入地址和配对码**，用 comma 的 IP 和12 位邀请码配对。
   - id: no-video
     title: "已安装并配对，但没有视频"
     body: |

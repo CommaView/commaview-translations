@@ -60,6 +60,8 @@ steps:
       - target: pair-runs
         text: "已經透過另一支手機執行 CommaView？請改用 **配對已執行 CommaView 的 comma**：請看[新增另一支手機或平板](/zh-tw/guides/another-phone)。"
   - id: setup-path
+    body: |
+      **配對已安裝的系統** → [選擇您的 comma](#step-choose-comma)
     title: "選擇設定方式"
     tabs:
       - label: "引導設定"
@@ -71,7 +73,7 @@ steps:
           - target: continue
             text: "**繼續進行引導設定**。"
       - label: "手動設定"
-        body: "只適用於您的電腦已經能以使用者 `comma` 透過 SSH 連上 comma 的情況。選擇 **手動設定**，再輕觸 **繼續進行手動設定**，然後在終端機執行指令。安裝程式顯示一次性配對碼後，輕觸 **我已執行指令**，輸入 comma 的 IP 和配對碼，再輕觸 **新增 comma**。[從終端機手動設定](#從終端機手動設定) 列出了每個步驟。"
+        body: "只適用於您的電腦已經能以使用者 `comma` 透過 SSH 連上 comma 的情況。選擇 **手動設定**，再輕觸 **繼續進行手動設定**，然後在終端機執行指令。安裝程式顯示一次性配對碼後，輕觸 **我已執行指令**，輸入 comma 的 IP 和配對碼，再輕觸 **新增 comma**。[從終端機手動設定](#從終端機手動設定) 列出了每個步驟。 請在 10 分鐘內、comma 重新啟動前輸入邀請碼的全部 12 個字元。"
   - id: ssh-key
     title: "把 SSH 金鑰加入 GitHub"
     body: |
@@ -109,7 +111,9 @@ steps:
 
       IP 位址可以在 comma 的 **設定 → 網路** 中找到：comma four 上在 Wi‑Fi 按鈕的網路名稱底下，comma 3X 上則在 **進階** 中。
 
-      **配對已安裝的系統** · 使用安裝時或已配對手機提供的 12 碼邀請碼。沒有邀請碼時可使用 SSH。將保留已安裝的相容新版本。 [新增另一支手機或平板](/guides/another-phone)
+      **配對已安裝的系統** · 使用安裝時或已配對手機提供的 12 碼邀請碼。沒有邀請碼時可使用 SSH。將保留已安裝的相容新版本。 [新增另一支手機或平板](/zh-tw/guides/another-phone)
+
+      配對成功後，略過安裝，直接前往 [CommaView 已就緒](#step-ready)
   - id: safe-install
     title: "開始安全安裝"
     body: |
@@ -175,7 +179,7 @@ related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
    ```
 
 2. 在與 comma 連上同一個 Wi‑Fi 網路的電腦上執行它，並把 `COMMA_IP` 換成 comma 的 IP 位址（comma 上的 **設定 → 網路**：comma four 上在 Wi‑Fi 按鈕的網路名稱底下，comma 3X 上在 **進階** 中）。您的電腦會下載安裝程式，再透過 SSH 以使用者 `comma` 在 comma 上執行。
-3. 安裝程式完成後，CommaView 會在 comma 上啟動，並顯示一次性配對碼。
+3. 安裝程式完成後，CommaView 會在 comma 上啟動，並顯示一次性配對碼。 請在 10 分鐘內、comma 重新啟動前輸入邀請碼的全部 12 個字元。
 4. 回到 CommaView，輕觸 **我已執行指令**。在 **新增您的 comma** 畫面選擇您的 comma 或輸入它的 IP，輸入配對碼，然後輕觸 **新增 comma**。App 會檢查執行環境並儲存這台 comma。
 
 ## 第一次上路之前

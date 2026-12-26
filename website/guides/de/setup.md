@@ -60,6 +60,8 @@ steps:
       - target: pair-runs
         text: "Läuft schon CommaView darauf, von einem anderen Handy aus? Dann stattdessen **comma mit CommaView koppeln**: [Ein weiteres Handy oder Tablet hinzufügen](/de/guides/another-phone)."
   - id: setup-path
+    body: |
+      **Vorhandene Installation koppeln** → [Ihr comma auswählen](#step-choose-comma)
     title: "Einrichtungsweg wählen"
     tabs:
       - label: "Geführte Einrichtung"
@@ -71,7 +73,7 @@ steps:
           - target: continue
             text: "**Weiter zur geführten Einrichtung**."
       - label: "Manuelle Einrichtung"
-        body: "Nur wenn SSH von Ihrem Computer zum comma als Benutzer `comma` bereits funktioniert. Wählen Sie **Manuelle Einrichtung**, dann **Weiter zur manuellen Einrichtung**, und führen Sie den Befehl in Ihrem Terminal aus. Wenn das Installationsprogramm einen einmaligen Kopplungscode zeigt, tippen Sie auf **Befehl ausgeführt**, geben die IP-Adresse Ihres comma und den Code ein und tippen auf **comma hinzufügen**. [Manuelle Einrichtung im Terminal](#manuelle-einrichtung-im-terminal) beschreibt jeden Schritt."
+        body: "Nur wenn SSH von Ihrem Computer zum comma als Benutzer `comma` bereits funktioniert. Wählen Sie **Manuelle Einrichtung**, dann **Weiter zur manuellen Einrichtung**, und führen Sie den Befehl in Ihrem Terminal aus. Wenn das Installationsprogramm einen einmaligen Kopplungscode zeigt, tippen Sie auf **Befehl ausgeführt**, geben die IP-Adresse Ihres comma und den Code ein und tippen auf **comma hinzufügen**. [Manuelle Einrichtung im Terminal](#manuelle-einrichtung-im-terminal) beschreibt jeden Schritt. Geben Sie alle 12 Zeichen der Einladung innerhalb von 10 Minuten und vor dem Neustart des comma ein."
   - id: ssh-key
     title: "SSH-Schlüssel bei GitHub hinzufügen"
     body: |
@@ -109,7 +111,9 @@ steps:
 
       Die IP-Adresse finden Sie auf dem comma unter **Einstellungen → Netzwerk**: beim comma four unter dem Netzwerknamen auf der WLAN-Schaltfläche, beim comma 3X unter **Erweitert**.
 
-      **Vorhandene Installation koppeln** · Verwende die 12-stellige Einladung aus der Einrichtung oder von einem gekoppelten Telefon. Ohne Einladung kannst du SSH nutzen. Eine neuere kompatible Runtime bleibt installiert. [Ein weiteres Handy oder Tablet hinzufügen](/guides/another-phone)
+      **Vorhandene Installation koppeln** · Verwenden Sie die 12-stellige Einladung aus der Einrichtung oder von einem gekoppelten Telefon. Ohne Einladung können Sie SSH nutzen. Eine neuere kompatible Runtime bleibt installiert. [Ein weiteres Handy oder Tablet hinzufügen](/de/guides/another-phone)
+
+      Nach erfolgreicher Kopplung überspringen Sie die Installation und gehen direkt zu [CommaView ist bereit](#step-ready)
   - id: safe-install
     title: "Sichere Installation starten"
     body: |
@@ -175,7 +179,7 @@ Nur wenn SSH von Ihrem Computer zum comma als Benutzer `comma` bereits funktioni
    ```
 
 2. Führen Sie ihn auf einem Computer im selben WLAN wie Ihr comma aus und ersetzen Sie `COMMA_IP` durch die IP-Adresse des comma (**Einstellungen → Netzwerk** auf dem comma: beim comma four unter dem Netzwerknamen auf der WLAN-Schaltfläche, beim comma 3X unter **Erweitert**). Ihr Computer lädt das Installationsprogramm herunter, und SSH führt es auf dem comma als Benutzer `comma` aus.
-3. Wenn das Installationsprogramm fertig ist, startet CommaView auf dem comma und zeigt einen einmaligen Kopplungscode.
+3. Wenn das Installationsprogramm fertig ist, startet CommaView auf dem comma und zeigt einen einmaligen Kopplungscode. Geben Sie alle 12 Zeichen der Einladung innerhalb von 10 Minuten und vor dem Neustart des comma ein.
 4. Tippen Sie zurück in CommaView auf **Befehl ausgeführt**. Wählen Sie unter **comma hinzufügen** Ihr comma aus oder geben Sie seine IP-Adresse ein, tippen Sie den Kopplungscode ein und tippen Sie auf **comma hinzufügen**. Die App prüft die Runtime und speichert das comma.
 
 ## Vor Ihrer ersten Fahrt

@@ -60,6 +60,8 @@ steps:
       - target: pair-runs
         text: "Başka bir telefondan zaten CommaView mı çalıştırıyor? Bunun yerine **CommaView çalıştıran bir comma eşleştirin**: [Başka bir telefon veya tablet ekleyin](/tr/guides/another-phone)."
   - id: setup-path
+    body: |
+      **Mevcut kurulumla eşleştir** → [comma'nızı seçin](#step-choose-comma)
     title: "Bir kurulum yolu seçin"
     tabs:
       - label: "Rehberli kurulum"
@@ -71,7 +73,7 @@ steps:
           - target: continue
             text: "**Rehberli kuruluma devam et**."
       - label: "Manuel kurulum"
-        body: "Yalnızca bilgisayarınızdan comma'ya `comma` kullanıcısıyla SSH zaten çalışıyorsa. **Manuel kurulum**'u, ardından **Manuel kuruluma devam et**'i seçin ve komutu terminalinizden çalıştırın. Yükleyici tek kullanımlık bir eşleştirme kodu gösterdiğinde **Komutu çalıştırdım**'a dokunun, comma'nızın IP'sini ve kodu girin ve **comma ekle**'ye dokunun. [Terminalden manuel kurulum](#terminalden-manuel-kurulum) her adımı içerir."
+        body: "Yalnızca bilgisayarınızdan comma'ya `comma` kullanıcısıyla SSH zaten çalışıyorsa. **Manuel kurulum**'u, ardından **Manuel kuruluma devam et**'i seçin ve komutu terminalinizden çalıştırın. Yükleyici tek kullanımlık bir eşleştirme kodu gösterdiğinde **Komutu çalıştırdım**'a dokunun, comma'nızın IP'sini ve kodu girin ve **comma ekle**'ye dokunun. [Terminalden manuel kurulum](#terminalden-manuel-kurulum) her adımı içerir. Davet kodunun 12 karakterini de 10 dakika içinde, comma yeniden başlamadan önce girin."
   - id: ssh-key
     title: "SSH anahtarını GitHub'a ekleyin"
     body: |
@@ -109,7 +111,9 @@ steps:
 
       IP'yi comma'da **Ayarlar → Ağ** altında bulursunuz: comma four'da Wi‑Fi düğmesindeki ağ adının altında, comma 3X'te **Gelişmiş** altında.
 
-      **Mevcut kurulumla eşleştir** · Kurulumdan veya eşleşmiş bir telefondan alınan 12 karakterli daveti kullanın. Davet yoksa SSH kullanın. Daha yeni ve uyumlu sürüm korunur. [Başka bir telefon veya tablet ekleyin](/guides/another-phone)
+      **Mevcut kurulumla eşleştir** · Kurulumdan veya eşleşmiş bir telefondan alınan 12 karakterli daveti kullanın. Davet yoksa SSH kullanın. Daha yeni ve uyumlu sürüm korunur. [Başka bir telefon veya tablet ekleyin](/tr/guides/another-phone)
+
+      Eşleştirme başarılıysa kurulumu atlayın → [CommaView hazır](#step-ready)
   - id: safe-install
     title: "Güvenli yüklemeyi başlatın"
     body: |
@@ -175,7 +179,7 @@ Yalnızca bilgisayarınızdan comma'ya `comma` kullanıcısıyla SSH zaten çal�
    ```
 
 2. Komutu comma'nızla aynı Wi‑Fi ağındaki bir bilgisayardan, `COMMA_IP` yerine comma'nın IP adresini yazarak çalıştırın (comma'da **Ayarlar → Ağ**: comma four'da Wi‑Fi düğmesindeki ağ adının altında, comma 3X'te **Gelişmiş** altında). Bilgisayarınız yükleyiciyi indirir ve SSH onu comma'da `comma` kullanıcısıyla çalıştırır.
-3. Yükleyici bitince CommaView comma'da başlar ve tek kullanımlık bir eşleştirme kodu gösterir.
+3. Yükleyici bitince CommaView comma'da başlar ve tek kullanımlık bir eşleştirme kodu gösterir. Davet kodunun 12 karakterini de 10 dakika içinde, comma yeniden başlamadan önce girin.
 4. CommaView'a dönüp **Komutu çalıştırdım**'a dokunun. **comma'nızı ekleyin** ekranında comma'nızı seçin veya IP'sini girin, eşleştirme kodunu yazın ve **comma ekle**'ye dokunun. Uygulama çalışma ortamını denetler ve comma'yı kaydeder.
 
 ## İlk sürüşünüzden önce

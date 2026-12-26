@@ -60,6 +60,8 @@ steps:
       - target: pair-runs
         text: "다른 휴대폰에서 이미 CommaView를 실행 중인가요? 대신 **CommaView를 실행 중인 comma 페어링**: [다른 휴대폰이나 태블릿 추가하기](/ko/guides/another-phone)."
   - id: setup-path
+    body: |
+      **기존 설치와 페어링** → [comma 고르기](#step-choose-comma)
     title: "설정 방법 고르기"
     tabs:
       - label: "안내 설정"
@@ -71,7 +73,7 @@ steps:
           - target: continue
             text: "**안내 설정으로 계속**."
       - label: "수동 설정"
-        body: "컴퓨터에서 comma에 사용자 `comma`로 SSH 접속이 이미 되는 경우에만 사용하세요. **수동 설정**을 고르고 **수동 설정으로 계속**을 누른 다음 터미널에서 명령을 실행합니다. 설치 프로그램이 일회용 페어링 코드를 보여 주면 **명령을 실행했습니다**를 누르고, comma의 IP와 코드를 입력한 뒤 **comma 추가**를 누르세요. 단계별 설명은 [터미널에서 수동 설정하기](#터미널에서-수동-설정하기)에 있습니다."
+        body: "컴퓨터에서 comma에 사용자 `comma`로 SSH 접속이 이미 되는 경우에만 사용하세요. **수동 설정**을 고르고 **수동 설정으로 계속**을 누른 다음 터미널에서 명령을 실행합니다. 설치 프로그램이 일회용 페어링 코드를 보여 주면 **명령을 실행했습니다**를 누르고, comma의 IP와 코드를 입력한 뒤 **comma 추가**를 누르세요. 단계별 설명은 [터미널에서 수동 설정하기](#터미널에서-수동-설정하기)에 있습니다. comma가 다시 시작되기 전에 10분 안에 초대 코드 12자를 모두 입력하세요."
   - id: ssh-key
     title: "GitHub에 SSH 키 추가하기"
     body: |
@@ -109,7 +111,9 @@ steps:
 
       IP는 comma의 **설정 → 네트워크**에 있습니다. comma four에서는 Wi‑Fi 버튼의 네트워크 이름 아래, comma 3X에서는 **고급 설정** 아래에 있습니다.
 
-      **기존 설치와 페어링** · 설치 시 또는 페어링된 휴대전화에서 받은 12자 초대를 사용하세요. 초대가 없으면 SSH를 사용하세요. 더 최신인 호환 런타임은 유지됩니다. [다른 휴대폰이나 태블릿 추가하기](/guides/another-phone)
+      **기존 설치와 페어링** · 설치 시 또는 페어링된 휴대전화에서 받은 12자 초대를 사용하세요. 초대가 없으면 SSH를 사용하세요. 더 최신인 호환 런타임은 유지됩니다. [다른 휴대폰이나 태블릿 추가하기](/ko/guides/another-phone)
+
+      페어링에 성공하면 설치를 건너뛰세요 → [CommaView 준비 완료](#step-ready)
   - id: safe-install
     title: "안전 설치 시작하기"
     body: |
@@ -175,7 +179,7 @@ related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
    ```
 
 2. comma와 같은 Wi‑Fi 네트워크에 있는 컴퓨터에서 `COMMA_IP`를 comma의 IP 주소로 바꿔 실행하세요(comma의 **설정 → 네트워크**: comma four에서는 Wi‑Fi 버튼의 네트워크 이름 아래, comma 3X에서는 **고급 설정** 아래). 컴퓨터가 설치 프로그램을 내려받고, SSH가 comma에서 사용자 `comma`로 실행합니다.
-3. 설치 프로그램이 끝나면 comma에서 CommaView가 시작되고 일회용 페어링 코드가 표시됩니다.
+3. 설치 프로그램이 끝나면 comma에서 CommaView가 시작되고 일회용 페어링 코드가 표시됩니다. comma가 다시 시작되기 전에 10분 안에 초대 코드 12자를 모두 입력하세요.
 4. CommaView로 돌아와 **명령을 실행했습니다**를 누르세요. **comma 추가**에서 comma를 고르거나 IP를 입력하고, 페어링 코드를 입력한 뒤 **comma 추가**를 누르세요. 앱이 런타임을 확인하고 comma를 저장합니다.
 
 ## 첫 주행 전에

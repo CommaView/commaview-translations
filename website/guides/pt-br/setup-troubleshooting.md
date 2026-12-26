@@ -43,11 +43,11 @@ steps:
   - id: pair-code
     title: "Emparelhe com um código novo"
     body: |
-      Os códigos de emparelhamento duram pouco e funcionam uma vez. Se um for recusado, não digite de novo: pegue um novo. Depois de uma instalação manual, o instalador mostra um; um celular já emparelhado com o comma mostra um em **Configurações do dispositivo › Emparelhar outro celular ou tablet**.
+      Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma. Os hífens são opcionais. Para gerar outro convite, execute `/data/commaview/commaviewd phones screen-invite` no comma via SSH.
   - id: runs
     title: "Já instalado? Emparelhe em vez disso"
     body: |
-      Se o comma já roda o CommaView, por outro celular ou por uma configuração anterior, você não precisa instalar de novo. No Início, toque em **Adicionar um comma**, depois em **Digitar endereço e código**, e emparelhe com o IP do comma e um código de emparelhamento ou um convite.
+      Se o comma já roda o CommaView, por outro celular ou por uma configuração anterior, você não precisa instalar de novo. No Início, toque em **Adicionar um comma**, depois em **Digitar endereço e código**, e emparelhe com o IP do comma e um convite de 12 caracteres.
   - id: no-video
     title: "Instalado e emparelhado, mas sem vídeo"
     body: |

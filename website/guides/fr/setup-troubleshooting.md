@@ -43,11 +43,11 @@ steps:
   - id: pair-code
     title: "Associer avec un nouveau code"
     body: |
-      Les codes d'association sont temporaires et à usage unique. Si l'un est refusé, ne le retapez pas : obtenez-en un nouveau. Après une installation manuelle, l'installateur en affiche un ; un téléphone déjà associé au comma en affiche un dans **Paramètres de l'appareil › Associer un autre téléphone ou une tablette**.
+      Saisissez les 12 caractères de l’invitation dans les 10 minutes, avant le redémarrage du comma. Les tirets sont facultatifs. Pour une nouvelle invitation, exécutez `/data/commaview/commaviewd phones screen-invite` sur le comma via SSH.
   - id: runs
     title: "Déjà installé ? Associez plutôt"
     body: |
-      Si le comma exécute déjà CommaView, depuis un autre téléphone ou une configuration précédente, inutile de réinstaller. Sur l'accueil, touchez **Ajouter un comma**, puis **Saisir l'adresse et le code**, et associez avec l'IP du comma et un code d'association ou une invitation.
+      Si le comma exécute déjà CommaView, depuis un autre téléphone ou une configuration précédente, inutile de réinstaller. Sur l'accueil, touchez **Ajouter un comma**, puis **Saisir l'adresse et le code**, et associez avec l'IP du comma et une invitation à 12 caractères.
   - id: no-video
     title: "Installé et associé, mais pas de vidéo"
     body: |

@@ -43,11 +43,11 @@ steps:
   - id: pair-code
     title: "Mit einem neuen Code koppeln"
     body: |
-      Kopplungscodes sind kurzlebig und gelten nur einmal. Wird einer abgelehnt, geben Sie ihn nicht erneut ein: Holen Sie einen neuen. Nach einer manuellen Installation zeigt das Installationsprogramm einen; ein Handy, das schon mit dem comma gekoppelt ist, zeigt einen unter **Einstellungen des Geräts › Weiteres Handy oder Tablet koppeln**.
+      Geben Sie alle 12 Zeichen der Einladung innerhalb von 10 Minuten und vor dem Neustart des comma ein. Bindestriche sind optional. Für eine neue Einladung führen Sie `/data/commaview/commaviewd phones screen-invite` per SSH auf dem comma aus.
   - id: runs
     title: "Schon installiert? Dann koppeln"
     body: |
-      Läuft CommaView schon auf dem comma, von einem anderen Handy oder einer früheren Einrichtung, müssen Sie nicht neu installieren. Tippen Sie auf der Startseite auf **comma hinzufügen**, dann auf **Adresse und Code eingeben**, und koppeln Sie mit der IP-Adresse des comma und einem Kopplungscode oder einer Einladung.
+      Läuft CommaView schon auf dem comma, von einem anderen Handy oder einer früheren Einrichtung, müssen Sie nicht neu installieren. Tippen Sie auf der Startseite auf **comma hinzufügen**, dann auf **Adresse und Code eingeben**, und koppeln Sie mit der IP-Adresse des comma und einer 12-stelligen Einladung.
   - id: no-video
     title: "Installiert und gekoppelt, aber kein Video"
     body: |
