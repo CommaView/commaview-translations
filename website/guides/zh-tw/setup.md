@@ -104,7 +104,7 @@ steps:
     body: |
       在 comma 的螢幕上，前往 **設定 → Developer**：
 
-      1. 在 comma 3X 上，點選 **SSH Keys** 旁的 **ADD**。在 comma four 上，點選 **ssh keys**。請只輸入你自己的 GitHub 使用者名稱。
+      1. 在 comma 3X 上，點選 **SSH Keys** 旁的 **ADD**。在 comma four 上，點選 **ssh keys**。請只輸入您自己的 GitHub 使用者名稱。
       2. 等 comma 取得您的 GitHub 金鑰。
       3. 開啟 SSH。
 
