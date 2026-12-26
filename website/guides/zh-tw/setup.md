@@ -162,7 +162,7 @@ steps:
 check: "首頁會顯示您的車輛，其 comma 為 **已連線**，還有執行環境和 comma 的位址。輕觸 **開啟 Live View**：道路畫面即時播放，上面畫著行駛路徑和前車。從現在起，只要手機和 comma 在同一個網路中，就算 comma 的位址改變，App 也會自行找到它。"
 fixes:
   - q: "無法透過 SSH 連線"
-    a: "請確認 comma 上 **設定 → Developer** 已開啟、GitHub 使用者名稱是您的，而且 CommaView 金鑰已加入那個 GitHub 帳號。如果是在輸入使用者名稱之後才加入金鑰，請移除使用者名稱再重新輸入，讓 comma 取得金鑰。"
+    a: "請確認 comma 上 **設定 → Developer** 中的 SSH 已開啟、GitHub 使用者名稱是您的，而且 CommaView 金鑰已加入那個 GitHub 帳號。如果是在輸入使用者名稱之後才加入金鑰，請移除使用者名稱再重新輸入，讓 comma 取得金鑰。"
   - q: "清單裡沒有我的 comma"
     a: "第一次設定時這很正常：清單只會列出已經執行 CommaView 的 comma。輕觸 **清單中沒有我的 comma**，輸入它的 IP 位址（comma 上的 **設定 → 網路**：comma four 上在 Wi‑Fi 按鈕的網路名稱底下，comma 3X 上在 **進階** 中）。請確認手機和 comma 在同一個網路中，而且沒有使用 VPN。"
   - q: "設定顯示「已排入安裝」"
