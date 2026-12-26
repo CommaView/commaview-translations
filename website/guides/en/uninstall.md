@@ -50,7 +50,7 @@ steps:
 check: "The dialog says **Runtime uninstalled**, and Device settings shows the runtime **Removed**: “CommaView was uninstalled from your comma. Run guided setup to install it again.”"
 fixes:
   - q: "“Uninstall failed due to SSH permission error”"
-    a: "The comma didn’t let this phone in over SSH. Check SSH is on under **Settings → Device → SSH** on the comma and its GitHub username has this phone’s key, then tap **Uninstall again**."
+    a: "The comma didn’t let this phone in over SSH. Check SSH is on under **Settings → Developer** on the comma and its GitHub username has this phone’s key, then tap **Uninstall again**."
   - q: "“The comma couldn’t uninstall CommaView, so it left it as it was”"
     a: "Nothing was removed. Try again with the car in Park."
   - q: "“Uninstall queued until the car is in Park”"

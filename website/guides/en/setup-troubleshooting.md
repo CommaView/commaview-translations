@@ -79,7 +79,7 @@ fixes:
   - q: "“SSH authentication failed.”"
     a: "Check the CommaView key is on GitHub (any title), and SSH is on on the comma. If you entered your GitHub username on the comma before adding the key, remove it and enter it again, so the comma fetches your keys again."
   - q: "“Connection refused at 192.168.1.50:22. Make sure SSH is enabled on your comma.”"
-    a: "On the comma, go to **Settings → Device → SSH** and turn on SSH."
+    a: "On the comma, go to **Settings → Developer** and turn on SSH."
   - q: "“Connection timed out to …” or “No route to …”"
     a: "Your phone can’t reach that address. Check your phone is on the same Wi‑Fi as the comma, or on its hotspot, that the comma is awake (the car on), and that the IP address is the comma’s address on this network."
   - q: "“Could not find a comma at … Check the IP address.”"

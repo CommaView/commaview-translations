@@ -79,7 +79,7 @@ fixes:
   - q: "„SSH-Anmeldung fehlgeschlagen.“"
     a: "Prüfen Sie, ob der CommaView-Schlüssel bei GitHub hinzugefügt ist (beliebiger Titel) und SSH auf dem comma aktiviert ist. Haben Sie Ihren GitHub-Benutzernamen auf dem comma eingetragen, bevor Sie den Schlüssel hinzugefügt haben, entfernen Sie ihn und tragen Sie ihn neu ein, damit das comma Ihre Schlüssel erneut abruft."
   - q: "„Verbindung zu 192.168.1.50:22 abgelehnt. Prüfen Sie, ob SSH auf Ihrem comma aktiviert ist.“"
-    a: "Gehen Sie auf dem comma zu **Einstellungen → Gerät → SSH** und schalten Sie SSH ein."
+    a: "Gehen Sie auf dem comma zu **Einstellungen → Developer** und schalten Sie SSH ein."
   - q: "„Zeitüberschreitung bei der Verbindung zu …“ oder „Keine Route zu …“"
     a: "Ihr Handy erreicht diese Adresse nicht. Prüfen Sie, ob Ihr Handy im selben WLAN wie das comma ist oder in seinem Hotspot, ob das comma wach ist (das Auto an) und ob die IP-Adresse die des comma in diesem Netz ist."
   - q: "„Kein comma unter … gefunden. Prüfen Sie die IP-Adresse.“"

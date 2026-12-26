@@ -102,17 +102,13 @@ steps:
   - id: comma-ssh
     title: "Activa SSH en tu comma"
     body: |
-      En la pantalla del comma, ve a **Ajustes → Dispositivo → SSH**:
+      En la pantalla del comma, ve a **Ajustes → Developer**:
 
-      1. Introduce tu usuario de GitHub.
+      1. En un comma 3X, toca **ADD** junto a **SSH Keys**. En un comma four, toca **ssh keys**. Introduce solo tu propio nombre de usuario de GitHub.
       2. Espera a que el comma descargue tus claves de GitHub.
       3. Activa SSH.
 
       Luego vuelve a CommaView y toca **Continuar**.
-    screen: setup-enable-comma-ssh
-    pins:
-      - target: continue
-        text: "**Continuar**, cuando SSH esté activado."
     note: "El comma descarga tus claves una sola vez, al introducir el usuario. ¿Lo introdujiste antes de añadir la clave? Quítalo y vuelve a introducirlo para que el comma descargue las claves de nuevo."
   - id: choose-comma
     title: "Elige tu comma"
@@ -166,7 +162,7 @@ steps:
 check: "Inicio muestra tu coche con su comma **Conectado**, el entorno de ejecución y la dirección del comma. Toca **Abrir Live View**: la carretera se ve en directo, con la trayectoria y el coche de delante dibujados encima. A partir de ahora la app encuentra tu comma sola cuando tu teléfono y el comma están en la misma red, aunque cambie su dirección."
 fixes:
   - q: "No se pudo conectar por SSH"
-    a: "Comprueba que SSH está activado en **Ajustes → Dispositivo → SSH** en el comma, que el usuario de GitHub es el tuyo y que la clave de CommaView está en esa cuenta de GitHub. Si añadiste la clave después de introducir el usuario, quita el usuario y vuelve a introducirlo para que el comma descargue la clave."
+    a: "Comprueba que SSH está activado en **Ajustes → Developer** en el comma, que el usuario de GitHub es el tuyo y que la clave de CommaView está en esa cuenta de GitHub. Si añadiste la clave después de introducir el usuario, quita el usuario y vuelve a introducirlo para que el comma descargue la clave."
   - q: "Mi comma no aparece en la lista"
     a: "Es normal la primera vez: la lista muestra los commas que ya usan CommaView. Toca **Mi comma no aparece** e introduce su dirección IP (**Ajustes → Red** en el comma: bajo el nombre de la red en el botón de Wi‑Fi en un comma four, o en **Avanzado** en un comma 3X). Comprueba que el teléfono está en la misma red que el comma y no usa una VPN."
   - q: "La configuración dice «Instalación en cola»"

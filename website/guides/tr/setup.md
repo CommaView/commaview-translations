@@ -102,17 +102,13 @@ steps:
   - id: comma-ssh
     title: "comma'nızda SSH'yi açın"
     body: |
-      comma'nın ekranında **Ayarlar → Cihaz → SSH**'ye gidin:
+      comma'nın ekranında **Ayarlar → Developer**'a gidin:
 
-      1. GitHub kullanıcı adınızı girin.
+      1. comma 3X’te **SSH Keys** yanındaki **ADD** düğmesine, comma four’da **ssh keys** seçeneğine dokunun. Yalnızca kendi GitHub kullanıcı adınızı girin.
       2. comma'nın GitHub anahtarlarınızı almasını bekleyin.
       3. SSH'yi açın.
 
       Ardından CommaView'a dönün ve **Devam**'a dokunun.
-    screen: setup-enable-comma-ssh
-    pins:
-      - target: continue
-        text: "SSH açıldıktan sonra **Devam**."
     note: "comma anahtarlarınızı yalnızca bir kez, kullanıcı adını girdiğinizde alır. Anahtarı eklemeden önce mi girdiniz? Kaldırıp yeniden girin; comma anahtarları yeniden alsın."
   - id: choose-comma
     title: "comma'nızı seçin"
@@ -166,7 +162,7 @@ steps:
 check: "Ana sayfa aracınızı, comma'sı **Bağlı** olarak, çalışma ortamını ve comma'nın adresini gösterir. **Live View'u aç**'a dokunun: yol canlı oynar, üzerinde yol ve öndeki araç çizilidir. Bundan sonra telefonunuz ve comma aynı ağdayken uygulama comma'nızı kendiliğinden bulur, adresi değişse bile."
 fixes:
   - q: "SSH üzerinden bağlanılamadı"
-    a: "comma'da **Ayarlar → Cihaz → SSH** altında SSH'nin açık olduğunu, GitHub kullanıcı adının size ait olduğunu ve CommaView anahtarının o GitHub hesabında bulunduğunu kontrol edin. Anahtarı kullanıcı adını girdikten sonra eklediyseniz, comma anahtarı alsın diye kullanıcı adını kaldırıp yeniden girin."
+    a: "comma'da **Ayarlar → Developer** altında SSH'nin açık olduğunu, GitHub kullanıcı adının size ait olduğunu ve CommaView anahtarının o GitHub hesabında bulunduğunu kontrol edin. Anahtarı kullanıcı adını girdikten sonra eklediyseniz, comma anahtarı alsın diye kullanıcı adını kaldırıp yeniden girin."
   - q: "comma'm listede yok"
     a: "İlk seferde bu beklenir: liste zaten CommaView çalıştıran comma'ları gösterir. **comma'm listede yok**'a dokunun ve IP adresini girin (comma'da **Ayarlar → Ağ**: comma four'da Wi‑Fi düğmesindeki ağ adının altında, comma 3X'te **Gelişmiş** altında). Telefonun comma ile aynı ağda olduğunu ve VPN kullanmadığını kontrol edin."
   - q: "Kurulum “Yükleme sırada” diyor"

@@ -79,7 +79,7 @@ fixes:
   - q: "“SSH kimlik doğrulaması başarısız.”"
     a: "CommaView anahtarının GitHub'da olduğunu (başlık fark etmez) ve comma'da SSH'nin açık olduğunu kontrol edin. GitHub kullanıcı adınızı comma'ya anahtarı eklemeden önce girdiyseniz, comma anahtarlarınızı yeniden alsın diye kaldırıp yeniden girin."
   - q: "“192.168.1.50:22 adresinde bağlantı reddedildi. comma'nızda SSH'nin etkin olduğundan emin olun.”"
-    a: "comma'da **Ayarlar → Cihaz → SSH**'ye gidin ve SSH'yi açın."
+    a: "comma'da **Ayarlar → Developer**'a gidin ve SSH'yi açın."
   - q: "“… adresine bağlantı zaman aşımına uğradı” veya “… adresine rota yok”"
     a: "Telefonunuz o adrese ulaşamıyor. Telefonunuzun comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda olduğunu, comma'nın uyanık olduğunu (araç açık) ve IP adresinin comma'nın bu ağdaki adresi olduğunu kontrol edin."
   - q: "“… adresinde comma bulunamadı. IP adresini kontrol edin.”"

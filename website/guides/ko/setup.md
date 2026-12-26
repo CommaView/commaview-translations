@@ -102,17 +102,13 @@ steps:
   - id: comma-ssh
     title: "comma에서 SSH 켜기"
     body: |
-      comma 화면에서 **설정 → 장치 → SSH**로 이동하세요.
+      comma 화면에서 **설정 → Developer**로 이동하세요.
 
-      1. GitHub 사용자 이름을 입력합니다.
+      1. comma 3X에서는 **SSH Keys** 옆의 **ADD**를, comma four에서는 **ssh keys**를 탭합니다. 반드시 본인의 GitHub 사용자 이름을 입력하세요.
       2. comma가 GitHub 키를 가져올 때까지 기다립니다.
       3. SSH를 켭니다.
 
       그런 다음 CommaView로 돌아와 **계속**을 누르세요.
-    screen: setup-enable-comma-ssh
-    pins:
-      - target: continue
-        text: "SSH를 켠 뒤 **계속**."
     note: "comma는 사용자 이름을 입력할 때 한 번만 키를 가져옵니다. 키를 추가하기 전에 사용자 이름을 입력했다면, 지운 뒤 다시 입력해서 comma가 키를 다시 가져오게 하세요."
   - id: choose-comma
     title: "comma 고르기"
@@ -166,7 +162,7 @@ steps:
 check: "홈에 차량이 표시되고, comma가 **연결됨**이며, 런타임과 comma 주소가 보입니다. **Live View 열기**를 누르면 도로가 실시간으로 재생되고 경로와 앞차가 위에 그려집니다. 이제부터는 휴대폰과 comma가 같은 네트워크에 있으면 주소가 바뀌어도 앱이 알아서 comma를 찾습니다."
 fixes:
   - q: "SSH로 연결할 수 없었습니다"
-    a: "comma의 **설정 → 장치 → SSH**에서 SSH가 켜져 있는지, GitHub 사용자 이름이 본인 것인지, CommaView 키가 그 GitHub 계정에 있는지 확인하세요. 사용자 이름을 입력한 뒤에 키를 추가했다면 사용자 이름을 지우고 다시 입력해서 comma가 키를 가져오게 하세요."
+    a: "comma의 **설정 → Developer**에서 SSH가 켜져 있는지, GitHub 사용자 이름이 본인 것인지, CommaView 키가 그 GitHub 계정에 있는지 확인하세요. 사용자 이름을 입력한 뒤에 키를 추가했다면 사용자 이름을 지우고 다시 입력해서 comma가 키를 가져오게 하세요."
   - q: "내 comma가 목록에 없습니다"
     a: "처음에는 정상입니다. 목록에는 이미 CommaView를 실행 중인 comma만 나옵니다. **내 comma가 목록에 없음**을 누르고 IP 주소를 입력하세요(comma의 **설정 → 네트워크**: comma four에서는 Wi‑Fi 버튼의 네트워크 이름 아래, comma 3X에서는 **고급 설정** 아래). 휴대폰이 comma와 같은 네트워크에 있고 VPN을 쓰고 있지 않은지도 확인하세요."
   - q: "설정에 “설치 대기 중”이 표시됩니다"

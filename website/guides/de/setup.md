@@ -102,17 +102,13 @@ steps:
   - id: comma-ssh
     title: "SSH auf Ihrem comma einschalten"
     body: |
-      Gehen Sie auf dem Bildschirm des comma zu **Einstellungen → Gerät → SSH**:
+      Gehen Sie auf dem Bildschirm des comma zu **Einstellungen → Developer**:
 
-      1. Geben Sie Ihren GitHub-Benutzernamen ein.
+      1. Tippen Sie beim comma 3X neben **SSH Keys** auf **ADD**, beim comma four auf **ssh keys**. Geben Sie nur Ihren eigenen GitHub-Benutzernamen ein.
       2. Warten Sie, bis das comma Ihre GitHub-Schlüssel abgerufen hat.
       3. Schalten Sie SSH ein.
 
       Kehren Sie dann zu CommaView zurück und tippen Sie auf **Weiter**.
-    screen: setup-enable-comma-ssh
-    pins:
-      - target: continue
-        text: "**Weiter**, sobald SSH eingeschaltet ist."
     note: "Das comma ruft Ihre Schlüssel einmal ab, wenn Sie den Benutzernamen eingeben. Haben Sie ihn eingegeben, bevor Sie den Schlüssel hinzugefügt haben? Entfernen Sie ihn und geben Sie ihn erneut ein, damit das comma die Schlüssel neu abruft."
   - id: choose-comma
     title: "Ihr comma auswählen"
@@ -166,7 +162,7 @@ steps:
 check: "Die Startseite zeigt Ihr Auto mit seinem comma als **Verbunden**, dazu die Runtime und die Adresse des comma. Tippen Sie auf **Live View öffnen**: Die Straße läuft live, mit dem Fahrpfad und dem Vorderfahrzeug darüber. Ab jetzt findet die App Ihr comma von selbst, wenn Handy und comma im selben Netzwerk sind, auch wenn sich seine Adresse ändert."
 fixes:
   - q: "Keine Verbindung per SSH"
-    a: "Prüfen Sie, ob SSH auf dem comma unter **Einstellungen → Gerät → SSH** eingeschaltet ist, ob der GitHub-Benutzername Ihrer ist und ob der CommaView-Schlüssel in diesem GitHub-Konto steht. Haben Sie den Schlüssel erst nach dem Benutzernamen hinzugefügt, entfernen Sie den Benutzernamen und geben ihn erneut ein, damit das comma den Schlüssel abruft."
+    a: "Prüfen Sie, ob SSH auf dem comma unter **Einstellungen → Developer** eingeschaltet ist, ob der GitHub-Benutzername Ihrer ist und ob der CommaView-Schlüssel in diesem GitHub-Konto steht. Haben Sie den Schlüssel erst nach dem Benutzernamen hinzugefügt, entfernen Sie den Benutzernamen und geben ihn erneut ein, damit das comma den Schlüssel abruft."
   - q: "Mein comma steht nicht in der Liste"
     a: "Beim ersten Mal ist das normal: Die Liste zeigt commas, auf denen CommaView schon läuft. Tippen Sie auf **Mein comma fehlt** und geben Sie seine IP-Adresse ein (**Einstellungen → Netzwerk** auf dem comma: beim comma four unter dem Netzwerknamen auf der WLAN-Schaltfläche, beim comma 3X unter **Erweitert**). Prüfen Sie, ob das Handy im selben Netzwerk wie das comma ist und kein VPN nutzt."
   - q: "Die Einrichtung meldet „Installation wartet“"

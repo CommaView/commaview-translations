@@ -102,17 +102,13 @@ steps:
   - id: comma-ssh
     title: "Ative o SSH no seu comma"
     body: |
-      Na tela do comma, vá em **Configurações → Dispositivo → SSH**:
+      Na tela do comma, vá em **Configurações → Developer**:
 
-      1. Digite seu usuário do GitHub.
+      1. No comma 3X, toque em **ADD** ao lado de **SSH Keys**. No comma four, toque em **ssh keys**. Digite apenas seu próprio nome de usuário do GitHub.
       2. Espere o comma buscar suas chaves do GitHub.
       3. Ative o SSH.
 
       Depois volte ao CommaView e toque em **Continuar**.
-    screen: setup-enable-comma-ssh
-    pins:
-      - target: continue
-        text: "**Continuar**, depois que o SSH estiver ativado."
     note: "O comma busca suas chaves uma vez só, quando você digita o usuário. Digitou antes de adicionar a chave? Remova e digite de novo, para o comma buscar as chaves outra vez."
   - id: choose-comma
     title: "Escolha seu comma"
@@ -166,7 +162,7 @@ steps:
 check: "O Início mostra seu carro com o comma **Conectado**, o runtime e o endereço do comma. Toque em **Abrir o Live View**: a via aparece ao vivo, com o caminho e o carro à frente desenhados por cima. Daqui em diante o app encontra seu comma sozinho quando o celular e o comma estão na mesma rede, mesmo que o endereço mude."
 fixes:
   - q: "Não foi possível conectar por SSH"
-    a: "Verifique se o SSH está ativado em **Configurações → Dispositivo → SSH** no comma, se o usuário do GitHub é o seu e se a chave do CommaView está nessa conta do GitHub. Se você adicionou a chave depois de digitar o usuário, remova o usuário e digite de novo para o comma buscar a chave."
+    a: "Verifique se o SSH está ativado em **Configurações → Developer** no comma, se o usuário do GitHub é o seu e se a chave do CommaView está nessa conta do GitHub. Se você adicionou a chave depois de digitar o usuário, remova o usuário e digite de novo para o comma buscar a chave."
   - q: "Meu comma não está na lista"
     a: "É normal na primeira vez: a lista mostra commas que já rodam o CommaView. Toque em **Meu comma não aparece** e digite o endereço IP dele (**Configurações → Rede** no comma: abaixo do nome da rede no botão de Wi-Fi em um comma four, ou em **Avançado** em um comma 3X). Verifique se o celular está na mesma rede que o comma e sem VPN."
   - q: "A configuração diz “Instalação na fila”"

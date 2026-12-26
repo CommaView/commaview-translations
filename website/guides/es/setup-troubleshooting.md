@@ -79,7 +79,7 @@ fixes:
   - q: "«Falló la autenticación SSH.»"
     a: "Comprueba que la clave de CommaView está en GitHub (con cualquier título) y que SSH está activado en el comma. Si introdujiste tu usuario de GitHub en el comma antes de añadir la clave, quítalo y vuelve a introducirlo para que el comma descargue tus claves de nuevo."
   - q: "«Conexión rechazada en 192.168.1.50:22. Asegúrate de que SSH está activado en tu comma.»"
-    a: "En el comma, ve a **Ajustes → Dispositivo → SSH** y activa SSH."
+    a: "En el comma, ve a **Ajustes → Developer** y activa SSH."
   - q: "«Se agotó el tiempo de conexión con …» o «No hay ruta a …»"
     a: "Tu teléfono no alcanza esa dirección. Comprueba que tu teléfono está en el mismo Wi‑Fi que el comma, o en su punto de acceso, que el comma está despierto (con el coche encendido) y que la dirección IP es la del comma en esta red."
   - q: "«No se encontró ningún comma en … Comprueba la dirección IP.»"

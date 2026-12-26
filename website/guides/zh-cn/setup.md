@@ -102,17 +102,13 @@ steps:
   - id: comma-ssh
     title: "在 comma 上开启 SSH"
     body: |
-      在 comma 的屏幕上，前往 **设置 → 设备 → SSH**：
+      在 comma 的屏幕上，前往 **设置 → Developer**：
 
-      1. 输入您的 GitHub 用户名。
+      1. 在 comma 3X 上，点按 **SSH Keys** 旁的 **ADD**。在 comma four 上，点按 **ssh keys**。请只输入你自己的 GitHub 用户名。
       2. 等待 comma 获取您的 GitHub 密钥。
       3. 开启 SSH。
 
       然后回到 CommaView，点按 **继续**。
-    screen: setup-enable-comma-ssh
-    pins:
-      - target: continue
-        text: "SSH 开启后，点按 **继续**。"
     note: "comma 只会在您输入用户名时获取一次密钥。如果是在添加密钥之前输入的用户名，请移除后重新输入，让 comma 再获取一次密钥。"
   - id: choose-comma
     title: "选择您的 comma"
@@ -166,7 +162,7 @@ steps:
 check: "首页会显示您的车辆，其 comma 为 **已连接**，以及运行环境和 comma 的地址。点按 **打开 Live View**：道路画面实时播放，上面画着行驶路径和前车。从此以后，只要手机和 comma 在同一个网络中，即使 comma 的地址变了，应用也会自行找到它。"
 fixes:
   - q: "无法通过 SSH 连接"
-    a: "请检查 comma 上 **设置 → 设备 → SSH** 已开启，GitHub 用户名是您自己的，且 CommaView 密钥已添加到该 GitHub 账号。如果是在输入用户名之后才添加的密钥，请移除用户名再重新输入，让 comma 获取密钥。"
+    a: "请检查 comma 上 **设置 → Developer** 已开启，GitHub 用户名是您自己的，且 CommaView 密钥已添加到该 GitHub 账号。如果是在输入用户名之后才添加的密钥，请移除用户名再重新输入，让 comma 获取密钥。"
   - q: "列表里没有我的 comma"
     a: "第一次设置时这很正常：列表只显示已运行 CommaView 的 comma。点按 **列表中没有我的 comma**，输入它的 IP 地址（comma 上的 **设置 → 网络**：comma four 上在 Wi‑Fi 按钮的网络名称下方，comma 3X 上在 **高级** 中）。请确认手机与 comma 在同一个网络中，且没有使用 VPN。"
   - q: "设置显示“已安排安装”"

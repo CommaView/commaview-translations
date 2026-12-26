@@ -50,7 +50,7 @@ steps:
 check: "La boîte de dialogue indique **Runtime désinstallé**, et Paramètres de l'appareil affiche le runtime **Supprimé** : « CommaView a été désinstallé de votre comma. Lancez la configuration guidée pour le réinstaller. »"
 fixes:
   - q: "« Échec de la désinstallation : erreur d'autorisation SSH »"
-    a: "Le comma n'a pas laissé entrer ce téléphone en SSH. Vérifiez que SSH est activé dans **Paramètres → Appareil → SSH** sur le comma et que son nom d'utilisateur GitHub a la clé de ce téléphone, puis touchez **Désinstaller à nouveau**."
+    a: "Le comma n'a pas laissé entrer ce téléphone en SSH. Vérifiez que SSH est activé dans **Paramètres → Developer** sur le comma et que son nom d'utilisateur GitHub a la clé de ce téléphone, puis touchez **Désinstaller à nouveau**."
   - q: "« Le comma n'a pas pu désinstaller CommaView et l'a laissé tel quel »"
     a: "Rien n'a été supprimé. Réessayez avec la voiture en position P."
   - q: "« Désinstallation en attente de la position P »"

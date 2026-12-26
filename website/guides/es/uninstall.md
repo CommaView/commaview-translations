@@ -50,7 +50,7 @@ steps:
 check: "El diálogo dice **Entorno desinstalado**, y Ajustes del dispositivo muestra el entorno como **Quitado**: «CommaView se desinstaló de tu comma. Ejecuta la configuración guiada para volver a instalarlo.»"
 fixes:
   - q: "«La desinstalación falló por un error de permisos SSH»"
-    a: "El comma no dejó entrar a este teléfono por SSH. Comprueba que SSH está activado en **Ajustes → Dispositivo → SSH** en el comma y que su usuario de GitHub tiene la clave de este teléfono, y toca **Volver a desinstalar**."
+    a: "El comma no dejó entrar a este teléfono por SSH. Comprueba que SSH está activado en **Ajustes → Developer** en el comma y que su usuario de GitHub tiene la clave de este teléfono, y toca **Volver a desinstalar**."
   - q: "«El comma no pudo desinstalar CommaView, así que lo dejó como estaba»"
     a: "No se quitó nada. Vuelve a intentarlo con el coche en P."
   - q: "«Desinstalación en cola hasta que el coche esté en P»"

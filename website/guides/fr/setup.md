@@ -102,17 +102,13 @@ steps:
   - id: comma-ssh
     title: "Activer SSH sur votre comma"
     body: |
-      Sur l'écran du comma, allez dans **Paramètres → Appareil → SSH** :
+      Sur l'écran du comma, allez dans **Paramètres → Developer** :
 
-      1. Saisissez votre nom d'utilisateur GitHub.
+      1. Sur un comma 3X, touchez **ADD** à côté de **SSH Keys**. Sur un comma four, touchez **ssh keys**. Saisissez uniquement votre propre nom d’utilisateur GitHub.
       2. Attendez que le comma récupère vos clés GitHub.
       3. Activez SSH.
 
       Revenez ensuite dans CommaView et touchez **Continuer**.
-    screen: setup-enable-comma-ssh
-    pins:
-      - target: continue
-        text: "**Continuer**, une fois SSH activé."
     note: "Le comma récupère vos clés une seule fois, quand vous saisissez le nom d'utilisateur. Vous l'avez saisi avant d'ajouter la clé ? Supprimez-le et saisissez-le à nouveau, pour que le comma récupère les clés de nouveau."
   - id: choose-comma
     title: "Choisir votre comma"
@@ -166,7 +162,7 @@ steps:
 check: "L'accueil affiche votre voiture avec son comma **Connecté**, le runtime et l'adresse du comma. Touchez **Ouvrir Live View** : la route s'affiche en direct, avec la trajectoire et le véhicule de tête dessinés par-dessus. Désormais, l'application trouve votre comma toute seule quand votre téléphone et le comma sont sur le même réseau, même si son adresse change."
 fixes:
   - q: "Connexion SSH impossible"
-    a: "Vérifiez que SSH est activé dans **Paramètres → Appareil → SSH** sur le comma, que le nom d'utilisateur GitHub est bien le vôtre, et que la clé CommaView est sur ce compte GitHub. Si vous avez ajouté la clé après avoir saisi le nom d'utilisateur, supprimez le nom d'utilisateur et saisissez-le à nouveau pour que le comma récupère la clé."
+    a: "Vérifiez que SSH est activé dans **Paramètres → Developer** sur le comma, que le nom d'utilisateur GitHub est bien le vôtre, et que la clé CommaView est sur ce compte GitHub. Si vous avez ajouté la clé après avoir saisi le nom d'utilisateur, supprimez le nom d'utilisateur et saisissez-le à nouveau pour que le comma récupère la clé."
   - q: "Mon comma n'est pas dans la liste"
     a: "C'est normal la première fois : la liste affiche les comma qui exécutent déjà CommaView. Touchez **Mon comma n'est pas listé** et saisissez son adresse IP (**Paramètres → Réseau** sur le comma : sous le nom du réseau sur le bouton Wi‑Fi d'un comma four, ou sous **Avancé** sur un comma 3X). Vérifiez que le téléphone est sur le même réseau que le comma et pas sur un VPN."
   - q: "La configuration indique « Installation en attente »"

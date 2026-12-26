@@ -50,7 +50,7 @@ steps:
 check: "Der Dialog meldet **Runtime deinstalliert**, und die Einstellungen des Geräts zeigen die Runtime als **Entfernt**: „CommaView wurde von Ihrem comma deinstalliert. Starten Sie die geführte Einrichtung, um es neu zu installieren.“"
 fixes:
   - q: "„Deinstallation fehlgeschlagen: fehlende SSH-Rechte“"
-    a: "Das comma hat dieses Handy nicht per SSH hereingelassen. Prüfen Sie, ob SSH auf dem comma unter **Einstellungen → Gerät → SSH** eingeschaltet ist und sein GitHub-Benutzername den Schlüssel dieses Handys hat, und tippen Sie dann auf **Erneut deinstallieren**."
+    a: "Das comma hat dieses Handy nicht per SSH hereingelassen. Prüfen Sie, ob SSH auf dem comma unter **Einstellungen → Developer** eingeschaltet ist und sein GitHub-Benutzername den Schlüssel dieses Handys hat, und tippen Sie dann auf **Erneut deinstallieren**."
   - q: "„Das comma konnte CommaView nicht deinstallieren und hat es gelassen, wie es war“"
     a: "Es wurde nichts entfernt. Versuchen Sie es erneut, während das Auto in P ist."
   - q: "„Deinstallation wartet, bis das Auto in P ist“"

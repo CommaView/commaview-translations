@@ -79,7 +79,7 @@ fixes:
   - q: "“SSH 验证失败。”"
     a: "请确认 CommaView 密钥已添加到 GitHub（标题不限），并且 comma 已开启 SSH。如果您是在添加密钥之前在 comma 上输入的 GitHub 用户名，请移除后重新输入，让 comma 再获取一次您的密钥。"
   - q: "“192.168.1.50:22 拒绝连接。请确认您的 comma 已启用 SSH。”"
-    a: "在 comma 上前往 **设置 → 设备 → SSH**，开启 SSH。"
+    a: "在 comma 上前往 **设置 → Developer**，开启 SSH。"
   - q: "“连接 … 超时。”或“无法连接到 …。”"
     a: "您的手机无法连接到那个地址。请确认手机与 comma 连接同一个 Wi‑Fi 或连接它的热点、comma 处于唤醒状态（车辆已通电），并且 IP 地址是 comma 在此网络中的地址。"
   - q: "“在 … 找不到 comma。请检查 IP 地址。”"

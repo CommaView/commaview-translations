@@ -50,7 +50,7 @@ steps:
 check: "İletişim kutusu **Çalışma ortamı kaldırıldı** der ve Cihaz ayarları çalışma ortamını **Kaldırıldı** olarak gösterir: “CommaView, comma'nızdan kaldırıldı. Yeniden yüklemek için rehberli kurulumu çalıştırın.”"
 fixes:
   - q: "“SSH izin hatası nedeniyle kaldırma başarısız oldu”"
-    a: "comma bu telefonun SSH ile girmesine izin vermedi. comma'da **Ayarlar → Cihaz → SSH** altında SSH'nin açık olduğunu ve GitHub kullanıcı adında bu telefonun anahtarı bulunduğunu kontrol edin, ardından **Yeniden kaldır**'a dokunun."
+    a: "comma bu telefonun SSH ile girmesine izin vermedi. comma'da **Ayarlar → Developer** altında SSH'nin açık olduğunu ve GitHub kullanıcı adında bu telefonun anahtarı bulunduğunu kontrol edin, ardından **Yeniden kaldır**'a dokunun."
   - q: "“comma, CommaView'u kaldıramadı ve olduğu gibi bıraktı”"
     a: "Hiçbir şey kaldırılmadı. Araç P konumundayken yeniden deneyin."
   - q: "“Kaldırma, araç P konumuna alınana kadar sırada”"

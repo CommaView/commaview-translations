@@ -102,17 +102,13 @@ steps:
   - id: comma-ssh
     title: "Turn on SSH on your comma"
     body: |
-      On the comma’s screen, go to **Settings → Device → SSH**:
+      On the comma’s screen, go to **Settings → Developer**:
 
-      1. Enter your GitHub username.
+      1. On a comma 3X, tap **ADD** next to **SSH Keys**. On a comma four, tap **ssh keys**. Enter only your own GitHub username.
       2. Wait for the comma to fetch your GitHub keys.
       3. Turn on SSH.
 
       Then come back to CommaView and tap **Continue**.
-    screen: setup-enable-comma-ssh
-    pins:
-      - target: continue
-        text: "**Continue**, once SSH is on."
     note: "The comma fetches your keys once, when you enter the username. Entered it before adding the key? Remove it and enter it again, so the comma fetches the keys again."
   - id: choose-comma
     title: "Choose your comma"
@@ -166,7 +162,7 @@ steps:
 check: "Home shows your car with its comma **Connected**, the runtime and the comma’s address. Tap **Open Live View**: the road plays live, with the path and the car ahead drawn over it. From now on the app finds your comma by itself when your phone and the comma are on the same network, even if its address changes."
 fixes:
   - q: "Couldn’t connect over SSH"
-    a: "Check SSH is on under **Settings → Device → SSH** on the comma, the GitHub username is yours, and the CommaView key is on that GitHub account. If you added the key after entering the username, remove the username and enter it again so the comma fetches the key."
+    a: "Check SSH is on under **Settings → Developer** on the comma, the GitHub username is yours, and the CommaView key is on that GitHub account. If you added the key after entering the username, remove the username and enter it again so the comma fetches the key."
   - q: "My comma isn’t in the list"
     a: "That’s expected the first time: the list shows commas that already run CommaView. Tap **My comma is not listed** and enter its IP address (**Settings → Network** on the comma: under the network’s name on the Wi‑Fi button on a comma four, or under **Advanced** on a comma 3X). Check the phone is on the same network as the comma and not on a VPN."
   - q: "Setup says “Install queued”"
