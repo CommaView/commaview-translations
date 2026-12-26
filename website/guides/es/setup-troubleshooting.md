@@ -40,33 +40,14 @@ steps:
       La configuración busca commas en la red de tu teléfono. Si el tuyo no aparece, toca **Mi comma no aparece** y escribe su dirección IP. En tu comma, está en **Ajustes → Red**: bajo el nombre de la red en el botón de Wi‑Fi en un comma four, o en **Avanzado** en un comma 3X.
 
       El comma tiene una dirección distinta en cada red: el Wi‑Fi de casa, un punto de acceso, una VPN. Usa la de la red en la que está ahora tu teléfono.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Un comma que la configuración encontró en esta red."
-      - text: "**Mi comma no aparece**: escribe la dirección IP cuando no lo encuentra."
   - id: pair-code
     title: "Empareja con un código nuevo"
     body: |
       Los códigos de emparejamiento duran poco y funcionan una sola vez. Si rechaza uno, no lo vuelvas a escribir: consigue uno nuevo. Tras una instalación manual, el instalador muestra uno; un teléfono ya emparejado con el comma muestra uno en **Ajustes del dispositivo › Emparejar otro teléfono o tablet**.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**Dirección IP del comma**."
-      - target: pair-code
-        text: "**Código de emparejamiento**. El guion es opcional."
   - id: runs
     title: "¿Ya está instalado? Empareja en su lugar"
     body: |
       Si el comma ya usa CommaView, desde otro teléfono o por una configuración anterior, no hace falta volver a instalar. En Inicio, toca **Añadir un comma**, luego **Introducir dirección y código**, y empareja con la IP del comma y un código de emparejamiento o una invitación.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "La IP del comma."
-      - target: pair-code
-        text: "**Código o invitación**."
-      - target: pair
-        text: "**Emparejar comma**."
   - id: no-video
     title: "Instalado y emparejado, pero sin vídeo"
     body: |

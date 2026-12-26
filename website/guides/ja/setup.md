@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "CommaView は 2 つの部分でできています。Android のスマートフォン、タブレット、カーナビ、または iPhone や iPad で動くアプリと、comma で動く小さなランタイムです。アプリをインストールすると、アプリのガイド付きセットアップがランタイムを comma に入れ、確認し、ペアリングします。所要時間は数分で、P レンジに入れて openpilot を解除した状態で行います。"
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "comma 3X または comma four"
     text: "openpilot または[対応フォーク](/ja/guides/forks)で動いていること。comma 3 には対応していません。comma 3 の openpilot リリースは上流で更新が止まっており、画面の描き方も異なるため、CommaView はオーバーレイを表示できません。[comma 3 に対応していない理由](/ja/#faq-comma-3)。"
@@ -36,16 +36,10 @@ steps:
 
       招待には少し時間がかかることがあります。参加できたらページに表示されます。
 
-      CommaView を開きます。最初に一度だけ **CommaView の改善に協力** するかどうか（**送信** または **送信しない**）を尋ねます。次にログインを求められるので、**ログイン** をタップし、招待が届いたメールアドレスを使います。その後は、アクセスパスが有効な間はオフラインでも動作します。
+      診断情報の共有は初期設定でオンです。必要に応じてオフにしてから **続行** をタップします。 次にログインを求められるので、**ログイン** をタップし、招待が届いたメールアドレスを使います。その後は、アクセスパスが有効な間はオフラインでも動作します。
     tabs:
       - label: "CommaView の改善に協力"
         body: "クラッシュレポートと、comma が動かしている運転支援ソフトウェアの種類です。映像、ドライブ、場所、名前は送りません。設定 › **プライバシーと共有** でいつでも変更できます。"
-        screen: improve-commaview
-        pins:
-          - target: send
-            text: "**送信**：問題の修正に役立つクラッシュレポートを送ります。"
-          - target: dont-send
-            text: "**送信しない**：スマートフォンの中に残します。"
       - label: "ログイン"
         body: "Beta の間、CommaView には招待されたアカウントが必要です。**ログイン** でブラウザが開きます。"
         screen: sign-in
@@ -78,11 +72,6 @@ steps:
             text: "**ガイド付きセットアップへ進む**。"
       - label: "手動セットアップ"
         body: "パソコンから comma にユーザー `comma` として SSH 接続できる場合のみ。**手動セットアップ** を選んで **手動セットアップへ進む** をタップし、ターミナルからコマンドを実行します。インストーラーが 1 回限りのペアリングコードを表示したら **コマンドを実行しました** をタップし、comma の IP とコードを入力して **comma を追加** をタップします。各ステップは[ターミナルからの手動セットアップ](#ターミナルからの手動セットアップ)にあります。"
-        screen: setup-manual-instructions
-        pins:
-          - text: "**タップしてコピー** でコマンドをコピーします。"
-          - target: ran-command
-            text: "インストーラーがペアリングコードを表示したら **コマンドを実行しました**。"
   - id: ssh-key
     title: "SSH 鍵を GitHub に追加"
     body: |
@@ -90,7 +79,6 @@ steps:
 
       GitHub で鍵を **Key** 欄に貼り付け、タイトルを付けて（CommaView が入力済みです）、**Add SSH key** で保存します。CommaView に戻って **続行** をタップします。
     screen: setup-ssh-key
-    clip: setup-key
     pins:
       - target: copy-key
         text: "**鍵をコピーして GitHub を開く**。「SSH 鍵をコピーしました。GitHub を開いています…」と表示されます。"
@@ -117,16 +105,11 @@ steps:
   - id: choose-comma
     title: "comma を選ぶ"
     body: |
-      CommaView は、この Wi‑Fi ネットワーク上で CommaView がすでに動いている comma を一覧表示します。初めてセットアップする comma はたいてい表示されません。**自分の comma が表示されない** をタップして IP アドレスを入力し、**CommaView をインストール** をタップします。
+      CommaView は、この Wi‑Fi ネットワーク上で CommaView がすでに動いている comma を一覧表示します。初めてセットアップする comma はたいてい表示されません。**自分の comma が表示されない** をタップして IP アドレスを入力し、**続行** をタップします。
 
       IP は comma の **設定 → ネットワーク** にあります。comma four では Wi‑Fi ボタンのネットワーク名の下、comma 3X では **詳細設定** の下です。
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "CommaView がすでに動いている comma。このスマートフォンに保存済みのものには **このスマートフォンに保存済み** と表示されます。"
-      - text: "**自分の comma が表示されない**：IP アドレスを入力します。"
-      - target: install
-        text: "**CommaView をインストール**。"
+
+      **既存の環境とペアリング** · セットアップ時またはペアリング済みのスマートフォンからの12文字の招待を使用します。招待がない場合は SSH を使えます。互換性のある新しいランタイムはそのまま残ります。 [別のスマートフォンやタブレットを追加](/guides/another-phone)
   - id: safe-install
     title: "安全なインストールを開始"
     body: |
@@ -174,7 +157,7 @@ fixes:
   - q: "comma が対応していないと表示される"
     a: "comma 3 ではセットアップが止まり、**comma 3X または comma four に CommaView をセットアップ** が表示されます。CommaView が画面に表示を追加できないフォークでは、セットアップがその旨を伝え、何も変更しません。[comma とフォークが対応しているか確認する](/ja/guides/forks)。"
   - q: "ペアリングコードが使えなかった"
-    a: "ペアリングコードは 1 回限りで、すぐに期限が切れます。インストーラーをもう一度実行して新しいコードを取得し、表示どおりに入力したか確認してください（ハイフンは省略できます）。"
+    a: "comma を再起動する前に、10 分以内に招待コードの 12 文字すべてを入力してください。ハイフンは省略できます。新しい招待コードを取得するには SSH で comma に接続し、`/data/commaview/commaviewd phones screen-invite` を実行してください。"
   - q: "接続済みなのに映像が出ない"
     a: "セットアップとペアリングは完了しており、問題は映像の配信です。comma の電源が入って走行可能な状態か確認し、スマートフォンを同じネットワークにつないだまま Live View を開き直してください。**この comma に接続できません** と表示される場合は、[comma が見つからない](/ja/guides/comma-not-found)をご覧ください。"
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

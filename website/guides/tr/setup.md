@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "CommaView iki parçadan oluşur: Android telefonunuzdaki, tabletinizdeki veya multimedya ünitenizdeki, iPhone'unuzdaki veya iPad'inizdeki uygulama ve comma'nızdaki küçük çalışma ortamı. Uygulamayı yükleyin; ardından uygulamadaki rehberli kurulum çalışma ortamını comma'nıza yükler, denetler ve eşleştirir. Birkaç dakika sürer; araç P konumunda ve openpilot devre dışıyken yapılır."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "Bir comma 3X veya comma four"
     text: "openpilot ya da [desteklenen bir fork](/tr/guides/forks) ile. comma 3 desteklenmiyor: openpilot sürümü kaynağında dondurulmuş ve ekranını farklı çiziyor, bu yüzden CommaView katmanını gösteremiyor. [comma 3 neden desteklenmiyor](/#faq-comma-3)."
@@ -36,16 +36,10 @@ steps:
 
       Bir davetin gelmesi biraz sürebilir; sayfa, ne zaman katıldığınızı söyler.
 
-      CommaView'u açın. Bir kez **CommaView'u geliştirmeye yardım edin** sorusunu sorar: **Gönder** veya **Gönderme**. Ardından giriş yapmanızı ister: **Giriş yap**'a dokunun ve davetinizin geldiği e-postayı kullanın. Bundan sonra erişim hakkı geçerli olduğu sürece çevrimdışı çalışır.
+      Tanılama verilerinin paylaşımı varsayılan olarak açıktır. İsterseniz kapatın. Ardından **Devam**’a dokunun. Ardından giriş yapmanızı ister: **Giriş yap**'a dokunun ve davetinizin geldiği e-postayı kullanın. Bundan sonra erişim hakkı geçerli olduğu sürece çevrimdışı çalışır.
     tabs:
       - label: "CommaView'u geliştirmeye yardım edin"
         body: "Çökme raporları ve comma'nızın çalıştırdığı sürüş yazılımı; asla video, sürüşler, yerler veya isimler değil. Bunu istediğiniz zaman Ayarlar › **Gizlilik ve paylaşım**'dan değiştirebilirsiniz."
-        screen: improve-commaview
-        pins:
-          - target: send
-            text: "**Gönder**: sorunları düzeltmeye yardım etmek için çökme raporlarını gönderir."
-          - target: dont-send
-            text: "**Gönderme**: raporları telefonda tutar."
       - label: "Giriş yap"
         body: "Beta süresince CommaView davet edilen hesabınızı ister. **Giriş yap** tarayıcınızı açar."
         screen: sign-in
@@ -78,11 +72,6 @@ steps:
             text: "**Rehberli kuruluma devam et**."
       - label: "Manuel kurulum"
         body: "Yalnızca bilgisayarınızdan comma'ya `comma` kullanıcısıyla SSH zaten çalışıyorsa. **Manuel kurulum**'u, ardından **Manuel kuruluma devam et**'i seçin ve komutu terminalinizden çalıştırın. Yükleyici tek kullanımlık bir eşleştirme kodu gösterdiğinde **Komutu çalıştırdım**'a dokunun, comma'nızın IP'sini ve kodu girin ve **comma ekle**'ye dokunun. [Terminalden manuel kurulum](#terminalden-manuel-kurulum) her adımı içerir."
-        screen: setup-manual-instructions
-        pins:
-          - text: "**Kopyalamak için dokunun** komutu kopyalar."
-          - target: ran-command
-            text: "Yükleyici eşleştirme kodunu gösterdiğinde **Komutu çalıştırdım**."
   - id: ssh-key
     title: "SSH anahtarını GitHub'a ekleyin"
     body: |
@@ -90,7 +79,6 @@ steps:
 
       GitHub'da anahtarı **Key** alanına yapıştırın, istediğiniz bir başlık verin (CommaView bir tane doldurur), ardından **Add SSH key** ile kaydedin. CommaView'a dönün ve **Devam**'a dokunun.
     screen: setup-ssh-key
-    clip: setup-key
     pins:
       - target: copy-key
         text: "**Anahtarı kopyala ve GitHub'ı aç**. “SSH anahtarı kopyalandı. GitHub açılıyor…” der."
@@ -117,16 +105,11 @@ steps:
   - id: choose-comma
     title: "comma'nızı seçin"
     body: |
-      CommaView, bu Wi‑Fi ağında zaten CommaView çalıştıran comma'ları listeler; bu yüzden ilk kez kurduğunuz bir comma genellikle henüz orada değildir. **comma'm listede yok**'a dokunun ve IP adresini yazın. Ardından **CommaView'u yükle**'ye dokunun.
+      CommaView, bu Wi‑Fi ağında zaten CommaView çalıştıran comma'ları listeler; bu yüzden ilk kez kurduğunuz bir comma genellikle henüz orada değildir. **comma'm listede yok**'a dokunun ve IP adresini yazın. Ardından **Devam**'a dokunun.
 
       IP'yi comma'da **Ayarlar → Ağ** altında bulursunuz: comma four'da Wi‑Fi düğmesindeki ağ adının altında, comma 3X'te **Gelişmiş** altında.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Zaten CommaView çalıştıran bir comma. Bu telefonda kayıtlı olan **Kayıt yeri: bu telefon** olarak işaretlenir."
-      - text: "**comma'm listede yok**: IP adresini girin."
-      - target: install
-        text: "**CommaView'u yükle**."
+
+      **Mevcut kurulumla eşleştir** · Kurulumdan veya eşleşmiş bir telefondan alınan 12 karakterli daveti kullanın. Davet yoksa SSH kullanın. Daha yeni ve uyumlu sürüm korunur. [Başka bir telefon veya tablet ekleyin](/guides/another-phone)
   - id: safe-install
     title: "Güvenli yüklemeyi başlatın"
     body: |
@@ -174,7 +157,7 @@ fixes:
   - q: "Kurulum comma'mın desteklenmediğini söylüyor"
     a: "comma 3'te kurulum durur ve **CommaView'u bir comma 3X veya comma four'a kurun** önerir. CommaView'un görünümünü ekranına ekleyemediği bir fork'ta kurulum bunu söyler ve hiçbir şeyi değiştirmez. [comma'nızın ve fork'unuzun desteklendiğini kontrol edin](/tr/guides/forks)."
   - q: "Eşleştirme kodu çalışmadı"
-    a: "Eşleştirme kodları tek kullanımlıktır ve çabuk süresi dolar. Yeni bir kod için yükleyiciyi yeniden çalıştırın ve gösterildiği gibi yazdığınızı kontrol edin (kısa çizgi isteğe bağlıdır)."
+    a: "Davet kodunun 12 karakterini de 10 dakika içinde, comma yeniden başlamadan önce girin. Kısa çizgiler isteğe bağlıdır. Yeni bir davet için comma üzerinde SSH ile `/data/commaview/commaviewd phones screen-invite` komutunu çalıştırın."
   - q: "Bağlı ama video yok"
     a: "Kurulum ve eşleştirme tamam; sorun video akışında. comma'nın açık ve sürüşe hazır olduğunu kontrol edin, telefonu aynı ağda tutun ve Live View'u yeniden açın. **Bu comma'ya ulaşılamıyor** diyorsa [comma'nız bulunamıyor](/tr/guides/comma-not-found) sayfasına bakın."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "CommaView tiene dos partes: la app en tu teléfono, tablet o pantalla del coche Android, iPhone o iPad, y su pequeño entorno de ejecución en tu comma. Instala la app y la configuración guiada pone el entorno en tu comma, lo comprueba y lo empareja. Tarda unos minutos, con el coche en P y openpilot desactivado."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "Un comma 3X o comma four"
     text: "Con openpilot o un [fork compatible](/es/guides/forks). El comma 3 no es compatible: su versión de openpilot está congelada y dibuja su pantalla de otra forma, así que CommaView no puede mostrar su superposición. [Por qué el comma 3 no es compatible](/es#faq-comma-3)."
@@ -36,16 +36,10 @@ steps:
 
       Una invitación puede tardar un poco; la página te dice cuándo estás dentro.
 
-      Abre CommaView. Una sola vez te pregunta si quieres **Ayuda a mejorar CommaView**: **Enviar** o **No enviar**. Después te pide iniciar sesión: toca **Iniciar sesión** y usa el correo al que llegó tu invitación. A partir de ahí funciona sin conexión mientras su pase de acceso sea válido.
+      El envío de diagnósticos está activado de forma predeterminada. Puedes desactivarlo. Luego toca **Continuar**. Después te pide iniciar sesión: toca **Iniciar sesión** y usa el correo al que llegó tu invitación. A partir de ahí funciona sin conexión mientras su pase de acceso sea válido.
     tabs:
       - label: "Ayuda a mejorar CommaView"
         body: "Informes de fallos y qué software de conducción usa tu comma, nunca vídeo, viajes, lugares ni nombres. Puedes cambiarlo cuando quieras en Ajustes › **Privacidad y uso compartido**."
-        screen: improve-commaview
-        pins:
-          - target: send
-            text: "**Enviar** informes de fallos para ayudar a corregir problemas."
-          - target: dont-send
-            text: "**No enviar** los deja en el teléfono."
       - label: "Iniciar sesión"
         body: "Durante la beta, CommaView necesita tu cuenta invitada. **Iniciar sesión** abre tu navegador."
         screen: sign-in
@@ -78,11 +72,6 @@ steps:
             text: "**Continuar con la configuración guiada**."
       - label: "Configuración manual"
         body: "Solo si SSH ya funciona desde tu ordenador al comma como usuario `comma`. Elige **Configuración manual**, luego **Continuar con la configuración manual**, y ejecuta el comando desde tu terminal. Cuando el instalador muestre un código de emparejamiento de un solo uso, toca **Ya ejecuté el comando**, introduce la IP de tu comma y el código, y toca **Añadir un comma**. [Configuración manual desde un terminal](#configuración-manual-desde-un-terminal) tiene cada paso."
-        screen: setup-manual-instructions
-        pins:
-          - text: "**Toca para copiar** copia el comando."
-          - target: ran-command
-            text: "**Ya ejecuté el comando**, cuando el instalador muestre su código de emparejamiento."
   - id: ssh-key
     title: "Añade la clave SSH a GitHub"
     body: |
@@ -90,7 +79,6 @@ steps:
 
       En GitHub, pega la clave en el campo **Key**, ponle cualquier título (CommaView rellena uno) y guárdala con **Add SSH key**. Vuelve a CommaView y toca **Continuar**.
     screen: setup-ssh-key
-    clip: setup-key
     pins:
       - target: copy-key
         text: "**Copiar clave y abrir GitHub**. Dice «Clave SSH copiada. Abriendo GitHub…»"
@@ -117,16 +105,11 @@ steps:
   - id: choose-comma
     title: "Elige tu comma"
     body: |
-      CommaView muestra los commas de esta red Wi‑Fi que ya usan CommaView, así que un comma que configuras por primera vez normalmente aún no aparece. Toca **Mi comma no aparece** y escribe su dirección IP. Luego toca **Instalar CommaView**.
+      CommaView muestra los commas de esta red Wi‑Fi que ya usan CommaView, así que un comma que configuras por primera vez normalmente aún no aparece. Toca **Mi comma no aparece** y escribe su dirección IP. Luego toca **Continuar**.
 
       Encontrarás la IP en el comma, en **Ajustes → Red**: bajo el nombre de la red en el botón de Wi‑Fi en un comma four, o en **Avanzado** en un comma 3X.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Un comma que ya usa CommaView. Uno guardado en este teléfono lleva la marca **Guardado en este teléfono**."
-      - text: "**Mi comma no aparece**: introduce su dirección IP."
-      - target: install
-        text: "**Instalar CommaView**."
+
+      **Vincular instalación existente** · Usa la invitación de 12 caracteres de la instalación o de un teléfono vinculado. Sin invitación, usa SSH. Se conserva la versión compatible más reciente. [Añadir otro teléfono o tablet](/guides/another-phone)
   - id: safe-install
     title: "Inicia la instalación segura"
     body: |
@@ -174,7 +157,7 @@ fixes:
   - q: "La configuración dice que mi comma no es compatible"
     a: "En un comma 3, la configuración se detiene y ofrece **Configurar CommaView en un comma 3X o comma four**. En un fork a cuya pantalla CommaView no puede añadir su vista, la configuración lo indica y no cambia nada. [Comprueba que tu comma y tu fork son compatibles](/es/guides/forks)."
   - q: "El código de emparejamiento no funcionó"
-    a: "Los códigos de emparejamiento son de un solo uso y caducan pronto. Vuelve a ejecutar el instalador para obtener uno nuevo y comprueba que lo escribiste tal como aparece (el guion es opcional)."
+    a: "Introduce los 12 caracteres de la invitación en 10 minutos, antes de que se reinicie el comma. Los guiones son opcionales. Para obtener una nueva invitación, ejecuta `/data/commaview/commaviewd phones screen-invite` por SSH en el comma."
   - q: "Conectado, pero sin vídeo"
     a: "La configuración y el emparejamiento están hechos; el problema es la transmisión de vídeo. Comprueba que el comma está encendido y listo para conducir, mantén el teléfono en la misma red y vuelve a abrir Live View. Si dice **No se puede alcanzar este comma**, consulta [No se encuentra tu comma](/es/guides/comma-not-found)."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

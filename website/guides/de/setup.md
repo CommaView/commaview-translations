@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "CommaView besteht aus zwei Teilen: der App auf Ihrem Android-Handy, Tablet oder Infotainment, iPhone oder iPad, und ihrer kleinen Runtime auf Ihrem comma. Installieren Sie die App, dann bringt die geführte Einrichtung in der App die Runtime auf Ihr comma, prüft sie und koppelt es. Das dauert ein paar Minuten, in P und mit deaktiviertem openpilot."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "Ein comma 3X oder comma four"
     text: "Mit openpilot oder einem [unterstützten Fork](/de/guides/forks). Das comma 3 wird nicht unterstützt: Sein openpilot-Release ist upstream eingefroren und zeichnet seinen Bildschirm anders, deshalb kann CommaView seine Einblendungen nicht zeigen. [Warum das comma 3 nicht unterstützt wird](/#faq-comma-3)."
@@ -36,16 +36,10 @@ steps:
 
       Eine Einladung kann etwas dauern; die Seite sagt, wann Sie dabei sind.
 
-      Öffnen Sie CommaView. Es fragt einmal, ob Sie **CommaView verbessern helfen** möchten: **Senden** oder **Nicht senden**. Dann bittet es Sie, sich anzumelden: Tippen Sie auf **Anmelden** und nutzen Sie die E-Mail-Adresse, an die Ihre Einladung ging. Danach funktioniert es offline, solange sein Zugangspass gültig ist.
+      Die Diagnosefreigabe ist standardmäßig aktiviert. Schalten Sie sie bei Bedarf aus und tippen Sie auf **Weiter**. Dann bittet es Sie, sich anzumelden: Tippen Sie auf **Anmelden** und nutzen Sie die E-Mail-Adresse, an die Ihre Einladung ging. Danach funktioniert es offline, solange sein Zugangspass gültig ist.
     tabs:
       - label: "CommaView verbessern helfen"
         body: "Absturzberichte und welche Fahrsoftware Ihr comma nutzt, nie Videos, Fahrten, Orte oder Namen. Sie können es jederzeit unter Einstellungen › **Datenschutz & Teilen** ändern."
-        screen: improve-commaview
-        pins:
-          - target: send
-            text: "**Senden** schickt Absturzberichte, damit Probleme behoben werden können."
-          - target: dont-send
-            text: "**Nicht senden** behält sie auf dem Handy."
       - label: "Anmelden"
         body: "Während der Beta braucht CommaView Ihr eingeladenes Konto. **Anmelden** öffnet Ihren Browser."
         screen: sign-in
@@ -78,11 +72,6 @@ steps:
             text: "**Weiter zur geführten Einrichtung**."
       - label: "Manuelle Einrichtung"
         body: "Nur wenn SSH von Ihrem Computer zum comma als Benutzer `comma` bereits funktioniert. Wählen Sie **Manuelle Einrichtung**, dann **Weiter zur manuellen Einrichtung**, und führen Sie den Befehl in Ihrem Terminal aus. Wenn das Installationsprogramm einen einmaligen Kopplungscode zeigt, tippen Sie auf **Befehl ausgeführt**, geben die IP-Adresse Ihres comma und den Code ein und tippen auf **comma hinzufügen**. [Manuelle Einrichtung im Terminal](#manuelle-einrichtung-im-terminal) beschreibt jeden Schritt."
-        screen: setup-manual-instructions
-        pins:
-          - text: "**Zum Kopieren tippen** kopiert den Befehl."
-          - target: ran-command
-            text: "**Befehl ausgeführt**, sobald das Installationsprogramm seinen Kopplungscode zeigt."
   - id: ssh-key
     title: "SSH-Schlüssel bei GitHub hinzufügen"
     body: |
@@ -90,7 +79,6 @@ steps:
 
       Fügen Sie den Schlüssel bei GitHub in das Feld **Key** ein, geben Sie ihm einen beliebigen Titel (CommaView trägt einen ein) und speichern Sie mit **Add SSH key**. Kehren Sie zu CommaView zurück und tippen Sie auf **Weiter**.
     screen: setup-ssh-key
-    clip: setup-key
     pins:
       - target: copy-key
         text: "**Schlüssel kopieren, GitHub öffnen**. Es meldet „SSH-Schlüssel kopiert. GitHub wird geöffnet…“"
@@ -117,16 +105,11 @@ steps:
   - id: choose-comma
     title: "Ihr comma auswählen"
     body: |
-      CommaView listet die commas in diesem WLAN, auf denen CommaView schon läuft. Ein comma, das Sie zum ersten Mal einrichten, steht deshalb meist noch nicht dort. Tippen Sie auf **Mein comma fehlt** und geben Sie seine IP-Adresse ein. Tippen Sie dann auf **CommaView installieren**.
+      CommaView listet die commas in diesem WLAN, auf denen CommaView schon läuft. Ein comma, das Sie zum ersten Mal einrichten, steht deshalb meist noch nicht dort. Tippen Sie auf **Mein comma fehlt** und geben Sie seine IP-Adresse ein. Tippen Sie dann auf **Weiter**.
 
       Die IP-Adresse finden Sie auf dem comma unter **Einstellungen → Netzwerk**: beim comma four unter dem Netzwerknamen auf der WLAN-Schaltfläche, beim comma 3X unter **Erweitert**.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Ein comma, auf dem CommaView schon läuft. Eines, das auf diesem Handy gespeichert ist, ist mit **Auf diesem Handy gespeichert** markiert."
-      - text: "**Mein comma fehlt**: Geben Sie seine IP-Adresse ein."
-      - target: install
-        text: "**CommaView installieren**."
+
+      **Vorhandene Installation koppeln** · Verwende die 12-stellige Einladung aus der Einrichtung oder von einem gekoppelten Telefon. Ohne Einladung kannst du SSH nutzen. Eine neuere kompatible Runtime bleibt installiert. [Ein weiteres Handy oder Tablet hinzufügen](/guides/another-phone)
   - id: safe-install
     title: "Sichere Installation starten"
     body: |
@@ -174,7 +157,7 @@ fixes:
   - q: "Die Einrichtung meldet, mein comma werde nicht unterstützt"
     a: "Auf einem comma 3 hält die Einrichtung an und bietet **CommaView auf einem comma 3X oder comma four einrichten** an. Auf einem Fork, dessen Bildschirm CommaView seine Ansicht nicht hinzufügen kann, sagt die Einrichtung das und ändert nichts. [Prüfen Sie, ob Ihr comma und Ihr Fork unterstützt werden](/de/guides/forks)."
   - q: "Der Kopplungscode hat nicht funktioniert"
-    a: "Kopplungscodes gelten nur einmal und laufen schnell ab. Starten Sie das Installationsprogramm erneut, um einen neuen Code zu bekommen, und prüfen Sie, ob Sie ihn so eingegeben haben, wie er angezeigt wird (der Bindestrich ist optional)."
+    a: "Geben Sie alle 12 Zeichen der Einladung innerhalb von 10 Minuten und vor dem Neustart des comma ein. Bindestriche sind optional. Für eine neue Einladung führen Sie `/data/commaview/commaviewd phones screen-invite` per SSH auf dem comma aus."
   - q: "Verbunden, aber kein Video"
     a: "Einrichtung und Kopplung sind erledigt; es geht um den Videostream. Prüfen Sie, ob das comma eingeschaltet und bereit für die Fahrt ist, lassen Sie das Handy im selben Netzwerk und öffnen Sie Live View erneut. Steht dort **Dieses comma ist nicht erreichbar**, lesen Sie [Ihr comma wird nicht gefunden](/de/guides/comma-not-found)."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

@@ -40,33 +40,14 @@ steps:
       설정은 휴대폰의 네트워크에서 comma를 찾습니다. 내 comma가 목록에 없으면 **내 comma가 목록에 없음**을 누르고 IP 주소를 입력하세요. comma의 **설정 → 네트워크**에 있습니다. comma four에서는 Wi‑Fi 버튼의 네트워크 이름 아래, comma 3X에서는 **고급 설정** 아래입니다.
 
       comma의 주소는 집 Wi‑Fi, 핫스팟, VPN 등 네트워크마다 다릅니다. 휴대폰이 지금 연결된 네트워크의 주소를 쓰세요.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "설정이 이 네트워크에서 찾은 comma."
-      - text: "**내 comma가 목록에 없음**: 찾지 못했을 때 IP 주소를 입력합니다."
   - id: pair-code
     title: "새 코드로 페어링하기"
     body: |
       페어링 코드는 유효 기간이 짧고 한 번만 쓸 수 있습니다. 거부되면 같은 코드를 다시 입력하지 말고 새 코드를 받으세요. 수동 설치 후에는 설치 프로그램이 보여 주고, comma와 이미 페어링된 휴대폰에서는 **장치 설정 › 다른 휴대폰이나 태블릿 페어링**에서 볼 수 있습니다.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**comma IP 주소**."
-      - target: pair-code
-        text: "**페어링 코드**. 하이픈은 생략해도 됩니다."
   - id: runs
     title: "이미 설치되어 있다면 페어링하기"
     body: |
       다른 휴대폰이나 이전 설정으로 comma에 이미 CommaView가 있다면 다시 설치할 필요가 없습니다. 홈에서 **comma 추가**를 누르고 **주소와 코드 입력**을 누른 다음, comma의 IP와 페어링 코드 또는 초대 코드로 페어링하세요.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "comma의 IP."
-      - target: pair-code
-        text: "**페어링 코드 또는 초대 코드**."
-      - target: pair
-        text: "**comma 페어링**."
   - id: no-video
     title: "설치와 페어링은 됐지만 영상이 없을 때"
     body: |

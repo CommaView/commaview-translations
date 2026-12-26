@@ -40,33 +40,14 @@ steps:
       Kurulum telefonunuzun ağında comma'ları arar. Sizinki listede yoksa **comma'm listede yok**'a dokunun ve IP adresini yazın. comma'nızda bu **Ayarlar → Ağ** altındadır: comma four'da Wi‑Fi düğmesindeki ağ adının altında, comma 3X'te **Gelişmiş** altında.
 
       comma'nın her ağda farklı bir adresi vardır: ev Wi‑Fi'ınız, bir hotspot, bir VPN. Telefonunuzun şu anda bulunduğu ağın adresini kullanın.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Kurulumun bu ağda bulduğu bir comma."
-      - text: "**comma'm listede yok**: bulunamadığında IP adresini yazın."
   - id: pair-code
     title: "Yeni bir kodla eşleştirin"
     body: |
       Eşleştirme kodları kısa ömürlüdür ve bir kez çalışır. Biri reddedilirse yeniden yazmayın: yenisini alın. Manuel yüklemeden sonra yükleyici bir tane gösterir; comma ile zaten eşleştirilmiş bir telefon **Cihaz ayarları › Başka bir telefon veya tablet eşleştir** altında bir tane gösterir.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**comma IP adresi**."
-      - target: pair-code
-        text: "**Eşleştirme kodu**. Kısa çizgi isteğe bağlı."
   - id: runs
     title: "Zaten yüklü mü? Bunun yerine eşleştirin"
     body: |
       comma başka bir telefondan veya önceki bir kurulumdan zaten CommaView çalıştırıyorsa yeniden yüklemeniz gerekmez. Ana sayfa'da **comma ekle**'ye, ardından **Adres ve kod girin**'e dokunun ve comma'nın IP'si ile bir eşleştirme kodu veya davetle eşleştirin.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "comma'nın IP'si."
-      - target: pair-code
-        text: "**Eşleştirme kodu veya davet**."
-      - target: pair
-        text: "**comma eşleştir**."
   - id: no-video
     title: "Yüklendi ve eşleştirildi ama video yok"
     body: |

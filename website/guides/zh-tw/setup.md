@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "CommaView 有兩個部分：您的 Android 手機、平板或車機，或 iPhone、iPad 上的 App，以及 comma 上的小型執行環境。先安裝 App，再由 App 中的引導設定把執行環境裝到 comma 上、加以檢查並完成配對。整個過程只要幾分鐘，請在車輛打入 P 檔、openpilot 未啟用時進行。"
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "一台 comma 3X 或 comma four"
     text: "執行 openpilot 或[支援的分支版本](/zh-tw/guides/forks)。不支援 comma 3：它的 openpilot 版本已在上游凍結，畫面的繪製方式也不同，因此 CommaView 無法顯示它的疊加圖層。[為什麼不支援 comma 3](/#faq-comma-3)。"
@@ -36,16 +36,10 @@ steps:
 
       邀請可能需要一點時間才會送達；您加入後，頁面會顯示出來。
 
-      開啟 CommaView。它會詢問一次是否要 **協助改善 CommaView**：選擇 **傳送** 或 **不傳送**。接著它會請您登入：輕觸 **登入**，並使用收到邀請的電子郵件地址。之後只要存取通行證有效，它就能離線使用。
+      診斷資訊分享預設為開啟。您可以將其關閉，然後輕觸 **繼續**。 接著它會請您登入：輕觸 **登入**，並使用收到邀請的電子郵件地址。之後只要存取通行證有效，它就能離線使用。
     tabs:
       - label: "協助改善 CommaView"
         body: "當機回報，以及您的 comma 執行的駕駛軟體，絕不包含影片、行程、地點或名稱。您隨時可以在設定 › **隱私權與分享** 中變更。"
-        screen: improve-commaview
-        pins:
-          - target: send
-            text: "**傳送** 當機回報，協助修正問題。"
-          - target: dont-send
-            text: "**不傳送** 則讓回報留在手機上。"
       - label: "登入"
         body: "Beta 期間，CommaView 需要您受邀的帳號。**登入** 會開啟您的瀏覽器。"
         screen: sign-in
@@ -78,11 +72,6 @@ steps:
             text: "**繼續進行引導設定**。"
       - label: "手動設定"
         body: "只適用於您的電腦已經能以使用者 `comma` 透過 SSH 連上 comma 的情況。選擇 **手動設定**，再輕觸 **繼續進行手動設定**，然後在終端機執行指令。安裝程式顯示一次性配對碼後，輕觸 **我已執行指令**，輸入 comma 的 IP 和配對碼，再輕觸 **新增 comma**。[從終端機手動設定](#從終端機手動設定) 列出了每個步驟。"
-        screen: setup-manual-instructions
-        pins:
-          - text: "**輕觸即可複製** 會複製指令。"
-          - target: ran-command
-            text: "安裝程式顯示配對碼後，輕觸 **我已執行指令**。"
   - id: ssh-key
     title: "把 SSH 金鑰加入 GitHub"
     body: |
@@ -90,7 +79,6 @@ steps:
 
       在 GitHub 上，把金鑰貼到 **Key** 欄位，標題隨意命名（CommaView 會先填好一個），然後按 **Add SSH key** 儲存。回到 CommaView，輕觸 **繼續**。
     screen: setup-ssh-key
-    clip: setup-key
     pins:
       - target: copy-key
         text: "**複製金鑰並開啟 GitHub**。畫面會顯示「已複製 SSH 金鑰。正在開啟 GitHub…」"
@@ -117,16 +105,11 @@ steps:
   - id: choose-comma
     title: "選擇您的 comma"
     body: |
-      CommaView 會列出這個 Wi‑Fi 網路上已經執行 CommaView 的 comma，所以第一次設定的 comma 通常還不會出現。輕觸 **清單中沒有我的 comma**，輸入它的 IP 位址，然後輕觸 **安裝 CommaView**。
+      CommaView 會列出這個 Wi‑Fi 網路上已經執行 CommaView 的 comma，所以第一次設定的 comma 通常還不會出現。輕觸 **清單中沒有我的 comma**，輸入它的 IP 位址，然後輕觸 **繼續**。
 
       IP 位址可以在 comma 的 **設定 → 網路** 中找到：comma four 上在 Wi‑Fi 按鈕的網路名稱底下，comma 3X 上則在 **進階** 中。
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "已經執行 CommaView 的 comma。儲存在這支手機上的會標示 **已儲存在這支手機上**。"
-      - text: "**清單中沒有我的 comma**：輸入它的 IP 位址。"
-      - target: install
-        text: "**安裝 CommaView**。"
+
+      **配對已安裝的系統** · 使用安裝時或已配對手機提供的 12 碼邀請碼。沒有邀請碼時可使用 SSH。將保留已安裝的相容新版本。 [新增另一支手機或平板](/guides/another-phone)
   - id: safe-install
     title: "開始安全安裝"
     body: |
@@ -174,7 +157,7 @@ fixes:
   - q: "設定顯示我的 comma 不受支援"
     a: "在 comma 3 上，設定會停止，並提供 **在 comma 3X 或 comma four 上設定 CommaView**。如果分支版本的畫面無法加入 CommaView 的畫面，設定會如實告知，而且不會變更任何東西。[檢查您的 comma 和分支版本是否受支援](/zh-tw/guides/forks)。"
   - q: "配對碼沒有用"
-    a: "配對碼只能使用一次，而且很快就會過期。請重新執行安裝程式取得新的配對碼，並確認輸入的內容與顯示的一致（連字號可省略）。"
+    a: "請在 10 分鐘內、comma 重新啟動前輸入邀請碼的全部 12 個字元。可以省略連字號。若要取得新的邀請碼，請透過 SSH 在 comma 上執行 `/data/commaview/commaviewd phones screen-invite`。"
   - q: "已連線，但沒有影像"
     a: "設定和配對都已完成，問題出在影像串流。請確認 comma 已開機並可以上路，讓手機留在同一個網路中，然後重新開啟 Live View。如果顯示 **連不到這台 comma**，請看 [CommaView 找不到您的 comma](/zh-tw/guides/comma-not-found)。"
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

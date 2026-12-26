@@ -40,33 +40,14 @@ steps:
       Setup looks for commas on your phone’s network. If yours isn’t listed, tap **My comma is not listed** and type its IP address. On your comma, it’s under **Settings → Network**: under the network’s name on the Wi‑Fi button on a comma four, or under **Advanced** on a comma 3X.
 
       The comma has a different address on each network: your home Wi‑Fi, a hotspot, a VPN. Use the one for the network your phone is on now.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "A comma setup found on this network."
-      - text: "**My comma is not listed**: type the IP address when it isn’t found."
   - id: pair-code
     title: "Pair with a fresh code"
     body: |
-      Pair codes are short-lived and work once. If one is refused, don’t type it again: get a fresh one. After a manual install, the installer shows one; a phone already paired with the comma shows one under **Device settings › Pair another phone or tablet**.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**Comma IP address**."
-      - target: pair-code
-        text: "**Pair code**. Hyphen optional."
+      Check the IP and all 12 characters of the invitation. Hyphens are optional. After a manual install, use the invitation within 10 minutes and before restarting. To replace it, run `/data/commaview/commaviewd phones screen-invite` over SSH on the comma. For a phone invitation, use **Show invitation** on the paired phone.
   - id: runs
     title: "Already installed? Pair instead"
     body: |
-      If the comma already runs CommaView, from another phone or an earlier setup, you don’t need to install again. On Home, tap **Add a comma**, then **Enter address and code**, and pair with the comma’s IP and a pair code or an invitation.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "The comma’s IP."
-      - target: pair-code
-        text: "**Pair code or invitation**."
-      - target: pair
-        text: "**Pair comma**."
+      If the comma already runs CommaView, from another phone or an earlier setup, you don’t need to install again. On Home, tap **Add a comma**, then **Enter address and code**, and pair with the comma’s IP and a fresh 12-character invitation.
   - id: no-video
     title: "Installed and paired, but no video"
     body: |

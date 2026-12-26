@@ -40,33 +40,14 @@ steps:
       セットアップはスマートフォンのネットワーク上で comma を探します。自分の comma が表示されない場合は、**自分の comma が表示されない** をタップして IP アドレスを入力します。IP は comma の **設定 → ネットワーク** にあります。comma four では Wi‑Fi ボタンのネットワーク名の下、comma 3X では **詳細設定** の下です。
 
       comma のアドレスは、自宅の Wi‑Fi、テザリング、VPN など、ネットワークごとに異なります。スマートフォンがいまつながっているネットワークのアドレスを使ってください。
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "このネットワーク上でセットアップが見つけた comma。"
-      - text: "**自分の comma が表示されない**：見つからないときに IP アドレスを入力します。"
   - id: pair-code
     title: "新しいコードでペアリングする"
     body: |
       ペアリングコードは短時間だけ有効で、1 回しか使えません。拒否されたら同じコードを入力し直さず、新しいコードを取得してください。手動インストールの後はインストーラーが表示します。comma とペアリング済みのスマートフォンでは **デバイス設定 › 別のスマートフォンやタブレットをペアリング** に表示されます。
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**comma の IP アドレス**。"
-      - target: pair-code
-        text: "**ペアリングコード**。ハイフンは省略できます。"
   - id: runs
     title: "インストール済みなら、ペアリングする"
     body: |
       別のスマートフォンや以前のセットアップで、comma にすでに CommaView が入っている場合は、インストールし直す必要はありません。ホームで **comma を追加** をタップし、**アドレスとコードを入力** をタップして、comma の IP とペアリングコードか招待でペアリングします。
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "comma の IP。"
-      - target: pair-code
-        text: "**ペアリングコードまたは招待**。"
-      - target: pair
-        text: "**comma をペアリング**。"
   - id: no-video
     title: "インストールもペアリングも済んだのに映像が出ない"
     body: |

@@ -40,33 +40,14 @@ steps:
       設定會在您手機所在的網路上尋找 comma。如果清單中沒有您的那一台，請輕觸 **清單中沒有我的 comma**，輸入它的 IP 位址。在您的 comma 上，它位於 **設定 → 網路**：comma four 上在 Wi‑Fi 按鈕的網路名稱底下，comma 3X 上在 **進階** 中。
 
       comma 在每個網路上的位址都不同：家裡的 Wi‑Fi、熱點、VPN。請使用手機目前所在網路上的那個位址。
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "設定在這個網路上找到的 comma。"
-      - text: "**清單中沒有我的 comma**：找不到時輸入 IP 位址。"
   - id: pair-code
     title: "用新的配對碼配對"
     body: |
       配對碼的有效時間很短，而且只能使用一次。如果被拒絕，不要再輸入同一組：請取得新的。手動安裝後，安裝程式會顯示一組；已經和 comma 配對的手機也可以在 **裝置設定 › 配對另一支手機或平板** 底下顯示一組。
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**comma IP 位址**。"
-      - target: pair-code
-        text: "**配對碼**。連字號可省略。"
   - id: runs
     title: "已經安裝過了？直接配對"
     body: |
       如果 comma 已經在執行 CommaView（來自另一支手機或之前的設定），就不需要重新安裝。在首頁輕觸 **新增 comma**，再輕觸 **輸入位址與配對碼**，用 comma 的 IP 和配對碼或邀請碼配對。
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "comma 的 IP。"
-      - target: pair-code
-        text: "**配對碼或邀請碼**。"
-      - target: pair
-        text: "**配對 comma**。"
   - id: no-video
     title: "已安裝並配對，但沒有影像"
     body: |

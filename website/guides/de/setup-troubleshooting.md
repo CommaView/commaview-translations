@@ -40,33 +40,14 @@ steps:
       Die Einrichtung sucht commas im Netz Ihres Handys. Steht Ihres nicht in der Liste, tippen Sie auf **Mein comma fehlt** und geben Sie seine IP-Adresse ein. Auf Ihrem comma steht sie unter **Einstellungen → Netzwerk**: beim comma four unter dem Netzwerknamen auf der WLAN-Schaltfläche, beim comma 3X unter **Erweitert**.
 
       Das comma hat in jedem Netz eine andere Adresse: in Ihrem WLAN zu Hause, in einem Hotspot, in einem VPN. Nutzen Sie die Adresse für das Netz, in dem Ihr Handy gerade ist.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Ein comma, das die Einrichtung in diesem Netz gefunden hat."
-      - text: "**Mein comma fehlt**: Geben Sie die IP-Adresse ein, wenn es nicht gefunden wird."
   - id: pair-code
     title: "Mit einem neuen Code koppeln"
     body: |
       Kopplungscodes sind kurzlebig und gelten nur einmal. Wird einer abgelehnt, geben Sie ihn nicht erneut ein: Holen Sie einen neuen. Nach einer manuellen Installation zeigt das Installationsprogramm einen; ein Handy, das schon mit dem comma gekoppelt ist, zeigt einen unter **Einstellungen des Geräts › Weiteres Handy oder Tablet koppeln**.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**IP-Adresse des comma**."
-      - target: pair-code
-        text: "**Kopplungscode**. Bindestrich optional."
   - id: runs
     title: "Schon installiert? Dann koppeln"
     body: |
       Läuft CommaView schon auf dem comma, von einem anderen Handy oder einer früheren Einrichtung, müssen Sie nicht neu installieren. Tippen Sie auf der Startseite auf **comma hinzufügen**, dann auf **Adresse und Code eingeben**, und koppeln Sie mit der IP-Adresse des comma und einem Kopplungscode oder einer Einladung.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "Die IP-Adresse des comma."
-      - target: pair-code
-        text: "**Kopplungscode oder Einladung**."
-      - target: pair
-        text: "**comma koppeln**."
   - id: no-video
     title: "Installiert und gekoppelt, aber kein Video"
     body: |
