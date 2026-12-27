@@ -168,7 +168,7 @@ related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
 
 仅适用于您的电脑已经能以用户 `comma` 通过 SSH 连接 comma 的情况。
 
-1. 在 CommaView 中选择 **手动设置**，再点按 **继续手动设置**。应用会在 **从您的终端安装** 页面显示适用于其运行环境的命令，可直接复制（**轻点即可复制**）。请复制手机上显示的完整命令，包括其中的 `--tag` 和版本号（如有）。下方示例始终安装最新的公开版本。
+1. 在 CommaView 中选择 **手动设置**，再点按 **继续手动设置**。应用会在 **从您的终端安装** 页面显示适用于其运行环境的命令，可直接复制（**轻点即可复制**）。请复制手机上显示的完整命令，包括其中的 `--tag` 和版本号（如有）。下方示例请求的是当前公开版应用对应的运行环境。
 
    ```
    curl -fsSL https://commaview.com/commaviewd/install.sh \

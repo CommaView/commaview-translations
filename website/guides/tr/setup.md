@@ -168,7 +168,7 @@ related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
 
 Yalnızca bilgisayarınızdan comma'ya `comma` kullanıcısıyla SSH zaten çalışıyorsa.
 
-1. CommaView'da **Manuel kurulum**'u, ardından **Manuel kuruluma devam et**'i seçin. Uygulama, çalışma ortamının komutunu **Terminalinizden yükleyin** ekranında kopyalanmaya hazır gösterir (**Kopyalamak için dokunun**). Komutu telefonunuzdan kopyalayın. Varsa `--tag` ve sürüm numarasını da ekleyin. Aşağıdaki örnek her zaman herkese açık en son sürümü yükler.
+1. CommaView'da **Manuel kurulum**'u, ardından **Manuel kuruluma devam et**'i seçin. Uygulama, çalışma ortamının komutunu **Terminalinizden yükleyin** ekranında kopyalanmaya hazır gösterir (**Kopyalamak için dokunun**). Komutu telefonunuzdan kopyalayın. Varsa `--tag` ve sürüm numarasını da ekleyin. Aşağıdaki örnek, uygulamanın herkese açık güncel sürümüne uygun çalışma ortamını ister.
 
    ```
    curl -fsSL https://commaview.com/commaviewd/install.sh \

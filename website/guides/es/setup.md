@@ -168,7 +168,7 @@ related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
 
 Solo si SSH ya funciona desde tu ordenador al comma como usuario `comma`.
 
-1. En CommaView elige **Configuración manual** y luego **Continuar con la configuración manual**. La app muestra el comando para su entorno de ejecución en **Instalar desde tu terminal**, listo para copiar (**Toca para copiar**). Copia el comando del teléfono, incluidos `--tag` y el número de versión si aparecen. El ejemplo siguiente siempre instala la versión pública actual.
+1. En CommaView elige **Configuración manual** y luego **Continuar con la configuración manual**. La app muestra el comando para su entorno de ejecución en **Instalar desde tu terminal**, listo para copiar (**Toca para copiar**). Copia el comando del teléfono, incluidos `--tag` y el número de versión si aparecen. El ejemplo solicita el entorno de ejecución de la versión pública actual de la aplicación.
 
    ```
    curl -fsSL https://commaview.com/commaviewd/install.sh \

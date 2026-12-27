@@ -166,7 +166,7 @@ related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
 
 Only if SSH already works from your computer to the comma as user `comma`.
 
-1. In CommaView choose **Manual setup**, then **Continue to manual setup**. On **Install from your terminal**, choose **Tap to copy**. Use the full command from your phone, including any `--tag` and version number. The example below always installs the current public release.
+1. In CommaView choose **Manual setup**, then **Continue to manual setup**. On **Install from your terminal**, choose **Tap to copy**. Use the full command from your phone, including any `--tag` and version number. The example below requests the runtime for the current public app release.
 
    ```
    curl -fsSL https://commaview.com/commaviewd/install.sh \
