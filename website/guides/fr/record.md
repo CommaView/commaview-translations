@@ -21,6 +21,7 @@ steps:
     title: "Régler le début et la fin"
     body: "Aucun moment ? Allez à la scène et touchez **Nouvel extrait à …**. Faites glisser les poignées aux deux extrémités de la sélection. Pour inclure le HUD, limitez l’extrait à 10 minutes."
     note: "Touchez **Exporter**. **Image** → Avec le HUD / Vidéo route seule\n\n**Fichiers** → Un fichier par extrait / Tous en un fichier\n\nJoints avec le HUD, les extraits peuvent venir d'au plus 12 minutes du trajet. Exportez un fichier par extrait, ou choisissez la vidéo route seule."
+    warn: "Un extrait avec HUD peut montrer l’habitacle. Si **Caméra conducteur** apparaît, cette option reprend le réglage de Live View. Désactivez-la avant l’export pour exclure l’habitacle."
   - id: watch
     title: "Extraits"
     body: "Une fois l’export terminé, ouvrez **Trajets › Extraits** et touchez la vidéo. [Partager l’extrait](/fr/guides/export-share#step-actions)"

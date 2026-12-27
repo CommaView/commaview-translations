@@ -50,7 +50,7 @@ steps:
       - target: open-in
         text: "**Başka bir uygulamada aç**."
     note: "Paylaşım sayfası gösterilmiyor: Android'e veya iOS'e aittir ve her telefonda farklı görünür."
-    warn: "Bir video yoldan fazlasını gösterebilir: nerede ve ne zaman sürdüğünüzü, plakaları, yüzleri ve yerleri, Sürücü kamerası açıkken yapılan bir canlı kopyada sürücü kamerasını. Paylaşmadan önce kontrol edin."
+    warn: "HUD içeren bir klip aracın içini gösterebilir. **Sürücü kamerası** seçeneği Live View ayarını kullanır. Araç içini göstermemek için dışa aktarmadan önce bu seçeneği kapatın. Bir video yoldan fazlasını gösterebilir: nerede ve ne zaman sürdüğünüzü, plakaları, yüzleri ve yerleri, Sürücü kamerası açıkken yapılan bir canlı kopyada sürücü kamerasını. Paylaşmadan önce kontrol edin."
   - id: export
     title: "Tüm bir sürüşü dışa aktarın"
     body: |

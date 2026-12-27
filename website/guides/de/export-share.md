@@ -50,7 +50,7 @@ steps:
       - target: open-in
         text: "**In anderer App öffnen**."
     note: "Das Teilen-Menü ist nicht abgebildet: Es gehört zu Android oder iOS und sieht auf jedem Handy anders aus."
-    warn: "Ein Video kann mehr zeigen als die Straße: wo und wann Sie gefahren sind, Kennzeichen, Gesichter und Orte, und die Fahrerkamera in einer Live-Kopie, die mit eingeschalteter „Fahrercam“ entstand. Prüfen Sie es, bevor Sie es teilen."
+    warn: "Ein HUD-Clip kann den Innenraum zeigen. **Fahrerkamera** übernimmt die Einstellung aus Live View. Schalten Sie sie vor dem Export aus, um den Innenraum auszublenden. Ein Video kann mehr zeigen als die Straße: wo und wann Sie gefahren sind, Kennzeichen, Gesichter und Orte, und die Fahrerkamera in einer Live-Kopie, die mit eingeschalteter „Fahrercam“ entstand. Prüfen Sie es, bevor Sie es teilen."
   - id: export
     title: "Eine ganze Fahrt exportieren"
     body: |

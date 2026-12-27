@@ -50,7 +50,7 @@ steps:
       - target: open-in
         text: "**Ouvrir dans une autre application**."
     note: "Le menu de partage n'est pas illustré : il vient d'Android ou d'iOS, et diffère d'un téléphone à l'autre."
-    warn: "Une vidéo peut montrer plus que la route : où et quand vous avez roulé, des plaques d'immatriculation, des visages et des lieux, et la caméra conducteur dans une copie en direct faite avec Caméra cond. activé. Vérifiez-la avant de la partager."
+    warn: "Un extrait avec HUD peut montrer l’habitacle. Si **Caméra conducteur** apparaît, cette option reprend le réglage de Live View. Désactivez-la avant l’export pour exclure l’habitacle. Une vidéo peut montrer plus que la route : où et quand vous avez roulé, des plaques d'immatriculation, des visages et des lieux, et la caméra conducteur dans une copie en direct faite avec Caméra cond. activé. Vérifiez-la avant de la partager."
   - id: export
     title: "Exporter un trajet complet"
     body: |

@@ -21,6 +21,7 @@ steps:
     title: "Anfang und Ende festlegen"
     body: "Kein Moment? Gehen Sie zur Szene und tippen Sie auf **Neuer Clip bei …**. Ziehen Sie die Griffe an beiden Enden der Auswahl. Für das HUD sind höchstens 10 Minuten möglich."
     note: "Tippen Sie auf **Exportieren**. **Bild** → Mit HUD / Nur Straßenvideo\n\n**Dateien** → Eine Datei pro Clip / Alle in einer Datei\n\nMit HUD zusammengefügte Clips dürfen aus höchstens 12 Minuten der Fahrt stammen. Exportieren Sie eine Datei pro Clip oder wählen Sie nur das Straßenvideo."
+    warn: "Ein HUD-Clip kann den Innenraum zeigen. **Fahrerkamera** übernimmt die Einstellung aus Live View. Schalten Sie sie vor dem Export aus, um den Innenraum auszublenden."
   - id: watch
     title: "Clips"
     body: "Öffnen Sie danach **Fahrten › Clips** und tippen Sie auf das Video. [Clip teilen](/de/guides/export-share#step-actions)"

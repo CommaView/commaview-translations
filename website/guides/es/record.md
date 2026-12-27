@@ -21,6 +21,7 @@ steps:
     title: "Ajustar el inicio y el final"
     body: "¿No hay momentos? Ve a la escena y toca **Nuevo clip en …**. Arrastra los controles de ambos extremos de la selección. Para incluir el HUD, elige como máximo 10 minutos."
     note: "Toca **Exportar**. **Imagen** → Con el HUD / Solo vídeo de carretera\n\n**Archivos** → Un archivo por clip / Todos en un archivo\n\nUnidos con el HUD, los clips pueden venir de 12 minutos del viaje como máximo. Expórtalos en un archivo por clip o elige solo vídeo de carretera."
+    warn: "Un clip con HUD puede mostrar el interior del coche. Si aparece **Cámara del conductor**, hereda el ajuste de Live View. Desactívala antes de exportar para excluir el interior."
   - id: watch
     title: "Clips"
     body: "Al terminar, abre **Viajes › Clips** y toca el vídeo. [Compartir el clip](/es/guides/export-share#step-actions)"

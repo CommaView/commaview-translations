@@ -50,7 +50,7 @@ steps:
       - target: open-in
         text: "**Abrir em outro app**."
     note: "O menu de compartilhamento não aparece na imagem: ele é do Android ou do iOS e muda de celular para celular."
-    warn: "Um vídeo pode mostrar mais que a via: onde e quando você dirigiu, placas, rostos e lugares, e a câmera do motorista em uma cópia ao vivo feita com Câm. int. ativada. Confira antes de compartilhar."
+    warn: "Um clipe com HUD pode mostrar o interior do carro. Se aparecer, **Câmera do motorista** usa a configuração da Live View. Desative-a antes de exportar para excluir o interior. Um vídeo pode mostrar mais que a via: onde e quando você dirigiu, placas, rostos e lugares, e a câmera do motorista em uma cópia ao vivo feita com Câm. int. ativada. Confira antes de compartilhar."
   - id: export
     title: "Exporte uma viagem inteira"
     body: |

@@ -21,6 +21,7 @@ steps:
     title: "Başlangıcı ve sonu ayarlayın"
     body: "Kayıtlı an yoksa sahneye gidip **… konumunda yeni klip** düğmesine dokunun. Seçimin iki ucundaki tutamaçları sürükleyin. HUD için en fazla 10 dakika seçin."
     note: "**Dışa aktar** düğmesine dokunun. **Görüntü** → HUD ile / Yalnızca yol videosu\n\n**Dosyalar** → Klip başına bir dosya / Tek dosya hâlinde\n\nHUD ile tek dosyada birleştirilen klipler sürüşün en fazla 12 dakikalık kısmından gelebilir. Klip başına bir dosya olarak dışa aktarın veya yalnızca yol videosunu seçin."
+    warn: "HUD içeren bir klip aracın içini gösterebilir. **Sürücü kamerası** seçeneği Live View ayarını kullanır. Araç içini göstermemek için dışa aktarmadan önce bu seçeneği kapatın."
   - id: watch
     title: "Klipler"
     body: "İşlem bitince **Sürüşler › Klipler** bölümünü açıp videoya dokunun. [Klibi paylaşın](/tr/guides/export-share#step-actions)"

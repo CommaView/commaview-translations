@@ -50,7 +50,7 @@ steps:
       - target: open-in
         text: "**Open in another app**."
     note: "The share sheet isn’t pictured: it’s Android’s or iOS’s, and looks different on each phone."
-    warn: "A video can show more than the road: where and when you drove, number plates, faces and places, and the driver camera in a live copy made with Driver cam on. Check it before you share it."
+    warn: "A HUD clip can include cabin video. If **Driver camera** appears, it starts with your Live View setting. Turn it off before exporting to keep the cabin out. A video can show more than the road: where and when you drove, number plates, faces and places, and the driver camera in a live copy made with Driver cam on. Check it before you share it."
   - id: export
     title: "Export a whole drive"
     body: |
