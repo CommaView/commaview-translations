@@ -5,9 +5,8 @@ topic: troubleshooting
 order: 3
 kind: walkthrough
 lede: "支援資料包是一個小小的 zip 檔，內容是 CommaView App 在您手機上看到的情況，以及它的執行環境在您 comma 上看到的情況。有了它，我們不必坐進您的車也能找出問題。它只有記錄：沒有影片，也沒有位置。"
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "診斷資料已開啟"
     text: "**在這支手機上保存診斷資料** 預設為開啟，除非有人把它關掉。請在問題再次發生之前確認一下。"
@@ -19,7 +18,7 @@ howItWorks:
   - title: "您的手機"
     text: "保留最近 10 段行程的記錄和計數器。"
   - title: "您的 comma"
-    text: "在您輕觸「傳送」時加入它執行環境的記錄，並移除位置、VIN、各種 ID、Wi‑Fi 名稱和權杖。"
+    text: "在您輕觸「傳送」時加入它執行環境的記錄，並移除位置、VIN、Wi‑Fi 名稱和權杖。"
     edge: "輕觸「傳送」時"
   - title: "CommaView 團隊"
     text: "在私人儲存空間中查看，並以電子郵件回覆。"
@@ -40,18 +39,18 @@ steps:
     pins:
       - target: keep-diagnostics
         text: "**在這支手機上保存診斷資料**。"
-    note: "診斷資料會一直留在這支手機上，直到您傳送回報：它們絕不會自動上傳。"
+    note: "記錄會保存在手機上，App 不會自動上傳支援資料包。用來傳送當機回報的[診斷資訊分享](/zh-tw/guides/setup#step-get-the-app)是獨立的設定。"
   - id: happen-again
     title: "在停車時重現問題"
     body: |
-      像平常一樣連上您的 comma：手機連上 comma 的 Wi‑Fi 或熱點，首頁顯示您的 comma **已連線**。重複出問題的操作；例如開啟 Live View，切換到有問題的行車畫面，並停留 10 到 20 秒。大概記下發生的時間和您做了什麼。螢幕錄影也很有幫助。
+      [選擇網路](/zh-tw/guides/connect-in-the-car#step-network)，確認首頁顯示您的 comma **已連線**。重複出問題的操作；例如開啟 Live View，切換到有問題的行車畫面，並停留 10 到 20 秒。大概記下發生的時間和您做了什麼。螢幕錄影也很有幫助。
     warn: "請在打入 P 檔時重現問題。如果它只在路上發生，就讓它發生，停好車後再傳送回報：記錄會等著您。開車時絕對不要操作 App。"
   - id: open-send
     title: "開啟「傳送給 CommaView」"
     body: |
       在 **支援與診斷** 中輕觸 **回報問題或提供建議**。
 
-      也可以從問題本身開始：App 顯示失敗的地方，輕觸它的 **回報**；如果是某段錄影，在它的 **錄影動作** 中選擇 **傳送給…** › **CommaView**。它們都會開啟同一個面板，並預先填好相關內容。
+      也可以從問題本身開始：App 顯示失敗的地方，輕觸它的 **回報**；如果是某段錄影，在它的 [錄影動作](/zh-tw/guides/export-share#step-actions) 中選擇 **傳送給…** › **CommaView**。它們都會開啟同一個面板，並預先填好相關內容。
     screen: support-diagnostics
     pins:
       - target: report
@@ -81,15 +80,15 @@ steps:
   - id: afterwards
     title: "閱讀我們的回覆"
     body: |
-      我們回覆時，回覆會以電子郵件寄出，也會和您的回報一起出現在 my.commaview.com 的 [Your feedback](https://my.commaview.com/feedback) 中。在我們結案之前，請在那裡回覆我們；結案後 30 天內您還可以重新開啟。**支援與診斷** 中的 **您的請求** 也會列出它們。
+      以下僅適用於從 App 直接傳送的回報。我們回覆時，回覆會以電子郵件寄出，也會和您的回報一起出現在 my.commaview.com 的 [Your feedback](https://my.commaview.com/feedback) 中。在我們結案之前，請在那裡回覆我們；結案後 30 天內您還可以重新開啟。**支援與診斷** 中的 **您的請求** 也會列出它們。
     screen: support-diagnostics
     pins:
       - target: your-requests
         text: "**您的請求**：回覆以及您和 CommaView 的對話。"
-check: "面板關閉時顯示「正在傳送。它會在背景進行，並等待連線。」，傳送完成後，回報會出現在 **您的請求** 底下。"
+check: "從 App 直接透過網際網路傳送成功後，回報會出現在 **您的請求** 中。儲存 ZIP 檔案時，手機會開啟分享選單。"
 fixes:
   - q: "資料包裡沒有 comma 的記錄"
-    a: "您輕觸「傳送」時 App 連不到您的 comma，或 **附件** 底下它那一列是關閉的。開啟「傳送給 CommaView」之前，請確認首頁顯示您的 comma **已連線**，並讓 comma 那一列保持開啟。如果 App 要求您重新配對 comma，請先配對，再傳送一次。"
+    a: "您輕觸「傳送」時 App 連不到您的 comma，或 **附件** 底下它那一列是關閉的。開啟「傳送給 CommaView」之前，[請確認](/zh-tw/guides/comma-not-found#step-home)首頁顯示您的 comma **已連線**，並讓 comma 那一列保持開啟。如果 App 要求您重新配對 comma，[請先配對](/zh-tw/guides/comma-not-found#step-pair)，再傳送一次。"
   - q: "「傳送」按鈕顯示 **登入以傳送**"
     a: "您已登出。輕觸它，用您的 Beta 帳號登入，或使用 **儲存為檔案**。"
   - q: "「附件超過一份回報可攜帶的 25 MB。請關閉其中一項，或使用『儲存為檔案』。」"

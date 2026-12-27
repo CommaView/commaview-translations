@@ -4,9 +4,9 @@ description: "Was die Meldungen der CommaView-Einrichtung bedeuten, in der Reihe
 topic: troubleshooting
 order: 1
 kind: fixes
-lede: "Die Einrichtung geht der Reihe nach vor: Sie meldet sich per SSH auf Ihrem comma an, installiert die Runtime von CommaView und koppelt dann Ihr Handy damit. Hält sie an, sagt ihre Meldung, welcher Teil gescheitert ist. Beheben Sie zuerst diesen Teil. Dass SSH funktioniert, beweist nur den ersten: Ein Kopplungscode kann nicht funktionieren, solange die Runtime nie gestartet ist."
+lede: "Suchen Sie die angezeigte Meldung. Eine geführte Neuinstallation nutzt SSH. Läuft CommaView schon auf dem comma, können Sie Ihr Handy mit einer Einladung ohne SSH koppeln."
 parked: true
-updated: 2026-12-18
+updated: 2026-12-26
 needs:
   - title: "In P"
     text: "Das Auto in P mit deaktiviertem openpilot, und eingeschaltet: Ohne Dauerstrom-Kabel schaltet sich mit dem Auto auch das comma aus."
@@ -18,68 +18,37 @@ steps:
     body: |
       Scheitert die Installation, sagt die Einrichtung, was schiefging, ob Ihr comma auf den alten Stand zurückgesetzt wurde und was zu tun ist. Suchen Sie diesen Satz unten unter [Wenn es nicht funktioniert](#fixes).
 
-      **Details kopieren** kopiert den Bericht, den der Support liest: die Version der App, das Release, die letzte Phase des Installationsprogramms und seine ganze Ausgabe. Fügen Sie ihn in eine E-Mail an support@commaview.com ein, wenn die Meldung das sagt.
+      **Details kopieren** kopiert den Bericht, den der Support liest: die Version der App, das Release, die letzte Phase des Installationsprogramms und seine ganze Ausgabe. Fügen Sie ihn in eine E-Mail an support@commaview.com ein, wenn die Meldung das sagt. Der Installationsbericht ist vom Supportpaket getrennt.
     tabs:
       - label: "Die Installation ist gescheitert"
         body: "Die Einrichtung sagt, was gescheitert ist, und bietet **Details kopieren** an."
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**Details kopieren**."
-          - target: install
-            text: "**CommaView installieren** versucht es erneut, sobald Sie die Ursache behoben haben."
       - label: "SSH ist gescheitert"
         body: "Bevor etwas installiert wird, sagt die Einrichtung, warum sie nicht auf das comma kam, etwa **SSH-Anmeldung fehlgeschlagen**, und was zu prüfen ist."
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "Was schiefging und was zu prüfen ist."
   - id: address
     title: "Die Adresse des comma prüfen"
     body: |
-      Die Einrichtung sucht commas im Netz Ihres Handys. Steht Ihres nicht in der Liste, tippen Sie auf **Mein comma fehlt** und geben Sie seine IP-Adresse ein. Auf Ihrem comma steht sie unter **Einstellungen → Netzwerk**: beim comma four unter dem Netzwerknamen auf der WLAN-Schaltfläche, beim comma 3X unter **Erweitert**.
-
-      Das comma hat in jedem Netz eine andere Adresse: in Ihrem WLAN zu Hause, in einem Hotspot, in einem VPN. Nutzen Sie die Adresse für das Netz, in dem Ihr Handy gerade ist.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Ein comma, das die Einrichtung in diesem Netz gefunden hat."
-      - text: "**Mein comma fehlt**: Geben Sie die IP-Adresse ein, wenn es nicht gefunden wird."
+      Das comma hat in jedem Netz eine andere Adresse: in Ihrem WLAN zu Hause, in einem Hotspot, in einem VPN. Nutzen Sie die Adresse für das Netz, in dem Ihr Handy gerade ist. [Ihr comma auswählen](/de/guides/setup#step-choose-comma)
   - id: pair-code
     title: "Mit einem neuen Code koppeln"
     body: |
-      Kopplungscodes sind kurzlebig und gelten nur einmal. Wird einer abgelehnt, geben Sie ihn nicht erneut ein: Holen Sie einen neuen. Nach einer manuellen Installation zeigt das Installationsprogramm einen; ein Handy, das schon mit dem comma gekoppelt ist, zeigt einen unter **Einstellungen des Geräts › Weiteres Handy oder Tablet koppeln**.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**IP-Adresse des comma**."
-      - target: pair-code
-        text: "**Kopplungscode**. Bindestrich optional."
+      Auf einem gekoppelten Telefon erhalten Sie über [Einladung zeigen](/de/guides/another-phone#step-show-invitation) eine neue Einladung.
+
+      **Nach manueller Installation** — Geben Sie alle 12 Zeichen der Einladung innerhalb von 10 Minuten und vor dem Neustart des comma ein. Bindestriche sind optional. Für eine neue Einladung führen Sie `/data/commaview/commaviewd phones screen-invite` per SSH auf dem comma aus.
   - id: runs
     title: "Schon installiert? Dann koppeln"
     body: |
-      Läuft CommaView schon auf dem comma, von einem anderen Handy oder einer früheren Einrichtung, müssen Sie nicht neu installieren. Tippen Sie auf der Startseite auf **comma hinzufügen**, dann auf **Adresse und Code eingeben**, und koppeln Sie mit der IP-Adresse des comma und einem Kopplungscode oder einer Einladung.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "Die IP-Adresse des comma."
-      - target: pair-code
-        text: "**Kopplungscode oder Einladung**."
-      - target: pair
-        text: "**comma koppeln**."
+      **Startseite** → [comma hinzufügen](/de/guides/another-phone#step-add-comma) → **Adresse und Code eingeben**
+
+      [Vorhandene Installation koppeln](/de/guides/setup#step-choose-comma) — Verwenden Sie die 12-stellige Einladung aus der Einrichtung oder von einem gekoppelten Telefon. Keine Einladung? **Mit SSH neu installieren oder reparieren**
   - id: no-video
     title: "Installiert und gekoppelt, aber kein Video"
     body: |
-      Nach der Kopplung ist ein fehlendes Bild ein Streaming-Problem, kein SSH-Problem. Live View sagt, was es sieht, etwa **Dieses comma ist nicht erreichbar**, und verbindet sich von selbst neu, wenn das comma antwortet. Siehe [CommaView findet Ihr comma nicht](/de/guides/comma-not-found).
-    screen: phone-live-view-unreachable
-    pins:
-      - target: retry
-        text: "**Erneut versuchen**."
+      [In Live View: warten oder erneut versuchen](/de/guides/comma-not-found#step-live-view)
 fixes:
   - q: "„SSH-Anmeldung fehlgeschlagen.“"
-    a: "Prüfen Sie, ob der CommaView-Schlüssel bei GitHub hinzugefügt ist (beliebiger Titel) und SSH auf dem comma aktiviert ist. Haben Sie Ihren GitHub-Benutzernamen auf dem comma eingetragen, bevor Sie den Schlüssel hinzugefügt haben, entfernen Sie ihn und tragen Sie ihn neu ein, damit das comma Ihre Schlüssel erneut abruft."
+    a: "Prüfen Sie, ob der CommaView-Schlüssel bei [GitHub](/de/guides/setup#step-ssh-key) hinzugefügt ist (beliebiger Titel) und SSH auf dem comma aktiviert ist. Haben Sie Ihren GitHub-Benutzernamen auf dem comma eingetragen, bevor Sie den Schlüssel hinzugefügt haben, entfernen Sie ihn und tragen Sie ihn neu ein, damit das comma Ihre Schlüssel erneut abruft. **Erneut versuchen** · [**Vorhandene Installation koppeln**](#step-runs)"
   - q: "„Verbindung zu 192.168.1.50:22 abgelehnt. Prüfen Sie, ob SSH auf Ihrem comma aktiviert ist.“"
-    a: "Gehen Sie auf dem comma zu **Einstellungen → Gerät → SSH** und schalten Sie SSH ein."
+    a: "Gehen Sie auf dem comma zu **Einstellungen → Developer** und schalten Sie [SSH](/de/guides/setup#step-comma-ssh) ein."
   - q: "„Zeitüberschreitung bei der Verbindung zu …“ oder „Keine Route zu …“"
     a: "Ihr Handy erreicht diese Adresse nicht. Prüfen Sie, ob Ihr Handy im selben WLAN wie das comma ist oder in seinem Hotspot, ob das comma wach ist (das Auto an) und ob die IP-Adresse die des comma in diesem Netz ist."
   - q: "„Kein comma unter … gefunden. Prüfen Sie die IP-Adresse.“"
@@ -89,7 +58,7 @@ fixes:
   - q: "„CommaView konnte seinen SSH-Schlüssel auf diesem Handy nicht erstellen. Versuchen Sie es erneut oder nutzen Sie Ihren eigenen SSH-Schlüssel.“"
     a: "Tippen Sie auf **Erneut versuchen**, oder auf **Eigenen SSH-Schlüssel nutzen**, um ein Schlüsselpaar zu importieren, das Sie schon bei GitHub haben."
   - q: "„Installation wartet.“"
-    a: "Das Auto fuhr, deshalb hat das comma die Installation eingereiht, statt die Fahrt zu unterbrechen. Legen Sie P ein, deaktivieren Sie openpilot, lassen Sie das Auto ein oder zwei Minuten eingeschaltet und tippen Sie dann auf **Einrichtung abschließen**."
+    a: "Das Auto fuhr, deshalb hat das comma die Installation eingereiht, statt die Fahrt zu unterbrechen. Legen Sie P ein, deaktivieren Sie openpilot, lassen Sie das Auto ein oder zwei Minuten eingeschaltet und tippen Sie dann auf **Einrichtung abschließen**. [Sichere Installation starten](/de/guides/setup#step-safe-install)"
   - q: "„Das Auto fährt, daher lief die Installation nicht.“"
     a: "Legen Sie P ein, deaktivieren Sie openpilot und versuchen Sie es erneut."
   - q: "„Auf Ihrem comma läuft schon eine andere Installation, Aktualisierung oder Reparatur von CommaView.“"
@@ -109,9 +78,9 @@ fixes:
   - q: "„CommaView startete nach der Installation nicht auf Ihrem comma.“"
     a: "Starten Sie Ihr comma neu und versuchen Sie es erneut. Passiert es wieder, kopieren Sie die Details und senden Sie sie an support@commaview.com."
   - q: "„Prüfung fehlgeschlagen. Die CommaView-API unter 192.168.1.50:5002 war nicht erreichbar.“"
-    a: "Die Installation ist fertig, aber Ihr Handy erreicht die Runtime nicht. Prüfen Sie, ob Ihr Handy noch im Netz des comma ist, und versuchen Sie es erneut. Funktioniert SSH von einem Computer aus, aber dies nicht, ist der Computer in einem Netz, in dem Ihr Handy nicht ist."
-  - q: "„Kopplungscode konnte nicht eingelöst werden.“"
-    a: "Der Code ist abgelaufen, wurde schon genutzt oder falsch eingegeben. Holen Sie einen neuen ([Schritt 3](#step-pair-code))."
+    a: "Die Installation ist fertig, aber Ihr Handy erreicht die Runtime nicht. Prüfen Sie, ob Ihr Handy noch im Netz des comma ist, und versuchen Sie es erneut."
+  - q: "Kopplungscode konnte nicht eingelöst werden."
+    a: "Der Code ist abgelaufen, wurde schon genutzt oder falsch eingegeben. Holen Sie einen neuen ([Mit einem neuen Code koppeln](#step-pair-code))."
   - q: "„Kopplung fehlgeschlagen: Die CommaView-Runtime-API war nicht erreichbar“"
     a: "Ihr Handy erreicht das comma unter dieser Adresse nicht. Prüfen Sie den Hotspot oder das Netz und versuchen Sie es erneut."
   - q: "„CommaView startet nach einem Neustart nicht von selbst“"
@@ -119,17 +88,13 @@ fixes:
 related: [setup, comma-not-found, support-bundle]
 ---
 
-## Die Teile, die die Einrichtung durchläuft
+## Geführte Neuinstallation
 
-Jeder Teil braucht den davor, also prüfen Sie sie in dieser Reihenfolge:
-
-1. **SSH**, Port 22: So kommt die Einrichtung zum Installieren auf das comma. Es braucht Ihren GitHub-Schlüssel, Ihren GitHub-Benutzernamen auf dem comma und eingeschaltetes SSH.
+1. **SSH** · 22
 2. **Die Installation**: Das comma lädt die Runtime herunter und installiert sie. Schlägt der Download fehl, lädt Ihr Handy die Runtime herunter und sendet sie zur Installation an das comma. Lesen Sie ihr Ergebnis, bevor Sie etwas Späteres prüfen.
 3. **Die Runtime**, Port 5002 auf dem comma: Die Einrichtung prüft, ob sie antwortet, und koppelt dann mit ihr.
-4. **Kopplung**: Ein einmaliger Kopplungscode gibt Ihrem Handy einen eigenen Schlüssel für das comma.
-5. **Video**, Ports 8200 bis 8202: die Kameras von Live View.
-
-Findet die Suche das comma nicht, Sie kennen aber seine Adresse, funktioniert das Eingeben genauso gut: Die Suche ist eine Bequemlichkeit, entscheidend ist, dass das comma erreichbar ist.
+4. **Kopplung**
+5. **Live View** · 8200–8202
 
 ## Sicherheit
 

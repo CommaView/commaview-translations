@@ -4,9 +4,9 @@ description: "Desinstala el entorno de ejecución de CommaView de tu comma en Aj
 topic: account
 order: 3
 kind: walkthrough
-lede: "**Desinstalar entorno** quita CommaView de tu comma: revierte los hooks de CommaView, detiene su entorno de ejecución y quita `/data/commaview`. Tu fork sigue conduciendo como siempre. Úsalo para quitar CommaView o para volver a hacer la configuración guiada desde el principio."
+lede: "**Desinstalar entorno** quita CommaView de tu comma: revierte los hooks de CommaView, detiene su entorno de ejecución y quita `/data/commaview`. Otras opciones · [Borrar la clave de emparejamiento de este teléfono](#step-forget) · [Revocar el acceso de otro teléfono](/es/guides/another-phone#quitar-un-teléfono)"
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "El teléfono y el comma juntos"
     text: "En el mismo Wi‑Fi que el comma, o en su punto de acceso. Ajustes del dispositivo necesita el comma para gestionar las actualizaciones y la desinstalación."
@@ -24,7 +24,7 @@ steps:
   - id: uninstall
     title: "Toca Desinstalar entorno"
     body: |
-      Bajo la actualización del entorno, **Desinstalar entorno** quita CommaView de este comma. Después, la configuración guiada puede volver a hacerse desde el principio.
+      Bajo la actualización del entorno, **Desinstalar entorno** quita CommaView de este comma.
     screen: device-runtime
     pins:
       - target: uninstall
@@ -39,18 +39,25 @@ steps:
         text: "**Se quitará CommaView**, y qué implica."
       - text: "**Desinstalar entorno**, tras la cuenta atrás. **Cancelar** conserva CommaView."
     note: "Si el coche está en marcha, el comma pone la desinstalación en cola: CommaView se quita cuando el coche esté en P con openpilot desactivado, y sigue funcionando hasta entonces."
+  - id: verify
+    title: "Cómo saber que funcionó"
+    body: |
+      El diálogo dice **Entorno desinstalado**, y Ajustes del dispositivo muestra el entorno como **Quitado**.
+    screen: runtime-uninstalled
+    pins:
+      - target: uninstalled
+        text: "**Entorno desinstalado**"
   - id: forget
     title: "Olvida el comma en tu teléfono, si quieres"
     body: |
-      Ajustes del dispositivo indica ahora que se quitó el entorno. Para quitar también el comma de tu teléfono, toca **Olvidar este comma** al final de Ajustes del dispositivo: CommaView deja de mostrar este comma y elimina su clave de emparejamiento. Para quitar la propia app, desinstala CommaView de tu teléfono como cualquier otra app.
+      Para quitar también el comma de tu teléfono, toca **Olvidar este comma** al final de Ajustes del dispositivo: CommaView deja de mostrar este comma y elimina su clave de emparejamiento. Para quitar la propia app, desinstala CommaView de tu teléfono como cualquier otra app.
     screen: device-settings-forget
     pins:
       - target: forget-row
         text: "**Olvidar este comma**."
-check: "El diálogo dice **Entorno desinstalado**, y Ajustes del dispositivo muestra el entorno como **Quitado**: «CommaView se desinstaló de tu comma. Ejecuta la configuración guiada para volver a instalarlo.»"
 fixes:
   - q: "«La desinstalación falló por un error de permisos SSH»"
-    a: "El comma no dejó entrar a este teléfono por SSH. Comprueba que SSH está activado en **Ajustes → Dispositivo → SSH** en el comma y que su usuario de GitHub tiene la clave de este teléfono, y toca **Volver a desinstalar**."
+    a: "[Revisar la configuración de SSH](/es/guides/setup#step-comma-ssh) → [Actualizar las claves en el comma](/es/guides/setup-troubleshooting#fixes) → **Volver a desinstalar**."
   - q: "«El comma no pudo desinstalar CommaView, así que lo dejó como estaba»"
     a: "No se quitó nada. Vuelve a intentarlo con el coche en P."
   - q: "«Desinstalación en cola hasta que el coche esté en P»"
@@ -66,7 +73,7 @@ related: [setup, update-runtime, forks]
 - **En un fork que CommaView no incluye** (sin garantías), deja los archivos del fork como estaban.
 - **Solo vídeo** no cambió nada en los archivos del fork, y la desinstalación quita el entorno de ejecución.
 
-En SunnyPilot-TeslaHW1, desinstala el entorno antes de `op fork update`, que no puede cambiar el fork mientras el hook de CommaView está instalado. [Comprueba que tu comma y tu fork son compatibles](/es/guides/forks) tiene más detalles.
+[Cambiar de fork en SunnyPilot-TeslaHW1](/es/guides/forks#sunnypilot-teslahw1)
 
 ## Volver a configurar CommaView
 

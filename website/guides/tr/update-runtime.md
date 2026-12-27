@@ -1,11 +1,11 @@
 ---
 title: "comma'nızın çalışma ortamını güncelleyin"
-description: "comma'nızdaki CommaView çalışma ortamını Ana sayfa'dan veya Cihaz ayarları'ndan güncelleyin. Güvenli güncelleme P konumunu bekler, böylece bir güncelleme sürüşü asla kesmez."
+description: "Çalışma ortamını Ana sayfadan veya cihaz ayarlarından güncelleyin. İşlem bitene kadar comma’nın gücünü kesmeyin."
 topic: account
 order: 1
 kind: walkthrough
-lede: "comma'nızdaki CommaView çalışma ortamı kendiliğinden değil, uygulamadan güncellenir. Önce CommaView'u, ardından uygulama sunduğunda çalışma ortamını güncelleyin. Araç sürülüyorsa **Güvenli güncelleme** güncellemeyi comma'da sıraya alır ve araç P konumunda ve openpilot devre dışı olduğunda yükler."
-updated: 2026-12-13
+lede: "Çalışma ortamını Ana sayfadan veya cihaz ayarlarından güncelleyin. İşlem bitene kadar comma’nın gücünü kesmeyin."
+updated: 2026-12-26
 needs:
   - title: "Telefon ve comma bir arada"
     text: "comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda."
@@ -13,9 +13,9 @@ needs:
     text: "Aracı çalışır durumda, P konumunda tutun. Güç kablo demeti yoksa aracı kapatmak comma'yı da kapatır."
 howItWorks:
   - title: "CommaView"
-    text: "Her uygulama sürümü birlikte test edildiği çalışma ortamını adlandırır ve tam olarak onu sunar."
+    text: "Yüklü çalışma ortamı sürümünü ve sunulan sürümü gösterir."
   - title: "comma'nız"
-    text: "Araç P konumuna alındığında onu indirir, denetler ve yükler."
+    text: "Durun, vitesi P konumuna alın ve openpilot’u devre dışı bırakın. 10 saniye parkta kalın."
     edge: "yeniden başlatma"
   - title: "Live View"
     text: "comma yeniden başladığında yeniden başlar."
@@ -23,19 +23,13 @@ steps:
   - id: app-first
     title: "Önce CommaView'u güncelleyin"
     body: |
-      Uygulama birlikte test edildiği çalışma ortamını yükler; bu yüzden uygulamayı çalışma ortamından önce güncelleyin. Android'de Google Play'de daha yeni bir sürüm olduğunda **Güncelle**, Ana sayfa'nın üstünde ve Ayarlar › **Hakkında**'da görünür ve Google Play'in güncellemesini açar. iPhone ve iPad'de en yeni yapıyı TestFlight'tan yükleyin.
+      Çalışma ortamı güncellemesini kabul etmeden önce [uygulamayı güncelleyin](/tr/guides/releases#step-app-update).
     note: "Çalışma ortamını güncellemeden önce bu comma'yı izleyen her telefonda, tablette ve araç ekranında CommaView'u güncelleyin."
   - id: open
     title: "Çalışma ortamı güncellemesini açın"
     tabs:
       - label: "Ana sayfa'dan"
-        body: "Bu comma için yeni bir çalışma ortamı hazır olduğunda Ana sayfa **Çalışma ortamı güncellemesi hazır** gösterir. **Güncellemeyi gözden geçir**'e dokunun: **Çalışma ortamı güncellemesi** kartı **Yüklü** ve **Mevcut** sürümleri ve aracın hazır olup olmadığını gösterir. **Çalışma ortamını güncelle**'ye veya araç sürülürken **Güncellemeyi sıraya al**'a dokunun."
-        screen: home-runtime-update-review
-        pins:
-          - target: update-card
-            text: "**Çalışma ortamı güncellemesi**: Yüklü, Mevcut ve aracın hazır olup olmadığı."
-          - target: update-runtime
-            text: "**Çalışma ortamını güncelle** (araç sürülürken **Güncellemeyi sıraya al**)."
+        body: "**Yüklü** ve **Mevcut** sürümlerini karşılaştırın. **Çalışma ortamı güncellemesi hazır** kartında **Çalışma ortamını güncelle** düğmesine dokununca istek hemen gönderilir. Gerekirse comma bekler. Ana sayfada çalışma ortamının çok eski olduğu belirtilirse varsa **Güncellemeyi gözden geçir** düğmesine dokunun. Araç durumunu kontrol edin. Hazırsa **Çalışma ortamını güncelle**, beklemek için **Güncellemeyi sıraya al** düğmesine dokunun."
       - label: "Cihaz ayarları'ndan"
         body: "comma'nın **Cihaz ayarları**'nı, ardından **Çalışma ortamı**'nı açın (biri hazır olduğunda **Güncelle** gösterir). Sayfa yüklü ve mevcut çalışma ortamını gösterir. **Şimdi güncelle**'ye dokunun."
         screen: device-runtime
@@ -43,59 +37,45 @@ steps:
           - target: update-now
             text: "**Şimdi güncelle**."
   - id: install
-    title: "Yükleyin veya Güvenli güncellemenin sıraya almasına izin verin"
+    title: "Güncellemeyi yükle / Güncellemeyi sıraya al"
     body: |
-      Cihaz ayarları'ndan açılan **Çalışma ortamı güncellemesi** iletişim kutusu aracın hazır olup olmadığını söyler.
-    tabs:
-      - label: "Araç P konumunda"
-        body: "“Araç P konumunda ve openpilot devrede değil. Çalışma ortamı güncellemesini başlatmak güvenli.” der. **Güncellemeyi yükle**'ye dokunun."
-        screen: runtime-update-dialog
-        pins:
-          - target: install-update
-            text: "**Güncellemeyi yükle**."
-          - target: close
-            text: "**Kapat**, sonraya bırakır."
-      - label: "Araç sürülüyor"
-        body: "“Araç sürülüyor. Güvenli güncelleme, güncellemeyi comma'da sıraya alır ve araç P konumunda ve openpilot devre dışıyken yükler.” der. **Güvenli güncelleme…**'ye dokunun, notu okuyun ve kısa geri sayımı bitince **Güvenli güncellemeyi başlat**'a dokunun. CommaView aracın sürülüp sürülmediğini doğrulayamadığında da aynısı olur."
-        screen: runtime-update-safe-update
-        pins:
-          - target: safe-update
-            text: "**Güvenli güncelleme…**, ardından **Güvenli güncellemeyi başlat**."
-    note: "CommaView openpilot'u veya fork'unuzu asla durdurmaz: sıraya alınan bir güncelleme P konumunu bekler ve bir sürüş asla kesilmez."
+      **Cihaz ayarları'ndan** · Hazırsa **Güncellemeyi yükle**, araç hareket ediyorsa veya durumu bilinmiyorsa **Güncellemeyi sıraya al** düğmesine dokunun.
+
+      Durun, vitesi P konumuna alın ve openpilot’u devre dışı bırakın. 10 saniye parkta kalın. Canlı göstergelerde **Vites** → **Parkta** ve openpilot → **Devre dışı** durumlarını kontrol edin. comma her saniye kontrol eder. Sinyal kaybolursa geri sayım sıfırlanır. Kontak kapalıyken yaklaşık bir dakika bekleyin. Araç bağlı olmadığı doğrulanırsa bekleme olmaz.
+
+      İstek gönderilmeden önce durum iki saniyede bir yenilenir. Beklerken çubuğu ve comma’nın bildirdiği kalan saniyeleri izleyin.
+  - id: queued
+    title: "Arka planda çalıştır"
+    body: |
+      Beklerken **Arka planda çalıştır**, duraklatıldığında **Kapat** düğmesine dokunun. Ana sayfadaki karta dokunarak yeniden açın. Cihaz ayarları penceresini kapattıysanız iki dakika sonra takibi Ana sayfa devralır. İstek kuyrukta kalır.
+
+      **Güncelleme duraklatıldı** — Araç sinyali kayboldu. comma kontrol etmeye devam eder. Yeni geri sayım için Park konumunda kalın.
+
+      **Yeniden bağlanılıyor…** — Yükleme sürüyor olabilir. Tekrar denemeden önce comma’ya yeniden bağlanıp Ana sayfayı kontrol edin.
   - id: progress
     title: "Çalışmasına izin verin"
     body: |
+      **İndiriliyor** → **Yükleniyor** → **comma'yı yeniden başlat**
+
       comma sürümü indirir, eksiksiz ve değiştirilmemiş olduğunu denetler, yükler ve CommaView'u yeniden başlatır; uygulama her adımı gösterir. Android'de uygulama değiştirebilir veya telefonunuzu kilitleyebilirsiniz: güncelleme devam eder ve bildirimi ne kadar ilerlediğini gösterir. iPhone ve iPad'de iOS, ekranda olmayan bir uygulamayı yalnızca bir süre çalışır durumda tutar; bu yüzden CommaView'u açık bırakın. Güncelleme CommaView ekranda değilken biterse bir bildirim bunu söyler.
 
       comma yüklemeye başlayana kadar **Güncellemeyi iptal et** onu durdurur ve comma'nızda hiçbir şey değişmez.
-    screen: runtime-update-progress
-    clip: safe-update
-    pins:
-      - text: "Adımlar: İndiriliyor, Doğrulanıyor, Yükleniyor, CommaView yeniden başlatılıyor, Yeniden bağlanılıyor."
-  - id: queued
-    title: "Sıraya alınan bir güncelleme P konumunu bekler"
-    body: |
-      Sıraya alınan bir güncelleme Ana sayfa'nın **Çalışma ortamı güncellemesi** kartında **Aracın P konumuna alınması bekleniyor** olarak görünür. Araç openpilot devre dışıyken birkaç saniye P konumunda kaldığında yüklenir. Yüklenirken aracı açık bırakın.
-    screen: home-runtime-update-queued
-    pins:
-      - target: update-card
-        text: "Adımıyla **Aracın P konumuna alınması bekleniyor**."
   - id: reboot
     title: "Bitirmek için comma'yı yeniden başlatın"
     body: |
       Bir çalışma ortamı güncellemesinden sonra, CommaView ondan yeniden yayın yapmadan önce comma'nın yeniden başlatılması gerekir: openpilot CommaView'un yeni ekran kodunu yalnızca comma yeniden başladığında yükler. Uygulama onu asla kendiliğinden yeniden başlatmaz.
 
       Araç kapalıyken veya P konumundayken Ana sayfa'nın kartındaki **comma'yı yeniden başlat**'a veya iletişim kutusundaki **comma'yı şimdi yeniden başlat**'a dokunun. openpilot yaklaşık bir dakika durur. comma'nın kendisinden de yeniden başlatabilirsiniz: **Ayarlar → Cihaz → Yeniden başlat**.
-check: "Güncellemenin son adımı **Güncellendi** der ve Cihaz ayarları yeni çalışma ortamını **Güncel** gösterir. Yeniden başlatmadan sonra Live View katmanıyla oynar."
+check: "**Güncel** · Yeniden başlatmadan sonra Live View katmanıyla oynar."
 fixes:
   - q: "“Bu comma'nın çalışma ortamı bu uygulamanın yüklediğinden daha yeni”"
     a: "CommaView'u güncelleyin, ardından yeniden deneyin. comma'da hiçbir şey değiştirilmedi."
   - q: "“Güncelleme gerekiyor”"
     a: "Bu uygulama ve bu comma'nın çalışma ortamı birbiri için yeterince yeni değil. Önce CommaView'u, ardından çalışma ortamını güncelleyin."
   - q: "“comma … sürümünü yüklemedi: CommaView'un listelemediği … çalıştırıyor”"
-    a: "comma hiçbir şeyi değiştirmedi ve mevcut çalışma ortamını korudu. CommaView'u o fork'a sınırlı destekle eklemek için bu comma'nın kurulumunu yeniden çalıştırın: fork'u denetler ve önce size sorar."
+    a: "Önceki çalışma ortamı yüklü kaldı. [Listede olmayan fork’lar için seçenekleri](/tr/guides/forks#step-unlisted) inceleyin. [Kurulumda comma’nızı seçin](/tr/guides/setup#step-choose-comma) ve varsa **SSH ile yeniden yükle veya onar** seçeneğine dokunun."
   - q: "“Her başladığında araç yeniden çalıştırıldı, bu yüzden comma denemeyi bıraktı”"
-    a: "openpilot devre dışıyken vitesi P'ye alın, ardından yeniden deneyin."
+    a: "Hareket nedeniyle yükleme başlangıcı beş kez kesilirse park edin ve **Yeniden dene** düğmesine dokunun."
   - q: "“Çalışma ortamı güncellemesi geri alındı”"
     a: "comma eski çalışma ortamını geri getirdi. Yeniden deneyin; yine başarısız olursa [bir destek paketi gönderin](/tr/guides/support-bundle)."
   - q: "“CommaView zaten bir çalışma ortamını güncelliyor veya kaldırıyor”"
@@ -104,9 +84,3 @@ fixes:
     a: "comma henüz yeniden başlamadı. Araç kapalıyken veya P konumundayken yeniden başlatın."
 related: [releases, uninstall, another-phone]
 ---
-
-## Güncellemeler neden P konumunu bekler
-
-Çalışma ortamını yüklemek, dosyaları değiştirilirken comma'daki CommaView'u durdurur ve hizmetlerini yeniden başlatır; bu yüzden comma bunu yalnızca araç P konumunda ve openpilot devre dışıyken yapar. Güvenli güncelleme openpilot'tan sürüş dışına geçmesini istemez: işi comma'da sıraya alır, comma da araç P konumuna alındığında çalıştırır. Aracı kapatmanız gerekmez; P konumunda açık tutun.
-
-comma'da bir şey değişmeden önce sürümü indirir ve eksiksiz ve değiştirilmemiş olduğunu denetler. Bundan sonra bir yükleme başarısız olursa comma eski çalışma ortamını geri getirir.

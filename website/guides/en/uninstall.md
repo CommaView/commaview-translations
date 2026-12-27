@@ -4,9 +4,9 @@ description: "Uninstall the CommaView runtime from your comma in Device settings
 topic: account
 order: 3
 kind: walkthrough
-lede: "**Uninstall runtime** removes CommaView from your comma: it reverts CommaView’s hooks, stops its runtime and removes `/data/commaview`. Your fork keeps driving as it always did. Use it to remove CommaView, or to run guided setup again from the start."
+lede: "**Uninstall runtime** removes CommaView from the comma for everyone. To keep it running, you can [delete this phone’s pairing key](#step-forget) or [revoke another phone’s access](/guides/another-phone#remove-a-phone)."
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "The phone and the comma together"
     text: "On the same Wi‑Fi as the comma, or on its hotspot. Device settings needs the comma to manage updates and removal."
@@ -24,7 +24,7 @@ steps:
   - id: uninstall
     title: "Tap Uninstall runtime"
     body: |
-      Under the runtime update, **Uninstall runtime** removes CommaView from this comma. Guided setup can then run again from the start.
+      Below the update controls, tap **Uninstall runtime** to review what will change.
     screen: device-runtime
     pins:
       - target: uninstall
@@ -39,18 +39,25 @@ steps:
         text: "**CommaView will be removed**, and what that does."
       - text: "**Uninstall runtime**, after its countdown. **Cancel** keeps CommaView."
     note: "If the car is being driven, the comma queues the uninstall: CommaView is removed once the car is in Park with openpilot disengaged, and keeps running until then."
+  - id: verify
+    title: "How you know it worked"
+    body: |
+      The dialog says **Runtime uninstalled**, and Device settings shows the runtime **Removed**.
+    screen: runtime-uninstalled
+    pins:
+      - target: uninstalled
+        text: "**Runtime uninstalled**"
   - id: forget
     title: "Forget the comma on your phone, if you like"
     body: |
-      Device settings now says the runtime was removed. To take the comma off your phone too, tap **Forget this comma** at the end of Device settings: CommaView stops showing this comma and deletes its pairing key. To remove the app itself, uninstall CommaView from your phone as you would any app.
+      To remove the comma from this phone only, tap **Forget this comma** at the bottom of Device settings and confirm. This deletes the saved comma and its pairing key from this phone. To remove the app itself, uninstall CommaView from your phone as you would any app.
     screen: device-settings-forget
     pins:
       - target: forget-row
         text: "**Forget this comma**."
-check: "The dialog says **Runtime uninstalled**, and Device settings shows the runtime **Removed**: “CommaView was uninstalled from your comma. Run guided setup to install it again.”"
 fixes:
   - q: "“Uninstall failed due to SSH permission error”"
-    a: "The comma didn’t let this phone in over SSH. Check SSH is on under **Settings → Device → SSH** on the comma and its GitHub username has this phone’s key, then tap **Uninstall again**."
+    a: "[Check SSH setup](/guides/setup#step-comma-ssh). If you added this phone’s key after entering your GitHub username, [refresh the keys on your comma](/guides/setup-troubleshooting#fixes). Then tap **Uninstall again**."
   - q: "“The comma couldn’t uninstall CommaView, so it left it as it was”"
     a: "Nothing was removed. Try again with the car in Park."
   - q: "“Uninstall queued until the car is in Park”"
@@ -66,7 +73,7 @@ related: [setup, update-runtime, forks]
 - **On a fork CommaView doesn’t list** (best effort), it puts the fork’s files back as they were.
 - **Video only** changed nothing in the fork’s files, and uninstall removes the runtime.
 
-On SunnyPilot-TeslaHW1, uninstall the runtime before `op fork update`, which can’t move the fork while CommaView’s hook is installed. [Check your comma and fork are supported](/guides/forks) has more.
+[Switch forks on SunnyPilot-TeslaHW1](/guides/forks#sunnypilot-teslahw1)
 
 ## Setting CommaView up again
 

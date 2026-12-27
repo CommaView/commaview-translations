@@ -1,17 +1,17 @@
 ---
 title: "CommaView no encuentra tu comma"
-description: "¿Inicio dice Sin conexión o Live View no alcanza tu comma? Revisa la red, la dirección del comma y su emparejamiento, en ese orden."
+description: "Empieza en Inicio o en Live View. Al cambiar de red se conserva la vinculación. Comprueba primero la red y la dirección IP."
 topic: troubleshooting
 order: 2
 kind: fixes
-lede: "CommaView habla con tu comma directamente por tu red local, sin ningún servicio en la nube de por medio. Cuando no lo encuentra, casi siempre es que tu teléfono y el comma están en redes distintas, que el comma duerme con el coche apagado o que su dirección cambió. Revisa eso primero y luego su emparejamiento."
+lede: "Empieza en Inicio o en Live View. Al cambiar de red se conserva la vinculación. Comprueba primero la red y la dirección IP."
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "El coche encendido"
     text: "El comma duerme cuando el coche está apagado. Enciende el coche, en P."
   - title: "Una sola red"
-    text: "Tu teléfono en el mismo Wi‑Fi que el comma, o en su punto de acceso. En el coche: [conectar en el coche](/es/guides/connect-in-the-car)."
+    text: "Tu teléfono en el mismo Wi‑Fi que el comma, o en su punto de acceso. En el coche: [conectar en el coche](/es/guides/connect-in-the-car#step-network)."
 steps:
   - id: home
     title: "Mira qué dice Inicio"
@@ -50,7 +50,7 @@ steps:
     body: |
       El comma obtiene una dirección nueva cuando se une a otra red, o cuando un router le da otra. CommaView lo vuelve a encontrar solo cuando lo ve en la red; si no, guarda tú su dirección.
 
-      En el comma, busca su dirección IP en **Ajustes → Red**. En CommaView, abre **Ajustes del dispositivo** desde Inicio, toca **Cambiar el nombre o la dirección**, edita **Dirección IP**, escribe la dirección del comma y toca **Guardar**.
+      Abre los **Ajustes del dispositivo** del comma, luego **Nombre y dirección**, y edita su dirección IP. En el punto de acceso del propio comma es **192.168.43.1** (es la misma en todos los commas). En cualquier otra red, es la dirección que el comma muestra en **Ajustes › Red**: bajo el nombre de la red en el botón de Wi‑Fi en un comma four, o en **Avanzado** en un comma 3X. Toca **Guardar**.
     screen: device-name-address
     pins:
       - target: comma-ip
@@ -58,30 +58,15 @@ steps:
       - target: save
         text: "**Guardar**."
   - id: add
-    title: "¿Sigue sin aparecer? Vuelve a añadirlo"
+    title: "Comprueba la conexión"
     body: |
-      En Inicio, toca **Añadir un comma**. **En esta red** muestra los commas que usan CommaView en la red de tu teléfono: toca el tuyo. Si no está, toca **Introducir dirección y código**, o **Escanear código QR** en un teléfono ya emparejado con él.
-    screen: add-comma
-    pins:
-      - target: found-comma
-        text: "**En esta red**: un comma encontrado cerca."
-      - target: enter-address
-        text: "**Introducir dirección y código**."
-      - target: scan-qr
-        text: "**Escanear código QR**."
-  - id: pair
-    title: "Empareja con su dirección y un código nuevo"
-    body: |
-      Escribe la IP del comma y un código de emparejamiento o una invitación, y toca **Emparejar comma**. Los códigos caducan pronto: un teléfono ya emparejado con el comma muestra uno nuevo en **Ajustes del dispositivo**, en **Emparejar otro teléfono o tablet**.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "La IP del comma."
-      - target: pair-code
-        text: "**Código o invitación**."
-      - target: pair
-        text: "**Emparejar comma**."
+      Inicio muestra tu comma **Conectado**, y **Abrir Live View** abre la imagen.
     note: "Si escribir su dirección funciona pero el comma nunca aparece solo, la red oculta la detección de CommaView. No pasa nada: lo que importa es la dirección."
+  - id: pair
+    title: "¿Cuándo necesito una invitación?"
+    body: |
+      Si este teléfono necesita una clave, [muestra la invitación](/es/guides/another-phone#step-show-invitation) en un teléfono vinculado y [escanea el código QR](/es/guides/another-phone#step-add-comma) con este. ¿No tienes un teléfono vinculado? [Sigue la configuración inicial](/es/guides/setup#step-choose-comma).
+      [Problemas con la invitación](/es/guides/another-phone#fixes)
 check: "Inicio muestra tu comma **Conectado**, y **Abrir Live View** abre la imagen."
 fixes:
   - q: "«No se puede alcanzar este comma»"
@@ -91,17 +76,13 @@ fixes:
   - q: "«No hay vídeo de este comma»"
     a: "Responde, pero su vídeo no volvió. Reintenta, o vuelve atrás y revisa el comma: puede que openpilot aún esté arrancando."
   - q: "«Live View está abierto en otro dispositivo»"
-    a: "Este comma transmite a un solo teléfono o pantalla del coche a la vez. Vuelve a Inicio en CommaView en el otro, y Live View empieza aquí solo."
+    a: "[Revisa Live View](/es/guides/live-view#fixes)"
   - q: "«El comma no respondió a tiempo.»"
     a: "Una conexión débil o saturada. Comprueba que tu teléfono está en el Wi‑Fi o el punto de acceso del comma, más cerca de él si puedes, y reintenta."
   - q: "«El comma rechazó la conexión. Puede que CommaView se esté reiniciando en él.»"
     a: "Espera un momento a que vuelva y reintenta."
   - q: "«No llegan los datos del coche»"
-    a: "Llega el vídeo, pero no la velocidad, los intermitentes ni las alertas del coche. Reinicia el comma para solucionarlo."
-  - q: "«Falló el emparejamiento: el código caducó. Genera uno nuevo y vuelve a intentarlo.»"
-    a: "Obtén un código nuevo en un teléfono ya emparejado con el comma, en **Ajustes del dispositivo › Emparejar otro teléfono o tablet**, y vuelve a emparejar."
-  - q: "«Falló el emparejamiento: código no válido. Revisa el código o escanea el QR.»"
-    a: "Revisa el código que escribiste (los guiones son opcionales), o escanea su código QR."
+    a: "[Revisa Live View](/es/guides/live-view#fixes)"
   - q: "«Actualiza el entorno de este comma» o «Actualiza CommaView»"
     a: "Esta app y el entorno de ejecución del comma están demasiado alejados para entenderse. Actualiza lo que indique: el entorno desde Ajustes del dispositivo ([Actualizar el entorno de ejecución](/es/guides/update-runtime)), o la app."
   - q: "«No se pueden leer tus commas guardados»"

@@ -4,13 +4,13 @@ description: "How the CommaView app and the runtime on your comma are released: 
 topic: account
 order: 2
 kind: reference
-lede: "CommaView has two parts that update together: the app, and the small runtime on your comma. Here is how a release gets to you, and how updates stay safe."
-updated: 2026-12-08
+lede: "Update CommaView first. Your comma only needs attention if the app offers a runtime update."
+updated: 2026-12-26
 steps:
   - id: version
     title: "See which version you have"
     body: |
-      Settings › **About** shows the app’s version, and whether it’s **Up to date** or an update is available, with its version. On Android, CommaView asks Google Play for a new release and tells you when one is ready.
+      Open Settings › **About** to see your installed version. On Android, check the status below the version number for **Up to date** or an available update.
     screen: support-about
     pins:
       - target: version
@@ -20,17 +20,13 @@ steps:
   - id: app-update
     title: "Update the app from its store"
     body: |
-      CommaView comes from Google Play on Android and TestFlight on iPhone and iPad, and they install its updates. On Android, when Google Play has a newer version, **Update** shows at the top of Home and in **About**, and opens Google Play’s update. On iPhone and iPad, TestFlight tells you about a new build and installs it.
+      On Android, tap **Update** at the top of Home or in **About** when it appears. Follow the prompts in Google Play. On iPhone or iPad, open TestFlight and install the latest CommaView build available to you. On narrow screens the update button may show only its icon.
 
-      Installed CommaView from our site before December 2026? It offers one last update, which moves it to Google Play and keeps your commas, settings and recordings.
+      If an older Android install from our site offers one final update, follow its instructions to switch to Google Play. Your commas, settings and recordings stay in place.
   - id: runtime
-    title: "Then update your comma’s runtime"
+    title: "Check Home for a runtime update"
     body: |
-      Each app release names the runtime it was tested with. Once the app is updated, Home offers that runtime with **Runtime update ready**. Runtime updates start from the app, never on their own. [Update your comma’s runtime](/guides/update-runtime) has each step.
-    screen: home-runtime-update
-    pins:
-      - target: update-card
-        text: "**Runtime update**: the installed and the available runtime."
+      If Home shows **Runtime update ready**, check the [requirements](/guides/update-runtime), then [review the update](/guides/update-runtime#step-open).
 related: [update-runtime, uninstall, setup]
 ---
 
@@ -38,19 +34,17 @@ related: [update-runtime, uninstall, setup]
 
 - Each version is first released as a series of alphas to a few testers.
 - When an alpha holds up, it becomes that version’s beta and goes to everyone invited.
-- Google Play and TestFlight give you the release that’s right for you: [my.commaview.com](https://my.commaview.com) shows where to get it.
+- [Installing CommaView for the first time?](/guides/setup#step-get-the-app) Sign in at [my.commaview.com](https://my.commaview.com) to find the store link for your invitation.
 
 ## Signed and matched
 
 - Every app from Google Play or TestFlight is a signed release build, never a debug build.
-- Each app release names the runtime it was tested with, and the app installs exactly that one on your comma.
-- An older app is never offered a runtime it hasn’t been tested with. A comma whose runtime is newer than the app installs says so: update CommaView, then try again.
+- CommaView offers only the runtime tested with your app release.
+- If the app says your comma has a newer runtime, [update CommaView](#step-app-update) and try again.
 
 ## Updating your comma safely
 
-- Runtime updates start from Home or Device settings, never on their own.
-- Updates never interrupt a drive. If the car is being driven, Safe Update queues the update and the comma installs it once the car is in Park with openpilot disengaged. You don’t need to switch the car off.
-- After a runtime update, the comma needs a reboot before CommaView streams again. The app asks for it.
+- [Queued updates](/guides/update-runtime#step-queued) · [Rebooting your comma](/guides/update-runtime#step-reboot)
 - You can remove the runtime from Device settings at any time: [Remove CommaView](/guides/uninstall).
 
 ## Where you hear about it

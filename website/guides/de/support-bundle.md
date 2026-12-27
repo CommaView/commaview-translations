@@ -5,9 +5,8 @@ topic: troubleshooting
 order: 3
 kind: walkthrough
 lede: "Ein Support-Paket ist eine kleine ZIP-Datei mit dem, was die CommaView-App auf Ihrem Handy und ihre Runtime auf Ihrem comma gesehen haben. Damit finden wir ein Problem, ohne in Ihrem Auto zu sitzen. Es enthält nur Logs: kein Video, keinen Standort."
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Diagnose an"
     text: "**Diagnose auf diesem Handy speichern** ist an, sofern niemand es ausgeschaltet hat. Prüfen Sie das, bevor das Problem erneut auftritt."
@@ -19,7 +18,7 @@ howItWorks:
   - title: "Ihr Handy"
     text: "Behält seine Logs und Zähler Ihrer letzten 10 Fahrten."
   - title: "Ihr comma"
-    text: "Fügt beim Tippen auf Senden die Logs seiner Runtime hinzu, ohne Standort, FIN, IDs, WLAN-Namen und Tokens."
+    text: "Fügt beim Tippen auf Senden die Logs seiner Runtime hinzu, ohne Standort, FIN, WLAN-Namen und Tokens."
     edge: "beim Tippen auf Senden"
   - title: "Das CommaView-Team"
     text: "Liest es in privatem Speicher und antwortet per E-Mail."
@@ -40,18 +39,18 @@ steps:
     pins:
       - target: keep-diagnostics
         text: "**Diagnose auf diesem Handy speichern**."
-    note: "Die Diagnose bleibt auf diesem Handy, bis Sie einen Bericht senden: Sie wird nie automatisch hochgeladen."
+    note: "Die App speichert die Logs lokal und lädt das Paket nie automatisch hoch. Die [Diagnosefreigabe](/de/guides/setup#step-get-the-app) für Absturzberichte ist eine eigene Einstellung."
   - id: happen-again
     title: "Es im Stand erneut auftreten lassen"
     body: |
-      Verbinden Sie sich wie gewohnt mit Ihrem comma: Ihr Handy im WLAN oder Hotspot des comma, und die Startseite zeigt Ihr comma als **Verbunden**. Tun Sie, was schiefging; öffnen Sie zum Beispiel Live View, wechseln Sie zu der Fahransicht, die sich falsch verhält, und lassen Sie sie 10 bis 20 Sekunden offen. Notieren Sie ungefähr, wann es passiert ist und was Sie getan haben. Eine Bildschirmaufnahme hilft auch.
+      [Wählen Sie ein Netzwerk](/de/guides/connect-in-the-car#step-network) und prüfen Sie, ob die Startseite Ihr comma als **Verbunden** zeigt. Tun Sie, was schiefging; öffnen Sie zum Beispiel Live View, wechseln Sie zu der Fahransicht, die sich falsch verhält, und lassen Sie sie 10 bis 20 Sekunden offen. Notieren Sie ungefähr, wann es passiert ist und was Sie getan haben. Eine Bildschirmaufnahme hilft auch.
     warn: "Lassen Sie es in P auftreten. Passiert es nur auf der Straße, lassen Sie es geschehen und senden Sie den Bericht, sobald Sie geparkt haben: Die Aufzeichnung wartet auf Sie. Tippen Sie während der Fahrt nie in der App herum."
   - id: open-send
     title: "„An CommaView senden“ öffnen"
     body: |
       Tippen Sie unter **Support & Diagnose** auf **Problem melden oder Idee senden**.
 
-      Oder beginnen Sie beim Problem: Wo die App einen Fehler zeigt, tippen Sie auf **Melden**; bei einer Aufnahme wählen Sie unter **Aktionen für Aufnahmen** den Punkt **Senden an…** › **CommaView**. Jedes öffnet dasselbe Blatt, mit dem Passenden schon ausgefüllt.
+      Oder beginnen Sie beim Problem: Wo die App einen Fehler zeigt, tippen Sie auf **Melden**; bei einer Aufnahme wählen Sie unter [Aktionen für Aufnahmen](/de/guides/export-share#step-actions) den Punkt **Senden an…** › **CommaView**. Jedes öffnet dasselbe Blatt, mit dem Passenden schon ausgefüllt.
     screen: support-diagnostics
     pins:
       - target: report
@@ -81,15 +80,15 @@ steps:
   - id: afterwards
     title: "Unsere Antwort lesen"
     body: |
-      Wenn wir antworten, kommt die Antwort per E-Mail, und sie steht zusammen mit Ihrem Bericht unter [Your feedback](https://my.commaview.com/feedback) auf my.commaview.com. Antworten Sie uns dort, bis wir den Bericht schließen; danach können Sie ihn 30 Tage lang wieder öffnen. **Ihre Anfragen** unter **Support & Diagnose** listet sie ebenfalls.
+      Bei Berichten, die Sie direkt aus der App senden, gilt Folgendes. Wenn wir antworten, kommt die Antwort per E-Mail, und sie steht zusammen mit Ihrem Bericht unter [Your feedback](https://my.commaview.com/feedback) auf my.commaview.com. Antworten Sie uns dort, bis wir den Bericht schließen; danach können Sie ihn 30 Tage lang wieder öffnen. **Ihre Anfragen** unter **Support & Diagnose** listet sie ebenfalls.
     screen: support-diagnostics
     pins:
       - target: your-requests
         text: "**Ihre Anfragen**: Antworten und Ihre Gespräche mit CommaView."
-check: "Das Blatt schließt sich mit „Wird gesendet. Läuft im Hintergrund und wartet auf eine Verbindung.“, und der Bericht erscheint unter **Ihre Anfragen**, sobald er gesendet ist."
+check: "Direkt gesendete Berichte erscheinen nach der Übertragung über das Internet unter **Ihre Anfragen**. Beim Speichern der ZIP-Datei öffnet sich das Teilen-Menü Ihres Handys."
 fixes:
   - q: "Das Paket enthält keine Logs des comma"
-    a: "Die App erreichte Ihr comma beim Tippen auf Senden nicht, oder seine Zeile unter **Angehängt** war aus. Prüfen Sie, ob die Startseite Ihr comma als **Verbunden** zeigt, bevor Sie „An CommaView senden“ öffnen, und lassen Sie die Zeile Ihres comma eingeschaltet. Bittet die App Sie, Ihr comma erneut zu koppeln, koppeln Sie es zuerst und senden Sie dann erneut."
+    a: "Die App erreichte Ihr comma beim Tippen auf Senden nicht, oder seine Zeile unter **Angehängt** war aus. [Prüfen Sie](/de/guides/comma-not-found#step-home), ob die Startseite Ihr comma als **Verbunden** zeigt, bevor Sie „An CommaView senden“ öffnen, und lassen Sie die Zeile Ihres comma eingeschaltet. Bittet die App Sie, Ihr comma erneut zu koppeln, [koppeln Sie es zuerst](/de/guides/comma-not-found#step-pair) und senden Sie dann erneut."
   - q: "Auf der Senden-Schaltfläche steht **Zum Senden anmelden**"
     a: "Sie sind abgemeldet. Tippen Sie darauf, um sich mit Ihrem Beta-Konto anzumelden, oder nutzen Sie **Als Datei speichern**."
   - q: "„Die Anhänge sind größer als die 25 MB, die ein Bericht tragen kann. Schalten Sie einen aus oder nutzen Sie „Als Datei speichern“.“"

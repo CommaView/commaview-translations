@@ -1,30 +1,23 @@
 ---
 title: "Compartir y exportar grabaciones"
-description: "Comparte una reproducción o una copia en vivo desde Grabaciones, ábrela en otra app o exporta un viaje completo de tu comma como un solo MP4 en tu teléfono."
+description: "Comparte un vídeo guardado, ábrelo en otra app o exporta el vídeo de carretera de tu comma sin HUD."
 topic: recordings
 order: 3
 kind: walkthrough
-lede: "Cada grabación en tu teléfono es un MP4 que puedes compartir, guardar en tus archivos o abrir en otra app, desde su menú **Acciones de la grabación** › **Guardar o compartir…** en Grabaciones. **Exportar el viaje completo…** también copia de tu comma a tu teléfono el vídeo de carretera de un viaje entero, tal como lo grabó el comma."
+lede: "Comparte un vídeo guardado, ábrelo en otra app o exporta el vídeo de carretera de tu comma sin HUD."
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Una grabación en tu teléfono"
-    text: "Una reproducción o una copia en vivo en Grabaciones. ¿Aún no? [Grabar un viaje](/es/guides/record) o [grabar una copia en vivo](/es/guides/live-copy)."
+    text: "[Crear un clip en Viajes](/es/guides/record) · [grabar una copia en vivo](/es/guides/live-copy)"
   - title: "Para un viaje completo"
     text: "El comma que lo grabó, emparejado con este teléfono, estacionado y al alcance, y un entorno de ejecución que enumere sus viajes."
 steps:
   - id: open
     title: "Abre la grabación"
     body: |
-      Abre **Grabaciones** desde la barra inferior (la barra lateral en una pantalla más grande) y toca el viaje. Se abre en la vista de reproducción, con su reproductor y sus datos.
-    screen: phone-recordings
-    pins:
-      - text: "Una reproducción. Toca cualquier viaje para abrirlo."
-      - target: live-copy-row
-        text: "Una copia en vivo, marcada **Copia en vivo**."
-      - target: filter
-        text: "**Filtrar**: **Listos** muestra solo los viajes con un vídeo que compartir."
-    note: "Si la creación de una reproducción se pausa en segundo plano en el iPhone o iPad, vuelve a abrir CommaView y toca **Reanudar** en su fila de la cola. El vídeo ya descargado se vuelve a procesar desde el principio."
+      Abre **Viajes** › **Clips** y toca una reproducción o un viaje completo. Para una copia en vivo, abre **Grabaciones** y toca el vídeo.
+    note: "[Con el HUD](/es/guides/record#step-make-replay)"
   - id: actions
     title: "Abre Acciones de la grabación"
     body: |
@@ -37,31 +30,31 @@ steps:
   - id: save-or-share
     title: "Guardar o compartir…"
     body: |
-      Toca **Guardar o compartir…**.
+      Toca **Guardar o compartir…**. Comparte el vídeo guardado y listo, o pasa al paso 5 para obtener el vídeo original sin HUD.
     screen: recordings-watch-menu
     pins:
       - target: save-or-share
         text: "**Guardar o compartir…**"
       - target: send
-        text: "**Enviar a…** › **CommaView** · [Enviar un paquete de soporte](/es/guides/support-bundle)"
+        text: "**Enviar a…** › **CommaView** · [Enviar un paquete de soporte](/es/guides/support-bundle#step-open-send)"
   - id: share
     title: "Compártela o ábrela en otra app"
     body: |
-      **Compartir** pasa el vídeo al menú para compartir de tu teléfono, donde puedes enviarlo o guardarlo en tus archivos. **Abrir en otra app** lo reproduce en otro reproductor de vídeo; en iPhone y iPad abre también el menú para compartir, con las apps que pueden abrir el vídeo.
+      **Compartir la reproducción** pasa el vídeo al menú para compartir de tu teléfono, donde puedes enviarlo o guardarlo en tus archivos. **Abrir en otra app** lo reproduce en otro reproductor de vídeo; en iPhone y iPad abre también el menú para compartir, con las apps que pueden abrir el vídeo.
 
       **Detalles** › **Archivos**, cuando un viaje tiene varios, muestra cada archivo para compartirlo por separado, como cada parte de un viaje completo largo.
     screen: recordings-save-or-share
     pins:
       - target: share
-        text: "**Compartir**: el menú para compartir de tu teléfono."
+        text: "**Compartir la reproducción**: el menú para compartir de tu teléfono."
       - target: open-in
         text: "**Abrir en otra app**."
     note: "El menú para compartir no aparece en la imagen: es de Android o de iOS y se ve distinto en cada teléfono."
-    warn: "Un vídeo puede mostrar más que la carretera: dónde y cuándo condujiste, matrículas, caras y lugares, y la cámara del conductor en una copia en vivo hecha con Cámara int. activada. Revísalo antes de compartirlo."
+    warn: "Un clip con HUD puede mostrar el interior del coche. Si aparece **Cámara del conductor**, hereda el ajuste de Live View. Desactívala antes de exportar para excluir el interior. Un vídeo puede mostrar más que la carretera: dónde y cuándo condujiste, matrículas, caras y lugares, y la cámara del conductor en una copia en vivo hecha con Cámara int. activada. Revísalo antes de compartirlo."
   - id: export
     title: "Exporta un viaje completo"
     body: |
-      Para un viaje que grabó tu comma, **Acciones de la grabación** › **Guardar o compartir…** tiene **Exportar el viaje completo…**. Copia la cámara de carretera del comma de todo el viaje en un solo MP4 en tu teléfono, exactamente como la grabó el comma. No tiene HUD: **Crear reproducción** dibuja la pantalla de conducción sobre las partes que grabaste.
+      Para un viaje que grabó tu comma, **Acciones de la grabación** › **Guardar o compartir…** tiene **Exportar el viaje completo…**. Copia la cámara de carretera del comma de todo el viaje en archivos MP4 en tu teléfono, exactamente como la grabó el comma. No tiene HUD: [Con el HUD](/es/guides/record#step-make-replay) dibuja la pantalla de conducción sobre las partes que grabaste.
     screen: recordings-save-or-share
     pins:
       - target: export-drive
@@ -69,7 +62,7 @@ steps:
   - id: export-sheet
     title: "Comprueba el tamaño y toca Exportar"
     body: |
-      La hoja dice cuánto del viaje tiene el comma, como **23 min · unos 1,7 GB**, y lo que hay libre en tu teléfono. Toca **Exportar**: «Exportando el viaje completo. Se guarda en Grabaciones cuando el comma esté estacionado.»
+      La hoja dice cuánto del viaje tiene el comma, como **23 min · unos 1,7 GB**, y lo que hay libre en tu teléfono. Toca **Exportar**.
 
       No se descarga nada hasta que tocas Exportar. A partir de ahí el comma conserva el viaje mientras se copia; hasta entonces aún puede eliminarlo para hacer sitio, empezando por los viajes más antiguos.
     screen: recordings-export
@@ -79,12 +72,9 @@ steps:
       - target: cancel
         text: "**Cancelar** lo deja."
   - id: whole-drive
-    title: "Encuentra el viaje completo en Grabaciones"
+    title: "Encuentra el viaje completo en Clips"
     body: |
       La exportación es una fila propia, **Viaje completo**, junto a la grabación desde la que la pediste. Mientras espera dice por qué, como **Esperando a que estaciones**, y luego **Guardando desde el comma** con lo que lleva. Una vez guardada, se reproduce y se comparte como cualquier grabación.
-    screen: phone-recordings
-    pins:
-      - text: "La fila **Viaje completo**, con el título de cuándo empezó el viaje."
     note: "Un viaje de más de unos 45 minutos de vídeo de carretera se guarda en partes de 3,5 GB: **Archivos** muestra cada una."
 check: "Se abre el menú para compartir de tu teléfono con el vídeo. Para un viaje completo, su fila se reproduce y el dato **Guardado** de la vista de reproducción dice **El viaje completo · en este teléfono**."
 fixes:
@@ -101,7 +91,7 @@ fixes:
   - q: "El viaje completo dice «Esperando a que estaciones», «Esperando a alcanzar el comma» o «Esperando mientras Live View está abierto»"
     a: "Solo se copia mientras el comma está estacionado, al alcance de tu teléfono y sin mostrar Live View. Continúa solo en cuanto puede."
   - q: "«No se encontró ningún reproductor de vídeo»"
-    a: "No hay otra app de vídeo en este dispositivo para **Abrir en otra app**. Reprodúcelo en Grabaciones, o usa **Compartir** para guardarlo en tus archivos."
+    a: "No hay otra app de vídeo en este dispositivo para **Abrir en otra app**. Reprodúcelo en Clips, o usa **Compartir** para guardarlo en tus archivos."
   - q: "«Esta reproducción no se puede reproducir aquí. Prueba con otra app.»"
     a: "Usa **Abrir en otra app**, o compártela con una app que la reproduzca."
 related: [record, live-copy, support-bundle]
@@ -113,8 +103,8 @@ Mantén pulsado un viaje para seleccionarlo y toca otros para añadirlos. La bar
 
 ## Traer viajes nuevos automáticamente
 
-**Ajustes › Grabaciones › Traer viajes nuevos** trae a casa la cámara de carretera de cada viaje nuevo sin tocar nada: más o menos cada media hora, mientras tu teléfono y tu comma están en un Wi‑Fi que elijas en **Redes Wi‑Fi** y el coche está estacionado. Cada viaje traído es una fila **Del comma** en Grabaciones, sin HUD, como un viaje completo. **Espacio para viajes traídos** limita el espacio que ocupan: 10, 20 o 50 GB, o **Sin límite**. Nunca se eliminan para hacer sitio.
+**Ajustes › Viajes › Traer viajes nuevos** trae a casa la cámara de carretera de cada viaje nuevo sin tocar nada: en Android, más o menos cada media hora, mientras tu teléfono y tu comma están en un Wi‑Fi que elijas en **Redes Wi‑Fi** y el coche está estacionado. Cada viaje traído es una fila **Del comma** en Clips, sin HUD, como un viaje completo. **Espacio para viajes traídos** limita el espacio que ocupan: 10, 20 o 50 GB, o **Sin límite**. Nunca se eliminan para hacer sitio. En iOS, CommaView busca viajes con la app abierta y a veces en segundo plano.
 
 ## Adónde van
 
-Los archivos compartidos solo van adonde los envías. Las grabaciones se quedan en tu teléfono. En Android, su copia de seguridad y el paso a un teléfono nuevo las dejan fuera. En iPhone y iPad, forman parte de tu copia de seguridad de iCloud o del ordenador salvo que la desactives para CommaView, aparecen en la app Archivos, y cada reproducción que creas se guarda también en Fotos si lo permites.
+Los archivos compartidos solo van adonde los envías.

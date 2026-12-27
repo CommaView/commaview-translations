@@ -4,10 +4,9 @@ description: "Choisissez comment Live View dessine la route : l'écran du comm
 topic: screens
 order: 6
 kind: walkthrough
-lede: "Live View dessine un écran de conduite par-dessus la caméra route : celui du **comma four**, celui du **comma 3X**, ou celui de **CommaView**. Les écrans comma sont dessinés dans le style de votre fork. Les **packs de superposition** ajoutent ce que l'écran de votre fork dessine et que CommaView ne dessine pas, comme les jauges hybrides de BluePilot ou la trajectoire arc-en-ciel de dragonpilot."
-appVersion: "0.0.166"
+lede: "[Choisir un écran](/fr/guides/overlays#step-switch) · [Ajouter un pack facultatif](/fr/guides/overlays#step-store)"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-26
 needs:
   - title: "Live View fonctionne"
     text: "CommaView sur votre téléphone, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
@@ -17,60 +16,31 @@ steps:
   - id: switch
     title: "Changer d'écran dans Live View"
     body: |
-      Dans Live View, touchez le sélecteur d'écran de conduite. Il est nommé d'après l'écran qu'il affiche, et chaque toucher passe au suivant : **comma 4**, **comma 3X**, **CommaView**, puis on recommence. Celui sur lequel vous le laissez est gardé pour la prochaine fois.
-    screen: phone-live-view
-    clip: onroad-screen
-    pins:
-      - target: onroad-screen-button
-        text: "Le sélecteur d'écran de conduite, nommé d'après l'écran qu'il affiche."
+      Dans Live View, touchez le bouton qui porte le nom de l’écran actuel jusqu’à voir le modèle voulu.
     note: "Quand il ne tient pas à côté des autres commandes, il est dans **Plus**, sous le nom **Écran de conduite**. Pendant un enregistrement, il est grisé : un enregistrement garde l'écran avec lequel il a commencé."
   - id: display
     title: "Ou le choisir dans Paramètres › Affichage"
     body: |
-      Pour voir chaque écran avant de choisir, ouvrez **Paramètres › Affichage**. La carte **Écran de conduite** affiche un aperçu de l'écran choisi sur une photo de route, cadré selon les caméras de votre comma et dessiné dans le style de votre fork. **Engagé**, **Intervention** et **Désengagé** en dessous changent le moment affiché ; ils n'enregistrent rien.
-    screen: settings-display
-    pins:
-      - target: onroad-screen-card
-        text: "L'aperçu de l'écran choisi."
-      - target: onroad-screen
-        text: "**Écran de conduite** : touchez-le pour voir la liste."
+      Ouvrez **Paramètres › Affichage**. **Écran de conduite** montre six secondes de conduite sans son. Mettez la vidéo en pause ou relancez-la pour comparer les écrans. Avec les animations réduites, elle démarre en pause. À défaut de vidéo, une photo de la route apparaît.
   - id: pick
     title: "Choisir un écran"
     body: |
-      Chaque écran de la liste a une petite image et une note :
+      Touchez **Écran de conduite** pour ouvrir la liste.
 
       - **comma four** : MAX au-dessus de la route quand il change, le volant et la confiance à côté.
       - **comma 3X** : une bordure d'état, le cadre MAX, une grande vitesse et les alertes en bas.
       - **CommaView** : une trajectoire fluide, un verrouillage sur le véhicule de tête et la vitesse, l'état et les alertes propres à CommaView.
 
       En choisir un l'enregistre et change l'aperçu, ses options et Live View. Chaque écran fonctionne sur les deux comma.
-    screen: settings-display-onroad-screens
-    clip: display-pick
-    pins:
-      - target: comma-four-option
-        text: "**comma four**."
-      - target: comma-3x-option
-        text: "**comma 3X**."
-      - target: commaview-option
-        text: "**CommaView**."
     note: "Les alertes, les avertissements et l'état de la surveillance du conducteur utilisent toujours les couleurs de votre comma, quel que soit l'écran choisi."
   - id: store
     title: "Ouvrir la boutique de packs de superposition"
     body: |
-      Ouvrez **Paramètres › Packs de superposition**, ou touchez la carte **Packs de superposition** sur l'accueil.
+      Ouvrez **Paramètres › Packs de superposition**. Si vous avez déjà un pack, **Vos packs** s’ouvre en premier. Touchez **Parcourir** pour en trouver un autre. Sans pack, **Parcourir** s’ouvre en premier.
     tabs:
       - label: "Connecté"
         body: |
           La boutique liste d'abord les packs **Officiels** de CommaView, puis ceux de la **Communauté**, chacun vérifié par CommaView. **Pour votre comma** propose le pack officiel du fork qu'exécute votre comma. Cherchez, ou filtrez la liste avec **Tous**, **Officiels**, **Communauté** et **Pour mes comma**.
-        screen: overlay-packs-store
-        pins:
-          - target: search
-            text: "**Rechercher des packs**."
-          - text: "**Pour votre comma** : le pack officiel du fork de votre comma."
-          - target: bluepilot-row
-            text: "Les packs **Officiels**, comme BluePilot HUD."
-          - target: yours
-            text: "**Vos packs** : ce qui est sur ce téléphone."
       - label: "Depuis un fichier ou un lien"
         body: |
           Quelqu'un a partagé un fichier `.cvpack` ou un lien (GitHub, un gist, une pièce jointe Discord) ? Ouvrez **Vos packs** et, sous **Ajouter un pack vous-même**, touchez **Installer depuis un fichier** ou **Coller un lien**. CommaView n'a pas vérifié un pack ajouté ainsi, et la boîte de dialogue d'installation le dit.
@@ -78,24 +48,22 @@ steps:
     title: "Installer un pack"
     body: |
       Touchez un pack pour voir son aperçu, les forks sur lesquels il **Fonctionne** et ce qu'il ajoute à Live View. Touchez **Installer**, puis à nouveau **Installer** dans la boîte de dialogue. Le pack va sur ce téléphone et sur vos comma associés.
-    screen: overlay-pack-detail
-    pins:
-      - text: "L'aperçu : Live View avec le pack. Touchez-le pour l'agrandir."
-      - target: install
-        text: "**Installer**."
     note: "Un pack officiel ne fonctionne que sur les forks pour lesquels il est fait. Si aucun de vos comma associés n'en exécute un, la boîte de dialogue le dit ; il s'installe quand même, mais n'apparaît dans Live View que quand l'un d'eux en exécute un."
   - id: drive
     title: "Le voir lors de votre prochain trajet"
     body: |
-      Une fois installé, la boutique indique que le pack ira sur votre comma quand ce téléphone le joindra, et qu'il y démarrera quand la voiture sera éteinte. Lors de votre prochain trajet, ouvrez Live View : le pack dessine sur les écrans comma four, comma 3X et CommaView, sous les alertes propres à l'écran de conduite.
+      Connectez votre téléphone au comma pour transférer le pack. Coupez le contact pour que le pack démarre. Remettez le contact et vérifiez Live View à l’arrêt.
 
       Pour désactiver un pack, ouvrez **Vos packs** : chaque pack a un seul interrupteur, pour ce téléphone et chaque comma associé ensemble.
-check: "Dans les **Détails** de Live View, la ligne **Packs de superposition** nomme le pack et indique qu'il est **en cours**."
+check: |
+  Rouvrez Live View pour vérifier que votre choix est conservé.
+
+  Dans les [Détails](/fr/guides/live-view#step-details) de Live View, la ligne **Packs de superposition** nomme le pack et indique qu'il est **en cours**.
 fixes:
   - q: "Le sélecteur d'écran de conduite est grisé"
     a: "Un enregistrement est en cours. Arrêtez-le, ou attendez qu'il se termine, puis changez d'écran."
   - q: "Les Détails indiquent que le pack n'est « pas pour ce fork »"
-    a: "Le pack est fait pour l'écran d'un autre fork et ne dessine rien sur le vôtre. Les packs officiels indiquent pour quels forks ils sont faits sous **Fonctionne sur**."
+    a: "Le pack est fait pour l'écran d'un autre fork et ne dessine rien sur le vôtre. Les packs officiels indiquent pour quels forks ils sont faits sous **Fonctionne sur**. [Identifier votre fork](/fr/guides/forks#step-details)"
   - q: "Le pack n'est pas encore dans Live View"
     a: "Il arrive sur votre comma quand votre téléphone s'y connecte, et y démarre quand la voiture est éteinte. Éteignez puis rallumez la voiture avec votre téléphone sur le réseau du comma, puis ouvrez Live View."
   - q: "« Connectez-vous pour voir les packs de CommaView »"
@@ -114,9 +82,7 @@ Sous l'aperçu, **Paramètres › Affichage** affiche les options propres à l'�
 - **Options de CommaView** : **Cadrage** (**Remplir l'écran** rogne la caméra pour remplir un écran horizontal ; **Caméra entière** la montre en entier, avec des bandes noires si besoin) et **Réduire les animations**, qui garde immobiles la trajectoire, la vitesse et le verrouillage de CommaView.
 - **comma 3X** : aucune. Il est dessiné comme le comma le dessine.
 
-Ensuite, **Sur chaque écran** : **Poste de conduite**, qui inverse les commandes, **Thème**, **Contraste plein jour** pour le soleil et l'éblouissement, et **Bords de l'écran** pour un écran de voiture qui coupe les bords de l'image ([écrans de voiture](/fr/guides/car-screens)).
-
-Une relecture créée dans Enregistrements dessine ce que Live View dessinait pendant l'enregistrement, quoi que vous choisissiez ensuite.
+Ensuite, **Sur chaque écran** : **Poste de conduite**, qui inverse les commandes, **Thème**, **Contraste plein jour** pour le soleil et l'éblouissement, et **Bords de l'écran** pour un écran de voiture qui coupe les bords de l'image ([écrans de voiture](/fr/guides/ai-box#step-edges)).
 
 ## D'où vient une surimpression
 
@@ -124,4 +90,4 @@ CommaView ne devine pas quoi dessiner. Le runtime de votre comma envoie, à côt
 
 ## Sécurité
 
-Choisissez l'écran et installez les packs garé. Ne manipulez pas CommaView en conduisant : gardez les yeux sur la route et les mains sur le volant, comme openpilot le demande. Une surimpression est faite pour être regardée, pas pour aider à conduire : les alertes de votre comma et les instruments de votre voiture passent en premier. L'icône de surveillance du conducteur n'est pas une preuve d'attention, et la surimpression d'une relecture sert à revoir un trajet, pas à prouver exactement ce qui s'est passé.
+Choisissez l'écran et installez les packs garé. Ne manipulez pas CommaView en conduisant : gardez les yeux sur la route et les mains sur le volant, comme openpilot le demande. Une surimpression est faite pour être regardée, pas pour aider à conduire : les alertes de votre comma et les instruments de votre voiture passent en premier. L'icône de surveillance du conducteur n'est pas une preuve d'attention.

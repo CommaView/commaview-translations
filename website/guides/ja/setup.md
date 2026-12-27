@@ -6,15 +6,15 @@ order: 1
 kind: walkthrough
 lede: "CommaView は 2 つの部分でできています。Android のスマートフォン、タブレット、カーナビ、または iPhone や iPad で動くアプリと、comma で動く小さなランタイムです。アプリをインストールすると、アプリのガイド付きセットアップがランタイムを comma に入れ、確認し、ペアリングします。所要時間は数分で、P レンジに入れて openpilot を解除した状態で行います。"
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "comma 3X または comma four"
     text: "openpilot または[対応フォーク](/ja/guides/forks)で動いていること。comma 3 には対応していません。comma 3 の openpilot リリースは上流で更新が止まっており、画面の描き方も異なるため、CommaView はオーバーレイを表示できません。[comma 3 に対応していない理由](/ja/#faq-comma-3)。"
   - title: "スマートフォンと招待"
     text: "Google Play が使える Android 8 以降のデバイス、または iPhone や iPad と、招待が届いたメールアドレス。CommaView は Beta 版のため、招待されたアカウントでログインします。"
   - title: "同じネットワーク"
-    text: "スマートフォンと comma が同じローカルネットワークにあること。自宅の Wi‑Fi、スマートフォンのテザリング、comma 自身のテザリングなど、両方が参加できるものなら何でも構いません。車内の場合は[自宅の Wi‑Fi なしで接続する](/ja/guides/connect-in-the-car)をご覧ください。"
-  - title: "GitHub アカウント"
+    text: "スマートフォンと comma が同じローカルネットワークにあること。自宅の Wi‑Fi、スマートフォンのテザリング、comma 自身のテザリングなど、両方が参加できるものなら何でも構いません。車内の場合は[自宅の Wi‑Fi なしで接続する](/ja/guides/connect-in-the-car#step-network)をご覧ください。 comma のアクセスポイントではインターネットを利用できません。comma が GitHub から鍵を取得してから切り替えてください。"
+  - title: "GitHub アカウント (ガイド付きセットアップ)"
     text: "comma は、入力された GitHub ユーザー名の SSH 鍵を受け入れます。鍵は CommaView が作成し、セットアップ中にあなたが GitHub に追加します。"
 howItWorks:
   - title: "スマートフォン"
@@ -36,18 +36,16 @@ steps:
 
       招待には少し時間がかかることがあります。参加できたらページに表示されます。
 
-      CommaView を開きます。最初に一度だけ **CommaView の改善に協力** するかどうか（**送信** または **送信しない**）を尋ねます。次にログインを求められるので、**ログイン** をタップし、招待が届いたメールアドレスを使います。その後は、アクセスパスが有効な間はオフラインでも動作します。
+      注意事項を読み、非公式のソフトウェアであることと安全な使用は自分の責任であることを理解したらチェックを入れ、**理解しました — 続行** をタップします。
+
+      **Share feature usage** が表示されたら、ログイン中にその日使った機能を共有するかどうかを別途選択します。
+
+      診断情報の共有は初期設定でオンです。 必要に応じてオフにしてから **続行** をタップします。 次にログインを求められるので、**ログイン** をタップし、招待が届いたメールアドレスを使います。その後は、アクセスパスが有効な間はオフラインでも動作します。
     tabs:
       - label: "CommaView の改善に協力"
-        body: "クラッシュレポートと、comma が動かしている運転支援ソフトウェアの種類です。映像、ドライブ、場所、名前は送りません。設定 › **プライバシーと共有** でいつでも変更できます。"
-        screen: improve-commaview
-        pins:
-          - target: send
-            text: "**送信**：問題の修正に役立つクラッシュレポートを送ります。"
-          - target: dont-send
-            text: "**送信しない**：スマートフォンの中に残します。"
+        body: "クラッシュレポートと、comma が動かしている運転支援ソフトウェアの種類です。映像、ドライブ、場所、名前は送りません。設定 › **プライバシーと共有** でいつでも変更できます。 診断を有効にすると、ログイン中のエラー報告に仮名化したアカウント ID が含まれます。Sentry は複数の端末にまたがって影響を受けたアカウント数を集計します。氏名やメールアドレスは含まれません。"
       - label: "ログイン"
-        body: "Beta の間、CommaView には招待されたアカウントが必要です。**ログイン** でブラウザが開きます。"
+        body: "Beta の間、CommaView には招待されたアカウントが必要です。**ログイン** でブラウザが開きます。 Android 12 以降でログイン後にブラウザから戻れない場合は、CommaView に **リンク設定を開く** が表示されたらタップします。**対応リンクを開く** をオンにし、アプリに表示されたドメインを選択します。"
         screen: sign-in
         pins:
           - target: sign-in
@@ -56,8 +54,6 @@ steps:
   - id: connect
     title: "comma のセットアップを始める"
     body: |
-      注意事項を読み、非公式のソフトウェアであることと安全な使用は自分の責任であることを理解したらチェックを入れ、**理解しました — 続行** をタップします。
-
       **comma を接続** で **comma に CommaView をセットアップ** をタップします。
     screen: onboarding-connect
     pins:
@@ -66,6 +62,8 @@ steps:
       - target: pair-runs
         text: "別のスマートフォンからすでに CommaView を入れている場合は、代わりに **CommaView を実行している comma をペアリング**：[別のスマートフォンやタブレットを追加](/ja/guides/another-phone)。"
   - id: setup-path
+    body: |
+      12 文字の招待コードがある場合は、[comma をペアリング](#step-choose-comma)して次に進みます → [CommaView の準備ができました](#step-ready)
     title: "セットアップ方法を選ぶ"
     tabs:
       - label: "ガイド付きセットアップ"
@@ -77,12 +75,7 @@ steps:
           - target: continue
             text: "**ガイド付きセットアップへ進む**。"
       - label: "手動セットアップ"
-        body: "パソコンから comma にユーザー `comma` として SSH 接続できる場合のみ。**手動セットアップ** を選んで **手動セットアップへ進む** をタップし、ターミナルからコマンドを実行します。インストーラーが 1 回限りのペアリングコードを表示したら **コマンドを実行しました** をタップし、comma の IP とコードを入力して **comma を追加** をタップします。各ステップは[ターミナルからの手動セットアップ](#ターミナルからの手動セットアップ)にあります。"
-        screen: setup-manual-instructions
-        pins:
-          - text: "**タップしてコピー** でコマンドをコピーします。"
-          - target: ran-command
-            text: "インストーラーがペアリングコードを表示したら **コマンドを実行しました**。"
+        body: "パソコンから comma にユーザー `comma` として SSH 接続できる場合のみ。 [ターミナルからの手動セットアップ](#ターミナルからの手動セットアップ)"
   - id: ssh-key
     title: "SSH 鍵を GitHub に追加"
     body: |
@@ -90,7 +83,6 @@ steps:
 
       GitHub で鍵を **Key** 欄に貼り付け、タイトルを付けて（CommaView が入力済みです）、**Add SSH key** で保存します。CommaView に戻って **続行** をタップします。
     screen: setup-ssh-key
-    clip: setup-key
     pins:
       - target: copy-key
         text: "**鍵をコピーして GitHub を開く**。「SSH 鍵をコピーしました。GitHub を開いています…」と表示されます。"
@@ -102,31 +94,24 @@ steps:
   - id: comma-ssh
     title: "comma で SSH をオンにする"
     body: |
-      comma の画面で **設定 → デバイス → SSH** を開きます。
+      comma の画面で **設定 → Developer** を開きます。
 
-      1. GitHub ユーザー名を入力します。
+      1. comma 3X では **SSH Keys** の横の **ADD**、comma four では **ssh keys** をタップします。必ず自分の GitHub ユーザー名を入力してください。
       2. comma が GitHub の鍵を取得するのを待ちます。
       3. SSH をオンにします。
 
       CommaView に戻って **続行** をタップします。
-    screen: setup-enable-comma-ssh
-    pins:
-      - target: continue
-        text: "SSH をオンにしたら **続行**。"
     note: "comma が鍵を取得するのは、ユーザー名を入力したときの一度だけです。鍵を追加する前にユーザー名を入力していた場合は、一度削除してから入力し直し、鍵をもう一度取得させてください。"
   - id: choose-comma
     title: "comma を選ぶ"
     body: |
-      CommaView は、この Wi‑Fi ネットワーク上で CommaView がすでに動いている comma を一覧表示します。初めてセットアップする comma はたいてい表示されません。**自分の comma が表示されない** をタップして IP アドレスを入力し、**CommaView をインストール** をタップします。
+      CommaView は、この Wi‑Fi ネットワーク上で CommaView がすでに動いている comma を一覧表示します。初めてセットアップする comma はたいてい表示されません。**自分の comma が表示されない** をタップして IP アドレスを入力し、**続行** をタップします。 アドレス欄がすでに表示されている場合は、IP アドレスを直接入力します。
 
       IP は comma の **設定 → ネットワーク** にあります。comma four では Wi‑Fi ボタンのネットワーク名の下、comma 3X では **詳細設定** の下です。
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "CommaView がすでに動いている comma。このスマートフォンに保存済みのものには **このスマートフォンに保存済み** と表示されます。"
-      - text: "**自分の comma が表示されない**：IP アドレスを入力します。"
-      - target: install
-        text: "**CommaView をインストール**。"
+
+      セットアップ時またはペアリング済みのスマートフォンからの12文字の招待を使用します。招待がない場合は SSH を使えます。互換性のある新しいランタイムはそのまま残ります。 [別のスマートフォンやタブレットを追加](/ja/guides/another-phone#step-show-invitation)
+
+      **既存の環境とペアリング** — comma の IP アドレスを確認し、12 文字の招待コードを入力して **comma を追加** をタップします。 ペアリングが完了したら、インストールを省略して次に進みます → [CommaView の準備ができました](#step-ready)
   - id: safe-install
     title: "安全なインストールを開始"
     body: |
@@ -163,20 +148,18 @@ steps:
         pins:
           - target: restart
             text: "**comma を再起動して完了**。"
-check: "ホームに車が表示され、comma が **接続済み** で、ランタイムと comma のアドレスが表示されます。**Live View を開く** をタップすると道路がライブで再生され、走行経路と先行車が重ねて描かれます。以後、スマートフォンと comma が同じネットワークにあれば、アドレスが変わってもアプリが自動で comma を見つけます。"
+check: "運転する前に、P レンジに入れた状態で試してください。 ホームに車が表示され、comma が **接続済み** で、ランタイムと comma のアドレスが表示されます。 [ホームから Live View を開く](/ja/guides/live-view#step-open) → 道路が映ることを確認してください。 アプリに警告が出たり修復を求められたりしたら、運転する前に解決する。 運転中に操作が必要にならないように設定しておく。"
 fixes:
   - q: "SSH で接続できませんでした"
-    a: "comma の **設定 → デバイス → SSH** で SSH がオンになっていること、GitHub ユーザー名が自分のものであること、CommaView の鍵がその GitHub アカウントにあることを確認してください。ユーザー名を入力した後に鍵を追加した場合は、ユーザー名を削除して入力し直し、comma に鍵を取得させてください。"
+    a: "[止まってしまったセットアップを直す](/ja/guides/setup-troubleshooting#fixes)"
   - q: "comma が一覧に表示されない"
-    a: "初回はそれが普通です。一覧には CommaView がすでに動いている comma だけが表示されます。**自分の comma が表示されない** をタップして IP アドレスを入力してください（comma の **設定 → ネットワーク**。comma four では Wi‑Fi ボタンのネットワーク名の下、comma 3X では **詳細設定** の下）。スマートフォンが comma と同じネットワークにあり、VPN を使っていないことも確認してください。"
-  - q: "セットアップに「インストールを予約しました」と表示される"
-    a: "comma が車の走行を検知したため、待機しています。openpilot を解除して車を P レンジに入れ、1 分ほど待ってから **セットアップを完了** をタップしてください。車の電源は入れたままにします。常時電源ハーネスがない場合、車の電源を切ると comma の電源も切れます。"
+    a: "[comma を選ぶ](#step-choose-comma) · [comma のアドレスを確認する](/ja/guides/setup-troubleshooting#step-address)"
   - q: "comma が対応していないと表示される"
     a: "comma 3 ではセットアップが止まり、**comma 3X または comma four に CommaView をセットアップ** が表示されます。CommaView が画面に表示を追加できないフォークでは、セットアップがその旨を伝え、何も変更しません。[comma とフォークが対応しているか確認する](/ja/guides/forks)。"
   - q: "ペアリングコードが使えなかった"
-    a: "ペアリングコードは 1 回限りで、すぐに期限が切れます。インストーラーをもう一度実行して新しいコードを取得し、表示どおりに入力したか確認してください（ハイフンは省略できます）。"
+    a: "[招待を表示する](/ja/guides/another-phone#step-show-invitation) · [新しいコードでペアリングする](/ja/guides/setup-troubleshooting#step-pair-code)"
   - q: "接続済みなのに映像が出ない"
-    a: "セットアップとペアリングは完了しており、問題は映像の配信です。comma の電源が入って走行可能な状態か確認し、スマートフォンを同じネットワークにつないだまま Live View を開き直してください。**この comma に接続できません** と表示される場合は、[comma が見つからない](/ja/guides/comma-not-found)をご覧ください。"
+    a: "[インストールもペアリングも済んだのに映像が出ない](/ja/guides/setup-troubleshooting#step-no-video) · [CommaView が comma を見つけられない](/ja/guides/comma-not-found)"
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
 ---
 
@@ -191,17 +174,8 @@ related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
      | ssh comma@COMMA_IP bash
    ```
 
-2. comma と同じ Wi‑Fi ネットワーク上のパソコンから、`COMMA_IP` を comma の IP アドレスに置き換えて実行します（comma の **設定 → ネットワーク**。comma four では Wi‑Fi ボタンのネットワーク名の下、comma 3X では **詳細設定** の下）。パソコンがインストーラーをダウンロードし、SSH が comma 上でユーザー `comma` として実行します。
-3. インストーラーが終わると、comma で CommaView が起動し、1 回限りのペアリングコードが表示されます。
+2. comma と同じ Wi‑Fi ネットワーク上のパソコンから、`COMMA_IP` を comma の IP アドレスに置き換えて実行します ([comma を選ぶ](#step-choose-comma))。パソコンがインストーラーをダウンロードし、SSH が comma 上でユーザー `comma` として実行します。
+3. インストーラーが終わると、comma で CommaView が起動し、1 回限りのペアリングコードが表示されます。 comma を再起動する前に、10 分以内に招待コードの 12 文字すべてを入力してください。
 4. CommaView に戻り、**コマンドを実行しました** をタップします。**comma を追加** で comma を選ぶか IP を入力し、ペアリングコードを入力して **comma を追加** をタップします。アプリがランタイムを確認し、comma を保存します。
-
-## 初めて運転する前に
-
-運転する前に、P レンジに入れた状態で試してください。
-
-- ホームで comma が **接続済み** と表示されている。
-- Live View が再生され、走行経路が車の動きに合わせて動く。
-- アプリに警告が出たり修復を求められたりしたら、運転する前に解決する。
-- 運転中に操作が必要にならないように設定しておく。
 
 まだ解決しない場合は、[CommaView Discord](https://discord.gg/UuMhz9K8ft) で質問するか、アプリからフィードバックを送ってください。サポートからログを求められたら、[サポートバンドルを送ってください](/ja/guides/support-bundle)。

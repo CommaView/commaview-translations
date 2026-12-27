@@ -4,9 +4,9 @@ description: "CommaView kurulum mesajlarının anlamı, kurulumun sırasıyla: S
 topic: troubleshooting
 order: 1
 kind: fixes
-lede: "Kurulum sırayla ilerler: comma'nıza SSH ile girer, CommaView'un çalışma ortamını yükler, ardından telefonunuzu onunla eşleştirir. Durduğunda mesajı hangi bölümün başarısız olduğunu söyler; önce o bölümü düzeltin. SSH'nin çalışması yalnızca ilkini kanıtlar: çalışma ortamı hiç başlamadıysa bir eşleştirme kodu işe yaramaz."
+lede: "Ekrandaki mesajı bulun. Uygulama rehberliğinde yeni kurulum için SSH kullanılır. CommaView zaten comma üzerinde çalışıyorsa davetle SSH kullanmadan eşleştirebilirsiniz."
 parked: true
-updated: 2026-12-18
+updated: 2026-12-26
 needs:
   - title: "P konumunda"
     text: "Araç P konumunda, openpilot devre dışı ve araç çalışır durumda: güç kablo demeti yoksa aracı kapatmak comma'yı da kapatır."
@@ -18,68 +18,37 @@ steps:
     body: |
       Yükleme başarısız olduğunda kurulum neyin yanlış gittiğini, comma'nızın eski hâline getirilip getirilmediğini ve ne yapmanız gerektiğini söyler. Bu cümleyi aşağıda [Çalışmazsa](#fixes) altında bulun.
 
-      **Ayrıntıları kopyala**, desteğin okuduğu raporu kopyalar: uygulamanın sürümü, yayın, yükleyicinin son aşaması ve tüm çıktısı. Mesaj söylediğinde bunu support@commaview.com adresine bir e-postaya yapıştırın.
+      **Ayrıntıları kopyala**, desteğin okuduğu raporu kopyalar: uygulamanın sürümü, yayın, yükleyicinin son aşaması ve tüm çıktısı. Mesaj söylediğinde bunu support@commaview.com adresine bir e-postaya yapıştırın. Kurulum raporu destek paketinden ayrıdır.
     tabs:
       - label: "Yükleme başarısız oldu"
         body: "Kurulum neyin başarısız olduğunu söyler ve **Ayrıntıları kopyala** sunar."
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**Ayrıntıları kopyala**."
-          - target: install
-            text: "**CommaView'u yükle**, nedeni düzelttikten sonra yeniden dener."
       - label: "SSH başarısız oldu"
         body: "Bir şey yüklenmeden önce kurulum comma'ya neden giremediğini, örneğin **SSH kimlik doğrulaması başarısız**, ve neyi kontrol etmeniz gerektiğini söyler."
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "Neyin yanlış gittiği ve neyin kontrol edileceği."
   - id: address
     title: "comma'nın adresini kontrol edin"
     body: |
-      Kurulum telefonunuzun ağında comma'ları arar. Sizinki listede yoksa **comma'm listede yok**'a dokunun ve IP adresini yazın. comma'nızda bu **Ayarlar → Ağ** altındadır: comma four'da Wi‑Fi düğmesindeki ağ adının altında, comma 3X'te **Gelişmiş** altında.
-
-      comma'nın her ağda farklı bir adresi vardır: ev Wi‑Fi'ınız, bir hotspot, bir VPN. Telefonunuzun şu anda bulunduğu ağın adresini kullanın.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Kurulumun bu ağda bulduğu bir comma."
-      - text: "**comma'm listede yok**: bulunamadığında IP adresini yazın."
+      comma'nın her ağda farklı bir adresi vardır: ev Wi‑Fi'ınız, bir hotspot, bir VPN. Telefonunuzun şu anda bulunduğu ağın adresini kullanın. [comma'nızı seçin](/tr/guides/setup#step-choose-comma)
   - id: pair-code
     title: "Yeni bir kodla eşleştirin"
     body: |
-      Eşleştirme kodları kısa ömürlüdür ve bir kez çalışır. Biri reddedilirse yeniden yazmayın: yenisini alın. Manuel yüklemeden sonra yükleyici bir tane gösterir; comma ile zaten eşleştirilmiş bir telefon **Cihaz ayarları › Başka bir telefon veya tablet eşleştir** altında bir tane gösterir.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**comma IP adresi**."
-      - target: pair-code
-        text: "**Eşleştirme kodu**. Kısa çizgi isteğe bağlı."
+      Yeni bir davet için eşleştirilmiş telefonda [Davet göster](/tr/guides/another-phone#step-show-invitation) düğmesine dokunun.
+
+      **Manuel kurulumdan sonra** — Davet kodunun 12 karakterini de 10 dakika içinde, comma yeniden başlamadan önce girin. Kısa çizgiler isteğe bağlıdır. Yeni bir davet için comma üzerinde SSH ile `/data/commaview/commaviewd phones screen-invite` komutunu çalıştırın.
   - id: runs
     title: "Zaten yüklü mü? Bunun yerine eşleştirin"
     body: |
-      comma başka bir telefondan veya önceki bir kurulumdan zaten CommaView çalıştırıyorsa yeniden yüklemeniz gerekmez. Ana sayfa'da **comma ekle**'ye, ardından **Adres ve kod girin**'e dokunun ve comma'nın IP'si ile bir eşleştirme kodu veya davetle eşleştirin.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "comma'nın IP'si."
-      - target: pair-code
-        text: "**Eşleştirme kodu veya davet**."
-      - target: pair
-        text: "**comma eşleştir**."
+      **Ana sayfa** → [comma ekle](/tr/guides/another-phone#step-add-comma) → **Adres ve kod girin**
+
+      [Mevcut kurulumla eşleştir](/tr/guides/setup#step-choose-comma) — Kurulumdan veya eşleşmiş bir telefondan alınan 12 karakterli daveti kullanın. Davet yok mu? **SSH ile yeniden yükle veya onar**
   - id: no-video
     title: "Yüklendi ve eşleştirildi ama video yok"
     body: |
-      Eşleştirmeden sonra eksik bir görüntü SSH değil, yayın sorunudur. Live View gördüğünü söyler, örneğin **Bu comma'ya ulaşılamıyor**, ve comma yanıt verdiğinde kendiliğinden yeniden bağlanır. [CommaView comma'nızı bulamıyor](/tr/guides/comma-not-found) sayfasına bakın.
-    screen: phone-live-view-unreachable
-    pins:
-      - target: retry
-        text: "**Yeniden dene**."
+      [Live View'da: bekleyin veya yeniden deneyin](/tr/guides/comma-not-found#step-live-view)
 fixes:
   - q: "“SSH kimlik doğrulaması başarısız.”"
-    a: "CommaView anahtarının GitHub'da olduğunu (başlık fark etmez) ve comma'da SSH'nin açık olduğunu kontrol edin. GitHub kullanıcı adınızı comma'ya anahtarı eklemeden önce girdiyseniz, comma anahtarlarınızı yeniden alsın diye kaldırıp yeniden girin."
+    a: "CommaView anahtarının [GitHub](/tr/guides/setup#step-ssh-key)'da olduğunu (başlık fark etmez) ve comma'da SSH'nin açık olduğunu kontrol edin. GitHub kullanıcı adınızı comma'ya anahtarı eklemeden önce girdiyseniz, comma anahtarlarınızı yeniden alsın diye kaldırıp yeniden girin. **Yeniden dene** · [**Mevcut kurulumla eşleştir**](#step-runs)"
   - q: "“192.168.1.50:22 adresinde bağlantı reddedildi. comma'nızda SSH'nin etkin olduğundan emin olun.”"
-    a: "comma'da **Ayarlar → Cihaz → SSH**'ye gidin ve SSH'yi açın."
+    a: "comma'da **Ayarlar → Developer**'a gidin ve [SSH](/tr/guides/setup#step-comma-ssh)'yi açın."
   - q: "“… adresine bağlantı zaman aşımına uğradı” veya “… adresine rota yok”"
     a: "Telefonunuz o adrese ulaşamıyor. Telefonunuzun comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda olduğunu, comma'nın uyanık olduğunu (araç açık) ve IP adresinin comma'nın bu ağdaki adresi olduğunu kontrol edin."
   - q: "“… adresinde comma bulunamadı. IP adresini kontrol edin.”"
@@ -89,7 +58,7 @@ fixes:
   - q: "“CommaView bu telefonda SSH anahtarını oluşturamadı. Yeniden deneyin veya kendi SSH anahtarınızı kullanın.”"
     a: "**Yeniden dene**'ye veya GitHub'da zaten olan bir anahtar çiftini içe aktarmak için **Kendi SSH anahtarımı kullan**'a dokunun."
   - q: "“Yükleme sırada.”"
-    a: "Araç sürülüyordu, bu yüzden comma sürüşü kesmek yerine yüklemeyi sıraya aldı. openpilot devre dışıyken vitesi P'ye alın, araç açıkken bir iki dakika bekleyin, ardından **Kurulumu bitir**'e dokunun."
+    a: "Araç sürülüyordu, bu yüzden comma sürüşü kesmek yerine yüklemeyi sıraya aldı. openpilot devre dışıyken vitesi P'ye alın, araç açıkken bir iki dakika bekleyin, ardından **Kurulumu bitir**'e dokunun. [Güvenli yüklemeyi başlatın](/tr/guides/setup#step-safe-install)"
   - q: "“Araç sürülüyor, bu yüzden yükleme işlemi çalışmadı.”"
     a: "openpilot devre dışıyken vitesi P'ye alın, ardından yeniden deneyin."
   - q: "“comma'nızda başka bir CommaView yükleme, güncelleme veya onarım işlemi zaten çalışıyor.”"
@@ -109,9 +78,9 @@ fixes:
   - q: "“yükleme işleminden sonra CommaView comma'nızda başlamadı.”"
     a: "comma'nızı yeniden başlatın, ardından yeniden deneyin. Tekrar olursa ayrıntıları kopyalayıp support@commaview.com adresine gönderin."
   - q: "“Doğrulama başarısız. 192.168.1.50:5002 adresindeki CommaView API'sine ulaşılamadı.”"
-    a: "Yükleme bitti ama telefonunuz çalışma ortamına ulaşamıyor. Telefonunuzun hâlâ comma'nın ağında olduğunu kontrol edin, ardından yeniden deneyin. SSH bir bilgisayardan çalışıyor da bu çalışmıyorsa, bilgisayar telefonunuzun olmadığı bir ağdadır."
-  - q: "“Eşleştirme kodu kullanılamadı. Yeni bir kod oluşturup yeniden deneyin.”"
-    a: "Kodun süresi doldu, zaten kullanıldı veya yanlış yazıldı. Yenisini alın ([3. adım](#step-pair-code))."
+    a: "Yükleme bitti ama telefonunuz çalışma ortamına ulaşamıyor. Telefonunuzun hâlâ comma'nın ağında olduğunu kontrol edin, ardından yeniden deneyin."
+  - q: "Eşleştirme kodu kullanılamadı."
+    a: "Kodun süresi doldu, zaten kullanıldı veya yanlış yazıldı. Yenisini alın ([Yeni bir kodla eşleştirin](#step-pair-code))."
   - q: "“Eşleştirme başarısız: CommaView çalışma ortamı API'sine ulaşılamadı”"
     a: "Telefonunuz o adreste comma'ya ulaşamıyor. Hotspot'u veya ağı kontrol edin, ardından yeniden deneyin."
   - q: "“CommaView yeniden başlatmadan sonra kendiliğinden başlamayacak”"
@@ -119,17 +88,13 @@ fixes:
 related: [setup, comma-not-found, support-bundle]
 ---
 
-## Kurulumun geçtiği bölümler
+## Rehberli yeni kurulum
 
-Her bölüm bir öncekine ihtiyaç duyar, bu yüzden bu sırayla kontrol edin:
-
-1. **SSH**, port 22: kurulumun yüklemek için comma'ya nasıl girdiği. GitHub anahtarınıza, comma'daki GitHub kullanıcı adınıza ve açık SSH'ye ihtiyaç duyar.
+1. **SSH** · 22
 2. **Yükleme**: comma çalışma ortamını indirip yükler. İndirme başarısız olursa telefonunuz çalışma ortamını indirir ve yüklenmesi için comma’ya gönderir. Sonraki bir şeye bakmadan önce sonucunu okuyun.
 3. **Çalışma ortamı**, comma'da port 5002: kurulum yanıt verdiğini denetler, ardından onunla eşleştirir.
-4. **Eşleştirme**: tek kullanımlık bir eşleştirme kodu telefonunuza comma için kendi anahtarını verir.
-5. **Video**, port 8200 ile 8202 arası: Live View'un kameraları.
-
-Bulma comma'yı bulamıyor ama adresini biliyorsanız, yazmak da aynı işi görür: bulma bir kolaylıktır, önemli olan comma'ya ulaşmaktır.
+4. **Eşleştirme**
+5. **Live View** · 8200–8202
 
 ## Güvenlik
 

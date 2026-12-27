@@ -5,10 +5,10 @@ topic: start
 order: 2
 kind: reference
 lede: "CommaView 會顯示您 comma 的道路鏡頭畫面，並疊上它所執行軟體的駕駛畫面。它支援 comma 3X 和 comma four 上的 openpilot 及其九個分支版本，並盡力支援其他 openpilot 分支版本。設定在變更任何東西之前，會先檢查您的 comma 執行的是哪個分支版本。"
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "一台 comma 3X 或 comma four"
-    text: "不支援 comma 3，包括各分支版本的 comma 3 版本，例如 xnor-c3。[為什麼不支援 comma 3](/#faq-comma-3)。"
+    text: "不支援 comma 3，包括各分支版本的 comma 3 版本，例如 xnor-c3。[為什麼不支援 comma 3](/zh-tw#faq-comma-3)。 App 可以在裝有 Google Play 的 Android 手機、平板或車機上執行，也可以在 iPhone 和 iPad 上執行。"
   - title: "照常執行的分支版本"
     text: "已安裝並照常執行。CommaView 會在它旁邊加上執行環境。"
 steps:
@@ -16,6 +16,8 @@ steps:
     title: "在 CommaView 未列出的分支版本上，設定會先詢問您"
     body: |
       引導設定會檢查您 comma 的軟體是從哪個儲存庫安裝的，並為那個分支版本安裝 CommaView 的掛鉤。在未列出的分支版本上，它會先檢查分支版本，不會變更任何東西。
+
+      [開始安全安裝](/zh-tw/guides/setup#step-safe-install)
     tabs:
       - label: "盡力支援"
         body: "如果 CommaView 可以加入它的畫面，設定會顯示 **CommaView 尚未驗證這個分支版本**。它會以儲存庫名稱標示分支版本，並說明會繪製什麼（鏡頭畫面、行駛路徑、車道線、前車、警示和車速），以及不會繪製什麼（分支版本自己的按鈕、顏色和小工具）。**仍要安裝** 會安裝到這個分支版本上，而且只限這一個。**返回** 會回到選擇 comma 的步驟；不會安裝任何東西。"
@@ -24,7 +26,7 @@ steps:
           - target: install-anyway
             text: "**仍要安裝** 會以盡力支援的方式把 CommaView 的畫面加入這個分支版本。"
       - label: "僅影像模式"
-        body: "對於 FrogPilot、KisaPilot 和 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)，設定會提供 **這個分支版本僅影像模式**：CommaView 會串流鏡頭畫面，並依照駕駛資料繪製自己的畫面，不變動分支版本的任何內容。它還沒有在 comma 上實際試過。"
+        body: "**這個分支版本僅影像模式**。 Live View 會在鏡頭畫面上顯示 CommaView 自己的疊加圖層，不變更分支版本。 請關閉 FrogPilot 中的 **Disable Logging**，才能看到影像。"
         screen: setup-video-only
         pins:
           - target: install-video-only
@@ -33,12 +35,7 @@ steps:
   - id: details
     title: "查看 Live View 繪製的是哪個分支版本"
     body: |
-      在 Live View 中開啟 **詳細資訊**。**軟體** 一列會顯示您 comma 的分支版本；CommaView 未列出的分支版本會以儲存庫名稱顯示，例如「crwusiz/openpilot · best effort」。
-    screen: phone-live-view-details
-    pins:
-      - target: details
-        text: "**詳細資訊**，在畫面下方。"
-      - text: "**軟體**：您的 comma 執行的分支版本。"
+      在 Live View 中開啟 [詳細資訊](/zh-tw/guides/live-view#step-details)。**軟體** 一列會顯示您 comma 的分支版本；CommaView 未列出的分支版本會以儲存庫名稱顯示，例如「crwusiz/openpilot · best effort」。
 related: [setup, overlays, uninstall]
 ---
 
@@ -57,8 +54,6 @@ related: [setup, overlays, uninstall]
 | **dragonpilot** | github.com/dragonpilot/dragonpilot | 0.0.166 |
 | **OPGM** | github.com/opgm/openpilot | 0.0.166 |
 
-在未列出的分支版本上，設定會檢查 CommaView 能否加入它的畫面，並先詢問您。
-
 ## 每個分支版本顯示什麼
 
 ### openpilot
@@ -71,7 +66,7 @@ CommaView 會繪製 sunnypilot 的畫面和 sunnypilot 新增的內容：MADS �
 
 ### StarPilot
 
-StarPilot 用顏色表示駕駛模式，CommaView 會採用 StarPilot 選的顏色：comma four 和 comma 3X 畫面上的邊框、路徑和小工具，它的警示，以及它的鏡頭選擇，包括車內鏡頭。
+StarPilot 用顏色表示駕駛模式，CommaView 會採用 StarPilot 選的顏色：comma four 和 comma 3X 畫面上的邊框、路徑和小工具，它的警示，以及它的鏡頭選擇，包括車內鏡頭。StarPilot 7 在 comma 3X 上採用 Horizon 版面，在 comma four 上採用精簡版面。
 
 請關閉 StarPilot 的 **Disable Logging** 設定。它會停止 Live View 串流所用的影像編碼器。
 
@@ -91,26 +86,25 @@ AdventurePilot 是有自己車型適配的 sunnypilot 分支版本。CommaView �
 
 ### SunnyPilot-TeslaHW1
 
-SunnyPilot-TeslaHW1 是 sunnypilot 的分支版本，加入了 Tesla HW1（Autopilot 1）車輛的支援。它的畫面就是 sunnypilot 的，所以 CommaView 會繪製 sunnypilot 的畫面和它新增的所有內容，並在 App 中顯示這個分支版本的名稱。
+SunnyPilot-TeslaHW1 是 sunnypilot 的分支版本，加入了 Tesla HW1（Autopilot 1）車輛的支援。TeslaHW1 1.0 在 comma four 上顯示側邊欄。在 comma 3X 上，扭力條置中顯示，且沒有實驗模式按鈕。
 
-安裝了 CommaView 的掛鉤時，它的 `op fork update` 無法切換分支版本：請先[解除安裝 CommaView 的執行環境](/zh-tw/guides/uninstall)，或使用 comma 螢幕上的分支版本切換器，它可以照常使用。
+安裝了 CommaView 的掛鉤時，它的 `op fork update` 無法切換分支版本：請先[解除安裝 CommaView 的執行環境](/zh-tw/guides/uninstall#step-uninstall)，或使用 comma 螢幕上的分支版本切換器，它可以照常使用。
 
 ### carrotpilot
 
-carrotpilot 是針對 Hyundai、Kia 和 Genesis 車輛的 openpilot 分支版本，從 `i.carrotpilot.app` 安裝。CommaView 會為它繪製 openpilot 的畫面，顯示您的車速、行駛路徑、車道線和前車。carrotpilot 在自己畫面上新增的內容，例如導航、測速照相和 HUD，目前還不會繪製。
+carrotpilot 是針對 Hyundai、Kia 和 Genesis 車輛的 openpilot 分支版本，從 `i.carrotpilot.app` 安裝。兩款裝置的 Live View 都採用 carrotpilot 自己的版面。在 comma 3X 上，車速面板位於左下角。
 
 carrotpilot 的自動更新以及它網頁上的 Git 工具會移除 CommaView 的掛鉤，直到 comma 重新啟動為止。App 會請您重新啟動，重新啟動後 Live View 就會恢復。
 
 ### BluePilot、dragonpilot 和 OPGM
 
-從 CommaView 0.0.166 及其執行環境起列為支援。CommaView 會顯示它們各自的名稱，並以其基礎版本的樣式繪製：BluePilot 依照 sunnypilot，dragonpilot 和 OPGM 依照 openpilot，dragonpilot 的 ALKA 會顯示為轉向。之前以盡力支援方式執行其中一個的 comma，會在執行環境更新後的下次開機時切換過來。它們都還沒有搭配 CommaView 實際開過車。CommaView 的官方[疊加套件](/zh-tw/guides/overlays)可以繪製更多 BluePilot 和 dragonpilot 自己畫面上的內容。
+從 CommaView 0.0.166 及其執行環境起列為支援。CommaView 會顯示它們各自的名稱，並以其基礎版本的樣式繪製：BluePilot 依照 sunnypilot，dragonpilot 和 OPGM 依照 openpilot，dragonpilot 的 ALKA 會顯示為轉向。之前以盡力支援方式執行其中一個的 comma，會在執行環境更新後的下次開機時切換過來。CommaView 的官方[疊加套件](/zh-tw/guides/overlays#step-store)可以繪製更多 BluePilot 和 dragonpilot 自己畫面上的內容。
 
 ## CommaView 未列出的分支版本
 
-從 CommaView 0.0.165 起，只要您的 comma 上裝有它的執行環境，設定就能以盡力支援的方式，把 CommaView 的畫面加入它未列出的 openpilot 分支版本。Live View 會以 openpilot 的樣式繪製這個分支版本；如果分支版本建立在 sunnypilot 的畫面上，則以 sunnypilot 的樣式繪製。要復原時，裝置設定中的 **解除安裝執行環境** 會把分支版本的檔案還原為原本的狀態。
+從 CommaView 0.0.165 起，只要您的 comma 上裝有它的執行環境，設定就能以盡力支援的方式，把 CommaView 的畫面加入它未列出的 openpilot 分支版本。Live View 會以 openpilot 的樣式繪製這個分支版本；如果分支版本建立在 sunnypilot 的畫面上，則以 sunnypilot 的樣式繪製。要復原時，裝置設定中的 [解除安裝執行環境](/zh-tw/guides/uninstall#step-uninstall) 會把分支版本的檔案還原為原本的狀態。
 
 - **盡力支援。** CommaView 的版本沒有針對您的分支版本檢查過。如果分支版本自行更新成 CommaView 跟不上的樣子，CommaView 的畫面會關閉，您的分支版本則照常駕駛並顯示自己的畫面，直到有 CommaView 版本處理了這項變化。
-- **僅影像模式** 使用 FrogPilot、KisaPilot 和 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) 時，您可以在設定時選擇「僅影像模式」。
 - **您的同意只適用於那個分支版本。** 如果您的 comma 換成另一個 CommaView 未列出的分支版本，CommaView 會在設定中再詢問您一次，才會把畫面加到那裡。
 
 ### 通過安裝檢查的分支版本（盡力支援）
@@ -138,9 +132,7 @@ carrotpilot 的自動更新以及它網頁上的 Git 工具會移除 CommaView �
 
 - **FrogPilot**（github.com/FrogAi/FrogPilot）。它執行 openpilot 舊版的原生（Qt）畫面，沒有地方可以加入 CommaView 的畫面。設定時可選擇「僅影像模式」。
 - **KisaPilot**（github.com/kisapilot/openpilot）。它的 Python 畫面已關閉：執行的是 openpilot 舊版的原生（Qt）畫面。設定時可選擇「僅影像模式」。
-- **hikee9123**（github.com/hikee9123/openpilot）。它執行 openpilot 舊版的原生（Qt）畫面。使用 commaviewd v0.0.65-beta（canary）時，只有 comma 3X 上的 master 分支支援「僅影像模式」。
-
-Live View 會在鏡頭畫面上顯示 CommaView 自己的疊加圖層，不變更分支版本。它還沒有在 comma 上實際試過。
+- **hikee9123** (github.com/hikee9123/openpilot). 已檢查的設定 `master` · comma 3X (commaviewd v0.0.65-beta canary).
 
 ### 不受支援
 
@@ -148,9 +140,6 @@ Live View 會在鏡頭畫面上顯示 CommaView 自己的疊加圖層，不變�
 
 - **IQ.Pilot**（github.com/IQLvbs/iqpilot）。從 2026 年 10 月起，它執行在自己的 IQ.OS 上；要等 CommaView 能把它當成獨立的分支版本來支援。
 
-## 支援哪些 comma 裝置
-
-comma 3X 和 comma four。不支援 comma 3，包括各分支版本的 comma 3 版本，例如 xnor-c3：[為什麼不支援 comma 3](/#faq-comma-3)。App 可以在裝有 Google Play 的 Android 手機、平板或車機上執行，也可以在 iPhone 和 iPad 上執行。
 
 ## 正式版和開發分支
 
@@ -162,10 +151,4 @@ comma 3X 和 comma four。不支援 comma 3，包括各分支版本的 comma 3 �
 
 ## 常見問題
 
-**CommaView 會改變我分支版本的駕駛方式嗎？** 查看鏡頭畫面和疊加圖層不會改變分支版本的駕駛方式。如果您選擇傳送目的地，分支版本可能會在路線上的轉彎處提前減速。
-
-**CommaView 支援 StarPilot 嗎？** 支援，從 CommaView 0.0.162 起。Live View 會顯示 StarPilot 自己的顏色、小工具和鏡頭選擇。請關閉 StarPilot 的 **Disable Logging** 設定，它會停止 CommaView 串流所用的影像編碼器。
-
-**CommaView 支援 carrotpilot 嗎？** 支援，從 CommaView 0.0.164 起。Live View 會為它繪製 openpilot 的畫面；carrotpilot 在自己畫面上新增的內容，例如導航和測速照相，目前還不會繪製。carrotpilot 自行更新後，App 會請您重新啟動，重新啟動後 Live View 就會恢復。
-
-**CommaView 支援 FrogPilot 嗎？** 使用 FrogPilot、KisaPilot 和 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) 時，您可以在設定時選擇「僅影像模式」。Live View 會在鏡頭畫面上顯示 CommaView 自己的疊加圖層，不變更分支版本。
+**CommaView 會改變我分支版本的駕駛方式嗎？** 查看鏡頭畫面和疊加圖層不會改變分支版本的駕駛方式。如果您選擇[傳送目的地](/zh-tw/guides/navigation#step-send)，分支版本可能會在路線上的轉彎處提前減速。

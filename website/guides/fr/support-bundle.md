@@ -5,9 +5,8 @@ topic: troubleshooting
 order: 3
 kind: walkthrough
 lede: "Un paquet d'assistance est un petit zip de ce que l'application CommaView a vu sur votre téléphone, et de ce que son runtime a vu sur votre comma. Il nous permet de trouver un problème sans être dans votre voiture. Il ne contient que des journaux : pas de vidéo, pas de position."
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Diagnostics activés"
     text: "**Conserver les diagnostics sur ce téléphone**, activé sauf si quelqu'un l'a désactivé. Vérifiez-le avant que le problème se reproduise."
@@ -19,7 +18,7 @@ howItWorks:
   - title: "Votre téléphone"
     text: "Garde ses journaux et compteurs de vos 10 derniers trajets."
   - title: "Votre comma"
-    text: "Ajoute les journaux de son runtime quand vous touchez Envoyer, sans position, VIN, identifiants, noms de Wi‑Fi ni jetons."
+    text: "Ajoute les journaux de son runtime quand vous touchez Envoyer, sans position, VIN, noms de Wi‑Fi ni jetons."
     edge: "quand vous touchez Envoyer"
   - title: "L'équipe CommaView"
     text: "Le lit dans un stockage privé, et répond par e-mail."
@@ -40,18 +39,18 @@ steps:
     pins:
       - target: keep-diagnostics
         text: "**Conserver les diagnostics sur ce téléphone**."
-    note: "Les diagnostics restent sur ce téléphone jusqu'à ce que vous envoyiez un rapport : ils ne sont jamais envoyés automatiquement."
+    note: "L’application conserve les journaux sur le téléphone et ne transmet jamais le paquet automatiquement. Le [partage des diagnostics](/fr/guides/setup#step-get-the-app) pour les rapports de plantage se règle séparément."
   - id: happen-again
     title: "Reproduire le problème, garé"
     body: |
-      Connectez-vous à votre comma comme d'habitude : votre téléphone sur le Wi‑Fi ou le point d'accès du comma, et l'accueil qui affiche votre comma **Connecté**. Refaites ce qui n'a pas marché ; par exemple, ouvrez Live View, passez à l'écran de conduite qui pose problème, et laissez-le 10 à 20 secondes. Notez à peu près quand c'est arrivé et ce que vous avez fait. Un enregistrement d'écran aide aussi.
+      [Choisissez un réseau](/fr/guides/connect-in-the-car#step-network) et vérifiez que votre comma apparaît comme **Connecté** sur l’accueil. Refaites ce qui n'a pas marché ; par exemple, ouvrez Live View, passez à l'écran de conduite qui pose problème, et laissez-le 10 à 20 secondes. Notez à peu près quand c'est arrivé et ce que vous avez fait. Un enregistrement d'écran aide aussi.
     warn: "Reproduisez-le en position P. Si cela n'arrive que sur la route, laissez faire et envoyez le rapport une fois garé : l'historique vous attend. Ne manipulez jamais l'application en conduisant."
   - id: open-send
     title: "Ouvrir Envoyer à CommaView"
     body: |
       Dans **Assistance et diagnostics**, touchez **Signaler un problème ou proposer une idée**.
 
-      Ou partez du problème : là où l'application affiche un échec, touchez son **Signaler** ; pour un enregistrement, choisissez **Envoyer à…** › **CommaView** dans ses **Actions de l'enregistrement**. Chacun ouvre la même fenêtre, avec ce qui est pertinent déjà rempli.
+      Ou partez du problème : là où l'application affiche un échec, touchez son **Signaler** ; pour un enregistrement, choisissez **Envoyer à…** › **CommaView** dans ses [Actions de l'enregistrement](/fr/guides/export-share#step-actions). Chacun ouvre la même fenêtre, avec ce qui est pertinent déjà rempli.
     screen: support-diagnostics
     pins:
       - target: report
@@ -81,15 +80,15 @@ steps:
   - id: afterwards
     title: "Lire notre réponse"
     body: |
-      Quand nous répondons, la réponse arrive par e-mail, et elle figure sur [Your feedback](https://my.commaview.com/feedback) sur my.commaview.com avec votre rapport. Répondez-nous là jusqu'à ce que nous le fermions ; vous pouvez le rouvrir pendant 30 jours ensuite. **Vos demandes**, dans **Assistance et diagnostics**, les liste aussi.
+      Pour les rapports envoyés directement depuis l’application, la réponse arrive par e-mail, et elle figure sur [Your feedback](https://my.commaview.com/feedback) sur my.commaview.com avec votre rapport. Répondez-nous là jusqu'à ce que nous le fermions ; vous pouvez le rouvrir pendant 30 jours ensuite. **Vos demandes**, dans **Assistance et diagnostics**, les liste aussi.
     screen: support-diagnostics
     pins:
       - target: your-requests
         text: "**Vos demandes** : les réponses et vos échanges avec CommaView."
-check: "La fenêtre se ferme avec « Envoi en cours. Il se fait en arrière-plan et attend une connexion. », et le rapport apparaît sous **Vos demandes** une fois envoyé."
+check: "Une fois envoyé par Internet depuis l’application, le rapport apparaît dans **Vos demandes**. L’enregistrement du ZIP ouvre le menu de partage du téléphone."
 fixes:
   - q: "Le paquet n'a pas de journaux du comma"
-    a: "L'application n'a pas pu joindre votre comma quand vous avez touché Envoyer, ou sa ligne sous **Pièces jointes** était désactivée. Vérifiez que l'accueil affiche votre comma **Connecté** avant d'ouvrir Envoyer à CommaView, et laissez la ligne de votre comma activée. Si l'application vous demande d'associer à nouveau votre comma, associez-le d'abord, puis renvoyez."
+    a: "L'application n'a pas pu joindre votre comma quand vous avez touché Envoyer, ou sa ligne sous **Pièces jointes** était désactivée. [Vérifiez](/fr/guides/comma-not-found#step-home) que l'accueil affiche votre comma **Connecté** avant d'ouvrir Envoyer à CommaView, et laissez la ligne de votre comma activée. Si l'application vous demande d'associer à nouveau votre comma, [associez-le d'abord](/fr/guides/comma-not-found#step-pair), puis renvoyez."
   - q: "Le bouton d'envoi indique **Se connecter pour envoyer**"
     a: "Vous êtes déconnecté. Touchez-le pour vous connecter avec votre compte bêta, ou utilisez **Enregistrer dans un fichier**."
   - q: "« Les pièces jointes dépassent les 25 MB qu'un rapport peut contenir. Désactivez-en une, ou enregistrez dans un fichier. »"

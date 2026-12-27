@@ -5,10 +5,10 @@ topic: start
 order: 2
 kind: reference
 lede: "CommaView แสดงกล้องหน้าของ comma พร้อมโอเวอร์เลย์การขับของซอฟต์แวร์ที่ comma ใช้ ใช้ได้กับ openpilot และฟอร์กเก้าตัว บน comma 3X และ comma four และกับฟอร์ก openpilot อื่นแบบเท่าที่ทำได้ การตั้งค่าจะตรวจว่า comma ใช้ฟอร์กใดก่อนเปลี่ยนแปลงอะไร"
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "comma 3X หรือ comma four"
-    text: "ไม่รองรับ comma 3 รวมถึงบิลด์สำหรับ comma 3 ของฟอร์กต่างๆ เช่น xnor-c3 [ทำไมไม่รองรับ comma 3](/#faq-comma-3)"
+    text: "ไม่รองรับ comma 3 รวมถึงบิลด์สำหรับ comma 3 ของฟอร์กต่างๆ เช่น xnor-c3 [ทำไมไม่รองรับ comma 3](/th#faq-comma-3) แอปทำงานบนโทรศัพท์ แท็บเล็ต หรือจอในรถที่ใช้ Android ที่มี Google Play และบน iPhone และ iPad"
   - title: "ฟอร์กของคุณ ตามที่ใช้งานอยู่"
     text: "ติดตั้งและทำงานตามปกติ CommaView เพิ่มรันไทม์ไว้ข้างๆ"
 steps:
@@ -16,6 +16,8 @@ steps:
     title: "บนฟอร์กที่ CommaView ไม่ได้ระบุไว้ การตั้งค่าจะถามคุณก่อน"
     body: |
       การตั้งค่าแบบมีคำแนะนำจะตรวจว่าซอฟต์แวร์ของ comma ติดตั้งมาจากรีโพสิทอรีใด และติดตั้งฮุกของ CommaView สำหรับฟอร์กนั้น บนฟอร์กที่ไม่ได้ระบุไว้ การตั้งค่าจะตรวจฟอร์กก่อนโดยไม่เปลี่ยนแปลงอะไร
+
+      [เริ่มติดตั้งอย่างปลอดภัย](/th/guides/setup#step-safe-install)
     tabs:
       - label: "เท่าที่ทำได้"
         body: "ถ้า CommaView เพิ่มมุมมองได้ การตั้งค่าจะแสดง **CommaView ยังไม่ได้ตรวจสอบฟอร์กนี้** โดยระบุฟอร์กตามรีโพสิทอรี และบอกว่าอะไรถูกวาด (กล้อง เส้นทาง เลน รถคันหน้า การแจ้งเตือน และความเร็ว) และอะไรไม่ถูกวาด (ปุ่ม สี และวิดเจ็ตของฟอร์กเอง) **ติดตั้งต่อไป** ติดตั้งบนฟอร์กนั้นเท่านั้น **ย้อนกลับ** กลับไปเลือก comma โดยไม่ได้ติดตั้งอะไร"
@@ -24,7 +26,7 @@ steps:
           - target: install-anyway
             text: "**ติดตั้งต่อไป** เพิ่มมุมมองของ CommaView ลงในฟอร์กนี้แบบเท่าที่ทำได้"
       - label: "วิดีโอเท่านั้น"
-        body: "สำหรับ FrogPilot, KisaPilot และ hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) การตั้งค่าจะเสนอตัวเลือก **วิดีโอเท่านั้นบนฟอร์กนี้**: CommaView สตรีมกล้องและวาดมุมมองของตัวเองจากข้อมูลการขับ โดยไม่เปลี่ยนอะไรในฟอร์ก ยังไม่เคยลองบน comma จริง"
+        body: "**วิดีโอเท่านั้นบนฟอร์กนี้** Live View แสดงภาพจากกล้องพร้อมโอเวอร์เลย์ของ CommaView โดยไม่เปลี่ยนแปลงฟอร์ก ปิด **Disable Logging** ใน FrogPilot เพื่อดูวิดีโอ"
         screen: setup-video-only
         pins:
           - target: install-video-only
@@ -33,12 +35,7 @@ steps:
   - id: details
     title: "ดูว่า Live View วาดฟอร์กใด"
     body: |
-      ใน Live View เปิด **รายละเอียด** บรรทัด **ซอฟต์แวร์** ระบุฟอร์กของ comma ส่วนฟอร์กที่ CommaView ไม่ได้ระบุไว้จะแสดงตามรีโพสิทอรี เช่น “crwusiz/openpilot · best effort”
-    screen: phone-live-view-details
-    pins:
-      - target: details
-        text: "**รายละเอียด** ใต้ภาพ"
-      - text: "**ซอฟต์แวร์**: ฟอร์กที่ comma ใช้"
+      ใน Live View เปิด [รายละเอียด](/th/guides/live-view#step-details) บรรทัด **ซอฟต์แวร์** ระบุฟอร์กของ comma ส่วนฟอร์กที่ CommaView ไม่ได้ระบุไว้จะแสดงตามรีโพสิทอรี เช่น “crwusiz/openpilot · best effort”
 related: [setup, overlays, uninstall]
 ---
 
@@ -57,8 +54,6 @@ related: [setup, overlays, uninstall]
 | **dragonpilot** | github.com/dragonpilot/dragonpilot | 0.0.166 |
 | **OPGM** | github.com/opgm/openpilot | 0.0.166 |
 
-บนฟอร์กที่ไม่ได้ระบุไว้ การตั้งค่าจะตรวจว่า CommaView เพิ่มมุมมองได้หรือไม่และถามคุณก่อน
-
 ## แต่ละฟอร์กแสดงอะไร
 
 ### openpilot
@@ -71,7 +66,7 @@ CommaView วาดหน้าจอของ sunnypilot พร้อมสิ�
 
 ### StarPilot
 
-StarPilot แสดงโหมดการขับด้วยสี และ CommaView ใช้สีที่ StarPilot เลือก: ขอบ เส้นทาง และวิดเจ็ตบนหน้าจอ comma four และ comma 3X การแจ้งเตือน และการเลือกกล้อง รวมถึงกล้องฝั่งคนขับ
+StarPilot แสดงโหมดการขับด้วยสี และ CommaView ใช้สีที่ StarPilot เลือก: ขอบ เส้นทาง และวิดเจ็ตบนหน้าจอ comma four และ comma 3X การแจ้งเตือน และการเลือกกล้อง รวมถึงกล้องฝั่งคนขับ StarPilot 7 ใช้รูปแบบ Horizon บน comma 3X และรูปแบบกะทัดรัดบน comma four
 
 ปิดการตั้งค่า **Disable Logging** ของ StarPilot เพราะจะหยุดตัวเข้ารหัสวิดีโอที่ Live View ใช้สตรีม
 
@@ -91,26 +86,25 @@ AdventurePilot เป็นฟอร์กของ sunnypilot ที่รอ�
 
 ### SunnyPilot-TeslaHW1
 
-SunnyPilot-TeslaHW1 เป็นฟอร์กของ sunnypilot ที่เพิ่มการรองรับรถ Tesla HW1 (Autopilot 1) หน้าจอเป็นของ sunnypilot CommaView จึงวาดหน้าจอของ sunnypilot พร้อมทุกอย่างที่ sunnypilot เพิ่ม และแสดงชื่อฟอร์กในแอป
+SunnyPilot-TeslaHW1 เป็นฟอร์กของ sunnypilot ที่เพิ่มการรองรับรถ Tesla HW1 (Autopilot 1) TeslaHW1 1.0 แสดงแผงด้านข้างบน comma four ส่วน comma 3X มีแถบแรงบิดอยู่ตรงกลางและไม่มีปุ่มโหมดทดลอง
 
-คำสั่ง `op fork update` ของฟอร์กนี้ย้ายฟอร์กไม่ได้ขณะติดตั้งฮุกของ CommaView อยู่: [ถอนการติดตั้งรันไทม์ของ CommaView](/th/guides/uninstall) ก่อน หรือใช้ตัวสลับฟอร์กบนหน้าจอ comma ซึ่งทำงานตามปกติ
+คำสั่ง `op fork update` ของฟอร์กนี้ย้ายฟอร์กไม่ได้ขณะติดตั้งฮุกของ CommaView อยู่: [ถอนการติดตั้งรันไทม์ของ CommaView](/th/guides/uninstall#step-uninstall) ก่อน หรือใช้ตัวสลับฟอร์กบนหน้าจอ comma ซึ่งทำงานตามปกติ
 
 ### carrotpilot
 
-carrotpilot เป็นฟอร์กของ openpilot สำหรับรถ Hyundai, Kia และ Genesis ติดตั้งจาก `i.carrotpilot.app` CommaView วาดหน้าจอของ openpilot ให้ พร้อมความเร็ว เส้นทาง เลน และรถคันหน้า สิ่งที่ carrotpilot เพิ่มลงในหน้าจอของตัวเอง เช่น การนำทาง กล้องตรวจจับความเร็ว และ HUD ยังไม่ถูกวาด
+carrotpilot เป็นฟอร์กของ openpilot สำหรับรถ Hyundai, Kia และ Genesis ติดตั้งจาก `i.carrotpilot.app` Live View ใช้รูปแบบหน้าจอของ carrotpilot ในทั้งสองรุ่น บน comma 3X แผงความเร็วอยู่ที่มุมล่างซ้าย
 
 การอัปเดตอัตโนมัติของ carrotpilot และเครื่องมือ Git บนหน้าเว็บของมัน จะนำฮุกของ CommaView ออกจนกว่า comma จะรีบูต แอปจะขอให้รีบูต และ Live View จะกลับมาหลังรีบูต
 
 ### BluePilot, dragonpilot และ OPGM
 
-ระบุไว้ตั้งแต่ CommaView 0.0.166 พร้อมรันไทม์ของรุ่นนั้น CommaView แสดงชื่อแต่ละฟอร์กและวาดตามหน้าตาของฟอร์กต้นทาง: BluePilot แบบ sunnypilot ส่วน dragonpilot และ OPGM แบบ openpilot โดย ALKA ของ dragonpilot แสดงเป็นการคุมพวงมาลัย comma ที่เคยใช้ฟอร์กเหล่านี้แบบเท่าที่ทำได้จะย้ายมาใช้แบบระบุไว้เมื่อบูตหลังอัปเดตรันไทม์ ยังไม่มีฟอร์กใดในนี้ที่ขับกับ CommaView จริง [แพ็กโอเวอร์เลย์](/th/guides/overlays)ทางการของ CommaView วาดหน้าจอของ BluePilot และ dragonpilot ได้มากขึ้น
+ระบุไว้ตั้งแต่ CommaView 0.0.166 พร้อมรันไทม์ของรุ่นนั้น CommaView แสดงชื่อแต่ละฟอร์กและวาดตามหน้าตาของฟอร์กต้นทาง: BluePilot แบบ sunnypilot ส่วน dragonpilot และ OPGM แบบ openpilot โดย ALKA ของ dragonpilot แสดงเป็นการคุมพวงมาลัย comma ที่เคยใช้ฟอร์กเหล่านี้แบบเท่าที่ทำได้จะย้ายมาใช้แบบระบุไว้เมื่อบูตหลังอัปเดตรันไทม์ [แพ็กโอเวอร์เลย์](/th/guides/overlays#step-store)ทางการของ CommaView วาดหน้าจอของ BluePilot และ dragonpilot ได้มากขึ้น
 
 ## ฟอร์กที่ CommaView ไม่ได้ระบุไว้
 
-ตั้งแต่ CommaView 0.0.165 พร้อมรันไทม์ของรุ่นนั้นบน comma การตั้งค่าเพิ่มมุมมองของ CommaView ลงในฟอร์ก openpilot ที่ไม่ได้ระบุไว้ได้แบบเท่าที่ทำได้ Live View วาดฟอร์กตามหน้าตาของ openpilot หรือของ sunnypilot เมื่อฟอร์กสร้างบนหน้าจอของ sunnypilot หากต้องการยกเลิก **ถอนการติดตั้งรันไทม์** ในการตั้งค่าอุปกรณ์จะคืนไฟล์ของฟอร์กเป็นแบบเดิม
+ตั้งแต่ CommaView 0.0.165 พร้อมรันไทม์ของรุ่นนั้นบน comma การตั้งค่าเพิ่มมุมมองของ CommaView ลงในฟอร์ก openpilot ที่ไม่ได้ระบุไว้ได้แบบเท่าที่ทำได้ Live View วาดฟอร์กตามหน้าตาของ openpilot หรือของ sunnypilot เมื่อฟอร์กสร้างบนหน้าจอของ sunnypilot หากต้องการยกเลิก [ถอนการติดตั้งรันไทม์](/th/guides/uninstall#step-uninstall) ในการตั้งค่าอุปกรณ์จะคืนไฟล์ของฟอร์กเป็นแบบเดิม
 
 - **เท่าที่ทำได้** รุ่นต่างๆ ของ CommaView ไม่ได้ตรวจกับฟอร์กของคุณ ถ้าฟอร์กอัปเดตตัวเองจนเป็นแบบที่ CommaView ตามไม่ทัน มุมมองของ CommaView จะปิด และฟอร์กจะขับและแสดงหน้าจอของตัวเองตามปกติ จนกว่ารุ่นใหม่ของ CommaView จะรองรับการเปลี่ยนแปลงนั้น
-- **วิดีโอเท่านั้น** การตั้งค่ามีตัวเลือกวิดีโอเท่านั้นสำหรับ FrogPilot, KisaPilot และ hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)
 - **การตกลงของคุณใช้กับฟอร์กนั้นเท่านั้น** ถ้า comma เปลี่ยนไปใช้ฟอร์กอื่นที่ CommaView ไม่ได้ระบุไว้ CommaView จะถามอีกครั้งในการตั้งค่าก่อนเพิ่มมุมมองลงไป
 
 ### ฟอร์กที่ผ่านการตรวจการติดตั้ง (เท่าที่ทำได้)
@@ -138,9 +132,7 @@ carrotpilot เป็นฟอร์กของ openpilot สำหรับร
 
 - **FrogPilot** (github.com/FrogAi/FrogPilot) ใช้หน้าจอเนทีฟ (Qt) รุ่นเก่าของ openpilot ซึ่งไม่มีที่สำหรับมุมมองของ CommaView การตั้งค่ามีตัวเลือกวิดีโอเท่านั้น
 - **KisaPilot** (github.com/kisapilot/openpilot) หน้าจอ Python ถูกปิด: ใช้หน้าจอเนทีฟ (Qt) รุ่นเก่าของ openpilot การตั้งค่ามีตัวเลือกวิดีโอเท่านั้น
-- **hikee9123** (github.com/hikee9123/openpilot) ใช้หน้าจอเนทีฟ (Qt) รุ่นเก่าของ openpilot เมื่อใช้ commaviewd v0.0.65-beta (canary) โหมดวิดีโอเท่านั้นจะใช้ได้เฉพาะกับสาขา master บน comma 3X เท่านั้น
-
-Live View แสดงภาพจากกล้องพร้อมโอเวอร์เลย์ของ CommaView โดยไม่เปลี่ยนแปลงฟอร์ก ยังไม่เคยลองบน comma จริง
+- **hikee9123** (github.com/hikee9123/openpilot). ตรวจสอบบน `master` · comma 3X (commaviewd v0.0.65-beta canary).
 
 ### ไม่รองรับ
 
@@ -148,9 +140,6 @@ Live View แสดงภาพจากกล้องพร้อมโอเ�
 
 - **IQ.Pilot** (github.com/IQLvbs/iqpilot) ตั้งแต่ตุลาคม 2026 ทำงานบน IQ.OS ของตัวเอง การรองรับต้องรอจนกว่า CommaView จะรองรับเป็นฟอร์กแยกต่างหาก
 
-## อุปกรณ์ comma รุ่นใดบ้าง
-
-comma 3X และ comma four ไม่รองรับ comma 3 รวมถึงบิลด์สำหรับ comma 3 ของฟอร์กต่างๆ เช่น xnor-c3: [ทำไมไม่รองรับ comma 3](/#faq-comma-3) แอปทำงานบนโทรศัพท์ แท็บเล็ต หรือจอในรถที่ใช้ Android ที่มี Google Play และบน iPhone และ iPad
 
 ## สาขารุ่นเผยแพร่และสาขาพัฒนา
 
@@ -162,10 +151,4 @@ comma 3X และ comma four ไม่รองรับ comma 3 รวมถ�
 
 ## คำถาม
 
-**CommaView เปลี่ยนวิธีที่ฟอร์กของฉันขับหรือไม่?** การดูภาพจากกล้องและโอเวอร์เลย์ไม่เปลี่ยนวิธีที่ฟอร์กขับ หากคุณเลือกส่งจุดหมาย ฟอร์กอาจลดความเร็วก่อนถึงทางเลี้ยวตามเส้นทาง
-
-**CommaView ใช้กับ StarPilot ได้ไหม?** ได้ ตั้งแต่ CommaView 0.0.162 Live View แสดงสี วิดเจ็ต และการเลือกกล้องของ StarPilot เอง ปิดการตั้งค่า **Disable Logging** ของ StarPilot ซึ่งหยุดตัวเข้ารหัสวิดีโอที่ CommaView ใช้สตรีม
-
-**CommaView ใช้กับ carrotpilot ได้ไหม?** ได้ ตั้งแต่ CommaView 0.0.164 Live View วาดหน้าจอของ openpilot ให้ สิ่งที่ carrotpilot เพิ่มลงในหน้าจอของตัวเอง เช่น การนำทางและกล้องตรวจจับความเร็ว ยังไม่ถูกวาด หลัง carrotpilot อัปเดตตัวเอง แอปจะขอให้รีบูตเพื่อให้ Live View กลับมา
-
-**CommaView ใช้กับ FrogPilot ได้ไหม?** การตั้งค่ามีตัวเลือกวิดีโอเท่านั้นสำหรับ FrogPilot, KisaPilot และ hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) Live View แสดงภาพจากกล้องพร้อมโอเวอร์เลย์ของ CommaView โดยไม่เปลี่ยนแปลงฟอร์ก
+**CommaView เปลี่ยนวิธีที่ฟอร์กของฉันขับหรือไม่?** การดูภาพจากกล้องและโอเวอร์เลย์ไม่เปลี่ยนวิธีที่ฟอร์กขับ หากคุณเลือก[ส่งจุดหมาย](/th/guides/navigation#step-send) ฟอร์กอาจลดความเร็วก่อนถึงทางเลี้ยวตามเส้นทาง

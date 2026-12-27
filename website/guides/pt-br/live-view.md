@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "O **Live View** mostra ao vivo a câmera da via do seu comma, com a tela de condução desenhada por cima: a do comma four, a do comma 3X ou a do próprio CommaView. Ela vem direto do comma pela sua própria rede, não pela internet."
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "O CommaView está configurado"
     text: "O CommaView no seu celular, emparelhado com seu comma. Ainda não? [Configurar o CommaView](/pt-br/guides/setup)."
@@ -29,69 +29,26 @@ steps:
     body: |
       Na vertical, o vídeo ocupa toda a largura disponível e os controles ficam abaixo dele.
 
-      - **Gravar** salva este trecho da viagem. Veja [Gravar uma viagem](/pt-br/guides/record).
-      - **Salvar** guarda os últimos 3 minutos e o próximo minuto da viagem. Altere os dois intervalos em **Configurações › Gravações**.
-      - O seletor de tela de condução, com o nome da tela que mostra (**CommaView**, **comma 4**, **comma 3X**), passa para a próxima a cada toque. Veja [Escolher a tela de condução](/pt-br/guides/overlays).
-      - **Transmitir** transmite o que o Live View mostra, depois de configurado. Veja [Transmitir ao vivo](/pt-br/guides/go-live).
-      - **Câm. int.** mostra a câmera do motorista em um canto da imagem.
+      - [**Gravar**](/pt-br/guides/live-copy#step-record) salva a Live View em Gravações no celular.
+      - [**Salvar**](/pt-br/guides/record#step-recording) marca um momento na viagem para criar um clipe depois.
+      - [Escolher a tela de condução](/pt-br/guides/overlays#step-switch)
+      - **Transmitir** transmite o que o Live View mostra, depois de configurado. Veja [Transmitir ao vivo](/pt-br/guides/go-live#step-go). Durante a transmissão, toque no cronômetro ao lado do microfone para abrir os controles da transmissão.
+      - **Câm. int.** mostra a câmera do motorista em um canto da imagem. Quem assiste pode ver essa imagem, que também pode aparecer nas cópias ao vivo.
       - **Detalhes** abre os dados do Live View.
       - Em modelos compatíveis de iPhone e iPad, toque em **Flutuar** para ver o Live View sobre outros apps no modo PiP.
 
       O que não couber na largura e no tamanho de texto do seu celular vai para **Mais**. Nada é encolhido ou cortado.
-    screen: phone-live-view
-    pins:
-      - target: record-button
-        text: "**Gravar**."
-      - target: onroad-screen-button
-        text: "O seletor de tela de condução."
-      - target: driver-cam-button
-        text: "**Câm. int.**"
-      - target: go-live-button
-        text: "**Transmitir**, depois que a transmissão ao vivo estiver configurada."
-      - text: "**Mais** guarda o que não cabe."
     note: "Enquanto uma gravação está em andamento, o seletor de tela de condução e **Câm. int.** ficam esmaecidos: escolha antes de tocar em **Gravar**."
   - id: details
     title: "Abra os Detalhes"
     body: |
-      Toque em **Detalhes**, ou puxe a folha da parte de baixo da tela. Ela mostra como está a transmissão, o vídeo, o runtime, o software do seu comma e o endereço dele e se você está transmitindo. Toque na linha **Browser View** para abrir o painel correspondente. Os links abrem **Gravações** e as **Configurações do dispositivo** do seu comma.
-    screen: phone-live-view-details
-    pins:
-      - target: details
-        text: "A folha **Detalhes**."
-      - text: "O resumo: a saúde da transmissão, o vídeo e o runtime."
-      - target: recordings-link
-        text: "**Gravações**."
-      - target: device-settings-link
-        text: "**Configurações do dispositivo** deste comma."
+      Toque em **Detalhes**, ou puxe a folha da parte de baixo da tela. Ela mostra como está a transmissão, o vídeo, o runtime, o software do seu comma e o endereço dele e se você está transmitindo. Toque na linha [**Browser View**](/pt-br/guides/browser-view#step-start) para abrir o painel correspondente. Os links abrem **Gravações** e as **Configurações do dispositivo** do seu comma.
+
+      Para ver as fontes, toque em ⓘ no mapa do canto. Se não houver espaço para o ícone, abra **Detalhes › Créditos do mapa**.
   - id: turn
     title: "Gire o celular ou use uma tela maior"
     body: |
-      Vire o celular de lado e o vídeo ocupa a tela, com os controles em uma barra do lado do motorista. **Detalhes** abre ao lado da imagem, e **Sair** fecha o Live View.
-    tabs:
-      - label: "Celular de lado"
-        body: "A barra tem os mesmos controles. Em uma tela baixa, ela fica compacta."
-        screen: phone-live-view-landscape
-        pins:
-          - target: record-button
-            text: "**Gravar**, no topo da barra."
-          - target: more
-            text: "**Mais** contém **Câm. int.** e **Detalhes**."
-          - target: exit
-            text: "**Sair** fecha o Live View."
-      - label: "Tablet ou tela do carro"
-        body: "Em uma tela larga, a barra fica do lado do motorista. Veja [Usar o CommaView em uma tela do carro](/pt-br/guides/car-screens)."
-        screen: car-live-view
-        pins:
-          - target: record-button
-            text: "**Gravar**."
-          - target: onroad-screen-button
-            text: "O seletor de tela de condução."
-          - target: driver-cam-button
-            text: "**Câm. int.**"
-          - target: details
-            text: "**Detalhes**."
-          - target: exit
-            text: "**Sair**."
+      Vire o celular de lado e o vídeo ocupa a tela, com os controles em uma barra do lado do motorista. **Detalhes** abre ao lado da imagem, e **Sair** fecha o Live View. A barra tem os mesmos controles. Em uma tela baixa, ela fica compacta. [Usar o CommaView em uma tela do carro](/pt-br/guides/car-screens#step-live-view)
   - id: auto
     title: "Deixe o Live View abrir sozinho"
     body: |
@@ -105,13 +62,13 @@ steps:
   - id: leave
     title: "Saia do Live View quando terminar"
     body: |
-      Toque em **Sair**, ou em voltar, depois de estacionar. Sair do Live View também encerra Transmitir, o Browser View e as cópias ao vivo. O Live View fica aberto em um celular ou central multimídia por vez, então feche em um antes de abrir em outro.
+      Toque em **Sair**, ou em voltar, depois de estacionar. Sair do Live View também encerra Transmitir, o Browser View e as [cópias ao vivo](/pt-br/guides/live-copy#step-choose). O Live View fica aberto em um celular ou central multimídia por vez, então feche em um antes de abrir em outro.
 check: "A pílula da transmissão mostra **Ao vivo**, a via se move e a saúde da transmissão nos Detalhes diz **Boa**."
 fixes:
   - q: "“Seu comma está online, mas parado”"
     a: "O carro está desligado ou o openpilot não iniciou. O Live View volta sozinho até 30 segundos depois de o carro ligar, ou toque em **Atualizar**."
   - q: "“Não é possível alcançar este comma”"
-    a: "Seu celular precisa estar no mesmo Wi-Fi que o comma, ou no ponto de acesso dele. O Live View se reconecta quando o comma responde, ou toque em **Tentar de novo**. Ainda nada? Veja [O CommaView não encontra seu comma](/pt-br/guides/comma-not-found)."
+    a: "Seu celular precisa estar no mesmo Wi-Fi que o comma, ou no ponto de acesso dele. O Live View se reconecta quando o comma responde, ou toque em **Tentar de novo**. Ainda nada? Veja [O CommaView não encontra seu comma](/pt-br/guides/comma-not-found#step-network)."
   - q: "“O Live View está aberto em outro dispositivo”"
     a: "Seu comma transmite para um celular ou central multimídia por vez. Volte ao Início no CommaView do outro dispositivo, e o Live View começa aqui sozinho."
   - q: "“Os dados do carro não estão chegando”"
@@ -125,7 +82,7 @@ related: [navigation, overlays, record, browser-view, car-screens]
 
 ## Navegação no Live View
 
-Comece uma viagem em **Para onde?** no Início e o Live View guia você: a próxima manobra, a orientação por voz no seu idioma e, na tela de condução do próprio CommaView, setas pintadas na sua faixa com o mapa mesclado no canto do vídeo. As rotas vêm da sua própria chave do Stadia Maps ou do Mapbox. [Navegar com o CommaView](/pt-br/guides/navigation) mostra cada passo.
+[Navegar com o CommaView](/pt-br/guides/navigation#step-where-to)
 
 ## Segurança
 

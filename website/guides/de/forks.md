@@ -5,10 +5,10 @@ topic: start
 order: 2
 kind: reference
 lede: "CommaView zeigt die Straßenkamera Ihres comma mit den Fahr-Einblendungen der Software, die darauf läuft. Es funktioniert mit openpilot und neun seiner Forks, auf dem comma 3X und dem comma four, und ohne Gewähr mit anderen openpilot-Forks. Die Einrichtung prüft, welchen Fork Ihr comma nutzt, bevor sie etwas ändert."
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Ein comma 3X oder comma four"
-    text: "Das comma 3 wird nicht unterstützt, auch nicht die comma-3-Builds der Forks wie xnor-c3. [Warum das comma 3 nicht unterstützt wird](/#faq-comma-3)."
+    text: "Das comma 3 wird nicht unterstützt, auch nicht die comma-3-Builds der Forks wie xnor-c3. [Warum das comma 3 nicht unterstützt wird](/de#faq-comma-3). Die App läuft auf einem Android-Handy, Tablet oder Infotainment mit Google Play und auf iPhone und iPad."
   - title: "Ihr Fork, so wie er läuft"
     text: "Installiert und wie gewohnt in Betrieb. CommaView fügt seine Runtime daneben hinzu."
 steps:
@@ -16,6 +16,8 @@ steps:
     title: "Auf einem Fork, den CommaView nicht listet, fragt die Einrichtung zuerst"
     body: |
       Die geführte Einrichtung prüft, aus welchem Repository die Software Ihres comma installiert wurde, und installiert den Hook von CommaView für diesen Fork. Auf einem Fork, den sie nicht listet, prüft sie den Fork zuerst, ohne etwas zu ändern.
+
+      [Sichere Installation starten](/de/guides/setup#step-safe-install)
     tabs:
       - label: "Ohne Gewähr"
         body: "Kann CommaView seine Ansicht hinzufügen, zeigt die Einrichtung **CommaView hat diesen Fork nicht geprüft**. Sie nennt den Fork nach seinem Repository und sagt, was gezeichnet wird (Kameras, Pfad, Spuren, Vorderfahrzeug, Hinweise und Tempo) und was nicht (eigene Knöpfe, Farben und Widgets des Forks). **Trotzdem installieren** installiert auf diesem Fork, und nur auf diesem. **Zurück** führt zur Auswahl des comma zurück; nichts wurde installiert."
@@ -24,7 +26,7 @@ steps:
           - target: install-anyway
             text: "**Trotzdem installieren** fügt diesem Fork die Ansicht von CommaView hinzu, ohne Gewähr."
       - label: "Nur Video"
-        body: "Für FrogPilot, KisaPilot und hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) zeigt die Einrichtung **Nur Video auf diesem Fork**: CommaView streamt die Kameras und zeichnet seine eigene Ansicht aus den Fahrdaten, ohne etwas am Fork zu ändern. Auf einem comma wurde das noch nicht ausprobiert."
+        body: "**Nur Video auf diesem Fork**. Live View zeigt die Kamerabilder mit den Einblendungen von CommaView. Der Fork bleibt unverändert. Schalten Sie **Disable Logging** in FrogPilot aus, um Video zu erhalten."
         screen: setup-video-only
         pins:
           - target: install-video-only
@@ -33,12 +35,7 @@ steps:
   - id: details
     title: "Sehen, welchen Fork Live View zeichnet"
     body: |
-      Öffnen Sie in Live View **Details**. Die Zeile **Software** nennt den Fork Ihres comma, und ein Fork, den CommaView nicht listet, wird nach seinem Repository benannt, etwa „crwusiz/openpilot · ohne Gewähr“.
-    screen: phone-live-view-details
-    pins:
-      - target: details
-        text: "**Details**, unter dem Bild."
-      - text: "**Software**: der Fork, den Ihr comma nutzt."
+      Öffnen Sie in Live View [Details](/de/guides/live-view#step-details). Die Zeile **Software** nennt den Fork Ihres comma, und ein Fork, den CommaView nicht listet, wird nach seinem Repository benannt, etwa „crwusiz/openpilot · ohne Gewähr“.
 related: [setup, overlays, uninstall]
 ---
 
@@ -57,8 +54,6 @@ related: [setup, overlays, uninstall]
 | **dragonpilot** | github.com/dragonpilot/dragonpilot | 0.0.166 |
 | **OPGM** | github.com/opgm/openpilot | 0.0.166 |
 
-Auf einem Fork, den sie nicht listet, prüft die Einrichtung, ob CommaView seine Ansicht hinzufügen kann, und fragt Sie zuerst.
-
 ## Was jeder Fork zeigt
 
 ### openpilot
@@ -71,7 +66,7 @@ CommaView zeichnet die Ansicht von sunnypilot mit dem, was sunnypilot hinzufügt
 
 ### StarPilot
 
-StarPilot zeigt seine Fahrmodi über Farben, und CommaView nutzt die Farben, die StarPilot gewählt hat: seinen Rahmen, Pfad und seine Widgets auf den Ansichten comma four und comma 3X, seine Hinweise und seine Kamerawahl, einschließlich der Fahrerkamera.
+StarPilot zeigt seine Fahrmodi über Farben, und CommaView nutzt die Farben, die StarPilot gewählt hat: seinen Rahmen, Pfad und seine Widgets auf den Ansichten comma four und comma 3X, seine Hinweise und seine Kamerawahl, einschließlich der Fahrerkamera. StarPilot 7 nutzt auf dem comma 3X das Horizon-Layout und auf dem comma four ein kompaktes Layout.
 
 Schalten Sie die StarPilot-Einstellung **Disable Logging** aus. Sie stoppt den Video-Encoder, von dem Live View streamt.
 
@@ -91,26 +86,25 @@ AdventurePilot ist ein sunnypilot-Fork mit eigenen Fahrzeugportierungen. CommaVi
 
 ### SunnyPilot-TeslaHW1
 
-SunnyPilot-TeslaHW1 ist ein sunnypilot-Fork, der Teslas mit HW1 (Autopilot 1) hinzufügt. Seine Ansicht ist die von sunnypilot, also zeichnet CommaView die Ansicht von sunnypilot mit allem, was sunnypilot hinzufügt, und nennt den Fork in der App.
+SunnyPilot-TeslaHW1 ist ein sunnypilot-Fork, der Teslas mit HW1 (Autopilot 1) hinzufügt. TeslaHW1 1.0 zeigt auf dem comma four eine Seitenleiste. Auf dem comma 3X ist der Drehmomentbalken zentriert und die Taste für den experimentellen Modus fehlt.
 
-Sein `op fork update` kann den Fork nicht wechseln, solange der Hook von CommaView installiert ist: [Deinstallieren Sie zuerst die Runtime von CommaView](/de/guides/uninstall), oder nutzen Sie den Fork-Umschalter auf dem Bildschirm des comma, der wie gewohnt funktioniert.
+Sein `op fork update` kann den Fork nicht wechseln, solange der Hook von CommaView installiert ist: [Deinstallieren Sie zuerst die Runtime von CommaView](/de/guides/uninstall#step-uninstall), oder nutzen Sie den Fork-Umschalter auf dem Bildschirm des comma, der wie gewohnt funktioniert.
 
 ### carrotpilot
 
-carrotpilot ist ein openpilot-Fork für Hyundai, Kia und Genesis, installiert von `i.carrotpilot.app`. CommaView zeichnet dafür die Ansicht von openpilot, mit Ihrer Geschwindigkeit, dem Pfad, den Spuren und dem Vorderfahrzeug. Was carrotpilot seiner eigenen Ansicht hinzufügt, etwa seine Navigation, Blitzer und sein HUD, wird noch nicht gezeichnet.
+carrotpilot ist ein openpilot-Fork für Hyundai, Kia und Genesis, installiert von `i.carrotpilot.app`. Live View nutzt auf beiden Modellen das Layout von carrotpilot. Auf dem comma 3X finden Sie die Geschwindigkeitsanzeige unten links.
 
 Das Auto-Update von carrotpilot und die Git-Werkzeuge auf seiner Webseite entfernen den Hook von CommaView bis zum nächsten Neustart des comma. Die App bittet um den Neustart, und danach kommt Live View zurück.
 
 ### BluePilot, dragonpilot und OPGM
 
-Gelistet ab CommaView 0.0.166 mit seiner Runtime. CommaView nennt jeden davon und zeichnet ihn im Stil seiner Basis: BluePilot wie sunnypilot, dragonpilot und OPGM wie openpilot, wobei ALKA von dragonpilot als Lenkung gezeigt wird. Ein comma, das einen davon ohne Gewähr nutzte, wechselt beim Hochfahren nach dem Runtime-Update zu ihm. Mit keinem davon ist CommaView schon gefahren. Die offiziellen [Overlay-Pakete](/de/guides/overlays) von CommaView zeichnen mehr von den eigenen Ansichten von BluePilot und dragonpilot.
+Gelistet ab CommaView 0.0.166 mit seiner Runtime. CommaView nennt jeden davon und zeichnet ihn im Stil seiner Basis: BluePilot wie sunnypilot, dragonpilot und OPGM wie openpilot, wobei ALKA von dragonpilot als Lenkung gezeigt wird. Ein comma, das einen davon ohne Gewähr nutzte, wechselt beim Hochfahren nach dem Runtime-Update zu ihm. Die offiziellen [Overlay-Pakete](/de/guides/overlays#step-store) von CommaView zeichnen mehr von den eigenen Ansichten von BluePilot und dragonpilot.
 
 ## Forks, die CommaView nicht listet
 
-Ab CommaView 0.0.165, mit seiner Runtime auf Ihrem comma, kann die Einrichtung die Ansicht von CommaView ohne Gewähr einem openpilot-Fork hinzufügen, den sie nicht listet. Live View zeichnet den Fork im Stil von openpilot, oder von sunnypilot, wenn der Fork auf der Ansicht von sunnypilot aufbaut. Um das rückgängig zu machen, stellt **Runtime deinstallieren** in den Einstellungen des Geräts die Dateien des Forks wieder her, wie sie waren.
+Ab CommaView 0.0.165, mit seiner Runtime auf Ihrem comma, kann die Einrichtung die Ansicht von CommaView ohne Gewähr einem openpilot-Fork hinzufügen, den sie nicht listet. Live View zeichnet den Fork im Stil von openpilot, oder von sunnypilot, wenn der Fork auf der Ansicht von sunnypilot aufbaut. Um das rückgängig zu machen, stellt [Runtime deinstallieren](/de/guides/uninstall#step-uninstall) in den Einstellungen des Geräts die Dateien des Forks wieder her, wie sie waren.
 
 - **Ohne Gewähr.** Die Releases von CommaView werden nicht gegen Ihren Fork geprüft. Aktualisiert sich der Fork zu etwas, dem CommaView nicht folgen kann, schaltet sich die Ansicht von CommaView ab, und Ihr Fork fährt und zeigt seine eigene Ansicht wie gewohnt, bis ein CommaView-Release mit der Änderung umgehen kann.
-- **Nur Video** Für FrogPilot, KisaPilot und hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) bietet die Einrichtung „Nur Video“ an.
 - **Ihr Ja gilt für diesen Fork.** Wechselt Ihr comma zu einem anderen Fork, den CommaView nicht listet, fragt CommaView in der Einrichtung erneut, bevor es dort seine Ansicht hinzufügt.
 
 ### Forks, die die Installationsprüfung bestehen (ohne Gewähr)
@@ -138,9 +132,7 @@ Ihr Fork ist nicht dabei? Er funktioniert vielleicht trotzdem: Die Einrichtung p
 
 - **FrogPilot** (github.com/FrogAi/FrogPilot). Er nutzt die ältere native (Qt-)Ansicht von openpilot, die keinen Platz für die Ansicht von CommaView hat. Die Einrichtung bietet „Nur Video“ an.
 - **KisaPilot** (github.com/kisapilot/openpilot). Seine Python-Ansicht ist abgeschaltet: Er nutzt die ältere native (Qt-)Ansicht von openpilot. Die Einrichtung bietet „Nur Video“ an.
-- **hikee9123** (github.com/hikee9123/openpilot). Er nutzt die ältere native (Qt-)Ansicht von openpilot. Mit commaviewd v0.0.65-beta (canary) ist „Nur Video“ ausschließlich auf dem master-Branch auf dem comma 3X verfügbar.
-
-Live View zeigt die Kamerabilder mit den Einblendungen von CommaView. Der Fork bleibt unverändert. Auf einem comma wurde das noch nicht ausprobiert.
+- **hikee9123** (github.com/hikee9123/openpilot). Geprüft auf `master` · comma 3X (commaviewd v0.0.65-beta canary).
 
 ### Nicht unterstützt
 
@@ -148,9 +140,6 @@ Die Bildschirme dieser Forks können die Ansicht von CommaView nicht aufnehmen. 
 
 - **IQ.Pilot** (github.com/IQLvbs/iqpilot). Seit Oktober 2026 läuft er auf seinem eigenen IQ.OS; die Unterstützung wartet, bis CommaView ihn als eigenen Fork unterstützen kann.
 
-## Welche comma-Geräte
-
-Das comma 3X und das comma four. Das comma 3 wird nicht unterstützt, auch nicht die comma-3-Builds der Forks wie xnor-c3: [warum das comma 3 nicht unterstützt wird](/#faq-comma-3). Die App läuft auf einem Android-Handy, Tablet oder Infotainment mit Google Play und auf iPhone und iPad.
 
 ## Release- und Entwicklungs-Branches
 
@@ -162,10 +151,4 @@ Probieren Sie ihn ohne Gewähr aus, und wünschen Sie sich auf dem Feature-Board
 
 ## Fragen
 
-**Ändert CommaView, wie mein Fork fährt?** Das Anzeigen der Kamerabilder und Einblendungen ändert das Fahrverhalten Ihres Forks nicht. Wenn Sie ein Ziel senden, kann Ihr Fork vor dem Abbiegen auf der Route abbremsen.
-
-**Funktioniert CommaView mit StarPilot?** Ja, ab CommaView 0.0.162. Live View zeigt die eigenen Farben, Widgets und die Kamerawahl von StarPilot. Schalten Sie die StarPilot-Einstellung **Disable Logging** aus, die den Video-Encoder stoppt, von dem CommaView streamt.
-
-**Funktioniert CommaView mit carrotpilot?** Ja, ab CommaView 0.0.164. Live View zeichnet dafür die Ansicht von openpilot; was carrotpilot seiner eigenen Ansicht hinzufügt, etwa seine Navigation und Blitzer, wird noch nicht gezeichnet. Nachdem carrotpilot sich selbst aktualisiert hat, bittet die App um einen Neustart, der Live View zurückbringt.
-
-**Funktioniert CommaView mit FrogPilot?** Für FrogPilot, KisaPilot und hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) bietet die Einrichtung „Nur Video“ an. Live View zeigt die Kamerabilder mit den Einblendungen von CommaView. Der Fork bleibt unverändert.
+**Ändert CommaView, wie mein Fork fährt?** Das Anzeigen der Kamerabilder und Einblendungen ändert das Fahrverhalten Ihres Forks nicht. Wenn Sie [ein Ziel senden](/de/guides/navigation#step-send), kann Ihr Fork vor dem Abbiegen auf der Route abbremsen.

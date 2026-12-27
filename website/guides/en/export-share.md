@@ -1,30 +1,23 @@
 ---
 title: "Share and export recordings"
-description: "Share a replay or a live copy from Recordings, open it in another app, or export a whole drive from your comma as one MP4 on your phone."
+description: "Share a saved video, open it in another app or export the original road footage from your comma without the HUD."
 topic: recordings
 order: 3
 kind: walkthrough
-lede: "In Recordings, open a drive and choose **Recording actions** › **Save or share…** to share its MP4, save it to your files or open it in another app. **Export whole drive…** copies a whole drive’s road video from your comma to your phone too, as the comma recorded it."
+lede: "Share a saved video, open it in another app or export the original road footage from your comma without the HUD."
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "A recording on your phone"
-    text: "A replay or a live copy in Recordings. Not yet? [Record a drive](/guides/record) or [record a live copy](/guides/live-copy)."
+    text: "[Create a clip from Drives](/guides/record) · [record a live copy](/guides/live-copy)"
   - title: "For a whole drive"
     text: "The comma that recorded it, paired with this phone, parked and in reach, and a runtime that lists its drives."
 steps:
   - id: open
     title: "Open the recording"
     body: |
-      Open **Recordings** from the bar at the bottom (the rail on a bigger screen) and tap the drive. It opens in Watch, with its player and its facts.
-    screen: phone-recordings
-    pins:
-      - text: "A replay. Tap any drive to open it."
-      - target: live-copy-row
-        text: "A live copy, flagged **Live copy**."
-      - target: filter
-        text: "**Filter**: **Ready** shows only drives with a video to share."
-    note: "If a replay pauses while CommaView is in the background on iPhone or iPad, reopen CommaView and tap **Resume** for that replay in the queue. Rendering starts over using the video already downloaded."
+      Open **Drives** › **Clips** and tap an exported clip or whole drive. For a live copy, open **Recordings** and tap the video.
+    note: "[With the HUD](/guides/record#step-make-replay)"
   - id: actions
     title: "Open Recording actions"
     body: |
@@ -37,31 +30,31 @@ steps:
   - id: save-or-share
     title: "Save or share…"
     body: |
-      Tap **Save or share…**.
+      Tap **Save or share…**. Share the saved video and stop there, or skip to step 5 for the original road video without the HUD.
     screen: recordings-watch-menu
     pins:
       - target: save-or-share
         text: "**Save or share…**"
       - target: send
-        text: "**Send to…** › **CommaView** · [Send a support bundle](/guides/support-bundle)"
+        text: "**Send to…** › **CommaView** · [Send a support bundle](/guides/support-bundle#step-open-send)"
   - id: share
     title: "Share it, or open it in another app"
     body: |
-      **Share** hands the video to your phone’s share sheet, where you can send it or save it to your files. **Open in another app** plays it in another video player; on iPhone and iPad it opens the share sheet too, with the apps that can open the video.
+      **Share the replay** hands the video to your phone’s share sheet, where you can send it or save it to your files. **Open in another app** plays it in another video player; on iPhone and iPad it opens the share sheet too, with the apps that can open the video.
 
       If the drive has several files, open **Details** › **Files** to share them individually. You can share just one part of a long drive.
     screen: recordings-save-or-share
     pins:
       - target: share
-        text: "**Share**: your phone’s share sheet."
+        text: "**Share the replay**: your phone’s share sheet."
       - target: open-in
         text: "**Open in another app**."
     note: "The share sheet isn’t pictured: it’s Android’s or iOS’s, and looks different on each phone."
-    warn: "A video can show more than the road: where and when you drove, number plates, faces and places, and the driver camera in a live copy made with Driver cam on. Check it before you share it."
+    warn: "A HUD clip can include cabin video. If **Driver camera** appears, it starts with your Live View setting. Turn it off before exporting to keep the cabin out. A video can show more than the road: where and when you drove, number plates, faces and places, and the driver camera in a live copy made with Driver cam on. Check it before you share it."
   - id: export
     title: "Export a whole drive"
     body: |
-      For a drive your comma recorded, choose **Recording actions** › **Save or share…** › **Export whole drive…**. It copies the comma’s road camera for the whole drive into one MP4 on your phone, exactly as the comma recorded it. It has no HUD: **Make replay** draws the onroad screen over the parts you recorded.
+      Choose **Export whole drive…** to copy the original road video from your comma without the HUD. Long drives can span several MP4 files. To add driving data to a clip, choose [With the HUD](/guides/record#step-make-replay) instead.
     screen: recordings-save-or-share
     pins:
       - target: export-drive
@@ -69,7 +62,7 @@ steps:
   - id: export-sheet
     title: "Check the size, then tap Export"
     body: |
-      The sheet says how much of the drive the comma has, such as **23 min · about 1.7 GB**, and what’s free on your phone. Tap **Export**: “Exporting the whole drive. It’s saved in Recordings once the comma is parked.”
+      The sheet says how much of the drive the comma has, such as **23 min · about 1.7 GB**, and what’s free on your phone. Tap **Export**.
 
       Nothing downloads until you tap Export. From then on the comma keeps the drive while it’s copied; until then it may still delete it to make room, oldest drives first.
     screen: recordings-export
@@ -79,14 +72,11 @@ steps:
       - target: cancel
         text: "**Cancel** leaves it."
   - id: whole-drive
-    title: "Find the whole drive in Recordings"
+    title: "Find the whole drive in Clips"
     body: |
       The export is a row of its own, **Whole drive**, beside the recording you asked from. While it waits it says why, such as **Waiting until you park**, then **Saving from the comma** with how far along it is. Once it’s saved, it plays and shares like any recording.
-    screen: phone-recordings
-    pins:
-      - text: "The **Whole drive** row, titled by when the drive started."
     note: "A drive longer than about 45 minutes of road video is saved in parts of 3.5 GB: **Files** lists each."
-check: "Your phone’s share sheet opens with the video. For a whole drive, its row plays, and Watch’s **Saved** fact says **The whole drive · on this phone**."
+check: "For sharing, the phone’s share sheet shows the video. For export, play the **Whole drive** row and check that **Saved** says **The whole drive · on this phone**."
 fixes:
   - q: "**Export whole drive…** isn’t in **Save or share…**"
     a: "It’s offered for a drive your comma recorded, while that comma is paired with this phone and its runtime lists its drives. [Update the comma’s runtime](/guides/update-runtime) if it’s older. A live copy has no comma drive to export."
@@ -101,7 +91,7 @@ fixes:
   - q: "The whole drive says “Waiting until you park”, “Waiting to reach the comma” or “Waiting while Live View is open”"
     a: "It’s copied only while the comma is parked, in reach of your phone, and not showing Live View. It goes on by itself once it can."
   - q: "“No video player found”"
-    a: "There’s no other video app on this device for **Open in another app**. Play it in Recordings, or use **Share** to save it to your files."
+    a: "There’s no other video app on this device for **Open in another app**. Play it in Clips, or use **Share** to save it to your files."
   - q: "“This replay can’t play here. Try another app.”"
     a: "Use **Open in another app**, or share it to an app that plays it."
 related: [record, live-copy, support-bundle]
@@ -113,8 +103,8 @@ Press and hold a drive to select it, then tap others to add them. The bar at the
 
 ## Pull new drives automatically
 
-**Settings › Recordings › Pull new drives** brings each new drive’s road camera home without a tap: about every half hour, while your phone and your comma are on a Wi‑Fi you choose under **Wi-Fi networks** and the car is parked. Each pulled drive is a **From the comma** row in Recordings, with no HUD, like a whole drive. **Room for pulled drives** caps the space they take: 10, 20 or 50 GB, or **No limit**. They’re never deleted to make room.
+**Settings › Drives › Pull new drives** brings each new drive’s road camera home without a tap: on Android, about every half hour, while your phone and your comma are on a Wi‑Fi you choose under **Wi-Fi networks** and the car is parked. Each pulled drive is a **From the comma** row in Clips, with no HUD, like a whole drive. **Room for pulled drives** caps the space they take: 10, 20 or 50 GB, or **No limit**. They’re never deleted to make room. On iOS, CommaView checks while open and sometimes in the background.
 
 ## Where they go
 
-Shared files go only where you send them. Recordings stay on your phone. On Android, its backup and a transfer to a new phone leave them out. On iPhone and iPad, they’re part of your iCloud or computer backup unless you turn that off for CommaView, they show in the Files app, and each replay you make is also saved to Photos if you allow it.
+Shared files go only where you send them.

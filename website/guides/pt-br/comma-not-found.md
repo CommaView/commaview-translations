@@ -1,17 +1,17 @@
 ---
 title: "O CommaView não encontra seu comma"
-description: "O Início mostra Offline ou o Live View não alcança seu comma? Verifique a rede, o endereço do comma e o emparelhamento, nessa ordem."
+description: "Comece no Início ou no Live View. O pareamento é mantido ao trocar de rede. Confira primeiro a rede e o endereço IP."
 topic: troubleshooting
 order: 2
 kind: fixes
-lede: "O CommaView fala com seu comma diretamente pela sua rede local, sem nenhum serviço de nuvem no meio. Quando ele não o encontra, quase sempre o celular e o comma estão em redes diferentes, o comma está dormindo com o carro desligado ou o endereço dele mudou. Verifique isso primeiro e depois o emparelhamento."
+lede: "Comece no Início ou no Live View. O pareamento é mantido ao trocar de rede. Confira primeiro a rede e o endereço IP."
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "O carro ligado"
     text: "O comma dorme quando o carro está desligado. Ligue o carro, em P."
   - title: "Uma só rede"
-    text: "Seu celular no mesmo Wi-Fi que o comma, ou no ponto de acesso dele. No carro: [conectar no carro](/pt-br/guides/connect-in-the-car)."
+    text: "Seu celular no mesmo Wi-Fi que o comma, ou no ponto de acesso dele. No carro: [conectar no carro](/pt-br/guides/connect-in-the-car#step-network)."
 steps:
   - id: home
     title: "Veja o que o Início diz"
@@ -50,7 +50,7 @@ steps:
     body: |
       O comma recebe um endereço novo quando entra em outra rede, ou quando um roteador lhe dá outro. O CommaView o encontra de novo sozinho quando o vê na rede; se não encontrar, salve o endereço você mesmo.
 
-      No comma, encontre o endereço IP em **Configurações → Rede**. No CommaView, abra as **Configurações do dispositivo** pelo Início, toque em **Alterar o nome ou o endereço**, edite **Endereço IP**, digite o endereço do comma e toque em **Salvar**.
+      Abra as **Configurações do dispositivo** do comma, depois **Nome e endereço**, e edite o endereço IP. No ponto de acesso do próprio comma é **192.168.43.1** (é o mesmo em todos os commas). Em qualquer outra rede, é o endereço que o comma mostra em **Configurações › Rede**: abaixo do nome da rede no botão de Wi-Fi em um comma four, ou em **Avançado** em um comma 3X. Toque em **Salvar**.
     screen: device-name-address
     pins:
       - target: comma-ip
@@ -58,30 +58,15 @@ steps:
       - target: save
         text: "**Salvar**."
   - id: add
-    title: "Ainda não encontrou? Adicione de novo"
+    title: "Confira a conexão"
     body: |
-      No Início, toque em **Adicionar um comma**. **Nesta rede** lista os commas que rodam o CommaView na rede do seu celular: toque no seu. Se ele não estiver lá, toque em **Digitar endereço e código**, ou em **Escanear QR code** em um celular já emparelhado com ele.
-    screen: add-comma
-    pins:
-      - target: found-comma
-        text: "**Nesta rede**: um comma encontrado por perto."
-      - target: enter-address
-        text: "**Digitar endereço e código**."
-      - target: scan-qr
-        text: "**Escanear QR code**."
-  - id: pair
-    title: "Emparelhe com o endereço e um código novo"
-    body: |
-      Digite o IP do comma e um código de emparelhamento ou um convite, e toque em **Emparelhar comma**. Os códigos expiram rápido: um celular já emparelhado com o comma mostra um novo nas **Configurações do dispositivo**, em **Emparelhar outro celular ou tablet**.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "O IP do comma."
-      - target: pair-code
-        text: "**Código ou convite**."
-      - target: pair
-        text: "**Emparelhar comma**."
+      O Início mostra seu comma **Conectado**, e **Abrir o Live View** abre a imagem.
     note: "Se digitar o endereço funciona mas o comma nunca aparece sozinho, a rede está escondendo a descoberta do CommaView. Tudo bem: o que importa é o endereço."
+  - id: pair
+    title: "Quando preciso de um convite?"
+    body: |
+      Se este celular precisar de uma chave, [mostre o convite](/pt-br/guides/another-phone#step-show-invitation) em um celular pareado e [escaneie o código QR](/pt-br/guides/another-phone#step-add-comma) com este. Não tem um celular pareado? [Siga a configuração inicial](/pt-br/guides/setup#step-choose-comma).
+      [Problemas com o convite](/pt-br/guides/another-phone#fixes)
 check: "O Início mostra seu comma **Conectado**, e **Abrir o Live View** abre a imagem."
 fixes:
   - q: "“Não é possível alcançar este comma”"
@@ -91,17 +76,13 @@ fixes:
   - q: "“Sem vídeo deste comma”"
     a: "Ele responde, mas o vídeo não voltou. Tente de novo, ou volte e verifique o comma: o openpilot pode ainda estar iniciando."
   - q: "“O Live View está aberto em outro dispositivo”"
-    a: "Este comma transmite para um celular ou central multimídia por vez. Volte ao Início no CommaView do outro dispositivo, e o Live View começa aqui sozinho."
+    a: "[Verificar o Live View](/pt-br/guides/live-view#fixes)"
   - q: "“O comma não respondeu a tempo.”"
     a: "Uma conexão fraca ou congestionada. Confira se o celular está no Wi-Fi ou ponto de acesso do comma, mais perto dele se puder, e tente de novo."
   - q: "“O comma recusou a conexão. O CommaView pode estar reiniciando nele.”"
     a: "Espere um momento até ele voltar e tente de novo."
   - q: "“Os dados do carro não estão chegando”"
-    a: "O vídeo chega, mas a velocidade, as setas e os alertas do carro não. Reinicie o comma para resolver."
-  - q: "“Falha no emparelhamento: o código expirou. Gere um código novo e tente de novo.”"
-    a: "Pegue um código novo em um celular já emparelhado com o comma, em **Configurações do dispositivo › Emparelhar outro celular ou tablet**, e emparelhe de novo."
-  - q: "“Falha no emparelhamento: código inválido. Verifique o código ou escaneie o QR.”"
-    a: "Confira o código que digitou (os hífens são opcionais), ou escaneie o QR code dele."
+    a: "[Verificar o Live View](/pt-br/guides/live-view#fixes)"
   - q: "“Atualize o runtime deste comma” ou “Atualize o CommaView”"
     a: "Este app e o runtime do comma estão distantes demais para conversar. Atualize o que a mensagem indicar: o runtime pelas Configurações do dispositivo ([Atualizar o runtime](/pt-br/guides/update-runtime)), ou o app."
   - q: "“Não é possível ler seus commas salvos”"

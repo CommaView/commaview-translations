@@ -4,9 +4,9 @@ description: "Désinstallez le runtime CommaView de votre comma dans Paramètres
 topic: account
 order: 3
 kind: walkthrough
-lede: "**Désinstaller le runtime** retire CommaView de votre comma : il annule les hooks de CommaView, arrête son runtime et supprime `/data/commaview`. Votre fork continue de conduire comme toujours. Utilisez-le pour retirer CommaView, ou pour relancer la configuration guidée depuis le début."
+lede: "**Désinstaller le runtime** retire CommaView de votre comma : il annule les hooks de CommaView, arrête son runtime et supprime `/data/commaview`. Autres options · [Supprimer la clé d’association de ce téléphone](#step-forget) · [Révoquer l’accès d’un autre téléphone](/fr/guides/another-phone#retirer-un-téléphone)"
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "Le téléphone et le comma ensemble"
     text: "Sur le même Wi‑Fi que le comma, ou sur son point d'accès. Paramètres de l'appareil a besoin du comma pour gérer les mises à jour et la suppression."
@@ -24,7 +24,7 @@ steps:
   - id: uninstall
     title: "Toucher Désinstaller le runtime"
     body: |
-      Sous la mise à jour du runtime, **Désinstaller le runtime** retire CommaView de ce comma. La configuration guidée peut ensuite repartir du début.
+      Sous la mise à jour du runtime, **Désinstaller le runtime** retire CommaView de ce comma.
     screen: device-runtime
     pins:
       - target: uninstall
@@ -39,18 +39,25 @@ steps:
         text: "**CommaView sera supprimé**, et ce que cela fait."
       - text: "**Désinstaller le runtime**, après son compte à rebours. **Annuler** garde CommaView."
     note: "Si la voiture roule, le comma met la désinstallation en attente : CommaView est supprimé dès que la voiture est en position P avec openpilot désengagé, et fonctionne jusque-là."
+  - id: verify
+    title: "Comment savoir que ça a marché"
+    body: |
+      La boîte de dialogue indique **Runtime désinstallé**, et Paramètres de l'appareil affiche le runtime **Supprimé**.
+    screen: runtime-uninstalled
+    pins:
+      - target: uninstalled
+        text: "**Runtime désinstallé**"
   - id: forget
     title: "Oublier le comma sur votre téléphone, si vous le souhaitez"
     body: |
-      Paramètres de l'appareil indique maintenant que le runtime a été supprimé. Pour retirer aussi le comma de votre téléphone, touchez **Oublier ce comma** à la fin de Paramètres de l'appareil : CommaView n'affiche plus ce comma et supprime sa clé d'association. Pour supprimer l'application elle-même, désinstallez CommaView de votre téléphone comme n'importe quelle application.
+      Pour retirer aussi le comma de votre téléphone, touchez **Oublier ce comma** à la fin de Paramètres de l'appareil : CommaView n'affiche plus ce comma et supprime sa clé d'association. Pour supprimer l'application elle-même, désinstallez CommaView de votre téléphone comme n'importe quelle application.
     screen: device-settings-forget
     pins:
       - target: forget-row
         text: "**Oublier ce comma**."
-check: "La boîte de dialogue indique **Runtime désinstallé**, et Paramètres de l'appareil affiche le runtime **Supprimé** : « CommaView a été désinstallé de votre comma. Lancez la configuration guidée pour le réinstaller. »"
 fixes:
   - q: "« Échec de la désinstallation : erreur d'autorisation SSH »"
-    a: "Le comma n'a pas laissé entrer ce téléphone en SSH. Vérifiez que SSH est activé dans **Paramètres → Appareil → SSH** sur le comma et que son nom d'utilisateur GitHub a la clé de ce téléphone, puis touchez **Désinstaller à nouveau**."
+    a: "[Vérifier la configuration SSH](/fr/guides/setup#step-comma-ssh) → [Actualiser les clés sur le comma](/fr/guides/setup-troubleshooting#fixes) → **Désinstaller à nouveau**."
   - q: "« Le comma n'a pas pu désinstaller CommaView et l'a laissé tel quel »"
     a: "Rien n'a été supprimé. Réessayez avec la voiture en position P."
   - q: "« Désinstallation en attente de la position P »"
@@ -66,7 +73,7 @@ related: [setup, update-runtime, forks]
 - **Sur un fork que CommaView ne liste pas** (au mieux), elle remet les fichiers du fork dans leur état d'origine.
 - **Vidéo seule** n'a rien changé aux fichiers du fork, et la désinstallation retire le runtime.
 
-Sur SunnyPilot-TeslaHW1, désinstallez le runtime avant `op fork update`, qui ne peut pas changer de fork tant que le hook de CommaView est installé. [Vérifiez que votre comma et votre fork sont pris en charge](/fr/guides/forks) en dit plus.
+[Changer de fork sur SunnyPilot-TeslaHW1](/fr/guides/forks#sunnypilot-teslahw1)
 
 ## Réinstaller CommaView
 

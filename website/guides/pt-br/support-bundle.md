@@ -5,9 +5,8 @@ topic: troubleshooting
 order: 3
 kind: walkthrough
 lede: "Um pacote de suporte é um pequeno zip com o que o app CommaView viu no seu celular e o que o runtime dele viu no seu comma. Ele nos permite encontrar um problema sem estar no seu carro. Contém só logs: nada de vídeo, nada de localização."
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Diagnóstico ativado"
     text: "**Guardar diagnóstico neste celular**, ativado a menos que alguém tenha desativado. Confira antes de o problema acontecer de novo."
@@ -19,7 +18,7 @@ howItWorks:
   - title: "Seu celular"
     text: "Guarda os logs e contadores das suas últimas 10 viagens."
   - title: "Seu comma"
-    text: "Acrescenta os logs do runtime quando você toca em Enviar, sem localização, VIN, IDs, nomes de Wi-Fi e tokens."
+    text: "Acrescenta os logs do runtime quando você toca em Enviar, sem localização, VIN, nomes de Wi-Fi e tokens."
     edge: "quando você toca em Enviar"
   - title: "A equipe do CommaView"
     text: "Lê em um armazenamento privado e responde por e-mail."
@@ -40,18 +39,18 @@ steps:
     pins:
       - target: keep-diagnostics
         text: "**Guardar diagnóstico neste celular**."
-    note: "O diagnóstico fica neste celular até você enviar um relatório: ele nunca é enviado automaticamente."
+    note: "O app guarda os logs no celular e nunca envia o pacote automaticamente. O [compartilhamento de diagnósticos](/pt-br/guides/setup#step-get-the-app) para relatórios de falhas é uma configuração separada."
   - id: happen-again
     title: "Faça acontecer de novo, estacionado"
     body: |
-      Conecte-se ao seu comma como de costume: o celular no Wi-Fi ou ponto de acesso do comma, e o Início mostrando seu comma **Conectado**. Faça o que deu errado; por exemplo, abra o Live View, mude para a tela de condução que apresenta o problema e deixe-a ali por 10 a 20 segundos. Anote mais ou menos quando aconteceu e o que você fez. Uma gravação de tela também ajuda.
+      [Escolha uma rede](/pt-br/guides/connect-in-the-car#step-network) e confira se o Início mostra seu comma como **Conectado**. Faça o que deu errado; por exemplo, abra o Live View, mude para a tela de condução que apresenta o problema e deixe-a ali por 10 a 20 segundos. Anote mais ou menos quando aconteceu e o que você fez. Uma gravação de tela também ajuda.
     warn: "Faça acontecer em P. Se só acontece na estrada, deixe acontecer e envie o relatório depois de estacionar: o registro espera você. Nunca mexa no app enquanto dirige."
   - id: open-send
     title: "Abra Enviar ao CommaView"
     body: |
       Em **Suporte e diagnóstico**, toque em **Relatar um problema ou enviar uma ideia**.
 
-      Ou comece pelo problema: onde o app mostra uma falha, toque no **Relatar** dela; para uma gravação, escolha **Enviar para…** › **CommaView** em **Ações da gravação**. Cada um abre a mesma folha, com o que é relevante já preenchido.
+      Ou comece pelo problema: onde o app mostra uma falha, toque no **Relatar** dela; para uma gravação, escolha **Enviar para…** › **CommaView** em [Ações da gravação](/pt-br/guides/export-share#step-actions). Cada um abre a mesma folha, com o que é relevante já preenchido.
     screen: support-diagnostics
     pins:
       - target: report
@@ -81,15 +80,15 @@ steps:
   - id: afterwards
     title: "Leia nossa resposta"
     body: |
-      Quando respondemos, a resposta chega por e-mail e fica em [Your feedback](https://my.commaview.com/feedback) em my.commaview.com, com seu relatório. Responda por lá até fecharmos; você pode reabrir por 30 dias depois. **Suas solicitações**, em **Suporte e diagnóstico**, também as lista.
+      Para relatórios enviados diretamente pelo app, a resposta chega por e-mail e fica em [Your feedback](https://my.commaview.com/feedback) em my.commaview.com, com seu relatório. Responda por lá até fecharmos; você pode reabrir por 30 dias depois. **Suas solicitações**, em **Suporte e diagnóstico**, também as lista.
     screen: support-diagnostics
     pins:
       - target: your-requests
         text: "**Suas solicitações**: as respostas e suas conversas com o CommaView."
-check: "A folha fecha com “Enviando. Vai em segundo plano e aguarda uma conexão.”, e o relatório aparece em **Suas solicitações** depois de enviado."
+check: "Depois do envio direto pelo app via internet, o relatório aparece em **Suas solicitações**. Ao salvar o ZIP, o celular abre o menu de compartilhamento."
 fixes:
   - q: "O pacote não tem logs do comma"
-    a: "O app não conseguiu alcançar seu comma quando você tocou em Enviar, ou a linha dele em **Anexos** estava desativada. Confira se o Início mostra seu comma **Conectado** antes de abrir Enviar ao CommaView, e deixe a linha do seu comma ativada. Se o app pedir para emparelhar seu comma de novo, emparelhe primeiro e envie de novo."
+    a: "O app não conseguiu alcançar seu comma quando você tocou em Enviar, ou a linha dele em **Anexos** estava desativada. [Confira](/pt-br/guides/comma-not-found#step-home) se o Início mostra seu comma **Conectado** antes de abrir Enviar ao CommaView, e deixe a linha do seu comma ativada. Se o app pedir para emparelhar seu comma de novo, [emparelhe primeiro](/pt-br/guides/comma-not-found#step-pair) e envie de novo."
   - q: "Enviar mostra **Entre para enviar**"
     a: "Você está fora da conta. Toque para entrar com sua conta da beta, ou use **Salvar como arquivo**."
   - q: "“Os anexos passam dos 25 MB que um relatório comporta. Desative um ou use Salvar como arquivo.”"

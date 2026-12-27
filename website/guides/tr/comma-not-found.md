@@ -1,17 +1,17 @@
 ---
 title: "CommaView comma'nızı bulamıyor"
-description: "Ana sayfa Çevrimdışı mı diyor veya Live View comma'nıza ulaşamıyor mu? Ağı, comma'nın adresini ve eşleştirmesini bu sırayla kontrol edin."
+description: "Ana sayfadan veya Live View’dan başlayın. Ağ değiştiğinde eşleştirme korunur. Önce ağı ve IP adresini kontrol edin."
 topic: troubleshooting
 order: 2
 kind: fixes
-lede: "CommaView comma'nızla arada bulut hizmeti olmadan, doğrudan yerel ağınız üzerinden konuşur. Onu bulamadığında, neredeyse her zaman telefonunuz ve comma farklı ağlardadır, araç kapalı olduğu için comma uyuyordur ya da adresi değişmiştir. Önce bunları, sonra eşleştirmeyi kontrol edin."
+lede: "Ana sayfadan veya Live View’dan başlayın. Ağ değiştiğinde eşleştirme korunur. Önce ağı ve IP adresini kontrol edin."
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "Araç açık"
     text: "Araç kapalıyken comma uyur. Aracı P konumunda çalıştırın."
   - title: "Tek bir ağ"
-    text: "Telefonunuz comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda. Araçta: [araçta bağlanın](/tr/guides/connect-in-the-car)."
+    text: "Telefonunuz comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda. Araçta: [araçta bağlanın](/tr/guides/connect-in-the-car#step-network)."
 steps:
   - id: home
     title: "Ana sayfa'nın ne dediğine bakın"
@@ -50,7 +50,7 @@ steps:
     body: |
       comma başka bir ağa katıldığında veya yönlendirici ona yeni bir adres verdiğinde yeni bir adres alır. CommaView onu ağda gördüğünde kendiliğinden yeniden bulur; bulamazsa adresini kendiniz kaydedin.
 
-      comma'da IP adresini **Ayarlar → Ağ** altında bulun. CommaView'da Ana sayfa'dan **Cihaz ayarları**'nı açın, **Adı veya adresi değiştirin**'e dokunun, ardından **IP adresi**'ni düzenleyin, comma'nın adresini yazın ve **Kaydet**'e dokunun.
+      comma'nın **Cihaz ayarları**'nı, ardından **Ad ve adres**'i açın ve IP adresini düzenleyin. comma'nın kendi hotspot'unda bu **192.168.43.1**'dir (her comma'da aynıdır). Başka herhangi bir ağda, comma'nın **Ayarlar › Ağ** altında gösterdiği adrestir: comma four'da Wi‑Fi düğmesindeki ağ adının altında, comma 3X'te **Gelişmiş** altında. **Kaydet**'e dokunun.
     screen: device-name-address
     pins:
       - target: comma-ip
@@ -58,30 +58,15 @@ steps:
       - target: save
         text: "**Kaydet**."
   - id: add
-    title: "Hâlâ bulunamadı mı? Yeniden ekleyin"
+    title: "Bağlantıyı kontrol edin"
     body: |
-      Ana sayfa'da **comma ekle**'ye dokunun. **Bu ağda**, telefonunuzun ağında CommaView çalıştıran comma'ları listeler: kendinizinkine dokunun. Orada değilse **Adres ve kod girin**'e veya onunla zaten eşleştirilmiş bir telefonda **QR kodunu tara**'ya dokunun.
-    screen: add-comma
-    pins:
-      - target: found-comma
-        text: "**Bu ağda**: yakında bulunan bir comma."
-      - target: enter-address
-        text: "**Adres ve kod girin**."
-      - target: scan-qr
-        text: "**QR kodunu tara**."
-  - id: pair
-    title: "Adresi ve yeni bir kodla eşleştirin"
-    body: |
-      comma'nın IP'sini ve bir eşleştirme kodu ya da davet yazın, ardından **comma eşleştir**'e dokunun. Kodların süresi çabuk dolar: comma ile zaten eşleştirilmiş bir telefon **Cihaz ayarları**'nda, **Başka bir telefon veya tablet eşleştir** altında yenisini gösterir.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "comma'nın IP'si."
-      - target: pair-code
-        text: "**Eşleştirme kodu veya davet**."
-      - target: pair
-        text: "**comma eşleştir**."
+      Ana sayfa comma'nızı **Bağlı** gösterir ve **Live View'u aç** görüntüyü açar.
     note: "Adresini yazmak işe yarıyor ama comma hiç kendiliğinden görünmüyorsa, ağ CommaView'un bulma özelliğini gizliyordur. Sorun değil: önemli olan adrestir."
+  - id: pair
+    title: "Ne zaman davet gerekir?"
+    body: |
+      Bu telefon için anahtar gerekiyorsa eşleştirilmiş bir telefonda [daveti gösterin](/tr/guides/another-phone#step-show-invitation) ve bu telefonla [QR kodunu tarayın](/tr/guides/another-phone#step-add-comma). Eşleştirilmiş telefon yoksa [kurulum adımlarını izleyin](/tr/guides/setup#step-choose-comma).
+      [Davet sorunlarını giderin](/tr/guides/another-phone#fixes)
 check: "Ana sayfa comma'nızı **Bağlı** gösterir ve **Live View'u aç** görüntüyü açar."
 fixes:
   - q: "“Bu comma'ya ulaşılamıyor”"
@@ -91,17 +76,13 @@ fixes:
   - q: "“Bu comma'dan video yok”"
     a: "Yanıt veriyor ama videosu gelmedi. Yeniden deneyin veya geri dönüp comma'yı kontrol edin: openpilot hâlâ başlıyor olabilir."
   - q: "“Live View başka bir cihazda açık”"
-    a: "Bu comma aynı anda tek bir telefona veya multimedya ünitesine yayın yapar. Diğerinde CommaView'da Ana sayfa'ya dönün; Live View burada kendiliğinden başlar."
+    a: "[Live View sorunlarını giderin](/tr/guides/live-view#fixes)"
   - q: "“comma zamanında yanıt vermedi.”"
     a: "Zayıf veya yoğun bir bağlantı. Telefonunuzun comma'nın Wi‑Fi'ında veya hotspot'unda olduğunu kontrol edin, mümkünse yaklaşın, ardından yeniden deneyin."
   - q: "“comma bağlantıyı reddetti. CommaView üzerinde yeniden başlıyor olabilir.”"
     a: "Geri gelmesi için biraz bekleyin, ardından yeniden deneyin."
   - q: "“Araç verileri gelmiyor”"
-    a: "Video geliyor ama aracın hızı, sinyalleri ve uyarıları gelmiyor. Düzeltmek için comma'yı yeniden başlatın."
-  - q: "“Eşleştirme başarısız: eşleştirme kodunun süresi doldu. Yeni bir kod oluşturup yeniden deneyin.”"
-    a: "comma ile zaten eşleştirilmiş bir telefondan **Cihaz ayarları › Başka bir telefon veya tablet eşleştir** altında yeni bir kod alın ve yeniden eşleştirin."
-  - q: "“Eşleştirme başarısız: geçersiz eşleştirme kodu. Kodu kontrol edin veya QR'ı tarayın.”"
-    a: "Yazdığınız kodu kontrol edin (kısa çizgiler isteğe bağlıdır) veya bunun yerine QR kodunu tarayın."
+    a: "[Live View sorunlarını giderin](/tr/guides/live-view#fixes)"
   - q: "“Bu comma'nın çalışma ortamını güncelleyin” veya “CommaView'u güncelleyin”"
     a: "Bu uygulama ile comma'nın çalışma ortamı birbiriyle konuşamayacak kadar farklı. Hangisini söylüyorsa onu güncelleyin: çalışma ortamını Cihaz ayarları'ndan ([Çalışma ortamını güncelleyin](/tr/guides/update-runtime)) ya da uygulamayı."
   - q: "“Kayıtlı comma'larınız okunamıyor”"

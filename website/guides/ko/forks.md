@@ -5,10 +5,10 @@ topic: start
 order: 2
 kind: reference
 lede: "CommaView는 comma의 도로 카메라를 comma가 실행하는 소프트웨어의 주행 오버레이와 함께 보여 줍니다. comma 3X와 comma four에서 openpilot과 9개 포크를 지원하며, 다른 openpilot 포크도 제한 지원합니다. 설정은 무언가를 바꾸기 전에 comma가 어떤 포크를 실행하는지 확인합니다."
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "comma 3X 또는 comma four"
-    text: "comma 3는 지원하지 않으며, xnor-c3 같은 포크의 comma 3용 빌드도 마찬가지입니다. [comma 3를 지원하지 않는 이유](/ko/#faq-comma-3)."
+    text: "comma 3는 지원하지 않으며, xnor-c3 같은 포크의 comma 3용 빌드도 마찬가지입니다. [comma 3를 지원하지 않는 이유](/ko#faq-comma-3). 앱은 Google Play가 있는 Android 휴대폰, 태블릿, 헤드 유닛과 iPhone, iPad에서 실행됩니다."
   - title: "평소대로 실행되는 포크"
     text: "평소처럼 설치되어 실행 중이어야 합니다. CommaView는 그 옆에 런타임을 추가합니다."
 steps:
@@ -16,6 +16,8 @@ steps:
     title: "CommaView 목록에 없는 포크라면 설정이 먼저 묻습니다"
     body: |
       안내 설정은 comma의 소프트웨어가 어느 저장소에서 설치되었는지 확인하고, 그 포크용 CommaView 훅을 설치합니다. 목록에 없는 포크라면 아무것도 바꾸지 않고 먼저 포크를 확인합니다.
+
+      [안전 설치 시작하기](/ko/guides/setup#step-safe-install)
     tabs:
       - label: "제한 지원"
         body: "CommaView가 화면을 추가할 수 있으면 설정에 **CommaView가 확인하지 않은 포크입니다**가 표시됩니다. 저장소 이름으로 포크를 알려 주고, 그려지는 것(카메라, 경로, 차선, 앞차, 알림, 속도)과 그려지지 않는 것(포크 고유의 버튼, 색상, 위젯)을 설명합니다. **그래도 설치**를 누르면 그 포크에만 설치합니다. **뒤로**를 누르면 comma 선택으로 돌아가며, 아무것도 설치되지 않았습니다."
@@ -24,7 +26,7 @@ steps:
           - target: install-anyway
             text: "**그래도 설치**: 이 포크에 CommaView 화면을 제한 지원으로 추가합니다."
       - label: "영상 전용"
-        body: "FrogPilot, KisaPilot과 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)에서는 설정 중에 **이 포크에서 영상 전용**이 표시됩니다. CommaView는 카메라를 스트리밍하고 주행 데이터로 자체 화면을 그리며, 포크는 전혀 바꾸지 않습니다. 아직 comma에서 시험해 보지 않았습니다."
+        body: "**이 포크에서 영상 전용**. Live View는 카메라 영상에 CommaView 자체 오버레이를 표시하며 포크는 변경하지 않습니다. 영상을 보려면 FrogPilot에서 **Disable Logging**을 끄세요."
         screen: setup-video-only
         pins:
           - target: install-video-only
@@ -33,12 +35,7 @@ steps:
   - id: details
     title: "Live View가 그리는 포크 확인하기"
     body: |
-      Live View에서 **세부 정보**를 여세요. **소프트웨어** 줄에 comma의 포크가 표시됩니다. CommaView 목록에 없는 포크는 “crwusiz/openpilot · best effort”처럼 저장소 이름으로 표시됩니다.
-    screen: phone-live-view-details
-    pins:
-      - target: details
-        text: "화면 아래의 **세부 정보**."
-      - text: "**소프트웨어**: comma가 실행하는 포크."
+      Live View에서 [세부 정보](/ko/guides/live-view#step-details)를 여세요. **소프트웨어** 줄에 comma의 포크가 표시됩니다. CommaView 목록에 없는 포크는 “crwusiz/openpilot · best effort”처럼 저장소 이름으로 표시됩니다.
 related: [setup, overlays, uninstall]
 ---
 
@@ -57,8 +54,6 @@ related: [setup, overlays, uninstall]
 | **dragonpilot** | github.com/dragonpilot/dragonpilot | 0.0.166 |
 | **OPGM** | github.com/opgm/openpilot | 0.0.166 |
 
-목록에 없는 포크라면 설정이 CommaView 화면을 추가할 수 있는지 확인하고 먼저 묻습니다.
-
 ## 포크별 표시 내용
 
 ### openpilot
@@ -71,7 +66,7 @@ CommaView는 sunnypilot이 더한 요소와 함께 sunnypilot 화면을 그립�
 
 ### StarPilot
 
-StarPilot은 주행 모드를 색으로 보여 주며, CommaView는 StarPilot이 고른 색을 사용합니다. comma four와 comma 3X 화면의 테두리, 경로, 위젯, 알림, 그리고 운전자 카메라를 포함한 카메라 선택입니다.
+StarPilot은 주행 모드를 색으로 보여 주며, CommaView는 StarPilot이 고른 색을 사용합니다. comma four와 comma 3X 화면의 테두리, 경로, 위젯, 알림, 그리고 운전자 카메라를 포함한 카메라 선택입니다. StarPilot 7은 comma 3X에서 Horizon 레이아웃을, comma four에서 간소화된 레이아웃을 사용합니다.
 
 StarPilot의 **Disable Logging** 설정은 끄세요. Live View가 스트리밍하는 비디오 인코더가 멈춥니다.
 
@@ -91,26 +86,25 @@ AdventurePilot은 자체 차량 지원을 가진 sunnypilot 포크입니다. Com
 
 ### SunnyPilot-TeslaHW1
 
-SunnyPilot-TeslaHW1은 Tesla의 HW1(Autopilot 1) 차량을 지원하는 sunnypilot 포크입니다. 화면이 sunnypilot의 것이므로, CommaView는 sunnypilot이 더한 모든 요소와 함께 sunnypilot 화면을 그리고 앱에서 포크 이름을 표시합니다.
+SunnyPilot-TeslaHW1은 Tesla의 HW1(Autopilot 1) 차량을 지원하는 sunnypilot 포크입니다. TeslaHW1 1.0에서는 comma four에 측면 패널이 표시됩니다. comma 3X에서는 토크 막대가 중앙에 있고 실험 모드 버튼이 없습니다.
 
-CommaView 훅이 설치된 동안에는 이 포크의 `op fork update`로 포크를 바꿀 수 없습니다. 먼저 [CommaView 런타임을 제거](/ko/guides/uninstall)하거나, 평소처럼 작동하는 comma 화면의 포크 전환 기능을 사용하세요.
+CommaView 훅이 설치된 동안에는 이 포크의 `op fork update`로 포크를 바꿀 수 없습니다. 먼저 [CommaView 런타임을 제거](/ko/guides/uninstall#step-uninstall)하거나, 평소처럼 작동하는 comma 화면의 포크 전환 기능을 사용하세요.
 
 ### carrotpilot
 
-carrotpilot은 현대, 기아, 제네시스 차량용 openpilot 포크로, `i.carrotpilot.app`에서 설치합니다. CommaView는 이 포크에 openpilot 화면을 그리며 속도, 경로, 차선, 앞차를 보여 줍니다. carrotpilot이 자체 화면에 더하는 내비게이션, 과속 단속 카메라, HUD 등은 아직 그리지 않습니다.
+carrotpilot은 현대, 기아, 제네시스 차량용 openpilot 포크로, `i.carrotpilot.app`에서 설치합니다. 두 모델 모두 Live View에서 carrotpilot 고유의 레이아웃을 사용합니다. comma 3X에서는 왼쪽 아래에 속도 패널이 있습니다.
 
 carrotpilot의 자동 업데이트와 웹 페이지의 Git 도구는 comma가 재시작할 때까지 CommaView 훅을 제거합니다. 앱이 재시작을 요청하며, 재시작하면 Live View가 돌아옵니다.
 
 ### BluePilot, dragonpilot, OPGM
 
-CommaView 0.0.166과 그 런타임부터 목록에 올랐습니다. CommaView는 각각의 이름을 표시하고 기반 소프트웨어의 모습으로 그립니다. BluePilot은 sunnypilot으로, dragonpilot과 OPGM은 openpilot으로 그리며, dragonpilot의 ALKA는 조향으로 표시합니다. 이 중 하나를 제한 지원으로 실행하던 comma는 런타임 업데이트 후 부팅할 때 목록의 포크로 전환됩니다. 아직 CommaView로 주행해 본 포크는 없습니다. CommaView 공식 [오버레이 팩](/ko/guides/overlays)을 쓰면 BluePilot과 dragonpilot 고유의 화면을 더 많이 그릴 수 있습니다.
+CommaView 0.0.166과 그 런타임부터 목록에 올랐습니다. CommaView는 각각의 이름을 표시하고 기반 소프트웨어의 모습으로 그립니다. BluePilot은 sunnypilot으로, dragonpilot과 OPGM은 openpilot으로 그리며, dragonpilot의 ALKA는 조향으로 표시합니다. 이 중 하나를 제한 지원으로 실행하던 comma는 런타임 업데이트 후 부팅할 때 목록의 포크로 전환됩니다. CommaView 공식 [오버레이 팩](/ko/guides/overlays#step-store)을 쓰면 BluePilot과 dragonpilot 고유의 화면을 더 많이 그릴 수 있습니다.
 
 ## CommaView 목록에 없는 포크
 
-CommaView 0.0.165부터는 comma에 그 런타임이 있으면, 설정이 목록에 없는 openpilot 포크에도 CommaView 화면을 제한 지원으로 추가할 수 있습니다. Live View는 포크를 openpilot의 모습으로 그리며, sunnypilot 화면을 기반으로 한 포크라면 sunnypilot의 모습으로 그립니다. 되돌리려면 장치 설정의 **런타임 제거**로 포크의 파일을 원래대로 되돌리세요.
+CommaView 0.0.165부터는 comma에 그 런타임이 있으면, 설정이 목록에 없는 openpilot 포크에도 CommaView 화면을 제한 지원으로 추가할 수 있습니다. Live View는 포크를 openpilot의 모습으로 그리며, sunnypilot 화면을 기반으로 한 포크라면 sunnypilot의 모습으로 그립니다. 되돌리려면 장치 설정의 [런타임 제거](/ko/guides/uninstall#step-uninstall)로 포크의 파일을 원래대로 되돌리세요.
 
 - **제한 지원.** CommaView 릴리스는 사용 중인 포크에서 확인되지 않습니다. 포크가 CommaView가 따라갈 수 없는 방식으로 자동 업데이트되면, CommaView 릴리스가 그 변화를 처리할 때까지 CommaView 화면은 꺼지고 포크는 평소처럼 주행하며 자체 화면을 보여 줍니다.
-- **영상 전용** FrogPilot, KisaPilot과 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)에서는 설정 중에 영상 전용을 선택할 수 있습니다.
 - **동의는 그 포크에만 적용됩니다.** comma가 목록에 없는 다른 포크로 바뀌면, CommaView는 그곳에 화면을 추가하기 전에 설정에서 다시 묻습니다.
 
 ### 설치 확인을 통과한 포크(제한 지원)
@@ -138,9 +132,7 @@ CommaView 0.0.165부터는 comma에 그 런타임이 있으면, 설정이 목록
 
 - **FrogPilot** (github.com/FrogAi/FrogPilot). openpilot의 이전 네이티브(Qt) 화면을 실행해 CommaView 화면이 들어갈 자리가 없습니다. 설정 중에 영상 전용을 선택할 수 있습니다.
 - **KisaPilot** (github.com/kisapilot/openpilot). Python 화면이 꺼져 있고 openpilot의 이전 네이티브(Qt) 화면을 실행합니다. 설정 중에 영상 전용을 선택할 수 있습니다.
-- **hikee9123** (github.com/hikee9123/openpilot). openpilot의 이전 네이티브(Qt) 화면을 실행합니다. commaviewd v0.0.65-beta(canary)에서는 comma 3X의 master 브랜치에서만 영상 전용 모드를 사용할 수 있습니다.
-
-Live View는 카메라 영상에 CommaView 자체 오버레이를 표시하며 포크는 변경하지 않습니다. 아직 comma에서 시험해 보지 않았습니다.
+- **hikee9123** (github.com/hikee9123/openpilot). 확인 환경 `master` · comma 3X (commaviewd v0.0.65-beta canary).
 
 ### 지원하지 않는 포크
 
@@ -148,9 +140,6 @@ Live View는 카메라 영상에 CommaView 자체 오버레이를 표시하며 �
 
 - **IQ.Pilot** (github.com/IQLvbs/iqpilot). 2026년 10월부터 자체 IQ.OS에서 실행됩니다. CommaView가 별도의 포크로 지원할 수 있을 때까지 지원을 보류합니다.
 
-## 지원하는 comma 장치
-
-comma 3X와 comma four입니다. comma 3는 지원하지 않으며, xnor-c3 같은 포크의 comma 3용 빌드도 마찬가지입니다: [comma 3를 지원하지 않는 이유](/ko/#faq-comma-3). 앱은 Google Play가 있는 Android 휴대폰, 태블릿, 헤드 유닛과 iPhone, iPad에서 실행됩니다.
 
 ## 릴리스 브랜치와 개발 브랜치
 
@@ -162,10 +151,4 @@ comma 3X와 comma four입니다. comma 3는 지원하지 않으며, xnor-c3 같�
 
 ## 자주 묻는 질문
 
-**CommaView가 포크의 주행 방식을 바꾸나요?** 카메라 영상과 오버레이를 보는 것만으로는 포크의 주행 방식이 바뀌지 않습니다. 목적지를 보내면 포크가 경로에서 좌회전이나 우회전을 하기 전에 속도를 줄일 수 있습니다.
-
-**CommaView는 StarPilot에서 작동하나요?** 네, CommaView 0.0.162부터 작동합니다. Live View에 StarPilot 고유의 색, 위젯, 카메라 선택이 표시됩니다. StarPilot의 **Disable Logging** 설정은 끄세요. CommaView가 스트리밍하는 비디오 인코더가 멈춥니다.
-
-**CommaView는 carrotpilot에서 작동하나요?** 네, CommaView 0.0.164부터 작동합니다. Live View는 openpilot 화면을 그립니다. carrotpilot이 자체 화면에 더하는 내비게이션이나 과속 단속 카메라 등은 아직 그리지 않습니다. carrotpilot이 자동 업데이트하면 앱이 재시작을 요청하고, 재시작하면 Live View가 돌아옵니다.
-
-**CommaView는 FrogPilot에서 작동하나요?** FrogPilot, KisaPilot과 hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary)에서는 설정 중에 영상 전용을 선택할 수 있습니다. Live View는 카메라 영상에 CommaView 자체 오버레이를 표시하며 포크는 변경하지 않습니다.
+**CommaView가 포크의 주행 방식을 바꾸나요?** 카메라 영상과 오버레이를 보는 것만으로는 포크의 주행 방식이 바뀌지 않습니다. [목적지를 보내면](/ko/guides/navigation#step-send) 포크가 경로에서 좌회전이나 우회전을 하기 전에 속도를 줄일 수 있습니다.

@@ -5,9 +5,8 @@ topic: screens
 order: 5
 kind: walkthrough
 lede: "**直播** 会把 Live View 显示的内容，也就是道路及其行车画面，从您的手机以 720p 或 1080p 推流到YouTube、X、Twitch、Kick、Facebook或任何 RTMP 服务器。在“设置”中设置一次，之后从 Live View 开始。"
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Live View 可以正常使用"
     text: "您的 Android 手机、iPhone 或 iPad 上的 CommaView 已与您的 comma 配对。还没有？[设置 CommaView](/zh-cn/guides/setup)。"
@@ -41,7 +40,7 @@ steps:
         screen: settings-live-streaming
         pins:
           - target: destination-row
-            text: "**直播目的地**：您的频道，已登录。"
+            text: "使用 YouTube 登录"
         note: "Google 自己的登录页没有配图。"
       - label: "推流密钥或服务器"
         body: |
@@ -67,42 +66,32 @@ steps:
       - **标题与说明**（使用 YouTube 登录时）：每场直播的名称，可以用标签插入日期、车辆等信息。
       - **画质**：720p 或 1080p，并显示各自每小时大约使用多少移动数据。
       - **声音**：默认关闭，除非您选择 comma 的麦克风或这部手机的麦克风。车内所有人的声音都会被录进去，包括乘客。声音只会进入您的推流和实时副本，绝不会发送给 CommaView。
+      - **通话时将麦克风静音** 默认开启。只能检测本机通话，也可能漏检。单独播放音乐不会让麦克风静音。
 
       **开始直播前** 汇总了所有信息：数据用量、车内摄像头，以及推流何时停止。
     screen: settings-live-streaming
     pins:
-      - text: "**标题与说明**。"
       - target: sound-row
         text: "**声音**。"
   - id: go
     title: "在 Live View 中点按“直播”"
     body: |
-      打开 Live View，点按 **直播**。它会显示 **启动中…**，然后显示您已直播了多久。请在出发前开始，之后就不要再操作。
-    screen: phone-live-view
-    pins:
-      - target: go-live-button
-        text: "**直播**。放不下时，它在 **更多** 里。"
+      打开 [Live View](/zh-cn/guides/live-view#step-open)，点按 **直播**。它会显示 **启动中…**，然后显示您已直播了多久。请在出发前开始，之后就不要再操作。
+
+      查看计时器旁的麦克风状态，点按计时器打开控制菜单。 私下交谈或在其他设备上通话前，请点按 **静音**。同时录制的实时副本也会静音。如果麦克风自动静音，请等通话结束后点按 **取消静音** 恢复声音。 小屏幕上请在 [更多](/zh-cn/guides/live-view#step-controls) 中查找。
     warn: "只要 **车内摄像头** 开启，推流就会显示车内摄像头画面，此时 **车内摄像头** 会显示 **直播中**。关闭 **车内摄像头**，车内画面就不会出现在推流中。"
   - id: share
     title: "分享观看链接"
     body: |
       在 **详细信息** 中，推流那一行会显示 **直播中** 和时长，以及发送速率、已用数据和网络。使用 YouTube 登录时，下方的 **分享观看链接** 会分享您这场直播的 `youtu.be` 链接。
-    screen: phone-live-view-go-live
-    pins:
-      - target: stop-live
-        text: "正在直播的 **直播** 按钮，带计时器。"
-      - target: streaming
-        text: "**直播中** 及时长。"
-      - target: share-watch-link
-        text: "**分享观看链接**。"
   - id: stop
     title: "停车后停止推流"
     body: |
-      再次点按 **直播** 即可停止。离开 Live View，或视频中断一分钟后，推流也会停止。在 Android 上，切换应用或锁屏时推流会继续，它的通知中有 **停止**。在 iPhone 和 iPad 上，请先在 设置 › 直播 中开启 **熄屏时继续运行**：直播期间 CommaView 会使用手机的位置信息，这样在熄屏或其他应用位于前台时也能继续运行。
+      点按计时器，选择 **停止直播** 并确认。 离开 Live View，或视频中断一分钟后，推流也会停止。在 Android 上，切换应用或锁屏时推流会继续，它的通知中有 **停止**。在 iPhone 和 iPad 上，请先在 设置 › 直播 中开启 **熄屏时继续运行**：直播期间 CommaView 会使用手机的位置信息，这样在熄屏或其他应用位于前台时也能继续运行。
 check: "Live View 的 **直播** 按钮以直播配色显示正在计时，详细信息显示 **直播中**，您的直播在 YouTube、X、Twitch、Kick、Facebook 或您的服务器上播放。"
 fixes:
   - q: "Live View 中没有“直播”"
-    a: "直播尚未设置：详细信息会显示 **在‘设置’中设置直播后，即可从这里开始直播**。或者它在 **更多** 里，因为控件放不下。"
+    a: "直播尚未设置：详细信息会显示 **在‘设置’中设置直播后，即可从这里开始直播**。或者它在 **更多** 里，因为控件放不下。 [显示隐藏的控件](/zh-cn/guides/live-view#step-controls)"
   - q: "“请在‘设置’›‘直播’中添加推流密钥”"
     a: "直播没有可推流的地方。请在 **设置 › 直播** 中使用 YouTube 登录，或添加推流密钥。"
   - q: "使用推流密钥时，YouTube 直播没有开始"
@@ -111,22 +100,24 @@ fixes:
     a: "“开始直播”开始推流后，请在 Media Studio Producer 中开始每场直播。 推流送达后，请在 Facebook 的 Live Producer 中开始直播。"
   - q: "“此密钥含有空格”"
     a: "请从您的推流服务重新复制密钥并粘贴。"
-  - q: "“没有声音：Browser View 正在无声运行”"
-    a: "直播会共用 Browser View 的画面，而它没有声音。如需声音，请在开始直播前停止 Browser View。在没有声音的情况下开始的录制也是如此。"
+  - q: "没有声音"
+    a: "可以让 Browser View 继续运行。停止无声的录像或直播，选择麦克风后重新开始。"
   - q: "推流自行停止了"
-    a: "每次 Live View 都会用一条消息说明原因。视频中断一分钟后，以及您离开 Live View 时，推流也会停止。"
+    a: "上传中断时会显示重连提示。摄像头画面中断一分钟后直播会结束。意外结束时警告会留在屏幕上。"
+  - q: "应用崩溃后，YouTube 直播结束了吗？"
+    a: "登录 YouTube 后，开始或重新连接时，CommaView 会等待 YouTube 确认直播状态。自动停止已关闭。如果应用崩溃，请在 YouTube Studio 中结束仍在进行的直播。使用密钥时以您的设置为准。"
 related: [live-view, browser-view, live-copy]
 blogPost: commaview-0-0-165-go-live-send-to-commaview
 ---
 
 ## 保留每次直播的副本
 
-**设置 › 录像 › 保存每次直播** 会把每次直播按发送时的画质保存为“录像”中的一个 MP4。它会保留在您的手机上。请看[保留实时副本](/zh-cn/guides/live-copy)。
+[按直播画质自动保存 MP4 副本](/zh-cn/guides/live-copy#直播时)
 
 ## 推流中包含什么、不包含什么
 
 - **包含：** 道路及其上绘制的行车画面，以及 **车内摄像头** 开启时的车内摄像头画面。
-- **不包含：** Live View 的控件、详细信息和消息。导航地图只有在“设置”提供并开启 **在推流中显示地图** 时才会出现，而且只有 CommaView 角落里的地图。
+- **不包含：** Live View 的控件、详细信息和消息。导航地图只有在“设置”提供并开启 **在推流中显示地图** 时才会出现，而且只有 CommaView 角落里的地图。 [Live View 中的地图](/zh-cn/guides/navigation#live-view-中的地图)
 - 录制和直播互不影响：您可以同时录制和推流同一段行程。
 
 ## 安全

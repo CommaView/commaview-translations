@@ -5,9 +5,8 @@ topic: troubleshooting
 order: 3
 kind: walkthrough
 lede: "지원 번들은 CommaView 앱이 휴대폰에서 본 것과 런타임이 comma에서 본 것을 담은 작은 zip 파일입니다. 우리가 차에 타지 않고도 문제를 찾을 수 있게 해 줍니다. 로그만 담기며, 영상이나 위치는 없습니다."
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "진단 정보 켜기"
     text: "**이 휴대전화에 진단 정보 보관**. 누가 끄지 않았다면 켜져 있습니다. 문제가 다시 일어나기 전에 확인하세요."
@@ -19,7 +18,7 @@ howItWorks:
   - title: "휴대폰"
     text: "최근 주행 10번의 로그와 카운터를 보관합니다."
   - title: "comma"
-    text: "보내기를 누르면 위치, VIN, ID, Wi‑Fi 이름, 토큰을 지운 런타임 로그를 더합니다."
+    text: "보내기를 누르면 위치, VIN, Wi‑Fi 이름, 토큰을 지운 런타임 로그를 더합니다."
     edge: "보내기를 누를 때"
   - title: "CommaView 팀"
     text: "비공개 저장소에서 읽고 이메일로 답합니다."
@@ -40,18 +39,18 @@ steps:
     pins:
       - target: keep-diagnostics
         text: "**이 휴대전화에 진단 정보 보관**."
-    note: "진단 정보는 신고를 보낼 때까지 이 휴대폰에 남습니다. 자동으로 업로드되지 않습니다."
+    note: "로그는 휴대폰에 저장되며 번들은 자동으로 업로드되지 않습니다. 충돌 보고서를 보내는 [진단 정보 공유](/ko/guides/setup#step-get-the-app)는 별도 설정입니다."
   - id: happen-again
     title: "주차 상태에서 문제 다시 일으키기"
     body: |
-      평소처럼 comma에 연결하세요. 휴대폰을 comma의 Wi‑Fi나 핫스팟에 연결하고, 홈에 comma가 **연결됨**으로 표시된 상태입니다. 잘못됐던 동작을 해 보세요. 예를 들어 Live View를 열고, 이상하게 동작하는 주행 화면으로 바꾼 다음 10~20초 그대로 두세요. 대략 언제 일어났는지, 무엇을 했는지 적어 두세요. 화면 녹화도 도움이 됩니다.
+      [네트워크를 선택](/ko/guides/connect-in-the-car#step-network)하고 홈에서 comma가 **연결됨**으로 표시되는지 확인하세요. 잘못됐던 동작을 해 보세요. 예를 들어 Live View를 열고, 이상하게 동작하는 주행 화면으로 바꾼 다음 10~20초 그대로 두세요. 대략 언제 일어났는지, 무엇을 했는지 적어 두세요. 화면 녹화도 도움이 됩니다.
     warn: "문제는 P단에서 일으키세요. 도로에서만 일어난다면 그대로 두고, 주차한 뒤 신고를 보내세요. 기록은 남아 있습니다. 운전 중에는 절대 앱을 조작하지 마세요."
   - id: open-send
     title: "CommaView로 보내기 열기"
     body: |
       **지원 및 진단**에서 **문제 신고 또는 아이디어 보내기**를 누르세요.
 
-      문제가 있는 곳에서 시작할 수도 있습니다. 앱이 실패를 보여 주는 곳에서는 그 **신고**를, 녹화라면 **녹화 작업**의 **보낼 곳…** › **CommaView**를 고르세요. 모두 같은 시트가 열리며, 관련된 내용이 미리 채워집니다.
+      문제가 있는 곳에서 시작할 수도 있습니다. 앱이 실패를 보여 주는 곳에서는 그 **신고**를, 녹화라면 [녹화 작업](/ko/guides/export-share#step-actions)의 **보낼 곳…** › **CommaView**를 고르세요. 모두 같은 시트가 열리며, 관련된 내용이 미리 채워집니다.
     screen: support-diagnostics
     pins:
       - target: report
@@ -81,15 +80,15 @@ steps:
   - id: afterwards
     title: "답변 읽기"
     body: |
-      답변은 이메일로 오며, my.commaview.com의 [Your feedback](https://my.commaview.com/feedback)에도 신고와 함께 나옵니다. 우리가 종료할 때까지 거기서 답하세요. 종료 후 30일 동안은 다시 열 수 있습니다. **지원 및 진단**의 **내 요청**에도 나옵니다.
+      앱에서 직접 보낸 신고에만 해당합니다. 답변은 이메일로 오며, my.commaview.com의 [Your feedback](https://my.commaview.com/feedback)에도 신고와 함께 나옵니다. 우리가 종료할 때까지 거기서 답하세요. 종료 후 30일 동안은 다시 열 수 있습니다. **지원 및 진단**의 **내 요청**에도 나옵니다.
     screen: support-diagnostics
     pins:
       - target: your-requests
         text: "**내 요청**: 답변과 CommaView와의 대화."
-check: "시트가 “보내는 중입니다. 백그라운드에서 진행되며 연결될 때까지 기다립니다.”를 표시하며 닫히고, 보내지면 신고가 **내 요청**에 나옵니다."
+check: "앱에서 인터넷으로 직접 전송한 신고는 전송이 완료되면 **내 요청**에 표시됩니다. ZIP 파일을 저장하면 휴대폰의 공유 메뉴가 열립니다."
 fixes:
   - q: "번들에 comma 로그가 없습니다"
-    a: "보내기를 눌렀을 때 앱이 comma에 연결할 수 없었거나, **첨부**의 comma 항목이 꺼져 있었습니다. CommaView로 보내기를 열기 전에 홈에 comma가 **연결됨**으로 표시되는지 확인하고, comma 항목을 켜 두세요. 앱이 comma를 다시 페어링하라고 하면 먼저 페어링한 다음 다시 보내세요."
+    a: "보내기를 눌렀을 때 앱이 comma에 연결할 수 없었거나, **첨부**의 comma 항목이 꺼져 있었습니다. CommaView로 보내기를 열기 전에 [홈에](/ko/guides/comma-not-found#step-home) comma가 **연결됨**으로 표시되는지 확인하고, comma 항목을 켜 두세요. 앱이 comma를 다시 페어링하라고 하면 [먼저 페어링](/ko/guides/comma-not-found#step-pair)한 다음 다시 보내세요."
   - q: "보내기가 **로그인하여 보내기**로 표시됩니다"
     a: "로그아웃 상태입니다. 눌러서 베타 계정으로 로그인하거나 **파일로 저장**을 쓰세요."
   - q: "“첨부 파일이 신고 하나에 담을 수 있는 25 MB를 넘습니다. 하나를 끄거나 ‘파일로 저장’을 사용하세요.”"

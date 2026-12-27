@@ -4,13 +4,13 @@ description: "CommaView 应用和您 comma 上的运行环境是如何发布的�
 topic: account
 order: 2
 kind: reference
-lede: "CommaView 由两部分组成，它们会一起更新：应用，以及您 comma 上的小型运行环境。下面介绍一个版本如何送到您手中，以及更新如何保持安全。"
-updated: 2026-12-08
+lede: "请先更新 CommaView。只有在应用提示有更新时，才需要更新 comma 的运行环境。"
+updated: 2026-12-26
 steps:
   - id: version
     title: "查看您使用的版本"
     body: |
-      设置 › **关于** 会显示应用的版本，以及它是 **已是最新版本**，还是有可用的更新及其版本号。在 Android 上，CommaView 会向 Google Play 查询是否有新版本，并在新版本就绪时通知您。
+      打开设置 › **关于**，查看已安装的版本。在 Android 上，版本号下方会显示 **已是最新版本** 或可用的更新。
     screen: support-about
     pins:
       - target: version
@@ -20,17 +20,13 @@ steps:
   - id: app-update
     title: "从应用商店更新应用"
     body: |
-      CommaView 在 Android 上来自 Google Play，在 iPhone 和 iPad 上来自 TestFlight，由它们安装更新。在 Android 上，当 Google Play 有更新的版本时，首页顶部和 **关于** 中会显示 **更新**，点按后会打开 Google Play 的更新页面。在 iPhone 和 iPad 上，TestFlight 会通知您有新构建并安装它。
+      在 Android 上，当首页顶部或 **关于** 中出现 **更新** 时，点按该按钮并按 Google Play 的提示操作。在 iPhone 或 iPad 上，打开 TestFlight 并安装可用的最新版 CommaView。 在较窄的屏幕上，更新按钮可能只显示图标。
 
-      在 2026 年 12 月之前从我们的网站安装过 CommaView？它会提供最后一次更新，把它迁移到 Google Play，并保留您的 comma、设置和录像。
+      如果从我们的网站安装的旧版 Android 应用提示有最后一次更新，请按提示转到 Google Play。已添加的 comma、设置和录像都会保留。
   - id: runtime
-    title: "然后更新您 comma 的运行环境"
+    title: "在首页查看运行环境更新"
     body: |
-      每个应用版本都会指明与它一起测试过的运行环境。应用更新后，首页会以 **运行环境更新已就绪** 提供那个运行环境。运行环境更新只会从应用中开始，绝不会自行进行。[更新 comma 的运行环境](/zh-cn/guides/update-runtime) 列出了每一步。
-    screen: home-runtime-update
-    pins:
-      - target: update-card
-        text: "**运行环境更新**：已安装的和可用的运行环境。"
+      如果首页显示 **运行环境更新已就绪**，请先确认[准备工作](/zh-cn/guides/update-runtime)已完成，再[查看更新详情](/zh-cn/guides/update-runtime#step-open)。
 related: [update-runtime, uninstall, setup]
 ---
 
@@ -38,7 +34,7 @@ related: [update-runtime, uninstall, setup]
 
 - 每个版本会先以一系列 Alpha 版发给少数测试人员。
 - 某个 Alpha 版表现稳定后，它就成为该版本的 Beta 版，发给所有受邀用户。
-- Google Play 和 TestFlight 会为您提供适合您的版本：[my.commaview.com](https://my.commaview.com) 会显示从哪里获取。
+- Google Play 和 TestFlight 会为您提供适合您的版本：[my.commaview.com](https://my.commaview.com) 会显示从哪里获取。 [首次安装 CommaView](/zh-cn/guides/setup#step-get-the-app)
 
 ## 签名与匹配
 
@@ -48,9 +44,7 @@ related: [update-runtime, uninstall, setup]
 
 ## 安全地更新您的 comma
 
-- 运行环境更新从首页或设备设置开始，绝不会自行进行。
-- 更新绝不会打断行程。如果车辆正在行驶，安全更新会先安排更新，等车辆挂入 P 挡且 openpilot 未启用时，comma 再进行安装。您不需要熄火。
-- 运行环境更新后，comma 需要重启，CommaView 才能再次推流。应用会提示您重启。
+- [排队中的更新](/zh-cn/guides/update-runtime#step-queued) · [重启 comma](/zh-cn/guides/update-runtime#step-reboot)
 - 您可以随时在设备设置中移除运行环境：[移除 CommaView](/zh-cn/guides/uninstall)。
 
 ## 从哪里得到消息

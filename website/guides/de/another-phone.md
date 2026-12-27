@@ -5,14 +5,13 @@ topic: start
 order: 4
 kind: walkthrough
 lede: "Jedes Handy, das Ihr comma ansieht, hat einen eigenen Schlüssel. Um ein weiteres Handy, Tablet oder einen Bildschirm im Auto hinzuzufügen, zeigen Sie eine Einladung auf einem Handy, das Ihr comma schon hat, und tippen oder scannen Sie sie auf dem neuen. Kein SSH, keine neue Einrichtung."
-appVersion: "0.0.166"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-26
 needs:
   - title: "Ein Handy mit Schlüssel"
-    text: "Ein Handy, das schon mit Ihrem comma gekoppelt ist, mit CommaView 0.0.166 oder neuer und der passenden Runtime. Noch nicht? [CommaView einrichten](/de/guides/setup)."
+    text: "Ein Handy, das bereits mit Ihrem comma gekoppelt ist. [CommaView einrichten](/de/guides/setup#step-choose-comma)"
   - title: "CommaView auf dem neuen Gerät"
-    text: "Installiert und angemeldet, mit 0.0.166 oder neuer. [App holen](/de/guides/setup#step-get-the-app)."
+    text: "Installiert und angemeldet. [App holen](/de/guides/setup#step-get-the-app)."
   - title: "Dasselbe Netzwerk"
     text: "Beide im selben WLAN wie das comma oder in seinem Hotspot."
 howItWorks:
@@ -45,7 +44,7 @@ steps:
   - id: invitation
     title: "Die Einladung auf dem Bildschirm lassen"
     body: |
-      **Weiteres Handy hinzufügen** zeigt einen Code in drei Gruppen, einen QR-Code und die IP-Adresse des comma. Die Einladung gilt 10 Minuten und nur einmal. Ist sie abgelaufen, zeigen Sie eine neue.
+      **Weiteres Handy hinzufügen** zeigt einen Code in drei Gruppen, einen QR-Code und die IP-Adresse des comma. Die Einladung gilt 10 Minuten und nur einmal. Ist sie abgelaufen, zeigen Sie eine neue. Geben Sie alle 12 Zeichen in drei Vierergruppen ein. Die Bindestriche sind optional.
     screen: invitation-dialog
     pins:
       - target: code
@@ -58,7 +57,7 @@ steps:
     body: |
       Tippen Sie auf dem neuen Handy unter **comma verbinden** auf **comma mit CommaView koppeln**. Ist dort schon ein comma, tippen Sie stattdessen auf der Startseite auf **comma hinzufügen**.
 
-      Ihr comma erscheint unter **In diesem Netz**. Tippen Sie darauf, oder tippen Sie auf **QR-Code scannen** und scannen Sie die Einladung. Steht es nicht in der Liste, tippen Sie auf **Adresse und Code eingeben**.
+      Ihr comma erscheint unter **In diesem Netz**. Tippen Sie darauf, oder tippen Sie auf **QR-Code scannen** und scannen Sie die Einladung. Steht es nicht in der Liste, tippen Sie auf **Adresse und Code eingeben**. [IP-Adresse des comma finden](/de/guides/comma-not-found#step-address)
     screen: add-comma
     pins:
       - target: found-comma
@@ -70,17 +69,7 @@ steps:
   - id: pair
     title: "Einladung eingeben und koppeln"
     body: |
-      Prüfen Sie die **comma-IP**, geben Sie die Einladung unter **Kopplungscode oder Einladung** ein (oder tippen Sie auf die QR-Schaltfläche, um sie zu scannen) und tippen Sie auf **comma koppeln**. Das neue Handy bekommt einen eigenen Schlüssel und zeigt Ihr comma auf der Startseite.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "**comma-IP**, ausgefüllt bei einem gefundenen comma."
-      - target: pair-code
-        text: "**Kopplungscode oder Einladung**."
-      - target: scan-qr
-        text: "**Kopplungs-QR scannen**."
-      - target: pair
-        text: "**comma koppeln**."
+      Prüfen Sie die **comma-IP**, geben Sie die Einladung unter **Einladungscode** ein (oder tippen Sie auf die QR-Schaltfläche, um sie zu scannen) und tippen Sie auf **comma koppeln**. Das neue Handy bekommt einen eigenen Schlüssel und zeigt Ihr comma auf der Startseite.
   - id: new-key
     title: "Auf Ihren anderen Handys bestätigen"
     body: |
@@ -94,27 +83,25 @@ steps:
 check: "Das neue Handy zeigt Ihr comma auf der Startseite und öffnet Live View. Auf Ihrem ersten Handy führt **Weiteres Handy koppeln** es unter **Handys mit Schlüssel** auf."
 fixes:
   - q: "„Mit dieser Einladung ließ sich nicht beitreten“"
-    a: "Sie ist vielleicht vertippt, abgelaufen oder schon genutzt. Zeigen Sie eine neue auf dem Handy, das dieses comma schon hat (in seinen Einstellungen des Geräts: **Weiteres Handy koppeln**, **Weiteres Handy hinzufügen**)."
+    a: "Prüfen Sie die IP-Adresse und alle 12 Zeichen. Ist die Einladung abgelaufen oder schon genutzt, tippen Sie auf dem gekoppelten Handy auf [Einladung zeigen](/de/guides/another-phone#step-show-invitation)."
   - q: "„Die Runtime dieses comma stammt aus der Zeit vor Handy-Schlüsseln“"
-    a: "Aktualisieren Sie zuerst die Runtime des comma: [Die Runtime Ihres comma aktualisieren](/de/guides/update-runtime). Zeigen Sie dann die Einladung."
+    a: "Aktualisieren Sie zuerst die Runtime des comma: [Die Runtime Ihres comma aktualisieren](/de/guides/update-runtime#step-app-first). Zeigen Sie dann die Einladung."
   - q: "„Dieses comma ist nicht erreichbar“"
     a: "Beide Handys müssen im selben WLAN wie das comma sein oder in seinem Hotspot. [Im Auto verbinden](/de/guides/connect-in-the-car)."
-  - q: "„Kopplung fehlgeschlagen: Dieses comma koppelt nicht mehr per Code“"
-    a: "Das comma nimmt das alte gemeinsame Token nicht mehr an. Fügen Sie das Handy von einem aus hinzu, das schon einen Schlüssel hat (in dessen Einstellungen: **Weiteres Handy hinzufügen**), oder richten Sie das comma erneut ein."
+  - q: "Kein gekoppeltes Handy zur Hand?"
+    a: "[CommaView einrichten](/de/guides/setup#step-choose-comma)"
 related: [car-screens, update-runtime, connect-in-the-car, setup]
 blogPost: commaview-0-0-166-languages-browser-view
 ---
 
 ## Ein Handy entfernen
 
-Öffnen Sie auf einem Handy mit Schlüssel die **Einstellungen des Geräts** des comma, dann **Weiteres Handy koppeln**. Tippen Sie neben einem Handy in der Liste auf **Entfernen**. Es erreicht dieses comma erst wieder, wenn es erneut hinzugefügt wird, mit einer Einladung oder durch eine neue Einrichtung des comma.
+Öffnen Sie auf einem Handy mit Schlüssel die **Einstellungen des Geräts** des comma, dann **Weiteres Handy koppeln**. Wählen Sie das Handy in der Liste aus und tippen Sie auf **Entfernen**. Es erreicht dieses comma erst wieder, wenn es erneut hinzugefügt wird, mit einer Einladung oder durch eine neue Einrichtung des comma.
 
 ## Handys mit einer älteren CommaView-Version
 
-Vor 0.0.166 schickte jedes Handy dem comma dasselbe gemeinsame Token. Ein Handy mit 0.0.166 bekommt seinen Schlüssel bei der nächsten Verbindung, ohne erneutes Koppeln.
+[Aktualisieren Sie zuerst CommaView auf allen Geräten, auch auf Bildschirmen im Auto.](/de/guides/update-runtime#step-app-first)
 
-- **Ältere CommaView-Apps** unter **Weiteres Handy koppeln** zeigt, wie viele Tage ein Handy mit einer älteren CommaView-Version dieses comma noch mit dem gemeinsamen Token nutzen kann: 90 Tage, nachdem das erste Handy einen Schlüssel bekommen hat. Bis dahin koppelt **Kopplungscode für eine ältere App** ein Handy mit einer älteren CommaView-Version.
-- **Jetzt stoppen** sorgt dafür, dass das comma das gemeinsame Token nicht mehr annimmt, sobald jedes Handy, das es nutzt, einen Schlüssel hat. Handys mit einer älteren CommaView-Version funktionieren dann nicht mehr mit diesem comma und können erst nach einem Update wieder koppeln.
-- Danach braucht ein Handy ohne Schlüssel CommaView 0.0.166 oder neuer und eine Einladung.
+Bereits gekoppelte Handys können das gemeinsame Token noch 90 Tage nutzen, nachdem das erste Handy einen Schlüssel erhalten hat. Aktualisieren Sie in dieser Zeit jedes Handy und verbinden Sie es erneut, damit es einen eigenen Schlüssel erhält.
 
-Wenn Sie die Runtime Ihres comma aktualisieren, aktualisieren Sie zuerst CommaView auf jedem Gerät, das es ansieht, auch auf Bildschirmen im Auto.
+**Jetzt stoppen** sperrt Handys ohne Schlüssel sofort. Prüfen Sie zuerst die Liste.

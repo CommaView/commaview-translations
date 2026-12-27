@@ -5,10 +5,10 @@ topic: start
 order: 2
 kind: reference
 lede: "CommaView показує дорожню камеру вашого comma з накладкою водіння того ПЗ, що на ньому працює. Він працює з openpilot і дев’ятьма його форками на comma 3X і comma four, а без гарантій — з іншими форками openpilot. Перш ніж щось змінювати, налаштування перевіряє, який форк на вашому comma."
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "comma 3X або comma four"
-    text: "comma 3 не підтримується, зокрема збірки форків для comma 3, як-от xnor-c3. [Чому comma 3 не підтримується](/#faq-comma-3)."
+    text: "comma 3 не підтримується, зокрема збірки форків для comma 3, як-от xnor-c3. [Чому comma 3 не підтримується](/uk#faq-comma-3). Застосунок працює на телефоні, планшеті чи мультимедійній системі на Android із Google Play, а також на iPhone та iPad."
   - title: "Ваш форк — як є"
     text: "Встановлений і працює як зазвичай. CommaView додає поруч своє середовище виконання."
 steps:
@@ -16,6 +16,8 @@ steps:
     title: "На форку не з переліку CommaView налаштування спершу питає вас"
     body: |
       Покрокове налаштування перевіряє, з якого репозиторію встановлено ПЗ вашого comma, і встановлює хук CommaView для цього форка. На форку не з переліку воно спершу перевіряє форк, нічого не змінюючи.
+
+      [Почніть безпечне встановлення](/uk/guides/setup#step-safe-install)
     tabs:
       - label: "Без гарантій"
         body: "Якщо CommaView може додати свій вид, налаштування показує **CommaView не перевіряв цей форк**. Воно називає форк за репозиторієм і каже, що малюється (камери, траєкторія, смуги, авто попереду, попередження й швидкість), а що ні (власні кнопки, кольори й віджети форка). **Усе одно встановити** встановлює на цей форк і лише на нього. **Назад** повертає до вибору comma; нічого не встановлено."
@@ -24,7 +26,7 @@ steps:
           - target: install-anyway
             text: "**Усе одно встановити** додає вид CommaView до цього форка без гарантій."
       - label: "Лише відео"
-        body: "Для FrogPilot, KisaPilot і hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) налаштування пропонує **Лише відео на цьому форку**: CommaView транслює камери й малює власний вид із даних водіння, нічого не змінюючи у форку. На comma цього ще не випробовували."
+        body: "**Лише відео на цьому форку**. Live View показує відео з камер із накладкою CommaView, нічого не змінюючи у форку. Щоб бачити відео, вимкніть **Disable Logging** у FrogPilot."
         screen: setup-video-only
         pins:
           - target: install-video-only
@@ -33,12 +35,7 @@ steps:
   - id: details
     title: "Подивіться, який форк малює Live View"
     body: |
-      У Live View відкрийте **Подробиці**. Рядок **ПЗ** називає форк вашого comma, а форк не з переліку CommaView названо за репозиторієм, наприклад «crwusiz/openpilot · best effort».
-    screen: phone-live-view-details
-    pins:
-      - target: details
-        text: "**Подробиці**, під зображенням."
-      - text: "**ПЗ**: форк, що працює на вашому comma."
+      У Live View відкрийте [Подробиці](/uk/guides/live-view#step-details). Рядок **ПЗ** називає форк вашого comma, а форк не з переліку CommaView названо за репозиторієм, наприклад «crwusiz/openpilot · best effort».
 related: [setup, overlays, uninstall]
 ---
 
@@ -57,8 +54,6 @@ related: [setup, overlays, uninstall]
 | **dragonpilot** | github.com/dragonpilot/dragonpilot | 0.0.166 |
 | **OPGM** | github.com/opgm/openpilot | 0.0.166 |
 
-На форку не з переліку налаштування перевіряє, чи може CommaView додати свій вид, і спершу питає вас.
-
 ## Що показує кожен форк
 
 ### openpilot
@@ -71,7 +66,7 @@ CommaView малює екран sunnypilot з тим, що додає sunnypilot
 
 ### StarPilot
 
-StarPilot показує свої режими водіння кольором, і CommaView використовує кольори, вибрані StarPilot: рамку, траєкторію й віджети на екранах comma four і comma 3X, попередження і вибір камери, зокрема камери водія.
+StarPilot показує свої режими водіння кольором, і CommaView використовує кольори, вибрані StarPilot: рамку, траєкторію й віджети на екранах comma four і comma 3X, попередження і вибір камери, зокрема камери водія. StarPilot 7 використовує макет Horizon на comma 3X і компактний макет на comma four.
 
 Вимкніть налаштування StarPilot **Disable Logging**. Воно зупиняє відеокодер, з якого транслює Live View.
 
@@ -91,26 +86,25 @@ AdventurePilot — форк sunnypilot із власною підтримкою 
 
 ### SunnyPilot-TeslaHW1
 
-SunnyPilot-TeslaHW1 — форк sunnypilot, що додає авто Tesla HW1 (Autopilot 1). Його екран — екран sunnypilot, тож CommaView малює екран sunnypilot з усім, що додає sunnypilot, і називає форк у застосунку.
+SunnyPilot-TeslaHW1 — форк sunnypilot, що додає авто Tesla HW1 (Autopilot 1). У TeslaHW1 1.0 на comma four є бічна панель. На comma 3X шкала крутного моменту розташована по центру, а кнопки експериментального режиму немає.
 
-Його `op fork update` не може перемкнути форк, поки встановлено хук CommaView: спершу [видаліть середовище виконання CommaView](/uk/guides/uninstall) або скористайтеся перемикачем форків на екрані comma, що працює як зазвичай.
+Його `op fork update` не може перемкнути форк, поки встановлено хук CommaView: спершу [видаліть середовище виконання CommaView](/uk/guides/uninstall#step-uninstall) або скористайтеся перемикачем форків на екрані comma, що працює як зазвичай.
 
 ### carrotpilot
 
-carrotpilot — форк openpilot для авто Hyundai, Kia і Genesis, що встановлюється з `i.carrotpilot.app`. CommaView малює для нього екран openpilot з вашою швидкістю, траєкторією, смугами й авто попереду. Те, що carrotpilot додає на свій екран, як-от навігацію, камери швидкості й HUD, поки не малюється.
+carrotpilot — форк openpilot для авто Hyundai, Kia і Genesis, що встановлюється з `i.carrotpilot.app`. На обох моделях Live View використовує власний макет carrotpilot. На comma 3X панель швидкості розташована внизу ліворуч.
 
 Автооновлення carrotpilot і Git-інструменти на його вебсторінці прибирають хук CommaView до перезавантаження comma. Застосунок просить перезавантажити, і після цього Live View повертається.
 
 ### BluePilot, dragonpilot і OPGM
 
-У переліку з CommaView 0.0.166 з його середовищем виконання. CommaView називає кожен і малює в стилі його основи: BluePilot — як sunnypilot, dragonpilot і OPGM — як openpilot, причому ALKA від dragonpilot показано як кермування. comma, що працював на одному з них без гарантій, переходить у перелік під час завантаження після оновлення середовища виконання. Жоден ще не їздив із CommaView. Офіційні [пакети накладок](/uk/guides/overlays) CommaView малюють більше з власних екранів BluePilot і dragonpilot.
+У переліку з CommaView 0.0.166 з його середовищем виконання. CommaView називає кожен і малює в стилі його основи: BluePilot — як sunnypilot, dragonpilot і OPGM — як openpilot, причому ALKA від dragonpilot показано як кермування. comma, що працював на одному з них без гарантій, переходить у перелік під час завантаження після оновлення середовища виконання. Офіційні [пакети накладок](/uk/guides/overlays#step-store) CommaView малюють більше з власних екранів BluePilot і dragonpilot.
 
 ## Форки не з переліку CommaView
 
-Починаючи з CommaView 0.0.165, з його середовищем виконання на comma, налаштування може без гарантій додати вид CommaView до форка openpilot не з переліку. Live View малює форк у стилі openpilot або sunnypilot, якщо форк побудовано на екрані sunnypilot. Щоб скасувати це, **Видалити середовище виконання** в Налаштування пристрою повертає файли форка як було.
+Починаючи з CommaView 0.0.165, з його середовищем виконання на comma, налаштування може без гарантій додати вид CommaView до форка openpilot не з переліку. Live View малює форк у стилі openpilot або sunnypilot, якщо форк побудовано на екрані sunnypilot. Щоб скасувати це, [Видалити середовище виконання](/uk/guides/uninstall#step-uninstall) в Налаштування пристрою повертає файли форка як було.
 
 - **Без гарантій.** Випуски CommaView не перевіряються з вашим форком. Якщо форк оновиться до чогось, за чим CommaView не встигає, вид CommaView вимкнеться, а форк кермуватиме й показуватиме свій екран як зазвичай, доки випуск CommaView не врахує зміну.
-- **Лише відео** Для FrogPilot, KisaPilot і hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) під час налаштування можна вибрати «Лише відео».
 - **Ваша згода стосується цього форка.** Якщо comma перейде на інший форк не з переліку, CommaView знову спитає в налаштуванні, перш ніж додати туди свій вид.
 
 ### Форки, що проходять перевірку встановлення (без гарантій)
@@ -138,9 +132,7 @@ carrotpilot — форк openpilot для авто Hyundai, Kia і Genesis, що
 
 - **FrogPilot** (github.com/FrogAi/FrogPilot). Працює на старішому нативному (Qt) екрані openpilot, де немає місця для виду CommaView. Під час налаштування можна вибрати «Лише відео».
 - **KisaPilot** (github.com/kisapilot/openpilot). Його екран на Python вимкнено: він працює на старішому нативному (Qt) екрані openpilot. Під час налаштування можна вибрати «Лише відео».
-- **hikee9123** (github.com/hikee9123/openpilot). Працює на старішому нативному (Qt) екрані openpilot. З commaviewd v0.0.65-beta (canary) режим «Лише відео» доступний тільки для гілки master на comma 3X.
-
-Live View показує відео з камер із накладкою CommaView, нічого не змінюючи у форку. На comma цього ще не випробовували.
+- **hikee9123** (github.com/hikee9123/openpilot). Перевірено на `master` · comma 3X (commaviewd v0.0.65-beta canary).
 
 ### Не підтримуються
 
@@ -148,9 +140,6 @@ Live View показує відео з камер із накладкою CommaV
 
 - **IQ.Pilot** (github.com/IQLvbs/iqpilot). З жовтня 2026 року працює на власній IQ.OS; підтримка чекає, доки CommaView зможе підтримувати його як окремий форк.
 
-## Які пристрої comma
-
-comma 3X і comma four. comma 3 не підтримується, зокрема збірки форків для comma 3, як-от xnor-c3: [чому comma 3 не підтримується](/#faq-comma-3). Застосунок працює на телефоні, планшеті чи мультимедійній системі на Android із Google Play, а також на iPhone та iPad.
 
 ## Гілки випусків і розробки
 
@@ -162,10 +151,4 @@ comma 3X і comma four. comma 3 не підтримується, зокрема 
 
 ## Запитання
 
-**Чи змінює CommaView те, як кермує мій форк?** Перегляд відео з камер і накладок не змінює того, як форк керує автомобілем. Якщо ви вирішите надіслати пункт призначення, форк може знизити швидкість перед поворотами на маршруті.
-
-**Чи працює CommaView зі StarPilot?** Так, з CommaView 0.0.162. Live View показує власні кольори, віджети й вибір камери StarPilot. Вимкніть налаштування StarPilot **Disable Logging**, яке зупиняє відеокодер, з якого транслює CommaView.
-
-**Чи працює CommaView із carrotpilot?** Так, з CommaView 0.0.164. Live View малює для нього екран openpilot; те, що carrotpilot додає на свій екран, як-от навігацію й камери швидкості, поки не малюється. Після самооновлення carrotpilot застосунок просить перезавантажити comma, щоб повернути Live View.
-
-**Чи працює CommaView із FrogPilot?** Для FrogPilot, KisaPilot і hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) під час налаштування можна вибрати «Лише відео». Live View показує відео з камер із накладкою CommaView, нічого не змінюючи у форку.
+**Чи змінює CommaView те, як кермує мій форк?** Перегляд відео з камер і накладок не змінює того, як форк керує автомобілем. Якщо ви вирішите [надіслати пункт призначення](/uk/guides/navigation#step-send), форк може знизити швидкість перед поворотами на маршруті.
