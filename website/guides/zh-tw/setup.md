@@ -168,7 +168,7 @@ related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
 
 只適用於您的電腦已經能以使用者 `comma` 透過 SSH 連上 comma 的情況。
 
-1. 在 CommaView 中選擇 **手動設定**，再輕觸 **繼續進行手動設定**。App 會在 **從您的終端機安裝** 畫面顯示適用於其執行環境的指令，可以直接複製（**輕觸即可複製**）。它類似下面這行安裝目前版本執行環境的指令：
+1. 在 CommaView 中選擇 **手動設定**，再輕觸 **繼續進行手動設定**。App 會在 **從您的終端機安裝** 畫面顯示適用於其執行環境的指令，可以直接複製（**輕觸即可複製**）。請複製手機上顯示的完整指令，包括其中的 `--tag` 和版本號碼（如有）。下方範例會要求取得目前公開版 App 對應的執行環境。
 
    ```
    curl -fsSL https://commaview.com/commaviewd/install.sh \
