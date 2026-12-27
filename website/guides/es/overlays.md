@@ -22,6 +22,10 @@ steps:
     title: "O elígela en Ajustes › Pantalla"
     body: |
       Abre **Ajustes › Pantalla**. **Pantalla de conducción** muestra seis segundos de conducción sin sonido. Pausa o reanuda el vídeo para comparar pantallas. Con movimiento reducido empieza en pausa. Si no se reproduce, aparece una foto de la carretera.
+
+      **Tus diseños** → **Nuevo diseño** → **Nombre** → **Empezar desde** → **Crear**
+
+      Elige una plantilla, empieza de cero o copia un diseño. Puedes personalizar cada widget.
   - id: pick
     title: "Elige una pantalla"
     body: |

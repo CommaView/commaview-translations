@@ -30,7 +30,7 @@ steps:
       In portrait, the video fills the available width. The controls sit below it.
 
       - [**Record**](/guides/live-copy#step-record) saves Live View on your phone in Recordings.
-      - [**Save**](/guides/record#step-recording) marks a moment in Drives so you can make a clip later.
+      - [**Save**](/guides/record#step-recording) marks a moment in Drives so you can make a clip later. Double-tap the video to save a moment. Customize controls, in Details while parked, brings back the Save button.
       - [Choose the onroad screen](/guides/overlays#step-switch)
       - **Go live** streams what Live View shows, once you’ve set it up. See [Go live](/guides/go-live#step-go). During a broadcast, tap the timer beside the mic icon to open the stream controls.
       - **Driver cam** shows the driver camera in a corner of the picture. Viewers may see the inset, and live copies can include it.
@@ -39,6 +39,7 @@ steps:
 
       What doesn’t fit at your phone’s width and text size goes into **More**. Nothing is shrunk or cut off.
     note: "While a recording runs, the onroad screen switch and **Driver cam** are dimmed: choose them before you tap **Record**."
+    screen: phone-live-view-save-moment
   - id: details
     title: "Open Details"
     body: |

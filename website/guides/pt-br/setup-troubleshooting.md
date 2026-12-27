@@ -34,6 +34,7 @@ steps:
       Em um celular pareado, toque em [Mostrar convite](/pt-br/guides/another-phone#step-show-invitation) para gerar outro convite.
 
       **Após a instalação manual** — Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma. Os hífens são opcionais. Para gerar outro convite, execute `/data/commaview/commaviewd phones screen-invite` no comma via SSH.
+    screen: setup-manual-add
   - id: runs
     title: "Já instalado? Emparelhe em vez disso"
     body: |

@@ -30,7 +30,7 @@ steps:
       En mode portrait, la vidéo occupe toute la largeur disponible. Les commandes sont en dessous.
 
       - [**Enregistrer**](/fr/guides/live-copy#step-record) conserve Live View dans les enregistrements du téléphone.
-      - [**Garder**](/fr/guides/record#step-recording) marque un instant du trajet pour créer un extrait plus tard.
+      - [**Garder**](/fr/guides/record#step-recording) marque un instant du trajet pour créer un extrait plus tard. Touchez deux fois la vidéo pour garder un moment. Personnaliser les commandes, dans Détails à l'arrêt, rétablit le bouton Garder.
       - [Choisir l'écran de conduite](/fr/guides/overlays#step-switch)
       - **En direct** diffuse ce que montre Live View, une fois configuré. Voyez [Passer en direct](/fr/guides/go-live#step-go). Pendant le direct, touchez le chronomètre à côté du micro pour ouvrir les commandes de diffusion.
       - **Caméra cond.** affiche la caméra conducteur dans un coin de l'image. Les spectateurs peuvent voir cette incrustation et elle peut figurer dans les copies en direct.
@@ -39,6 +39,7 @@ steps:
 
       Ce qui ne tient pas à la largeur et à la taille de texte de votre téléphone va dans **Plus**. Rien n'est réduit ni coupé.
     note: "Pendant un enregistrement, le sélecteur d'écran de conduite et **Caméra cond.** sont grisés : choisissez-les avant de toucher **Enregistrer**."
+    screen: phone-live-view-save-moment
   - id: details
     title: "Ouvrir les Détails"
     body: |

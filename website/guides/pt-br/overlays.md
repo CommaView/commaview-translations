@@ -22,6 +22,10 @@ steps:
     title: "Ou escolha em Configurações › Tela"
     body: |
       Abra **Configurações › Tela**. **Tela de condução** mostra seis segundos de uma viagem sem som. Pause ou reproduza para comparar as telas. Com movimento reduzido, o vídeo começa pausado. Se não puder ser reproduzido, aparece uma foto da estrada.
+
+      **Seus designs** → **Novo design** → **Nome** → **Começar de** → **Criar**
+
+      Escolha um modelo, comece do zero ou copie um design. Você pode personalizar cada widget.
   - id: pick
     title: "Escolha uma tela"
     body: |

@@ -42,6 +42,7 @@ steps:
     body: |
       Die Karte zeigt einen Kurzlink mit Ihrem achtstelligen Code, etwa `commaview.app/48291374`. Geben Sie ihn im Browser des Autos ein und tippen Sie auf **Öffnen**. Ist das Auto online und CommaView angemeldet, findet die Seite Ihr Handy und öffnet Live View über eine sichere Verbindung.
     warn: "**Kein Internet im Auto?** Der Kurzlink braucht es. Nutzen Sie stattdessen die eigene Adresse des Handys: siehe [Kein Internet im Auto](#kein-internet-im-auto)."
+    screen: live-view-browser-view-row
   - id: bookmark
     title: "Die Seite als Lesezeichen speichern"
     body: |

@@ -39,6 +39,7 @@ steps:
 
       Unter Android läuft die Aufnahme weiter, wenn Sie die App wechseln oder das Handy sperren, mit einer Benachrichtigung **Live-Kopie wird aufgenommen**, die ihren Timer und **Stoppen** hat. Auf iPhone und iPad schalten Sie zuerst **Bei ausgeschaltetem Bildschirm weiterlaufen** unter Einstellungen › Aufnahmen ein: CommaView nutzt dann den Standort des Handys, solange Sie aufnehmen, und läuft so bei ausgeschaltetem Bildschirm oder mit einer anderen App im Vordergrund weiter. Wenn Sie Live View schließen, endet sie.
     warn: "Starten Sie die Aufnahme, bevor Sie losfahren, oder überlassen Sie sie einem Beifahrer. Tippen Sie während der Fahrt nicht in CommaView herum."
+    screen: phone-live-view-save-moment
   - id: find
     title: "In „Aufnahmen“ finden"
     body: |

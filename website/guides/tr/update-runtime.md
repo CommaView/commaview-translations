@@ -30,6 +30,7 @@ steps:
     tabs:
       - label: "Ana sayfa'dan"
         body: "**Yüklü** ve **Mevcut** sürümlerini karşılaştırın. **Çalışma ortamı güncellemesi hazır** kartında **Çalışma ortamını güncelle** düğmesine dokununca istek hemen gönderilir. Gerekirse comma bekler. Ana sayfada çalışma ortamının çok eski olduğu belirtilirse varsa **Güncellemeyi gözden geçir** düğmesine dokunun. Araç durumunu kontrol edin. Hazırsa **Çalışma ortamını güncelle**, beklemek için **Güncellemeyi sıraya al** düğmesine dokunun."
+        screen: home-runtime-update-review
       - label: "Cihaz ayarları'ndan"
         body: "comma'nın **Cihaz ayarları**'nı, ardından **Çalışma ortamı**'nı açın (biri hazır olduğunda **Güncelle** gösterir). Sayfa yüklü ve mevcut çalışma ortamını gösterir. **Şimdi güncelle**'ye dokunun."
         screen: device-runtime
@@ -52,6 +53,7 @@ steps:
       **Güncelleme duraklatıldı** — Araç sinyali kayboldu. comma kontrol etmeye devam eder. Yeni geri sayım için Park konumunda kalın.
 
       **Yeniden bağlanılıyor…** — Yükleme sürüyor olabilir. Tekrar denemeden önce comma’ya yeniden bağlanıp Ana sayfayı kontrol edin.
+    screen: runtime-safe-update-countdown
   - id: progress
     title: "Çalışmasına izin verin"
     body: |
@@ -60,6 +62,7 @@ steps:
       comma sürümü indirir, eksiksiz ve değiştirilmemiş olduğunu denetler, yükler ve CommaView'u yeniden başlatır; uygulama her adımı gösterir. Android'de uygulama değiştirebilir veya telefonunuzu kilitleyebilirsiniz: güncelleme devam eder ve bildirimi ne kadar ilerlediğini gösterir. iPhone ve iPad'de iOS, ekranda olmayan bir uygulamayı yalnızca bir süre çalışır durumda tutar; bu yüzden CommaView'u açık bırakın. Güncelleme CommaView ekranda değilken biterse bir bildirim bunu söyler.
 
       comma yüklemeye başlayana kadar **Güncellemeyi iptal et** onu durdurur ve comma'nızda hiçbir şey değişmez.
+    screen: runtime-update-progress
   - id: reboot
     title: "Bitirmek için comma'yı yeniden başlatın"
     body: |

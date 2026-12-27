@@ -70,6 +70,7 @@ steps:
     title: "초대 코드를 입력하고 페어링하기"
     body: |
       **comma IP**를 확인하고, **초대 코드**에 초대 코드를 입력한 다음(또는 QR 버튼을 눌러 스캔하고) **comma 페어링**을 누르세요. 새 휴대폰이 자체 키를 받고 홈에 comma가 표시됩니다.
+    screen: pair-comma-dialog
   - id: new-key
     title: "다른 휴대폰에서 확인하기"
     body: |

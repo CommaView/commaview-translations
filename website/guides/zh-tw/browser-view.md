@@ -42,6 +42,7 @@ steps:
     body: |
       卡片會顯示一個含有您八位數代碼的短網址，例如 `commaview.app/48291374`。在車上的瀏覽器輸入它，再輕觸 **開啟**。只要車輛連上網路、CommaView 也已登入，網頁就會找到您的手機，並透過安全連線開啟 Live View。
     warn: "**車上沒有網路？** 短網址需要網路。請改用手機本身的位址：請看[車上沒有網路](#車上沒有網路)。"
+    screen: live-view-browser-view-row
   - id: bookmark
     title: "把網頁加入書籤"
     body: |

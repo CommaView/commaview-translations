@@ -22,6 +22,10 @@ steps:
     title: "Oder unter Einstellungen › Anzeige wählen"
     body: |
       Öffnen Sie **Einstellungen › Anzeige**. **Fahransicht** zeigt eine stumme Fahrt von sechs Sekunden. Zum Vergleichen können Sie sie anhalten und fortsetzen. Bei reduzierter Bewegung startet sie angehalten. Ist kein Video verfügbar, erscheint ein Straßenfoto.
+
+      **Ihre Designs** → **Neues Design** → **Name** → **Beginnen mit** → **Erstellen**
+
+      Wählen Sie eine Vorlage, beginnen Sie mit einem leeren Design oder kopieren Sie ein Design. Sie können jedes Widget anpassen.
   - id: pick
     title: "Eine Ansicht wählen"
     body: |

@@ -80,6 +80,7 @@ steps:
 
       Confira o ícone do microfone ao lado do contador. Toque no contador para abrir os controles. Antes de uma conversa particular ou chamada em outro dispositivo, toque em **Silenciar**. Isso também silencia a cópia ao vivo em andamento. Se o microfone foi silenciado automaticamente, espere a chamada terminar e toque em **Ativar som** para voltar a compartilhar o som. Em telas pequenas, procure em [Mais](/pt-br/guides/live-view#step-controls).
     warn: "A transmissão mostra a câmera do motorista sempre que **Câm. int.** está ativada, e **Câm. int.** então mostra **Ao vivo**. Desative **Câm. int.** para deixar a câmera do motorista fora da transmissão."
+    screen: phone-live-view-go-live
   - id: share
     title: "Compartilhe o link para assistir"
     body: |

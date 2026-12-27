@@ -34,6 +34,7 @@ steps:
       En un teléfono vinculado, toca [Mostrar invitación](/es/guides/another-phone#step-show-invitation) para obtener una invitación nueva.
 
       **Tras una instalación manual** — Introduce los 12 caracteres de la invitación en 10 minutos, antes de que se reinicie el comma. Los guiones son opcionales. Para obtener una nueva invitación, ejecuta `/data/commaview/commaviewd phones screen-invite` por SSH en el comma.
+    screen: setup-manual-add
   - id: runs
     title: "¿Ya está instalado? Empareja en su lugar"
     body: |

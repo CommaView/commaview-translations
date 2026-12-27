@@ -112,6 +112,7 @@ steps:
       Usa la invitación de 12 caracteres de la instalación o de un teléfono vinculado. Sin invitación, usa SSH. Se conserva la versión compatible más reciente. [Añadir otro teléfono o tablet](/es/guides/another-phone#step-show-invitation)
 
       **Vincular instalación existente** — Confirma la IP del comma, introduce la invitación de 12 caracteres y toca **Añadir un comma**. Si la vinculación funciona, omite la instalación y ve a [CommaView está listo](#step-ready)
+    screen: setup-continue
   - id: safe-install
     title: "Inicia la instalación segura"
     body: |

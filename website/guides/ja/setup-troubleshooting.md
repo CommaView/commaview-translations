@@ -34,6 +34,7 @@ steps:
       ペアリング済みのスマートフォンで [招待を表示](/ja/guides/another-phone#step-show-invitation) をタップすると新しい招待コードが表示されます。
 
       **手動インストール後** — comma を再起動する前に、10 分以内に招待コードの 12 文字すべてを入力してください。ハイフンは省略できます。新しい招待コードを取得するには SSH で comma に接続し、`/data/commaview/commaviewd phones screen-invite` を実行してください。
+    screen: setup-manual-add
   - id: runs
     title: "インストール済みなら、ペアリングする"
     body: |

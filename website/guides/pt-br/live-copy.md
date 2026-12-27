@@ -39,6 +39,7 @@ steps:
 
       No Android, a gravação continua enquanto você troca de app ou bloqueia o celular, com uma notificação, **Gravando uma cópia ao vivo**, que tem o cronômetro e **Parar**. No iPhone e no iPad, ative antes **Continuar com a tela apagada** em Configurações › Gravações: o CommaView passa a usar a localização do celular enquanto você grava, e assim continua funcionando com a tela apagada ou com outro app na frente. Fechar o Live View a encerra.
     warn: "Comece a gravar antes de sair, ou deixe um passageiro cuidar disso. Não mexa no CommaView enquanto dirige."
+    screen: phone-live-view-save-moment
   - id: find
     title: "Encontre em Gravações"
     body: |

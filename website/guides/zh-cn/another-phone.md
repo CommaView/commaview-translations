@@ -70,6 +70,7 @@ steps:
     title: "输入邀请码并配对"
     body: |
       检查 **comma IP**，在 **邀请码** 中输入邀请码（或点按二维码按钮扫描），然后点按 **配对 comma**。新手机会获得自己的密钥，并在首页显示您的 comma。
+    screen: pair-comma-dialog
   - id: new-key
     title: "在其他手机上确认"
     body: |

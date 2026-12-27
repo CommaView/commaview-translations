@@ -80,6 +80,7 @@ steps:
 
       Sayacın yanındaki mikrofon simgesini kontrol edin. Kontrolleri açmak için sayaca dokunun. Özel bir konuşmadan veya başka bir cihazdaki aramadan önce **Sesi kapat** düğmesine dokunun. Aynı anda kaydedilen canlı kopyanın da sesi kesilir. **Sesi kapat**ikrofon otomatik kapandıysa arama bittikten sonra **Sesi aç** düğmesine dokunarak sesi yeniden paylaşın. Küçük ekranlarda [Daha fazla](/tr/guides/live-view#step-controls) bölümüne bakın.
     warn: "**Sürücü kamerası** açık olduğunda yayın sürücü kamerasını gösterir ve **Sürücü kamerası** bu durumda **Canlı** der. Sürücü kamerasını yayının dışında tutmak için **Sürücü kamerası**'nı kapatın."
+    screen: phone-live-view-go-live
   - id: share
     title: "İzleme bağlantısını paylaşın"
     body: |

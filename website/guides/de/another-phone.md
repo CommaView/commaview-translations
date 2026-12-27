@@ -70,6 +70,7 @@ steps:
     title: "Einladung eingeben und koppeln"
     body: |
       Prüfen Sie die **comma-IP**, geben Sie die Einladung unter **Einladungscode** ein (oder tippen Sie auf die QR-Schaltfläche, um sie zu scannen) und tippen Sie auf **comma koppeln**. Das neue Handy bekommt einen eigenen Schlüssel und zeigt Ihr comma auf der Startseite.
+    screen: pair-comma-dialog
   - id: new-key
     title: "Auf Ihren anderen Handys bestätigen"
     body: |

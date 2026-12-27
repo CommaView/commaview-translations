@@ -34,6 +34,7 @@ steps:
       На сполученому телефоні торкніться [Показати запрошення](/uk/guides/another-phone#step-show-invitation), щоб отримати нове запрошення.
 
       **Після ручного встановлення** — Введіть усі 12 символів запрошення протягом 10 хвилин до перезапуску comma. Дефіси необов’язкові. Щоб отримати нове запрошення, виконайте `/data/commaview/commaviewd phones screen-invite` на comma через SSH.
+    screen: setup-manual-add
   - id: runs
     title: "Уже встановлено? Просто сполучіть"
     body: |

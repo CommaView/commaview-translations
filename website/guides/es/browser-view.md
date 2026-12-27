@@ -42,6 +42,7 @@ steps:
     body: |
       La tarjeta muestra un enlace corto con tu código de ocho dígitos, como `commaview.app/48291374`. Escríbelo en el navegador del coche y toca **Abrir**. Con el coche conectado a internet y CommaView con la sesión iniciada, la página encuentra tu teléfono y abre Live View por una conexión segura.
     warn: "**¿Sin internet en el coche?** El enlace corto lo necesita. Usa en su lugar la dirección propia del teléfono: consulta [Sin internet en el coche](#sin-internet-en-el-coche)."
+    screen: live-view-browser-view-row
   - id: bookmark
     title: "Guarda la página en marcadores"
     body: |

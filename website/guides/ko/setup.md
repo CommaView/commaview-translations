@@ -112,6 +112,7 @@ steps:
       설치 시 또는 페어링된 휴대전화에서 받은 12자 초대를 사용하세요. 초대가 없으면 SSH를 사용하세요. 더 최신인 호환 런타임은 유지됩니다. [다른 휴대폰이나 태블릿 추가하기](/ko/guides/another-phone#step-show-invitation)
 
       **기존 설치와 페어링** — comma의 IP 주소를 확인하고 12자 초대 코드를 입력한 다음 **comma 추가**를 누르세요. 페어링에 성공하면 설치를 건너뛰세요 → [CommaView 준비 완료](#step-ready)
+    screen: setup-continue
   - id: safe-install
     title: "안전 설치 시작하기"
     body: |

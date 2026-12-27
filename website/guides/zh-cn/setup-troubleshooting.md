@@ -34,6 +34,7 @@ steps:
       在已配对的手机上点按 [显示邀请码](/zh-cn/guides/another-phone#step-show-invitation) 即可获取新邀请码。
 
       **手动安装后** — 请在 10 分钟内、comma 重启前输入邀请码的全部 12 个字符。可以省略连字符。要获取新邀请码，请通过 SSH 在 comma 上运行 `/data/commaview/commaviewd phones screen-invite`。
+    screen: setup-manual-add
   - id: runs
     title: "已经安装过？直接配对"
     body: |

@@ -70,6 +70,7 @@ steps:
     title: "招待を入力してペアリングする"
     body: |
       **comma の IP** を確認し、**招待コード** に招待を入力して（または QR ボタンをタップしてスキャンして）、**comma をペアリング** をタップします。新しいスマートフォンが専用の鍵を受け取り、ホームに comma が表示されます。
+    screen: pair-comma-dialog
   - id: new-key
     title: "ほかのスマートフォンで確認する"
     body: |

@@ -80,6 +80,7 @@ steps:
 
       Comprueba el icono del micrófono junto al temporizador. Toca el temporizador para abrir los controles. Antes de una conversación privada o una llamada en otro dispositivo, toca **Silenciar**. También se silenciará la copia en vivo que estés grabando. Si el micrófono se silenció automáticamente, espera a que termine la llamada y toca **Activar sonido** para volver a compartir el sonido. En pantallas pequeñas, busca los controles en [Más](/es/guides/live-view#step-controls).
     warn: "La transmisión muestra la cámara del conductor siempre que **Cámara int.** está activada, y **Cámara int.** dice entonces **En vivo**. Desactiva **Cámara int.** para dejar la cámara del conductor fuera de la transmisión."
+    screen: phone-live-view-go-live
   - id: share
     title: "Comparte el enlace para verla"
     body: |

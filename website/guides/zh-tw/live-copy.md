@@ -39,6 +39,7 @@ steps:
 
       在 Android 上，切換 App 或鎖定手機時，它會繼續錄影，並顯示 **正在錄製即時副本** 通知，裡面有計時器和 **停止**。在 iPhone 和 iPad 上，請先在 設定 › 錄影 中開啟 **關閉螢幕時繼續執行**：錄影期間 CommaView 會使用手機的位置資訊，這樣在螢幕關閉或其他 App 位於前景時也能繼續執行。關閉 Live View 會結束錄影。
     warn: "請在出發前開始錄影，或交給乘客操作。開車時請勿操作 CommaView。"
+    screen: phone-live-view-save-moment
   - id: find
     title: "在「錄影」中找到它"
     body: |

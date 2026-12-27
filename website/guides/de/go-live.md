@@ -80,6 +80,7 @@ steps:
 
       Prüfen Sie das Mikrofonsymbol neben dem Timer. Tippen Sie für die Steuerung auf den Timer. Tippen Sie vor privaten Gesprächen oder Anrufen auf einem anderen Gerät auf **Ton aus**. Das schaltet auch eine gleichzeitige Live-Kopie stumm. Bei automatischer Stummschaltung können Sie erst nach Gesprächsende mit **Ton an** den Ton wieder einschalten. Auf kleinen Bildschirmen finden Sie die Tasten unter [Mehr](/de/guides/live-view#step-controls).
     warn: "Der Stream zeigt die Fahrerkamera, sobald **Fahrercam** an ist, und **Fahrercam** meldet dann **Live**. Schalten Sie **Fahrercam** aus, um die Fahrerkamera aus dem Stream zu halten."
+    screen: phone-live-view-go-live
   - id: share
     title: "Den Zuschauer-Link teilen"
     body: |

@@ -70,6 +70,7 @@ steps:
     title: "Type the invitation and pair"
     body: |
       Check the **Comma IP**. If you didn’t scan the QR code, type all 12 characters into **Invitation code**. Tap **Pair comma**. The new phone gets its own key.
+    screen: pair-comma-dialog
   - id: new-key
     title: "Confirm it on your other phones"
     body: |

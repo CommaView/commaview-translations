@@ -70,6 +70,7 @@ steps:
     title: "Digite o convite e emparelhe"
     body: |
       Confira o **IP do comma**, digite o convite em **Código de convite** (ou toque no botão de QR para escaneá-lo) e toque em **Emparelhar comma**. O celular novo recebe uma chave própria e mostra seu comma no Início.
+    screen: pair-comma-dialog
   - id: new-key
     title: "Confirme nos seus outros celulares"
     body: |

@@ -80,6 +80,7 @@ steps:
 
       Vérifiez l’icône du micro près du compteur. Touchez le compteur pour ouvrir les commandes. Avant une conversation privée ou un appel sur un autre appareil, touchez **Couper le son**. La copie en direct en cours sera aussi muette. Si le micro a été coupé automatiquement, attendez la fin de l’appel puis touchez **Activer le son** pour rétablir le son. Sur petit écran, cherchez les commandes dans [Plus](/fr/guides/live-view#step-controls).
     warn: "La diffusion montre la caméra conducteur dès que **Caméra cond.** est activé, et **Caméra cond.** affiche alors **Direct**. Désactivez **Caméra cond.** pour garder la caméra conducteur hors de la diffusion."
+    screen: phone-live-view-go-live
   - id: share
     title: "Partager le lien pour regarder"
     body: |

@@ -42,6 +42,7 @@ steps:
     body: |
       O cartão mostra um link curto com seu código de oito dígitos, como `commaview.app/48291374`. Digite-o no navegador do carro e toque em **Abrir**. Com o carro online e o CommaView com a conta conectada, a página encontra seu celular e abre o Live View por uma conexão segura.
     warn: "**Sem internet no carro?** O link curto precisa dela. Use o endereço do próprio celular: veja [Sem internet no carro](#sem-internet-no-carro)."
+    screen: live-view-browser-view-row
   - id: bookmark
     title: "Salve a página nos favoritos"
     body: |

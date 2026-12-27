@@ -30,6 +30,7 @@ steps:
     tabs:
       - label: "Auf der Startseite"
         body: "Vergleichen Sie **Installiert** und **Verfügbar**. Tippen Sie unter **Runtime-Update bereit** auf **Runtime aktualisieren**. Das comma erhält den Auftrag sofort und wartet bei Bedarf. Meldet die Startseite eine veraltete Runtime, tippen Sie auf **Update ansehen**, falls angeboten. Prüfen Sie den Fahrzeugstatus. Tippen Sie bei Bereitschaft auf **Runtime aktualisieren**, sonst auf **Update einreihen**."
+        screen: home-runtime-update-review
       - label: "In den Einstellungen des Geräts"
         body: "Öffnen Sie die **Einstellungen des Geräts** des comma, dann **Runtime** (dort steht **Update**, wenn eines bereit ist). Die Seite zeigt die installierte und die verfügbare Runtime. Tippen Sie auf **Jetzt aktualisieren**."
         screen: device-runtime
@@ -52,6 +53,7 @@ steps:
       **Update pausiert** — Das Fahrzeugsignal fehlt. Das comma prüft weiter. Bleiben Sie für den neuen Countdown in Parkstellung.
 
       **Neu verbinden…** — Verbinden Sie sich erneut mit dem comma und prüfen Sie die Startseite. Die Installation läuft eventuell noch.
+    screen: runtime-safe-update-countdown
   - id: progress
     title: "Laufen lassen"
     body: |
@@ -60,6 +62,7 @@ steps:
       Das comma lädt das Release herunter, prüft, ob es vollständig und unverändert ist, installiert es und startet CommaView neu, und die App zeigt jeden Schritt. Unter Android können Sie die App wechseln oder Ihr Handy sperren: Das Update läuft weiter, und seine Benachrichtigung zeigt den Fortschritt. Auf iPhone und iPad hält iOS eine App außerhalb des Bildschirms nur eine Weile am Laufen, lassen Sie CommaView also geöffnet; endet das Update, während es nicht auf dem Bildschirm ist, meldet es eine Benachrichtigung.
 
       Bis das comma mit der Installation beginnt, stoppt **Update abbrechen** es, und auf Ihrem comma ändert sich nichts.
+    screen: runtime-update-progress
   - id: reboot
     title: "Zum Abschluss das comma neu starten"
     body: |
