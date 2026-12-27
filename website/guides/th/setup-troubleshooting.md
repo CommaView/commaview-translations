@@ -34,6 +34,7 @@ steps:
       หากต้องการคำเชิญใหม่ ให้แตะ [แสดงคำเชิญ](/th/guides/another-phone#step-show-invitation) บนโทรศัพท์ที่จับคู่แล้ว
 
       **หลังติดตั้งด้วยตนเอง** — กรอกคำเชิญให้ครบ 12 ตัวอักษรภายใน 10 นาที ก่อนที่ comma จะรีสตาร์ต ขีดกลางไม่จำเป็น หากต้องการคำเชิญใหม่ ให้รัน `/data/commaview/commaviewd phones screen-invite` บน comma ผ่าน SSH
+    screen: setup-manual-add
   - id: runs
     title: "ติดตั้งแล้ว? จับคู่แทน"
     body: |

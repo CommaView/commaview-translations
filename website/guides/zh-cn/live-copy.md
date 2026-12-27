@@ -39,6 +39,7 @@ steps:
 
       在 Android 上，切换应用或锁屏时，它会继续录制，并显示一条 **正在录制实时副本** 通知，其中有计时器和 **停止**。在 iPhone 和 iPad 上，请先在 设置 › 录像 中开启 **熄屏时继续运行**：录制期间 CommaView 会使用手机的位置信息，这样在熄屏或其他应用位于前台时也能继续运行。关闭 Live View 会结束录制。
     warn: "请在出发前开始录制，或交给乘客操作。行驶中请勿操作 CommaView。"
+    screen: phone-live-view-save-moment
   - id: find
     title: "在“录像”中找到它"
     body: |

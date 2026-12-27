@@ -30,7 +30,7 @@ steps:
       直向時，影像會占滿可用寬度，控制項位於影像下方。
 
       - [**錄影**](/zh-tw/guides/live-copy#step-record) 會將 Live View 儲存到手機的錄影列表。
-      - [**保存**](/zh-tw/guides/record#step-recording) 會在行程中標記此刻，方便稍後製作片段。
+      - [**保存**](/zh-tw/guides/record#step-recording) 會在行程中標記此刻，方便稍後製作片段。 點兩下影片即可保存片段。停車時，在「詳細資訊」的「自訂控制項」中可以找回「保存」按鈕。
       - [選擇行車畫面](/zh-tw/guides/overlays#step-switch)
       - **直播** 會串流 Live View 顯示的內容，需要先完成設定。請看[直播](/zh-tw/guides/go-live#step-go)。直播時，輕觸麥克風圖示旁的計時器即可開啟直播控制面板。
       - **車內鏡頭** 會在畫面一角顯示車內鏡頭畫面。觀眾可能會看到這個小視窗，即時副本中也可能包含它。
@@ -39,6 +39,7 @@ steps:
 
       以您手機的寬度和文字大小放不下的控制項會收進 **更多**。不會縮小或裁掉任何內容。
     note: "錄影進行中時，行車畫面切換按鈕和 **車內鏡頭** 會變暗：請在輕觸 **錄影** 之前選好。"
+    screen: phone-live-view-save-moment
   - id: details
     title: "開啟詳細資訊"
     body: |

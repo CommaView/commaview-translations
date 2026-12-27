@@ -112,6 +112,7 @@ steps:
       セットアップ時またはペアリング済みのスマートフォンからの12文字の招待を使用します。招待がない場合は SSH を使えます。互換性のある新しいランタイムはそのまま残ります。 [別のスマートフォンやタブレットを追加](/ja/guides/another-phone#step-show-invitation)
 
       **既存の環境とペアリング** — comma の IP アドレスを確認し、12 文字の招待コードを入力して **comma を追加** をタップします。 ペアリングが完了したら、インストールを省略して次に進みます → [CommaView の準備ができました](#step-ready)
+    screen: setup-continue
   - id: safe-install
     title: "安全なインストールを開始"
     body: |

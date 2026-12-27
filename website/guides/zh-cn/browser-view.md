@@ -42,6 +42,7 @@ steps:
     body: |
       卡片会显示一个带有您八位数代码的短链接，例如 `commaview.app/48291374`。在车上的浏览器中输入它，然后点按 **打开**。只要车辆联网且 CommaView 已登录，网页就会找到您的手机，并通过安全连接打开 Live View。
     warn: "**车上没有网络？** 短链接需要联网。请改用手机自己的地址：见[车上没有网络](#车上没有网络)。"
+    screen: live-view-browser-view-row
   - id: bookmark
     title: "把网页加入书签"
     body: |

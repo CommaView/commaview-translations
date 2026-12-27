@@ -42,6 +42,7 @@ steps:
     body: |
       Kart, sekiz haneli kodunuzla kısa bir bağlantı gösterir; örneğin `commaview.app/48291374`. Bunu aracın tarayıcısına yazın ve **Aç**'a dokunun. Araç çevrimiçiyken ve CommaView'a giriş yapılmışken sayfa telefonunuzu bulur ve Live View'u güvenli bir bağlantı üzerinden açar.
     warn: "**Araçta internet yok mu?** Kısa bağlantının internete ihtiyacı var. Bunun yerine telefonun kendi adresini kullanın: [Araçta internet yok](#araçta-internet-yok) bölümüne bakın."
+    screen: live-view-browser-view-row
   - id: bookmark
     title: "Sayfayı yer imlerine ekleyin"
     body: |

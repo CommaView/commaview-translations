@@ -16,11 +16,12 @@ steps:
     body: "Tap the drive by date and time. Drag along the timeline to check the preview."
   - id: recording
     title: "Use a saved moment"
-    body: "A passenger can tap [Save](/guides/live-view#step-controls) in Live View during the drive. After parking, tap a **Saved** moment in the drive to create a clip around it."
+    body: "A passenger can double-tap the video in [Live View](/guides/live-view#step-controls) to mark a moment. After parking, tap a **Saved** moment in the drive to create a clip around it."
+    screen: phone-live-view-save-moment
   - id: make-replay
     title: "Set the start and end"
     body: "If you skipped Save, move to the scene and tap **New clip at …** at the time shown. Drag the handles at both ends of the selection. Keep it to 10 minutes or less for the HUD."
-    note: "Tap **Export**. Choose **With the HUD** to draw driving data over the video or **Road video only** for the original camera view. If the drive log is gone, only the road video may be available.\n\nFor several clips, choose **One file each** or **Joined into one**. Joined HUD clips must come from a span of 12 minutes or less. If they are farther apart, export separate files. Tap **Export** to start."
+    note: "Tap **Export**. Choose **With the HUD** to draw driving data over the video or **Road video only** for the original camera view. If the log is missing, choose road video only while the footage remains available.\n\nFor several clips, choose **One file each** or **Joined into one**. Joined HUD clips must come from a span of 12 minutes or less. If they are farther apart, export separate files. Tap **Export** to start."
     warn: "A HUD clip can include cabin video. If **Driver camera** appears, it starts with your Live View setting. Turn it off before exporting to keep the cabin out."
   - id: watch
     title: "Clips"

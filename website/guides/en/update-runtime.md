@@ -30,6 +30,7 @@ steps:
     tabs:
       - label: "From Home"
         body: "Compare **Installed** and **Available**. On **Runtime update ready**, tap **Update runtime** to request the update immediately. The comma waits if necessary. If Home says your runtime is too old, tap **Review update** when offered. Check the car status, then tap **Update runtime** if ready or **Queue update** to wait."
+        screen: home-runtime-update-review
       - label: "From Device settings"
         body: "Open the comma’s **Device settings**, then **Runtime** (it shows **Update** when one is ready). The page shows the installed and available runtime. Tap **Update now**."
         screen: device-runtime
@@ -52,6 +53,7 @@ steps:
       **Update paused** — Car signal lost. The comma keeps checking. Stay parked for a fresh countdown.
 
       **Reconnecting…** — Reconnect to the comma and check Home before trying again. Installation may still be running.
+    screen: runtime-safe-update-countdown
   - id: progress
     title: "Let it run"
     body: |
@@ -60,6 +62,7 @@ steps:
       The comma downloads the release, checks it is complete and unaltered, installs it and restarts CommaView, and the app shows each step. On Android you can switch apps or lock your phone: the update carries on, and its notification shows how far it is. On iPhone and iPad, iOS keeps an app going off screen only for a while, so keep CommaView open; if the update ends while it’s off screen, a notification says so.
 
       Until the comma starts installing, **Cancel update** stops it, and nothing on your comma changes.
+    screen: runtime-update-progress
   - id: reboot
     title: "Reboot the comma to finish"
     body: |

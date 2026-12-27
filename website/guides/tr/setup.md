@@ -112,6 +112,7 @@ steps:
       Kurulumdan veya eşleşmiş bir telefondan alınan 12 karakterli daveti kullanın. Davet yoksa SSH kullanın. Daha yeni ve uyumlu sürüm korunur. [Başka bir telefon veya tablet ekleyin](/tr/guides/another-phone#step-show-invitation)
 
       **Mevcut kurulumla eşleştir** — comma’nın IP adresini doğrulayın, 12 karakterlik davet kodunu girin ve **comma ekle** düğmesine dokunun. Eşleştirme başarılıysa kurulumu atlayın → [CommaView hazır](#step-ready)
+    screen: setup-continue
   - id: safe-install
     title: "Güvenli yüklemeyi başlatın"
     body: |

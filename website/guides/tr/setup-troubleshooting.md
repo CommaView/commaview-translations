@@ -34,6 +34,7 @@ steps:
       Yeni bir davet için eşleştirilmiş telefonda [Davet göster](/tr/guides/another-phone#step-show-invitation) düğmesine dokunun.
 
       **Manuel kurulumdan sonra** — Davet kodunun 12 karakterini de 10 dakika içinde, comma yeniden başlamadan önce girin. Kısa çizgiler isteğe bağlıdır. Yeni bir davet için comma üzerinde SSH ile `/data/commaview/commaviewd phones screen-invite` komutunu çalıştırın.
+    screen: setup-manual-add
   - id: runs
     title: "Zaten yüklü mü? Bunun yerine eşleştirin"
     body: |

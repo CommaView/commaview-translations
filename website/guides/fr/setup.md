@@ -112,6 +112,7 @@ steps:
       Utilisez l’invitation à 12 caractères de la configuration ou d’un téléphone associé. Sans invitation, utilisez SSH. Une version compatible plus récente reste installée. [Ajouter un autre téléphone ou une tablette](/fr/guides/another-phone#step-show-invitation)
 
       **Associer une installation existante** — Confirmez l’adresse IP du comma, saisissez les 12 caractères de l’invitation et touchez **Ajouter un comma**. Une fois l’association réussie, passez directement à [CommaView est prêt](#step-ready)
+    screen: setup-continue
   - id: safe-install
     title: "Lancer l'installation sûre"
     body: |

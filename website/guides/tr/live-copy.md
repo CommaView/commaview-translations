@@ -39,6 +39,7 @@ steps:
 
       Android'de uygulama değiştirdiğinizde veya telefonu kilitlediğinizde de zamanlayıcısı ve **Durdur** olan **Canlı kopya kaydı yapılıyor** bildirimiyle kaydetmeye devam eder. iPhone ve iPad'de önce Ayarlar › Kayıtlar'da **Ekran kapalıyken çalışmaya devam et**'i açın: CommaView kayıt yaparken telefonun konumunu kullanır ve böylece ekran kapalıyken veya başka bir uygulama öndeyken çalışmayı sürdürür. Live View'u kapatmak onu sonlandırır.
     warn: "Kaydı yola çıkmadan önce başlatın veya bir yolcuya bırakın. Sürerken CommaView'da dokunarak gezinmeyin."
+    screen: phone-live-view-save-moment
   - id: find
     title: "Kayıtlar'da bulun"
     body: |

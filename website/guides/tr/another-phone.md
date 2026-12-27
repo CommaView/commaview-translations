@@ -70,6 +70,7 @@ steps:
     title: "Daveti yazın ve eşleştirin"
     body: |
       **comma IP**'yi kontrol edin, daveti **Davet kodu** alanına yazın (veya taramak için QR düğmesine dokunun) ve **comma eşleştir**'e dokunun. Yeni telefon kendi anahtarını alır ve comma'nızı Ana sayfa'da gösterir.
+    screen: pair-comma-dialog
   - id: new-key
     title: "Diğer telefonlarınızda onaylayın"
     body: |

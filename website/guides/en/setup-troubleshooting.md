@@ -34,6 +34,7 @@ steps:
       On a paired phone, tap [Show invitation](/guides/another-phone#step-show-invitation) for a fresh code.
 
       **After a manual install** — Enter all 12 characters within 10 minutes and before restarting the comma. Hyphens are optional. To replace an expired invitation, run `/data/commaview/commaviewd phones screen-invite` over SSH on the comma.
+    screen: setup-manual-add
   - id: runs
     title: "Already installed? Pair instead"
     body: |

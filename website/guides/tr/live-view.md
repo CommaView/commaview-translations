@@ -30,7 +30,7 @@ steps:
       Dikey konumda video kullanılabilir genişliği doldurur. Kontroller videonun altındadır.
 
       - [**Kayıt**](/tr/guides/live-copy#step-record) Live View görüntüsünü telefondaki kayıtlara ekler.
-      - [**Kaydet**](/tr/guides/record#step-recording) daha sonra klip oluşturmak için sürüşte bir anı işaretler.
+      - [**Kaydet**](/tr/guides/record#step-recording) daha sonra klip oluşturmak için sürüşte bir anı işaretler. Bir anı kaydetmek için videoya iki kez dokunun. Park hâlindeyken Ayrıntılar'daki Kontrolleri özelleştir, Kaydet düğmesini geri getirir.
       - [Sürüş ekranını seçin](/tr/guides/overlays#step-switch)
       - **Yayına başla**, ayarladıktan sonra Live View'un gösterdiğini yayınlar. [Yayına başlayın](/tr/guides/go-live#step-go) sayfasına bakın. Yayın sırasında yayın kontrollerini açmak için mikrofon simgesinin yanındaki sayaca dokunun.
       - **Sürücü kamerası**, sürücü kamerasını görüntünün bir köşesinde gösterir. İzleyiciler bu görüntüyü görebilir ve görüntü canlı kopyalara da dahil olabilir.
@@ -39,6 +39,7 @@ steps:
 
       Telefonunuzun genişliğine ve yazı boyutuna sığmayanlar **Daha fazla**'ya gider. Hiçbir şey küçültülmez veya kesilmez.
     note: "Bir kayıt sürerken sürüş ekranı anahtarı ve **Sürücü kamerası** soluktur: **Kayıt**'a dokunmadan önce seçin."
+    screen: phone-live-view-save-moment
   - id: details
     title: "Ayrıntılar'ı açın"
     body: |

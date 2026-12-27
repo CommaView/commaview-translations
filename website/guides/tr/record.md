@@ -16,11 +16,12 @@ steps:
     body: "Tarih ve saate göre sürüşü seçin. Önizleme için parmağınızı zaman çizelgesinde sürükleyin."
   - id: recording
     title: "Kaydedilen bir anı kullanın"
-    body: "Yolculukta bir yolcu Live View’da [Kaydet](/tr/guides/live-view#step-controls) düğmesine dokunabilir. Park ettikten sonra sürüşte **Kaydedilen** olarak işaretli ana dokunarak o anın çevresinde bir klip oluşturun."
+    body: "Bir yolcu [Live View](/tr/guides/live-view#step-controls) videosuna iki kez dokunarak bir anı işaretleyebilir. Park ettikten sonra sürüşte **Kaydedilen** olarak işaretli ana dokunarak o anın çevresinde bir klip oluşturun."
+    screen: phone-live-view-save-moment
   - id: make-replay
     title: "Başlangıcı ve sonu ayarlayın"
     body: "Kayıtlı an yoksa sahneye gidip **… konumunda yeni klip** düğmesine dokunun. Seçimin iki ucundaki tutamaçları sürükleyin. HUD için en fazla 10 dakika seçin."
-    note: "**Dışa aktar** düğmesine dokunun. **Görüntü** → HUD ile / Yalnızca yol videosu\n\n**Dosyalar** → Klip başına bir dosya / Tek dosya hâlinde\n\nHUD ile tek dosyada birleştirilen klipler sürüşün en fazla 12 dakikalık kısmından gelebilir. Klip başına bir dosya olarak dışa aktarın veya yalnızca yol videosunu seçin."
+    note: "Günlük eksikse ve görüntü hâlâ varsa yalnızca yol videosunu dışa aktarın. **Dışa aktar** düğmesine dokunun. **Görüntü** → HUD ile / Yalnızca yol videosu\n\n**Dosyalar** → Klip başına bir dosya / Tek dosya hâlinde\n\nHUD ile tek dosyada birleştirilen klipler sürüşün en fazla 12 dakikalık kısmından gelebilir. Klip başına bir dosya olarak dışa aktarın veya yalnızca yol videosunu seçin."
     warn: "HUD içeren bir klip aracın içini gösterebilir. **Sürücü kamerası** seçeneği Live View ayarını kullanır. Araç içini göstermemek için dışa aktarmadan önce bu seçeneği kapatın."
   - id: watch
     title: "Klipler"

@@ -16,11 +16,12 @@ steps:
     body: "Choisissez le trajet par date et heure. Faites glisser le doigt sur la chronologie pour voir l’aperçu."
   - id: recording
     title: "Utiliser un moment enregistré"
-    body: "Un passager peut toucher [Garder](/fr/guides/live-view#step-controls) dans Live View. Une fois garé, touchez un moment marqué **Gardé** dans le trajet pour créer un extrait autour de ce point."
+    body: "Un passager peut toucher deux fois la vidéo dans [Live View](/fr/guides/live-view#step-controls) pour marquer un moment. Une fois garé, touchez un moment marqué **Gardé** dans le trajet pour créer un extrait autour de ce point."
+    screen: phone-live-view-save-moment
   - id: make-replay
     title: "Régler le début et la fin"
     body: "Aucun moment ? Allez à la scène et touchez **Nouvel extrait à …**. Faites glisser les poignées aux deux extrémités de la sélection. Pour inclure le HUD, limitez l’extrait à 10 minutes."
-    note: "Touchez **Exporter**. **Image** → Avec le HUD / Vidéo route seule\n\n**Fichiers** → Un fichier par extrait / Tous en un fichier\n\nJoints avec le HUD, les extraits peuvent venir d'au plus 12 minutes du trajet. Exportez un fichier par extrait, ou choisissez la vidéo route seule."
+    note: "Si le journal manque, exportez la vidéo de la route seule si elle est encore disponible. Touchez **Exporter**. **Image** → Avec le HUD / Vidéo route seule\n\n**Fichiers** → Un fichier par extrait / Tous en un fichier\n\nJoints avec le HUD, les extraits peuvent venir d'au plus 12 minutes du trajet. Exportez un fichier par extrait, ou choisissez la vidéo route seule."
     warn: "Un extrait avec HUD peut montrer l’habitacle. Si **Caméra conducteur** apparaît, cette option reprend le réglage de Live View. Désactivez-la avant l’export pour exclure l’habitacle."
   - id: watch
     title: "Extraits"

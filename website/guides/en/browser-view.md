@@ -42,6 +42,7 @@ steps:
     body: |
       The card shows a short link with your eight-digit code, such as `commaview.app/48291374`. Type it in the car’s browser and tap **Open**. With the car online and CommaView signed in, the page finds your phone and opens Live View over a secure connection.
     warn: "**No internet in the car?** The short link needs it. Use the phone’s own address instead: see [No internet in the car](#no-internet-in-the-car)."
+    screen: live-view-browser-view-row
   - id: bookmark
     title: "Bookmark the page"
     body: |

@@ -30,7 +30,7 @@ steps:
       En vertical, el vídeo ocupa todo el ancho disponible y los controles quedan debajo.
 
       - [**Grabar**](/es/guides/live-copy#step-record) guarda Live View en Grabaciones en tu teléfono.
-      - [**Guardar**](/es/guides/record#step-recording) marca un momento en Viajes para crear un clip más tarde.
+      - [**Guardar**](/es/guides/record#step-recording) marca un momento en Viajes para crear un clip más tarde. Toca dos veces el video para guardar un momento. Personalizar controles, en Detalles con el coche estacionado, recupera el botón Guardar.
       - [Elegir la pantalla de conducción](/es/guides/overlays#step-switch)
       - **Transmitir** emite lo que muestra Live View, una vez configurado. Consulta [Transmitir en vivo](/es/guides/go-live#step-go). Durante la emisión, toca el temporizador junto al micrófono para abrir los controles de transmisión.
       - **Cámara int.** muestra la cámara del conductor en una esquina de la imagen. Los espectadores pueden ver el recuadro y las copias en vivo pueden incluirlo.
@@ -39,6 +39,7 @@ steps:
 
       Lo que no cabe con el ancho y el tamaño de texto de tu teléfono va a **Más**. Nada se reduce ni se corta.
     note: "Mientras se graba, el selector de pantalla de conducción y **Cámara int.** aparecen atenuados: elígelos antes de tocar **Grabar**."
+    screen: phone-live-view-save-moment
   - id: details
     title: "Abre Detalles"
     body: |

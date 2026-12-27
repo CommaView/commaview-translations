@@ -30,7 +30,7 @@ steps:
       竖屏时，视频占满可用宽度，控件位于视频下方。
 
       - [**录制**](/zh-cn/guides/live-copy#step-record) 将 Live View 保存到手机的录像列表中。
-      - [**保存**](/zh-cn/guides/record#step-recording) 在行程中标记这一刻，方便稍后制作片段。
+      - [**保存**](/zh-cn/guides/record#step-recording) 在行程中标记这一刻，方便稍后制作片段。 双击视频即可保存片段。停车时，在“详细信息”的“自定义控件”中可以找回“保存”按钮。
       - [选择行车画面](/zh-cn/guides/overlays#step-switch)
       - **直播** 会推流 Live View 显示的内容，需要先完成设置。请看[直播](/zh-cn/guides/go-live#step-go)。直播时，点按麦克风图标旁的计时器即可打开直播控制面板。
       - **车内摄像头** 会在画面一角显示车内摄像头画面。观众可能会看到这个小窗，实时副本中也可能包含它。
@@ -39,6 +39,7 @@ steps:
 
       在您手机的宽度和文字大小下放不下的控件会收进 **更多**。不会缩小或裁掉任何内容。
     note: "录制进行时，行车画面切换按钮和 **车内摄像头** 会变暗：请在点按 **录制** 之前选好。"
+    screen: phone-live-view-save-moment
   - id: details
     title: "打开详细信息"
     body: |

@@ -22,6 +22,10 @@ steps:
     title: "Or choose it in Settings › Display"
     body: |
       Open **Settings › Display**. **Onroad screen** shows a muted six-second sample drive. Pause or play it to compare screens. With reduced motion it starts paused. If the video can’t play, a road photo appears.
+
+      **Your designs** → **New design** → **Name** → **Start from** → **Create**
+
+      Choose a template, start blank or copy a design. You can customize each widget.
   - id: pick
     title: "Pick a screen"
     body: |

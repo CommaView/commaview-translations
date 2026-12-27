@@ -30,6 +30,7 @@ steps:
     tabs:
       - label: "从首页"
         body: "对比 **已安装** 和 **可用** 版本。在 **运行环境更新已就绪** 卡片上点按 **更新运行环境** 即可立即提交请求。必要时 comma 会等待。 如果首页提示运行环境版本过旧，且显示 **查看更新**，请点按该按钮并检查车辆状态。准备就绪后点按 **更新运行环境**，需要等待时点按 **安排更新**。"
+        screen: home-runtime-update-review
       - label: "从设备设置"
         body: "打开 comma 的 **设备设置**，然后点按 **运行环境**（有更新就绪时会显示 **更新**）。页面会显示已安装的和可用的运行环境。点按 **立即更新**。"
         screen: device-runtime
@@ -52,6 +53,7 @@ steps:
       **更新已暂停** — 车辆信号丢失。comma 会继续检查。请保持驻车，等待重新倒计时。
 
       **重新连接中…** — 安装可能仍在进行。请重新连接 comma 并查看首页，然后再决定是否重试。
+    screen: runtime-safe-update-countdown
   - id: progress
     title: "让它运行"
     body: |
@@ -60,6 +62,7 @@ steps:
       comma 会下载新版本，检查它完整且未被篡改，安装后重启 CommaView，应用会显示每一步。在 Android 上，您可以切换应用或锁屏：更新会继续进行，它的通知会显示进度。在 iPhone 和 iPad 上，iOS 只会让不在屏幕上的应用继续运行一小段时间，所以请让 CommaView 保持打开；如果更新在它不在屏幕上时结束，会有通知告诉您。
 
       在 comma 开始安装之前，**取消更新** 可以停止它，您 comma 上的任何内容都不会改变。
+    screen: runtime-update-progress
   - id: reboot
     title: "重启 comma 以完成"
     body: |

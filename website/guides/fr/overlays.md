@@ -22,6 +22,10 @@ steps:
     title: "Ou le choisir dans Paramètres › Affichage"
     body: |
       Ouvrez **Paramètres › Affichage**. **Écran de conduite** montre six secondes de conduite sans son. Mettez la vidéo en pause ou relancez-la pour comparer les écrans. Avec les animations réduites, elle démarre en pause. À défaut de vidéo, une photo de la route apparaît.
+
+      **Vos styles** → **Nouveau style** → **Nom** → **Partir de** → **Créer**
+
+      Choisissez un modèle, partez de zéro ou copiez un style. Vous pouvez personnaliser chaque widget.
   - id: pick
     title: "Choisir un écran"
     body: |

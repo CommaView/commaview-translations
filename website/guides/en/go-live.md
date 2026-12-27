@@ -80,6 +80,7 @@ steps:
 
       Check the mic icon beside the timer. Tap the timer to open the controls. Tap **Mute** before a private conversation or a call on another device. This also silences a simultaneous live copy. If a call muted the mic, wait until it ends, then tap **Unmute** to share sound again. On small screens, look in [More](/guides/live-view#step-controls).
     warn: "The stream shows the driver camera whenever **Driver cam** is on, and **Driver cam** then says **Live**. Turn **Driver cam** off to keep the driver camera out of the stream."
+    screen: phone-live-view-go-live
   - id: share
     title: "Share the watch link"
     body: |

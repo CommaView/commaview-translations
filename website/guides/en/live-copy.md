@@ -39,6 +39,7 @@ steps:
 
       On Android it keeps recording while you switch apps or lock the phone, with a notification, **Recording a live copy**, that has its timer and **Stop**. On iPhone and iPad, turn on **Keep running with the screen off** in Settings › Recordings first: CommaView then uses the phone’s location while you record, so it keeps running with the screen off or another app in front. Closing Live View ends it.
     warn: "Start recording before you drive off, or let a passenger handle it. Don’t tap through CommaView while you drive."
+    screen: phone-live-view-save-moment
   - id: find
     title: "Find it in Recordings"
     body: |

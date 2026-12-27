@@ -30,6 +30,7 @@ steps:
     tabs:
       - label: "Depuis l'accueil"
         body: "Comparez **Installé** et **Disponible**. Dans **Mise à jour du runtime prête**, touchez **Mettre à jour le runtime** pour envoyer la demande immédiatement. Le comma attend si nécessaire. Si l’accueil indique que le runtime est trop ancien, touchez **Consulter la mise à jour** si cette option apparaît. Vérifiez l’état de la voiture. Touchez **Mettre à jour le runtime** si elle est prête ou **Mettre en attente** pour attendre."
+        screen: home-runtime-update-review
       - label: "Depuis Paramètres de l'appareil"
         body: "Ouvrez les **Paramètres de l'appareil** du comma, puis **Runtime** (il affiche **Mettre à jour** quand une mise à jour est prête). La page affiche le runtime installé et le runtime disponible. Touchez **Mettre à jour**."
         screen: device-runtime
@@ -52,6 +53,7 @@ steps:
       **Mise à jour en pause** — Le signal du véhicule est perdu. Le comma poursuit ses contrôles. Restez en position P pour le nouveau compte à rebours.
 
       **Reconnexion…** — Reconnectez-vous au comma et consultez l’accueil avant de réessayer. L’installation est peut-être en cours.
+    screen: runtime-safe-update-countdown
   - id: progress
     title: "La laisser se faire"
     body: |
@@ -60,6 +62,7 @@ steps:
       Le comma télécharge la version, vérifie qu'elle est complète et intacte, l'installe et redémarre CommaView, et l'application affiche chaque étape. Sur Android, vous pouvez changer d'application ou verrouiller votre téléphone : la mise à jour continue, et sa notification montre où elle en est. Sur iPhone et iPad, iOS ne garde qu'un moment en marche une application qui n'est plus à l'écran : laissez donc CommaView ouvert ; si la mise à jour se termine alors qu'il n'est plus à l'écran, une notification le dit.
 
       Tant que le comma n'a pas commencé l'installation, **Annuler la mise à jour** l'arrête, et rien ne change sur votre comma.
+    screen: runtime-update-progress
   - id: reboot
     title: "Redémarrer le comma pour terminer"
     body: |

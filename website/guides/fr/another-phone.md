@@ -70,6 +70,7 @@ steps:
     title: "Taper l'invitation et associer"
     body: |
       Vérifiez l'**IP du comma**, tapez l'invitation dans **Code d’invitation** (ou touchez le bouton QR pour la scanner), puis touchez **Associer le comma**. Le nouveau téléphone reçoit sa propre clé et affiche votre comma sur l'accueil.
+    screen: pair-comma-dialog
   - id: new-key
     title: "Confirmer sur vos autres téléphones"
     body: |

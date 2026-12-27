@@ -22,6 +22,10 @@ steps:
     title: "Ya da Ayarlar › Ekran'da seçin"
     body: |
       **Ayarlar › Ekran** bölümünü açın. **Sürüş ekranı** altı saniyelik sessiz bir sürüş gösterir. Ekranları karşılaştırmak için duraklatın veya oynatın. Hareket azaltılırsa video duraklatılmış başlar. Oynatılamazsa yol fotoğrafı görünür.
+
+      **Tasarımlarınız** → **Yeni tasarım** → **Ad** → **Başlangıç** → **Oluştur**
+
+      Bir şablon seçin, sıfırdan başlayın veya bir tasarımı kopyalayın. Her widget’ı özelleştirebilirsiniz.
   - id: pick
     title: "Bir ekran seçin"
     body: |

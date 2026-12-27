@@ -70,6 +70,7 @@ steps:
     title: "Escribe la invitación y empareja"
     body: |
       Comprueba la **IP del comma**, escribe la invitación en **Código de invitación** (o toca el botón QR para escanearla) y toca **Emparejar comma**. El teléfono nuevo obtiene su propia clave y muestra tu comma en Inicio.
+    screen: pair-comma-dialog
   - id: new-key
     title: "Confírmalo en tus otros teléfonos"
     body: |

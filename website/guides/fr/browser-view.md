@@ -42,6 +42,7 @@ steps:
     body: |
       La carte affiche un lien court avec votre code à huit chiffres, par exemple `commaview.app/48291374`. Tapez-le dans le navigateur de la voiture et touchez **Ouvrir**. Avec la voiture en ligne et CommaView connecté, la page trouve votre téléphone et ouvre Live View par une connexion sécurisée.
     warn: "**Pas d'Internet dans la voiture ?** Le lien court en a besoin. Utilisez plutôt l'adresse propre du téléphone : voyez [Pas d'Internet dans la voiture](#pas-dinternet-dans-la-voiture)."
+    screen: live-view-browser-view-row
   - id: bookmark
     title: "Ajouter la page aux favoris"
     body: |

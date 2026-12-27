@@ -39,6 +39,7 @@ steps:
 
       Sur Android, l'enregistrement continue quand vous changez d'application ou verrouillez le téléphone, avec une notification, **Enregistrement d'une copie en direct**, qui affiche son minuteur et **Arrêter**. Sur iPhone et iPad, activez d'abord **Continuer écran éteint** dans Paramètres › Enregistrement : CommaView utilise alors la position du téléphone pendant l'enregistrement, et continue ainsi de fonctionner écran éteint ou avec une autre application au premier plan. Fermer Live View y met fin.
     warn: "Lancez l'enregistrement avant de partir, ou laissez un passager s'en charger. Ne manipulez pas CommaView en conduisant."
+    screen: phone-live-view-save-moment
   - id: find
     title: "La trouver dans Enregistrements"
     body: |

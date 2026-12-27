@@ -34,6 +34,7 @@ steps:
       페어링된 휴대폰에서 [초대 코드 표시](/ko/guides/another-phone#step-show-invitation)를 눌러 새 초대 코드를 받으세요.
 
       **수동 설치 후** — comma가 다시 시작되기 전에 10분 안에 초대 코드 12자를 모두 입력하세요. 하이픈은 생략해도 됩니다. 새 초대 코드를 받으려면 SSH로 comma에 연결하여 `/data/commaview/commaviewd phones screen-invite` 명령을 실행하세요.
+    screen: setup-manual-add
   - id: runs
     title: "이미 설치되어 있다면 페어링하기"
     body: |

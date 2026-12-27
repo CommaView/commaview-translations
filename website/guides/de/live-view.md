@@ -30,7 +30,7 @@ steps:
       Im Hochformat nutzt das Video die verfügbare Breite. Die Bedienelemente liegen darunter.
 
       - [**Aufnehmen**](/de/guides/live-copy#step-record) speichert Live View unter Aufnahmen auf Ihrem Telefon.
-      - [**Speichern**](/de/guides/record#step-recording) markiert einen Moment in Fahrten, aus dem Sie später einen Clip erstellen können.
+      - [**Speichern**](/de/guides/record#step-recording) markiert einen Moment in Fahrten, aus dem Sie später einen Clip erstellen können. Tippen Sie doppelt auf das Video, um einen Moment zu speichern. „Bedienelemente anpassen“ unter Details bringt im Stand die Taste Speichern zurück.
       - [Die Fahransicht wählen](/de/guides/overlays#step-switch)
       - **Live gehen** streamt, was Live View zeigt, sobald Sie es eingerichtet haben. Siehe [Live gehen](/de/guides/go-live#step-go). Tippen Sie während der Übertragung auf den Timer neben dem Mikrofonsymbol, um den Stream zu steuern.
       - **Fahrercam** zeigt die Fahrerkamera in einer Ecke des Bildes. Die Einblendung kann auch für Zuschauer sichtbar sein und in Live-Kopien erscheinen.
@@ -39,6 +39,7 @@ steps:
 
       Was bei der Breite und Textgröße Ihres Handys nicht passt, landet unter **Mehr**. Nichts wird verkleinert oder abgeschnitten.
     note: "Während einer Aufnahme sind der Umschalter der Fahransicht und **Fahrercam** abgeblendet: Wählen Sie sie, bevor Sie auf **Aufnehmen** tippen."
+    screen: phone-live-view-save-moment
   - id: details
     title: "Details öffnen"
     body: |

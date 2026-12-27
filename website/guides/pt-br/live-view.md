@@ -30,7 +30,7 @@ steps:
       Na vertical, o vídeo ocupa toda a largura disponível e os controles ficam abaixo dele.
 
       - [**Gravar**](/pt-br/guides/live-copy#step-record) salva a Live View em Gravações no celular.
-      - [**Salvar**](/pt-br/guides/record#step-recording) marca um momento na viagem para criar um clipe depois.
+      - [**Salvar**](/pt-br/guides/record#step-recording) marca um momento na viagem para criar um clipe depois. Toque duas vezes no vídeo para salvar um momento. Personalizar controles, em Detalhes com o carro estacionado, traz de volta o botão Salvar.
       - [Escolher a tela de condução](/pt-br/guides/overlays#step-switch)
       - **Transmitir** transmite o que o Live View mostra, depois de configurado. Veja [Transmitir ao vivo](/pt-br/guides/go-live#step-go). Durante a transmissão, toque no cronômetro ao lado do microfone para abrir os controles da transmissão.
       - **Câm. int.** mostra a câmera do motorista em um canto da imagem. Quem assiste pode ver essa imagem, que também pode aparecer nas cópias ao vivo.
@@ -39,6 +39,7 @@ steps:
 
       O que não couber na largura e no tamanho de texto do seu celular vai para **Mais**. Nada é encolhido ou cortado.
     note: "Enquanto uma gravação está em andamento, o seletor de tela de condução e **Câm. int.** ficam esmaecidos: escolha antes de tocar em **Gravar**."
+    screen: phone-live-view-save-moment
   - id: details
     title: "Abra os Detalhes"
     body: |

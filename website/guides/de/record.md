@@ -16,11 +16,12 @@ steps:
     body: "Wählen Sie die Fahrt nach Datum und Uhrzeit. Ziehen Sie über die Zeitleiste, um die Vorschau zu prüfen."
   - id: recording
     title: "Gespeicherten Moment verwenden"
-    body: "Ein Beifahrer kann in Live View auf [Speichern](/de/guides/live-view#step-controls) tippen. Tippen Sie nach dem Parken in der Fahrt auf einen mit **Gespeichert** markierten Moment, um daraus einen Clip zu erstellen."
+    body: "Ein Beifahrer kann das Video in [Live View](/de/guides/live-view#step-controls) doppelt antippen, um einen Moment zu markieren. Tippen Sie nach dem Parken in der Fahrt auf einen mit **Gespeichert** markierten Moment, um daraus einen Clip zu erstellen."
+    screen: phone-live-view-save-moment
   - id: make-replay
     title: "Anfang und Ende festlegen"
     body: "Kein Moment? Gehen Sie zur Szene und tippen Sie auf **Neuer Clip bei …**. Ziehen Sie die Griffe an beiden Enden der Auswahl. Für das HUD sind höchstens 10 Minuten möglich."
-    note: "Tippen Sie auf **Exportieren**. **Bild** → Mit HUD / Nur Straßenvideo\n\n**Dateien** → Eine Datei pro Clip / Alle in einer Datei\n\nMit HUD zusammengefügte Clips dürfen aus höchstens 12 Minuten der Fahrt stammen. Exportieren Sie eine Datei pro Clip oder wählen Sie nur das Straßenvideo."
+    note: "Fehlt das Protokoll, wählen Sie das reine Straßenvideo, solange es verfügbar ist. Tippen Sie auf **Exportieren**. **Bild** → Mit HUD / Nur Straßenvideo\n\n**Dateien** → Eine Datei pro Clip / Alle in einer Datei\n\nMit HUD zusammengefügte Clips dürfen aus höchstens 12 Minuten der Fahrt stammen. Exportieren Sie eine Datei pro Clip oder wählen Sie nur das Straßenvideo."
     warn: "Ein HUD-Clip kann den Innenraum zeigen. **Fahrerkamera** übernimmt die Einstellung aus Live View. Schalten Sie sie vor dem Export aus, um den Innenraum auszublenden."
   - id: watch
     title: "Clips"

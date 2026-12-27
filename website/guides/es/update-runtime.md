@@ -30,6 +30,7 @@ steps:
     tabs:
       - label: "Desde Inicio"
         body: "Compara **Instalado** y **Disponible**. En **Actualización del entorno lista**, toca **Actualizar entorno** para enviar la solicitud de inmediato. El comma esperará si hace falta. Si Inicio indica que el entorno es demasiado antiguo, toca **Revisar actualización** si aparece. Comprueba el estado del coche. Toca **Actualizar entorno** si está listo o **Poner en cola** para esperar."
+        screen: home-runtime-update-review
       - label: "Desde Ajustes del dispositivo"
         body: "Abre los **Ajustes del dispositivo** del comma y luego **Entorno de ejecución** (muestra **Actualizar** cuando hay uno listo). La página muestra el entorno instalado y el disponible. Toca **Actualizar ahora**."
         screen: device-runtime
@@ -52,6 +53,7 @@ steps:
       **Actualización en pausa** — Se perdió la señal del coche. El comma sigue comprobándola. Quédate en Park para la nueva cuenta atrás.
 
       **Reconectando…** — Vuelve a conectarte al comma y consulta Inicio antes de volver a intentarlo. La instalación podría seguir en curso.
+    screen: runtime-safe-update-countdown
   - id: progress
     title: "Deja que avance"
     body: |
@@ -60,6 +62,7 @@ steps:
       El comma descarga la versión, comprueba que está completa y sin alterar, la instala y reinicia CommaView, y la app muestra cada paso. En Android puedes cambiar de app o bloquear el teléfono: la actualización sigue, y su notificación muestra cuánto lleva. En iPhone y iPad, iOS solo mantiene un rato una app que no está en pantalla, así que deja CommaView abierto; si la actualización termina mientras no está en pantalla, una notificación lo dice.
 
       Hasta que el comma empieza a instalar, **Cancelar actualización** la detiene, y no cambia nada en tu comma.
+    screen: runtime-update-progress
   - id: reboot
     title: "Reinicia el comma para terminar"
     body: |
