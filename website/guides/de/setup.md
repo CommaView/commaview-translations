@@ -168,7 +168,7 @@ related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
 
 Nur wenn SSH von Ihrem Computer zum comma als Benutzer `comma` bereits funktioniert.
 
-1. Wählen Sie in CommaView **Manuelle Einrichtung**, dann **Weiter zur manuellen Einrichtung**. Die App zeigt unter **Über Ihr Terminal installieren** den Befehl für ihre Runtime, bereit zum Kopieren (**Zum Kopieren tippen**). Er sieht aus wie dieser, der die Runtime des aktuellen Releases installiert:
+1. Wählen Sie in CommaView **Manuelle Einrichtung**, dann **Weiter zur manuellen Einrichtung**. Die App zeigt unter **Über Ihr Terminal installieren** den Befehl für ihre Runtime, bereit zum Kopieren (**Zum Kopieren tippen**). Kopieren Sie den Befehl vom Smartphone samt `--tag` und Versionsnummer, falls angegeben. Das Beispiel unten installiert immer die aktuelle öffentliche Version.
 
    ```
    curl -fsSL https://commaview.com/commaviewd/install.sh \
