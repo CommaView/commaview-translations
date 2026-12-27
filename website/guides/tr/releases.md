@@ -20,7 +20,7 @@ steps:
   - id: app-update
     title: "Uygulamayı mağazasından güncelleyin"
     body: |
-      Android’de Ana sayfanın üstünde veya **Hakkında** bölümünde **Güncelle** göründüğünde bu düğmeye dokunun ve Google Play’deki adımları izleyin. iPhone veya iPad’de TestFlight’ı açıp size sunulan en yeni CommaView sürümünü yükleyin.
+      Android’de Ana sayfanın üstünde veya **Hakkında** bölümünde **Güncelle** göründüğünde bu düğmeye dokunun ve Google Play’deki adımları izleyin. iPhone veya iPad’de TestFlight’ı açıp size sunulan en yeni CommaView sürümünü yükleyin. Dar ekranlarda yalnızca güncelleme simgesi görünebilir.
 
       Sitemizden yüklediğiniz eski Android sürümü son bir güncelleme sunarsa Google Play’e geçmek için talimatları izleyin. Kayıtlı comma’larınız, ayarlarınız ve kayıtlarınız korunur.
   - id: runtime

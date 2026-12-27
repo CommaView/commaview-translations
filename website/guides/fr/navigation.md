@@ -28,7 +28,7 @@ steps:
   - id: open
     title: "Ouvrir Cartes et navigation"
     body: |
-      Touchez **Paramètres**, puis **Cartes et navigation**.
+      Touchez **Paramètres**, puis **Cartes et navigation**. Mettez le trajet en pause pour comparer les dispositions de la carte. Seul l’aperçu est concerné.
     screen: support-settings
     pins:
       - target: maps-row

@@ -28,7 +28,7 @@ steps:
   - id: open
     title: "Haritalar ve navigasyon'u açın"
     body: |
-      **Ayarlar**'a, ardından **Haritalar ve navigasyon**'a dokunun.
+      **Ayarlar**'a, ardından **Haritalar ve navigasyon**'a dokunun. Harita düzenlerini karşılaştırmak için örnek sürüşü duraklatın. Bu yalnızca önizlemeyi etkiler.
     screen: support-settings
     pins:
       - target: maps-row

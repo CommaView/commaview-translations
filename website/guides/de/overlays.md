@@ -21,7 +21,7 @@ steps:
   - id: display
     title: "Oder unter Einstellungen › Anzeige wählen"
     body: |
-      Um jede Ansicht vor der Wahl zu sehen, öffnen Sie **Einstellungen › Anzeige**. Die Karte **Fahransicht** zeigt eine Vorschau der gewählten Ansicht auf einem Straßenfoto, mit dem Bildausschnitt Ihrer comma-Kameras und im Stil Ihres Forks. **Aktiv**, **Eingriff** und **Deaktiviert** darunter ändern den gezeigten Moment; sie speichern nichts.
+      Öffnen Sie **Einstellungen › Anzeige**. **Fahransicht** zeigt eine stumme Fahrt von sechs Sekunden. Zum Vergleichen können Sie sie anhalten und fortsetzen. Bei reduzierter Bewegung startet sie angehalten. Ist kein Video verfügbar, erscheint ein Straßenfoto.
   - id: pick
     title: "Eine Ansicht wählen"
     body: |
@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Den Store für Overlay-Pakete öffnen"
     body: |
-      Öffnen Sie **Einstellungen › Overlay-Pakete**, oder tippen Sie auf der Startseite auf die Karte **Overlay-Pakete**.
+      Öffnen Sie **Einstellungen › Overlay-Pakete**, oder tippen Sie auf der Startseite auf die Karte **Overlay-Pakete**. Ist ein Paket vorhanden, öffnet sich zuerst **Ihre Pakete**. Tippen Sie auf **Durchsuchen**, um weitere zu finden. Ohne Pakete öffnet sich **Durchsuchen** zuerst.
     tabs:
       - label: "Angemeldet"
         body: |

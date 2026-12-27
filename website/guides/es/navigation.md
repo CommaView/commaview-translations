@@ -28,7 +28,7 @@ steps:
   - id: open
     title: "Abre Mapas y navegación"
     body: |
-      Toca **Ajustes** y luego **Mapas y navegación**.
+      Toca **Ajustes** y luego **Mapas y navegación**. Pausa el recorrido de muestra para comparar diseños del mapa. Solo afecta a la vista previa.
     screen: support-settings
     pins:
       - target: maps-row

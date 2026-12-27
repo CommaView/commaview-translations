@@ -28,7 +28,7 @@ steps:
   - id: open
     title: "打开地图与导航"
     body: |
-      点按 **设置**，然后点按 **地图与导航**。
+      点按 **设置**，然后点按 **地图与导航**。 暂停行车示例可比较地图布局。这只影响预览。
     screen: support-settings
     pins:
       - target: maps-row

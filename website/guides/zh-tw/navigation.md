@@ -28,7 +28,7 @@ steps:
   - id: open
     title: "開啟地圖與導航"
     body: |
-      輕觸 **設定**，再輕觸 **地圖與導航**。
+      輕觸 **設定**，再輕觸 **地圖與導航**。 暫停行車範例可比較地圖配置。這只會影響預覽。
     screen: support-settings
     pins:
       - target: maps-row

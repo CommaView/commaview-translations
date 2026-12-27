@@ -21,7 +21,7 @@ steps:
   - id: display
     title: "Ya da Ayarlar › Ekran'da seçin"
     body: |
-      Seçmeden önce her ekranı görmek için **Ayarlar › Ekran**'ı açın. **Sürüş ekranı** kartı, seçilen ekranın bir yol fotoğrafı üzerindeki önizlemesini, comma'nızın kameralarına göre kadrajlanmış ve fork'unuzun görünümünde çizilmiş olarak gösterir. Altındaki **Devrede**, **Müdahale** ve **Devre dışı** gösterilen anı değiştirir; hiçbir şey kaydetmez.
+      **Ayarlar › Ekran** bölümünü açın. **Sürüş ekranı** altı saniyelik sessiz bir sürüş gösterir. Ekranları karşılaştırmak için duraklatın veya oynatın. Hareket azaltılırsa video duraklatılmış başlar. Oynatılamazsa yol fotoğrafı görünür.
   - id: pick
     title: "Bir ekran seçin"
     body: |
@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Katman paketleri mağazasını açın"
     body: |
-      **Ayarlar › Katman paketleri**'ni açın veya Ana sayfa'daki **Katman paketleri** kartına dokunun.
+      **Ayarlar › Katman paketleri**'ni açın veya Ana sayfa'daki **Katman paketleri** kartına dokunun. Paket varsa önce **Paketleriniz** açılır. Başka paket bulmak için **Göz at** seçeneğine dokunun. Paket yoksa önce **Göz at** açılır.
     tabs:
       - label: "Giriş yapılmış"
         body: |

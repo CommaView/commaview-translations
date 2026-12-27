@@ -20,7 +20,7 @@ steps:
   - id: app-update
     title: "ストアからアプリをアップデートする"
     body: |
-      Android では、ホーム上部または **このアプリについて** に **アップデート** が表示されたらタップし、Google Play の案内に従います。iPhone や iPad では TestFlight を開き、利用可能な最新の CommaView をインストールします。
+      Android では、ホーム上部または **このアプリについて** に **アップデート** が表示されたらタップし、Google Play の案内に従います。iPhone や iPad では TestFlight を開き、利用可能な最新の CommaView をインストールします。 画面の幅が狭いと更新アイコンだけが表示されることがあります。
 
       当サイトからインストールした旧 Android 版で最後のアップデートが案内されたら、指示に従って Google Play に移行してください。登録した comma、設定、録画はそのまま残ります。
   - id: runtime

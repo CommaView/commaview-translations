@@ -21,7 +21,7 @@ steps:
   - id: display
     title: "Ou le choisir dans Paramètres › Affichage"
     body: |
-      Pour voir chaque écran avant de choisir, ouvrez **Paramètres › Affichage**. La carte **Écran de conduite** affiche un aperçu de l'écran choisi sur une photo de route, cadré selon les caméras de votre comma et dessiné dans le style de votre fork. **Engagé**, **Intervention** et **Désengagé** en dessous changent le moment affiché ; ils n'enregistrent rien.
+      Ouvrez **Paramètres › Affichage**. **Écran de conduite** montre six secondes de conduite sans son. Mettez la vidéo en pause ou relancez-la pour comparer les écrans. Avec les animations réduites, elle démarre en pause. À défaut de vidéo, une photo de la route apparaît.
   - id: pick
     title: "Choisir un écran"
     body: |
@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Ouvrir la boutique de packs de superposition"
     body: |
-      Ouvrez **Paramètres › Packs de superposition**, ou touchez la carte **Packs de superposition** sur l'accueil.
+      Ouvrez **Paramètres › Packs de superposition**, ou touchez la carte **Packs de superposition** sur l'accueil. Si vous avez déjà un pack, **Vos packs** s’ouvre en premier. Touchez **Parcourir** pour en trouver un autre. Sans pack, **Parcourir** s’ouvre en premier.
     tabs:
       - label: "Connecté"
         body: |

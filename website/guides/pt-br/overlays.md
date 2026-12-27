@@ -21,7 +21,7 @@ steps:
   - id: display
     title: "Ou escolha em Configurações › Tela"
     body: |
-      Para ver todas as telas antes de escolher, abra **Configurações › Tela**. O cartão **Tela de condução** mostra uma prévia da tela escolhida sobre uma foto de via, enquadrada pelas câmeras do seu comma e desenhada no visual do seu fork. **Ativado**, **Intervenção** e **Desativado**, abaixo dela, mudam o momento mostrado; não salvam nada.
+      Abra **Configurações › Tela**. **Tela de condução** mostra seis segundos de uma viagem sem som. Pause ou reproduza para comparar as telas. Com movimento reduzido, o vídeo começa pausado. Se não puder ser reproduzido, aparece uma foto da estrada.
   - id: pick
     title: "Escolha uma tela"
     body: |
@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Abra a loja de pacotes de sobreposição"
     body: |
-      Abra **Configurações › Pacotes de sobreposição**, ou toque no cartão **Pacotes de sobreposição** no Início.
+      Abra **Configurações › Pacotes de sobreposição**, ou toque no cartão **Pacotes de sobreposição** no Início. Se já tiver um pacote, **Seus pacotes** abre primeiro. Toque em **Explorar** para procurar outro. Sem pacotes, **Explorar** abre primeiro.
     tabs:
       - label: "Conta conectada"
         body: |

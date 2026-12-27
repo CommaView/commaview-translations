@@ -21,7 +21,7 @@ steps:
   - id: display
     title: "O elígela en Ajustes › Pantalla"
     body: |
-      Para ver todas las pantallas antes de elegir, abre **Ajustes › Pantalla**. La tarjeta **Pantalla de conducción** muestra una vista previa de la pantalla elegida sobre una foto de carretera, encuadrada según las cámaras de tu comma y dibujada con el aspecto de tu fork. **Activado**, **Intervención** y **Desactivado**, debajo, cambian el momento que se muestra; no guardan nada.
+      Abre **Ajustes › Pantalla**. **Pantalla de conducción** muestra seis segundos de conducción sin sonido. Pausa o reanuda el vídeo para comparar pantallas. Con movimiento reducido empieza en pausa. Si no se reproduce, aparece una foto de la carretera.
   - id: pick
     title: "Elige una pantalla"
     body: |
@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Abre la tienda de paquetes de superposición"
     body: |
-      Abre **Ajustes › Paquetes de superposición**, o toca la tarjeta **Paquetes de superposición** en Inicio.
+      Abre **Ajustes › Paquetes de superposición**, o toca la tarjeta **Paquetes de superposición** en Inicio. Si ya tienes un paquete, se abre **Tus paquetes**. Toca **Explorar** para buscar otro. Sin paquetes, se abre **Explorar** primero.
     tabs:
       - label: "Sesión iniciada"
         body: |

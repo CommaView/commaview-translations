@@ -28,7 +28,7 @@ steps:
   - id: open
     title: "지도 및 내비게이션 열기"
     body: |
-      **설정**을 누르고 **지도 및 내비게이션**을 누르세요.
+      **설정**을 누르고 **지도 및 내비게이션**을 누르세요. 지도 배치를 비교하려면 주행 예시를 일시 정지하세요. 미리보기에만 적용됩니다.
     screen: support-settings
     pins:
       - target: maps-row

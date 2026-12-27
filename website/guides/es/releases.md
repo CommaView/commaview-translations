@@ -20,7 +20,7 @@ steps:
   - id: app-update
     title: "Actualiza la app desde su tienda"
     body: |
-      En Android, toca **Actualizar** cuando aparezca en la parte superior de Inicio o en **Acerca de**. Sigue los pasos de Google Play. En iPhone o iPad, abre TestFlight e instala la última versión de CommaView disponible para ti.
+      En Android, toca **Actualizar** cuando aparezca en la parte superior de Inicio o en **Acerca de**. Sigue los pasos de Google Play. En iPhone o iPad, abre TestFlight e instala la última versión de CommaView disponible para ti. En pantallas estrechas puede aparecer solo el icono de actualización.
 
       Si una versión antigua de Android instalada desde nuestro sitio te ofrece una última actualización, sigue las instrucciones para pasar a Google Play. Conservarás tus commas, ajustes y grabaciones.
   - id: runtime

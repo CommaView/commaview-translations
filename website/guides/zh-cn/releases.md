@@ -20,7 +20,7 @@ steps:
   - id: app-update
     title: "从应用商店更新应用"
     body: |
-      在 Android 上，当首页顶部或 **关于** 中出现 **更新** 时，点按该按钮并按 Google Play 的提示操作。在 iPhone 或 iPad 上，打开 TestFlight 并安装可用的最新版 CommaView。
+      在 Android 上，当首页顶部或 **关于** 中出现 **更新** 时，点按该按钮并按 Google Play 的提示操作。在 iPhone 或 iPad 上，打开 TestFlight 并安装可用的最新版 CommaView。 在较窄的屏幕上，更新按钮可能只显示图标。
 
       如果从我们的网站安装的旧版 Android 应用提示有最后一次更新，请按提示转到 Google Play。已添加的 comma、设置和录像都会保留。
   - id: runtime

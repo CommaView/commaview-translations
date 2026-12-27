@@ -28,7 +28,7 @@ steps:
   - id: open
     title: "Abra Mapas e navegação"
     body: |
-      Toque em **Configurações** e depois em **Mapas e navegação**.
+      Toque em **Configurações** e depois em **Mapas e navegação**. Pause a viagem de exemplo para comparar os layouts do mapa. Isso afeta apenas a prévia.
     screen: support-settings
     pins:
       - target: maps-row

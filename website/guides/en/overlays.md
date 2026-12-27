@@ -21,7 +21,7 @@ steps:
   - id: display
     title: "Or choose it in Settings › Display"
     body: |
-      To see every screen before you pick, open **Settings › Display**. The **Onroad screen** card shows a preview of the chosen screen on a road photo, framed by your comma’s cameras and drawn in your fork’s look. **Engaged**, **Override** and **Disengaged** under it change the moment shown; they save nothing.
+      Open **Settings › Display**. **Onroad screen** shows a muted six-second sample drive. Pause or play it to compare screens. With reduced motion it starts paused. If the video can’t play, a road photo appears.
   - id: pick
     title: "Pick a screen"
     body: |
@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Open the overlay packs store"
     body: |
-      Open **Settings › Overlay packs**, or tap the **Overlay packs** card on Home.
+      Open **Settings › Overlay packs**, or tap the **Overlay packs** card on Home. If you already have a pack, **Your packs** opens first. Tap **Browse** to find another. With no packs, **Browse** opens first.
     tabs:
       - label: "Signed in"
         body: |

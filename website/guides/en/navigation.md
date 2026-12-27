@@ -28,7 +28,7 @@ steps:
   - id: open
     title: "Open Maps & navigation"
     body: |
-      Tap **Settings**, then **Maps & navigation**.
+      Tap **Settings**, then **Maps & navigation**. Pause the sample drive to compare map layouts. This only affects the preview.
     screen: support-settings
     pins:
       - target: maps-row

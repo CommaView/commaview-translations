@@ -28,7 +28,7 @@ steps:
   - id: open
     title: "Karten & Navigation öffnen"
     body: |
-      Tippen Sie auf **Einstellungen**, dann auf **Karten & Navigation**.
+      Tippen Sie auf **Einstellungen**, dann auf **Karten & Navigation**. Halten Sie die Beispielfahrt an, um Kartenlayouts zu vergleichen. Das betrifft nur die Vorschau.
     screen: support-settings
     pins:
       - target: maps-row
