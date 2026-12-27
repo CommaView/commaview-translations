@@ -46,10 +46,12 @@ steps:
       Toque em **Detalhes**, ou puxe a folha da parte de baixo da tela. Ela mostra como está a transmissão, o vídeo, o runtime, o software do seu comma e o endereço dele e se você está transmitindo. Toque na linha [**Browser View**](/pt-br/guides/browser-view#step-start) para abrir o painel correspondente. Os links abrem **Gravações** e as **Configurações do dispositivo** do seu comma.
 
       Para ver as fontes, toque em ⓘ no mapa do canto. Se não houver espaço para o ícone, abra **Detalhes › Créditos do mapa**.
+    screen: phone-live-view-details
   - id: turn
     title: "Gire o celular ou use uma tela maior"
     body: |
       Vire o celular de lado e o vídeo ocupa a tela, com os controles em uma barra do lado do motorista. **Detalhes** abre ao lado da imagem, e **Sair** fecha o Live View. A barra tem os mesmos controles. Em uma tela baixa, ela fica compacta. [Usar o CommaView em uma tela do carro](/pt-br/guides/car-screens#step-live-view)
+    screen: phone-live-view-landscape
   - id: auto
     title: "Deixe o Live View abrir sozinho"
     body: |

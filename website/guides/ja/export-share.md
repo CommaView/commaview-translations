@@ -17,7 +17,8 @@ steps:
     title: "録画を開く"
     body: |
       **ドライブ** › **クリップ** でリプレイまたはドライブ全体をタップします。ライブコピーの場合は **録画** で映像をタップします。
-    note: "[HUD 付き](/ja/guides/record#step-make-replay)"
+    note: "[HUD 付き](/ja/guides/record#step-export)"
+    screen: drives-clips
   - id: actions
     title: "「録画の操作」を開く"
     body: |
@@ -54,7 +55,7 @@ steps:
   - id: export
     title: "ドライブ全体を書き出す"
     body: |
-      comma が録画したドライブでは、**録画の操作** › **保存またはシェア…** に **ドライブ全体を書き出し…** があります。ドライブ全体の comma の道路カメラを、comma が録画したとおりに、スマートフォン上の MP4 ファイル にコピーします。HUD は入りません。録画した区間に走行画面を重ねるのは [HUD 付き](/ja/guides/record#step-make-replay) です。
+      comma が録画したドライブでは、**録画の操作** › **保存またはシェア…** に **ドライブ全体を書き出し…** があります。ドライブ全体の comma の道路カメラを、comma が録画したとおりに、スマートフォン上の MP4 ファイル にコピーします。HUD は入りません。録画した区間に走行画面を重ねるのは [HUD 付き](/ja/guides/record#step-export) です。
     screen: recordings-save-or-share
     pins:
       - target: export-drive

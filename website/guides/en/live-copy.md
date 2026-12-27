@@ -44,6 +44,7 @@ steps:
     title: "Find it in Recordings"
     body: |
       Open **Recordings** and look under the day of the drive. Wait for **Saving the live copy** to finish, then check the duration and file size.
+    screen: phone-recordings
   - id: watch
     title: "Watch, share or delete it"
     body: |

@@ -46,10 +46,12 @@ steps:
       Tippen Sie auf **Details** oder ziehen Sie das Blatt am unteren Bildschirmrand hoch. Es zeigt, wie es dem Stream geht, das Video, die Runtime, die Software und Adresse Ihres comma, ob Sie streamen. Tippen Sie auf die Zeile [**Browser View**](/de/guides/browser-view#step-start), um das zugehörige Blatt zu öffnen. Seine Links öffnen **Aufnahmen** und die **Einstellungen des Geräts** Ihres comma.
 
       Tippen Sie auf ⓘ auf der Karte in der Ecke. Fehlt das Symbol aus Platzgründen, öffnen Sie **Details › Kartenquellen**.
+    screen: phone-live-view-details
   - id: turn
     title: "Das Handy drehen oder einen größeren Bildschirm nutzen"
     body: |
       Drehen Sie das Handy quer, dann füllt das Video den Bildschirm, mit den Bedienelementen in einer Leiste auf der Fahrerseite. **Details** öffnet sich neben dem Bild, und **Verlassen** beendet Live View. Die Leiste enthält dieselben Bedienelemente. Auf einem niedrigen Bildschirm wird sie kompakt. [CommaView auf einem Bildschirm im Auto nutzen](/de/guides/car-screens#step-live-view)
+    screen: phone-live-view-landscape
   - id: auto
     title: "Live View von selbst öffnen lassen"
     body: |

@@ -17,7 +17,8 @@ steps:
     title: "Abre la grabación"
     body: |
       Abre **Viajes** › **Clips** y toca una reproducción o un viaje completo. Para una copia en vivo, abre **Grabaciones** y toca el vídeo.
-    note: "[Con el HUD](/es/guides/record#step-make-replay)"
+    note: "[Con el HUD](/es/guides/record#step-export)"
+    screen: drives-clips
   - id: actions
     title: "Abre Acciones de la grabación"
     body: |
@@ -54,7 +55,7 @@ steps:
   - id: export
     title: "Exporta un viaje completo"
     body: |
-      Para un viaje que grabó tu comma, **Acciones de la grabación** › **Guardar o compartir…** tiene **Exportar el viaje completo…**. Copia la cámara de carretera del comma de todo el viaje en archivos MP4 en tu teléfono, exactamente como la grabó el comma. No tiene HUD: [Con el HUD](/es/guides/record#step-make-replay) dibuja la pantalla de conducción sobre las partes que grabaste.
+      Para un viaje que grabó tu comma, **Acciones de la grabación** › **Guardar o compartir…** tiene **Exportar el viaje completo…**. Copia la cámara de carretera del comma de todo el viaje en archivos MP4 en tu teléfono, exactamente como la grabó el comma. No tiene HUD: [Con el HUD](/es/guides/record#step-export) dibuja la pantalla de conducción sobre las partes que grabaste.
     screen: recordings-save-or-share
     pins:
       - target: export-drive

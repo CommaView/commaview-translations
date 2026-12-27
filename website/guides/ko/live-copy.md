@@ -44,6 +44,7 @@ steps:
     title: "녹화에서 찾기"
     body: |
       **녹화**를 열고 주행 날짜를 찾으세요. 저장이 끝나면 길이와 파일 크기를 확인하세요.
+    screen: phone-recordings
   - id: watch
     title: "보고, 공유하고, 삭제하기"
     body: |

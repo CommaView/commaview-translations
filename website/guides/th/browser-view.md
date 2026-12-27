@@ -33,10 +33,12 @@ steps:
       [Live View](/th/guides/live-view#step-details) → **รายละเอียด** → **Browser View**
 
       ใน **รายละเอียด** แตะ **Browser View** อ่านการ์ดในแผงที่เปิดขึ้น แล้วแตะ **เริ่ม** ที่ด้านล่าง
+    screen: live-view-browser-view
   - id: vpn
     title: "รอลิงก์สั้น"
     body: |
       รอให้โทรศัพท์ตั้งค่าใบรับรอง HTTPS ในเครือข่ายภายใน เปิด **รายละเอียด** เพื่อดูที่อยู่สำหรับเชื่อมต่อโดยตรงและสถานะการเชื่อมต่อ
+    screen: live-view-browser-view-on
   - id: open
     title: "พิมพ์ลิงก์สั้นในเบราว์เซอร์ของรถ"
     body: |

@@ -33,10 +33,12 @@ steps:
       [Live View](/es/guides/live-view#step-details) → **Detalles** → **Browser View**
 
       En **Detalles**, toca **Browser View**. Lee la tarjeta del panel que se abre y toca **Iniciar** abajo.
+    screen: live-view-browser-view
   - id: vpn
     title: "Espera el enlace corto"
     body: |
       Espera a que el teléfono configure el certificado para HTTPS local. Abre **Detalles** para ver las direcciones directas y el estado de conexión.
+    screen: live-view-browser-view-on
   - id: open
     title: "Escribe el enlace corto en el navegador del coche"
     body: |

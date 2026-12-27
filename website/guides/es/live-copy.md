@@ -44,6 +44,7 @@ steps:
     title: "Encuéntrala en Grabaciones"
     body: |
       Abre **Grabaciones** y busca el día del viaje. Espera a que se guarde la copia y comprueba la duración y el tamaño.
+    screen: phone-recordings
   - id: watch
     title: "Mírala, compártela o elimínala"
     body: |

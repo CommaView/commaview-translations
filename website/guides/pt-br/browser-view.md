@@ -33,10 +33,12 @@ steps:
       [Live View](/pt-br/guides/live-view#step-details) → **Detalhes** → **Browser View**
 
       Em **Detalhes**, toque em **Browser View**. Leia o cartão no painel que se abre e toque em **Iniciar** na parte inferior.
+    screen: live-view-browser-view
   - id: vpn
     title: "Aguarde o link curto"
     body: |
       Aguarde a configuração do certificado HTTPS local no celular. Abra **Detalhes** para ver os endereços diretos e o estado da conexão.
+    screen: live-view-browser-view-on
   - id: open
     title: "Digite o link curto no navegador do carro"
     body: |

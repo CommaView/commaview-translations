@@ -44,6 +44,7 @@ steps:
     title: "Encontre em Gravações"
     body: |
       Abra **Gravações** e procure o dia da viagem. Aguarde a cópia ser salva e confira a duração e o tamanho do arquivo.
+    screen: phone-recordings
   - id: watch
     title: "Assista, compartilhe ou exclua"
     body: |

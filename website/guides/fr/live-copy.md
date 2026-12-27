@@ -44,6 +44,7 @@ steps:
     title: "La trouver dans Enregistrements"
     body: |
       Ouvrez **Enregistrements** et cherchez le jour du trajet. Attendez la fin de la sauvegarde, puis vérifiez la durée et la taille du fichier.
+    screen: phone-recordings
   - id: watch
     title: "La regarder, la partager ou la supprimer"
     body: |

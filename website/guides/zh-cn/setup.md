@@ -76,6 +76,7 @@ steps:
             text: "**继续引导设置**。"
       - label: "手动设置"
         body: "仅适用于您的电脑已经能以用户 `comma` 通过 SSH 连接 comma 的情况。 [通过终端手动设置](#通过终端手动设置)"
+        screen: setup-manual-instructions
   - id: ssh-key
     title: "将 SSH 密钥添加到 GitHub"
     body: |

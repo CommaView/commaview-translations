@@ -46,10 +46,12 @@ steps:
       Touchez **Détails**, ou remontez le volet en bas de l'écran. Il montre l'état du flux, la vidéo, le runtime, le logiciel et l'adresse de votre comma et indique si vous diffusez en direct. Touchez la ligne [**Browser View**](/fr/guides/browser-view#step-start) pour ouvrir son volet. Ses liens ouvrent **Enregistrements** et les **Paramètres de l'appareil** de votre comma.
 
       Pour voir les sources, touchez ⓘ sur la carte en coin. Si l’icône manque de place, ouvrez **Détails › Crédits de la carte**.
+    screen: phone-live-view-details
   - id: turn
     title: "Tourner le téléphone, ou utiliser un plus grand écran"
     body: |
       Tournez le téléphone à l'horizontale : la vidéo occupe l'écran, avec les commandes dans un rail du côté du conducteur. **Détails** s'ouvre à côté de l'image, et **Quitter** ferme Live View. Le rail contient les mêmes commandes. Sur un écran bas, il devient compact. [Utiliser CommaView sur un écran de voiture](/fr/guides/car-screens#step-live-view)
+    screen: phone-live-view-landscape
   - id: auto
     title: "Laisser Live View s'ouvrir tout seul"
     body: |

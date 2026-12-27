@@ -33,10 +33,12 @@ steps:
       [Live View](/de/guides/live-view#step-details) → **Details** → **Browser View**
 
       Tippen Sie in **Details** auf **Browser View**. Lesen Sie die Karte im neuen Fenster und tippen Sie unten auf **Starten**.
+    screen: live-view-browser-view
   - id: vpn
     title: "Auf den Kurzlink warten"
     body: |
       Warten Sie, bis das Handy das Zertifikat für lokales HTTPS eingerichtet hat. Öffnen Sie **Details** für direkte Adressen und Verbindungsstatus.
+    screen: live-view-browser-view-on
   - id: open
     title: "Den Kurzlink im Browser des Autos eingeben"
     body: |

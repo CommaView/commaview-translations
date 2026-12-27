@@ -17,7 +17,8 @@ steps:
     title: "打开录像"
     body: |
       打开 **行程** › **短片**，点按回放或完整行程。若要打开实时副本，请在 **录像** 中点按视频。
-    note: "[含 HUD](/zh-cn/guides/record#step-make-replay)"
+    note: "[含 HUD](/zh-cn/guides/record#step-export)"
+    screen: drives-clips
   - id: actions
     title: "打开录像操作"
     body: |
@@ -54,7 +55,7 @@ steps:
   - id: export
     title: "导出完整行程"
     body: |
-      对于您的 comma 录下的行程，**录像操作** › **保存或分享…** 中有 **导出完整行程…**。它会把 comma 道路摄像头录下的整段行程复制成手机上的MP4 文件，与 comma 录下的完全一致。它不含 HUD：[含 HUD](/zh-cn/guides/record#step-make-replay) 才会在您录制的部分画上行车画面。
+      对于您的 comma 录下的行程，**录像操作** › **保存或分享…** 中有 **导出完整行程…**。它会把 comma 道路摄像头录下的整段行程复制成手机上的MP4 文件，与 comma 录下的完全一致。它不含 HUD：[含 HUD](/zh-cn/guides/record#step-export) 才会在您录制的部分画上行车画面。
     screen: recordings-save-or-share
     pins:
       - target: export-drive

@@ -46,10 +46,12 @@ steps:
       輕觸 **詳細資訊**，或把螢幕底部的面板往上拉。它會顯示串流狀況、影像、執行環境、comma 的軟體和位址、以及是否正在串流。輕觸 [**Browser View**](/zh-tw/guides/browser-view#step-start) 這一列即可開啟對應的面板。其中的連結可以開啟 **錄影** 和 comma 的 **裝置設定**。
 
       輕觸角落地圖上的 ⓘ 即可查看地圖來源。若地圖太小，未顯示 ⓘ，請開啟 **詳細資訊 › 地圖來源**。
+    screen: phone-live-view-details
   - id: turn
     title: "把手機轉成橫向，或使用更大的螢幕"
     body: |
       把手機轉成橫向，影像就會填滿螢幕，控制項位於駕駛側的側欄中。**詳細資訊** 會在畫面旁開啟，**離開** 則會離開 Live View。側欄中是同樣的控制項。螢幕較矮時會變得精簡。[在車用螢幕上使用 CommaView](/zh-tw/guides/car-screens#step-live-view)
+    screen: phone-live-view-landscape
   - id: auto
     title: "讓 Live View 自動開啟"
     body: |

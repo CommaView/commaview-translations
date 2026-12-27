@@ -17,7 +17,8 @@ steps:
     title: "Ouvrir l'enregistrement"
     body: |
       Ouvrez **Trajets** › **Extraits** et touchez une relecture ou un trajet complet. Pour une copie en direct, touchez la vidéo dans **Enregistrements**.
-    note: "[Avec le HUD](/fr/guides/record#step-make-replay)"
+    note: "[Avec le HUD](/fr/guides/record#step-export)"
+    screen: drives-clips
   - id: actions
     title: "Ouvrir Actions de l'enregistrement"
     body: |
@@ -54,7 +55,7 @@ steps:
   - id: export
     title: "Exporter un trajet complet"
     body: |
-      Pour un trajet enregistré par votre comma, **Actions de l'enregistrement** › **Garder ou partager…** propose **Exporter le trajet complet…**. Cela copie la caméra route du comma pour tout le trajet dans des fichiers MP4 sur votre téléphone, exactement tel que le comma l'a enregistré. Il n'a pas de HUD : [Avec le HUD](/fr/guides/record#step-make-replay) dessine l'écran de conduite sur les parties enregistrées.
+      Pour un trajet enregistré par votre comma, **Actions de l'enregistrement** › **Garder ou partager…** propose **Exporter le trajet complet…**. Cela copie la caméra route du comma pour tout le trajet dans des fichiers MP4 sur votre téléphone, exactement tel que le comma l'a enregistré. Il n'a pas de HUD : [Avec le HUD](/fr/guides/record#step-export) dessine l'écran de conduite sur les parties enregistrées.
     screen: recordings-save-or-share
     pins:
       - target: export-drive

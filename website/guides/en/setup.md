@@ -74,6 +74,7 @@ steps:
             text: "**Continue to guided setup**."
       - label: "Manual setup"
         body: "Only if SSH already works from your computer to the comma as user `comma`. [Manual setup from a terminal](#manual-setup-from-a-terminal)"
+        screen: setup-manual-instructions
   - id: ssh-key
     title: "Add the SSH key to GitHub"
     body: |
