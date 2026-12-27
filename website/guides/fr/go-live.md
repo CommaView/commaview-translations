@@ -5,9 +5,8 @@ topic: screens
 order: 5
 kind: walkthrough
 lede: "**Passer en direct** diffuse ce que montre Live View, la route et son écran de conduite, de votre téléphone vers YouTube, X, Twitch, Kick, Facebook ou tout serveur RTMP, en 720p ou 1080p. Configurez-le une fois dans Paramètres, puis lancez-le depuis Live View."
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Live View fonctionne"
     text: "CommaView sur votre téléphone Android, iPhone ou iPad, associé à votre comma. Pas encore ? [Installer CommaView](/fr/guides/setup)."
@@ -41,7 +40,7 @@ steps:
         screen: settings-live-streaming
         pins:
           - target: destination-row
-            text: "**Destination** : votre chaîne, connectée."
+            text: "Se connecter avec YouTube"
         note: "Les pages de connexion de Google ne sont pas illustrées."
       - label: "Une clé de flux ou un serveur"
         body: |
@@ -67,42 +66,32 @@ steps:
       - **Titre et description** (connecté à YouTube) : le nom de chaque diffusion, avec des puces pour la date, la voiture et plus.
       - **Qualité** : 720p ou 1080p, avec à peu près les données mobiles consommées par heure pour chacune.
       - **Son** : désactivé sauf si vous choisissez le micro de votre comma ou celui de ce téléphone. Tout le monde dans la voiture est entendu, passagers compris. Il ne va que dans votre diffusion et vos copies en direct, jamais à CommaView.
+      - **Couper le micro pendant les appels** Activé par défaut. Seuls les appels sur cet appareil sont détectés et certains peuvent passer inaperçus. La musique seule ne coupe pas le micro.
 
       **Avant de passer en direct** résume tout : la consommation de données, la caméra conducteur et quand la diffusion s'arrête.
     screen: settings-live-streaming
     pins:
-      - text: "**Titre et description**."
       - target: sound-row
         text: "**Son**."
   - id: go
     title: "Toucher En direct dans Live View"
     body: |
-      Ouvrez Live View et touchez **En direct**. Il indique d'abord le démarrage, puis depuis combien de temps vous êtes en direct. Lancez-le avant de partir, puis n'y touchez plus.
-    screen: phone-live-view
-    pins:
-      - target: go-live-button
-        text: "**En direct**. Quand il ne tient pas, il est dans **Plus**."
+      Ouvrez [Live View](/fr/guides/live-view#step-open) et touchez **En direct**. Il indique d'abord le démarrage, puis depuis combien de temps vous êtes en direct. Lancez-le avant de partir, puis n'y touchez plus.
+
+      Vérifiez l’icône du micro près du compteur. Touchez le compteur pour ouvrir les commandes. Avant une conversation privée ou un appel sur un autre appareil, touchez **Couper le son**. La copie en direct en cours sera aussi muette. Si le micro a été coupé automatiquement, attendez la fin de l’appel puis touchez **Activer le son** pour rétablir le son. Sur petit écran, cherchez les commandes dans [Plus](/fr/guides/live-view#step-controls).
     warn: "La diffusion montre la caméra conducteur dès que **Caméra cond.** est activé, et **Caméra cond.** affiche alors **Direct**. Désactivez **Caméra cond.** pour garder la caméra conducteur hors de la diffusion."
   - id: share
     title: "Partager le lien pour regarder"
     body: |
       Dans **Détails**, la ligne de la diffusion indique **Diffusion** et depuis combien de temps, avec le débit envoyé, les données utilisées et le réseau. Connecté à YouTube, **Partager le lien** en dessous partage le lien `youtu.be` de votre diffusion.
-    screen: phone-live-view-go-live
-    pins:
-      - target: stop-live
-        text: "**En direct**, en cours, avec son minuteur."
-      - target: streaming
-        text: "**Diffusion** et depuis combien de temps."
-      - target: share-watch-link
-        text: "**Partager le lien**."
   - id: stop
     title: "Arrêter la diffusion une fois garé"
     body: |
-      Touchez à nouveau **En direct** pour arrêter. La diffusion s'arrête aussi quand vous quittez Live View, et toute seule une minute après l'arrêt de sa vidéo. Sur Android, elle continue quand vous changez d'application ou verrouillez le téléphone, et sa notification propose **Arrêter**. Sur iPhone et iPad, activez d'abord **Continuer écran éteint** dans Paramètres › Diffusion en direct : CommaView utilise alors la position du téléphone pendant la diffusion, et continue ainsi de fonctionner écran éteint ou avec une autre application au premier plan.
+      Touchez le compteur, choisissez **Arrêter la diffusion** et confirmez. La diffusion s'arrête aussi quand vous quittez Live View, et toute seule une minute après l'arrêt de sa vidéo. Sur Android, elle continue quand vous changez d'application ou verrouillez le téléphone, et sa notification propose **Arrêter**. Sur iPhone et iPad, activez d'abord **Continuer écran éteint** dans Paramètres › Diffusion en direct : CommaView utilise alors la position du téléphone pendant la diffusion, et continue ainsi de fonctionner écran éteint ou avec une autre application au premier plan.
 check: "**En direct** dans Live View affiche un minuteur qui défile dans les couleurs du direct, les Détails indiquent **Diffusion**, et votre diffusion se lit sur YouTube, X, Twitch, Kick, Facebook ou votre serveur."
 fixes:
   - q: "Il n'y a pas d'En direct dans Live View"
-    a: "La diffusion en direct n'est pas encore configurée : les Détails indiquent **Configurez la diffusion en direct dans Paramètres pour passer en direct d'ici**. Ou il est dans **Plus**, quand les commandes ne tiennent pas toutes."
+    a: "La diffusion en direct n'est pas encore configurée : les Détails indiquent **Configurez la diffusion en direct dans Paramètres pour passer en direct d'ici**. Ou il est dans **Plus**, quand les commandes ne tiennent pas toutes. [Afficher les commandes masquées](/fr/guides/live-view#step-controls)"
   - q: "« Ajoutez votre clé de flux dans Paramètres › Diffusion en direct »"
     a: "Le direct n'a nulle part où diffuser. Connectez-vous avec YouTube, ou ajoutez une clé de flux, dans **Paramètres › Diffusion en direct**."
   - q: "La diffusion YouTube ne démarre pas avec une clé de flux"
@@ -111,22 +100,24 @@ fixes:
     a: "Démarrez chaque diffusion dans Media Studio Producer une fois En direct en cours. Passez en direct dans Live Producer de Facebook une fois le flux arrivé."
   - q: "« Cette clé contient un espace »"
     a: "Copiez à nouveau la clé depuis votre service de diffusion et collez-la."
-  - q: "« Pas de son : Browser View tourne sans »"
-    a: "Le direct partage l'image de Browser View, qui n'a pas de son. Arrêtez Browser View avant de passer en direct pour avoir le son. Il en va de même pour un enregistrement lancé sans son."
+  - q: "Pas de son"
+    a: "Vous pouvez laisser Browser View ouvert. Arrêtez l’enregistrement ou le direct sans son, choisissez un micro et recommencez."
   - q: "La diffusion s'arrête toute seule"
-    a: "Live View dit pourquoi dans un message à chaque fois. Une diffusion s'arrête aussi une minute après l'arrêt de sa vidéo, et quand vous quittez Live View."
+    a: "Si l’envoi est interrompu, la tentative de reconnexion s’affiche. Une minute sans vidéo de la caméra met fin au direct. En cas d’arrêt inattendu, un avertissement reste affiché."
+  - q: "Mon direct YouTube a-t-il pris fin après un plantage ?"
+    a: "Avec la connexion YouTube, CommaView attend la confirmation de YouTube au démarrage et après une reconnexion. L’arrêt automatique est désactivé. Si l’appli plante, terminez tout direct encore actif dans YouTube Studio. Avec une clé, vos réglages s’appliquent."
 related: [live-view, browser-view, live-copy]
 blogPost: commaview-0-0-165-go-live-send-to-commaview
 ---
 
 ## Garder une copie de chaque diffusion
 
-**Paramètres › Enregistrement › Garder chaque diffusion en direct** garde un MP4 de chaque direct dans Enregistrements, tel qu'il a été envoyé, à la qualité de la diffusion. Il reste sur votre téléphone. Voyez [Garder une copie en direct](/fr/guides/live-copy).
+[Enregistrer automatiquement des copies MP4 à la qualité du direct](/fr/guides/live-copy#pendant-un-direct)
 
 ## Ce qui est dans la diffusion, et ce qui n'y est pas
 
 - **Dedans :** la route et l'écran de conduite dessiné par-dessus, et la caméra conducteur tant que **Caméra cond.** est activé.
-- **Pas dedans :** les commandes, les Détails et les messages de Live View. La carte de la navigation seulement avec **Carte dans la diffusion** activé, là où Paramètres le propose, et seulement la carte dans le coin de l'écran CommaView.
+- **Pas dedans :** les commandes, les Détails et les messages de Live View. La carte de la navigation seulement avec **Carte dans la diffusion** activé, là où Paramètres le propose, et seulement la carte dans le coin de l'écran CommaView. [La carte dans Live View](/fr/guides/navigation#la-carte-dans-live-view)
 - Enregistrer et le direct sont indépendants : vous pouvez enregistrer et diffuser un trajet en même temps.
 
 ## Sécurité

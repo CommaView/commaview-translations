@@ -5,9 +5,8 @@ topic: troubleshooting
 order: 3
 kind: walkthrough
 lede: "支持数据包是一个小小的 zip 文件，包含 CommaView 应用在您手机上看到的情况，以及它的运行环境在您 comma 上看到的情况。有了它，我们不用坐进您的车里也能找到问题。它只包含日志：没有视频，也没有位置。"
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "诊断数据已开启"
     text: "**在这部手机上保存诊断数据** 默认开启，除非有人关掉了它。请在问题再次出现之前检查一下。"
@@ -19,7 +18,7 @@ howItWorks:
   - title: "您的手机"
     text: "保留最近 10 段行程的日志和计数器。"
   - title: "您的 comma"
-    text: "在您点按“发送”时加入其运行环境的日志，并移除位置、VIN、各类 ID、Wi‑Fi 名称和令牌。"
+    text: "在您点按“发送”时加入其运行环境的日志，并移除位置、VIN、Wi‑Fi 名称和令牌。"
     edge: "点按“发送”时"
   - title: "CommaView 团队"
     text: "在私有存储中查看，并通过电子邮件回复。"
@@ -40,18 +39,18 @@ steps:
     pins:
       - target: keep-diagnostics
         text: "**在这部手机上保存诊断数据**。"
-    note: "诊断数据会一直保留在这部手机上，直到您发送报告：它们绝不会自动上传。"
+    note: "日志保存在手机上，应用不会自动上传支持数据包。用于发送崩溃报告的[诊断信息共享](/zh-cn/guides/setup#step-get-the-app)需要单独设置。"
   - id: happen-again
     title: "在停车时让问题再次出现"
     body: |
-      像平时一样连接您的 comma：手机连接 comma 的 Wi‑Fi 或热点，首页显示您的 comma **已连接**。重复出问题的操作；例如打开 Live View，切换到出问题的行车画面，并停留 10 到 20 秒。大致记下发生的时间和您做了什么。录屏也会有帮助。
+      [选择网络](/zh-cn/guides/connect-in-the-car#step-network)，确认首页显示您的 comma **已连接**。重复出问题的操作；例如打开 Live View，切换到出问题的行车画面，并停留 10 到 20 秒。大致记下发生的时间和您做了什么。录屏也会有帮助。
     warn: "请在挂入 P 挡时重现问题。如果它只在路上出现，就让它发生，停车后再发送报告：记录会等着您。行驶中切勿操作应用。"
   - id: open-send
     title: "打开“发送给 CommaView”"
     body: |
       在 **支持与诊断** 中，点按 **反馈问题或提出建议**。
 
-      也可以从问题本身开始：应用显示失败的地方，点按它的 **反馈**；对于某段录像，在它的 **录像操作** 中选择 **发送给…** › **CommaView**。它们都会打开同一个面板，并预先填好相关内容。
+      也可以从问题本身开始：应用显示失败的地方，点按它的 **反馈**；对于某段录像，在它的 [录像操作](/zh-cn/guides/export-share#step-actions) 中选择 **发送给…** › **CommaView**。它们都会打开同一个面板，并预先填好相关内容。
     screen: support-diagnostics
     pins:
       - target: report
@@ -81,15 +80,15 @@ steps:
   - id: afterwards
     title: "阅读我们的回复"
     body: |
-      我们回复时，回复会通过电子邮件发送，也会和您的报告一起出现在 my.commaview.com 的 [Your feedback](https://my.commaview.com/feedback) 中。在我们关闭之前，请在那里回复我们；关闭后 30 天内您还可以重新打开。**支持与诊断** 中的 **您的请求** 也会列出它们。
+      以下仅适用于从应用直接发送的报告。我们回复时，回复会通过电子邮件发送，也会和您的报告一起出现在 my.commaview.com 的 [Your feedback](https://my.commaview.com/feedback) 中。在我们关闭之前，请在那里回复我们；关闭后 30 天内您还可以重新打开。**支持与诊断** 中的 **您的请求** 也会列出它们。
     screen: support-diagnostics
     pins:
       - target: your-requests
         text: "**您的请求**：回复以及您与 CommaView 的对话。"
-check: "面板关闭时显示“正在发送。它会在后台进行，并等待联网。”，发送完成后，报告会出现在 **您的请求** 下。"
+check: "从应用直接通过互联网发送成功后，报告会出现在 **您的请求** 中。保存 ZIP 文件时，手机会打开分享菜单。"
 fixes:
   - q: "数据包里没有 comma 的日志"
-    a: "您点按“发送”时应用连接不到您的 comma，或者 **附件** 下它的那一行是关闭的。打开“发送给 CommaView”之前，请确认首页显示您的 comma **已连接**，并让 comma 那一行保持开启。如果应用要求您重新配对 comma，请先配对，然后再发送一次。"
+    a: "您点按“发送”时应用连接不到您的 comma，或者 **附件** 下它的那一行是关闭的。打开“发送给 CommaView”之前，[请确认](/zh-cn/guides/comma-not-found#step-home)首页显示您的 comma **已连接**，并让 comma 那一行保持开启。如果应用要求您重新配对 comma，[请先配对](/zh-cn/guides/comma-not-found#step-pair)，然后再发送一次。"
   - q: "“发送”按钮显示 **登录以发送**"
     a: "您已退出登录。点按它，用您的 Beta 账号登录，或使用 **保存为文件**。"
   - q: "“附件超过一份反馈可携带的 25 MB。请关闭其中一项，或使用‘保存为文件’。”"

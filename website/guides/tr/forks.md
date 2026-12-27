@@ -5,10 +5,10 @@ topic: start
 order: 2
 kind: reference
 lede: "CommaView, comma'nızın yol kamerasını çalıştırdığı yazılımın sürüş katmanıyla gösterir. comma 3X ve comma four üzerinde openpilot ve dokuz fork'uyla, sınırlı destekle de diğer openpilot fork'larıyla çalışır. Kurulum bir şeyi değiştirmeden önce comma'nızın hangi fork'u çalıştırdığını denetler."
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Bir comma 3X veya comma four"
-    text: "comma 3 desteklenmiyor; fork'ların xnor-c3 gibi comma 3 sürümleri de. [comma 3 neden desteklenmiyor](/#faq-comma-3)."
+    text: "comma 3 desteklenmiyor; fork'ların xnor-c3 gibi comma 3 sürümleri de. [comma 3 neden desteklenmiyor](/tr#faq-comma-3). Uygulama Google Play'li bir Android telefon, tablet veya multimedya ünitesinde ve iPhone ile iPad'de çalışır."
   - title: "Fork'unuz, çalıştığı hâliyle"
     text: "Her zamanki gibi yüklü ve çalışıyor. CommaView çalışma ortamını yanına ekler."
 steps:
@@ -16,6 +16,8 @@ steps:
     title: "CommaView'un listelemediği bir fork'ta kurulum önce size sorar"
     body: |
       Rehberli kurulum, comma'nızın yazılımının hangi depodan yüklendiğini denetler ve o fork için CommaView kancasını yükler. Listelemediği bir fork'ta, hiçbir şeyi değiştirmeden önce fork'u denetler.
+
+      [Güvenli yüklemeyi başlatın](/tr/guides/setup#step-safe-install)
     tabs:
       - label: "Sınırlı destek"
         body: "CommaView görünümünü ekleyebiliyorsa kurulum **CommaView bu fork'u doğrulamadı** gösterir. Fork'u deposuyla adlandırır ve neyin çizildiğini (kameralar, yol, şeritler, öndeki araç, uyarılar ve hız) ve neyin çizilmediğini (fork'un kendi düğmeleri, renkleri ve widget'ları) söyler. **Yine de yükle** o fork'a, yalnızca ona yükler. **Geri** comma seçimine döner; hiçbir şey yüklenmez."
@@ -24,7 +26,7 @@ steps:
           - target: install-anyway
             text: "**Yine de yükle**, CommaView görünümünü bu fork'a sınırlı destekle ekler."
       - label: "Yalnızca video"
-        body: "FrogPilot, KisaPilot ve hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) için kurulumda **Bu fork'ta yalnızca video** seçeneği sunulur. CommaView kameraları yayınlar ve sürüş verilerinden kendi görünümünü çizer, fork'ta hiçbir şeyi değiştirmez. Henüz bir comma'da denenmedi."
+        body: "**Bu fork'ta yalnızca video**. Live View, kamera görüntülerini CommaView katmanıyla gösterir. Fork değişmez. Görüntü almak için FrogPilot’ta **Disable Logging** ayarını kapatın."
         screen: setup-video-only
         pins:
           - target: install-video-only
@@ -33,12 +35,7 @@ steps:
   - id: details
     title: "Live View'un hangi fork'u çizdiğini görün"
     body: |
-      Live View'da **Ayrıntılar**'ı açın. **Yazılım** satırı comma'nızın fork'unu adlandırır; CommaView'un listelemediği bir fork deposuyla adlandırılır, örneğin “crwusiz/openpilot · best effort”.
-    screen: phone-live-view-details
-    pins:
-      - target: details
-        text: "Görüntünün altında **Ayrıntılar**."
-      - text: "**Yazılım**: comma'nızın çalıştırdığı fork."
+      Live View'da [Ayrıntılar](/tr/guides/live-view#step-details)'ı açın. **Yazılım** satırı comma'nızın fork'unu adlandırır; CommaView'un listelemediği bir fork deposuyla adlandırılır, örneğin “crwusiz/openpilot · best effort”.
 related: [setup, overlays, uninstall]
 ---
 
@@ -57,8 +54,6 @@ related: [setup, overlays, uninstall]
 | **dragonpilot** | github.com/dragonpilot/dragonpilot | 0.0.166 |
 | **OPGM** | github.com/opgm/openpilot | 0.0.166 |
 
-Listelemediği bir fork'ta kurulum, CommaView'un görünümünü ekleyip ekleyemeyeceğini denetler ve önce size sorar.
-
 ## Her fork ne gösterir
 
 ### openpilot
@@ -71,7 +66,7 @@ CommaView, sunnypilot'un ekranını sunnypilot'un ekledikleriyle çizer: MADS'in
 
 ### StarPilot
 
-StarPilot sürüş modlarını renklerle gösterir ve CommaView StarPilot'un seçtiği renkleri kullanır: comma four ve comma 3X ekranlarında çerçevesi, yolu ve widget'ları, uyarıları ve sürücü kamerası dahil kamera seçimi.
+StarPilot sürüş modlarını renklerle gösterir ve CommaView StarPilot'un seçtiği renkleri kullanır: comma four ve comma 3X ekranlarında çerçevesi, yolu ve widget'ları, uyarıları ve sürücü kamerası dahil kamera seçimi. StarPilot 7, comma 3X’te Horizon düzenini, comma four’da ise kompakt düzeni kullanır.
 
 StarPilot'un **Disable Logging** ayarını kapatın. Live View'un yayın yaptığı video kodlayıcıyı durdurur.
 
@@ -91,26 +86,25 @@ AdventurePilot, kendi araç desteği olan bir sunnypilot fork'udur. CommaView, s
 
 ### SunnyPilot-TeslaHW1
 
-SunnyPilot-TeslaHW1, Tesla'nın HW1 (Autopilot 1) araçlarını ekleyen bir sunnypilot fork'udur. Ekranı sunnypilot'unkidir; bu yüzden CommaView sunnypilot'un ekranını sunnypilot'un eklediği her şeyle çizer ve uygulamada fork'u adlandırır.
+SunnyPilot-TeslaHW1, Tesla'nın HW1 (Autopilot 1) araçlarını ekleyen bir sunnypilot fork'udur. TeslaHW1 1.0, comma four’da yan panel gösterir. comma 3X’te tork çubuğu ortadadır ve deneysel mod düğmesi yoktur.
 
-`op fork update` komutu, CommaView kancası yüklüyken fork'u taşıyamaz: önce [CommaView'un çalışma ortamını kaldırın](/tr/guides/uninstall) veya comma'nın ekranındaki, her zamanki gibi çalışan fork değiştiriciyi kullanın.
+`op fork update` komutu, CommaView kancası yüklüyken fork'u taşıyamaz: önce [CommaView'un çalışma ortamını kaldırın](/tr/guides/uninstall#step-uninstall) veya comma'nın ekranındaki, her zamanki gibi çalışan fork değiştiriciyi kullanın.
 
 ### carrotpilot
 
-carrotpilot, Hyundai, Kia ve Genesis araçları için `i.carrotpilot.app`'ten yüklenen bir openpilot fork'udur. CommaView onun için openpilot'un ekranını; hızınız, yol, şeritler ve öndeki araçla çizer. carrotpilot'un kendi ekranına eklediği navigasyon, hız kameraları ve HUD gibi şeyler henüz çizilmiyor.
+carrotpilot, Hyundai, Kia ve Genesis araçları için `i.carrotpilot.app`'ten yüklenen bir openpilot fork'udur. Live View her iki modelde de carrotpilot’un kendi düzenini kullanır. comma 3X’te hız paneli sol alttadır.
 
 carrotpilot'un otomatik güncellemesi ve web sayfasındaki Git araçları, comma yeniden başlayana kadar CommaView kancasını kaldırır. Uygulama yeniden başlatma ister ve sonrasında Live View geri gelir.
 
 ### BluePilot, dragonpilot ve OPGM
 
-CommaView 0.0.166'dan itibaren, onun çalışma ortamıyla listelenir. CommaView her birini adlandırır ve tabanının görünümünde çizer: BluePilot'u sunnypilot, dragonpilot ve OPGM'yi openpilot olarak; dragonpilot'un ALKA'sı direksiyon olarak gösterilir. Bunlardan birini sınırlı destekle çalıştıran bir comma, çalışma ortamı güncellemesinden sonraki açılışta listelenen hâline geçer. Hiçbiri henüz CommaView ile sürülmedi. CommaView'un resmî [katman paketleri](/tr/guides/overlays), BluePilot'un ve dragonpilot'un kendi ekranlarından daha fazlasını çizer.
+CommaView 0.0.166'dan itibaren, onun çalışma ortamıyla listelenir. CommaView her birini adlandırır ve tabanının görünümünde çizer: BluePilot'u sunnypilot, dragonpilot ve OPGM'yi openpilot olarak; dragonpilot'un ALKA'sı direksiyon olarak gösterilir. Bunlardan birini sınırlı destekle çalıştıran bir comma, çalışma ortamı güncellemesinden sonraki açılışta listelenen hâline geçer. CommaView'un resmî [katman paketleri](/tr/guides/overlays#step-store), BluePilot'un ve dragonpilot'un kendi ekranlarından daha fazlasını çizer.
 
 ## CommaView'un listelemediği fork'lar
 
-CommaView 0.0.165'ten itibaren, comma'nızda onun çalışma ortamıyla kurulum, CommaView görünümünü listelemediği bir openpilot fork'una sınırlı destekle ekleyebilir. Live View fork'u openpilot'un görünümünde ya da fork sunnypilot'un ekranı üzerine kuruluysa sunnypilot'unkinde çizer. Geri almak için Cihaz ayarları'ndaki **Çalışma ortamını kaldır**, fork'un dosyalarını eski hâline getirir.
+CommaView 0.0.165'ten itibaren, comma'nızda onun çalışma ortamıyla kurulum, CommaView görünümünü listelemediği bir openpilot fork'una sınırlı destekle ekleyebilir. Live View fork'u openpilot'un görünümünde ya da fork sunnypilot'un ekranı üzerine kuruluysa sunnypilot'unkinde çizer. Geri almak için Cihaz ayarları'ndaki [Çalışma ortamını kaldır](/tr/guides/uninstall#step-uninstall), fork'un dosyalarını eski hâline getirir.
 
 - **Sınırlı destek.** CommaView sürümleri fork'unuza karşı denetlenmez. Fork kendini CommaView'un izleyemeyeceği bir şeye güncellerse CommaView görünümü kapanır ve fork'unuz bir CommaView sürümü değişikliği karşılayana kadar her zamanki gibi sürer ve kendi ekranını gösterir.
-- **Yalnızca video** FrogPilot, KisaPilot ve hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) için kurulumda Yalnızca video seçeneği sunulur.
 - **Onayınız o fork içindir.** comma'nız CommaView'un listelemediği başka bir fork'a geçerse CommaView, görünümünü oraya eklemeden önce kurulumda yeniden sorar.
 
 ### Yükleme denetimini geçen fork'lar (sınırlı destek)
@@ -138,9 +132,7 @@ Fork'unuz burada değil mi? Yine de çalışabilir: kurulum bir şeyi değiştir
 
 - **FrogPilot** (github.com/FrogAi/FrogPilot). openpilot'un CommaView görünümüne yer olmayan eski yerel (Qt) ekranını çalıştırır. Kurulumda Yalnızca video seçeneği sunulur.
 - **KisaPilot** (github.com/kisapilot/openpilot). Python ekranı kapalı: openpilot'un eski yerel (Qt) ekranını çalıştırır. Kurulumda Yalnızca video seçeneği sunulur.
-- **hikee9123** (github.com/hikee9123/openpilot). openpilot'un eski yerel (Qt) ekranını çalıştırır. commaviewd v0.0.65-beta (canary) ile Yalnızca video seçeneği sadece comma 3X üzerindeki master dalında kullanılabilir.
-
-Live View, kamera görüntülerini CommaView katmanıyla gösterir. Fork değişmez. Henüz bir comma'da denenmedi.
+- **hikee9123** (github.com/hikee9123/openpilot). Kontrol edilen sürüm `master` · comma 3X (commaviewd v0.0.65-beta canary).
 
 ### Desteklenmeyenler
 
@@ -148,9 +140,6 @@ Bu fork'ların ekranları CommaView görünümünü alamaz; bu yüzden kurulum b
 
 - **IQ.Pilot** (github.com/IQLvbs/iqpilot). Ekim 2026'dan beri kendi IQ.OS'u üzerinde çalışıyor; destek, CommaView onu ayrı bir fork olarak destekleyebilene kadar bekliyor.
 
-## Hangi comma cihazları
-
-comma 3X ve comma four. comma 3 desteklenmiyor; fork'ların xnor-c3 gibi comma 3 sürümleri de: [comma 3 neden desteklenmiyor](/#faq-comma-3). Uygulama Google Play'li bir Android telefon, tablet veya multimedya ünitesinde ve iPhone ile iPad'de çalışır.
 
 ## Sürüm ve geliştirme dalları
 
@@ -162,10 +151,4 @@ Sınırlı destekle deneyin ve [my.commaview.com](https://my.commaview.com) adre
 
 ## Sorular
 
-**CommaView fork'umun sürüşünü değiştirir mi?** Kamera görüntülerini ve katmanları izlemek fork’un sürüşünü değiştirmez. Bir hedef göndermeyi seçerseniz fork, rotadaki dönüşlerden önce yavaşlayabilir.
-
-**CommaView StarPilot ile çalışır mı?** Evet, CommaView 0.0.162'den itibaren. Live View StarPilot'un kendi renklerini, widget'larını ve kamera seçimini gösterir. CommaView'un yayın yaptığı video kodlayıcıyı durduran StarPilot'un **Disable Logging** ayarını kapatın.
-
-**CommaView carrotpilot ile çalışır mı?** Evet, CommaView 0.0.164'ten itibaren. Live View onun için openpilot'un ekranını çizer; carrotpilot'un kendi ekranına eklediği navigasyon ve hız kameraları gibi şeyler henüz çizilmiyor. carrotpilot kendini güncelledikten sonra uygulama, Live View'u geri getiren bir yeniden başlatma ister.
-
-**CommaView FrogPilot ile çalışır mı?** FrogPilot, KisaPilot ve hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) için kurulumda Yalnızca video seçeneği sunulur. Live View, kamera görüntülerini CommaView katmanıyla gösterir. Fork değişmez.
+**CommaView fork'umun sürüşünü değiştirir mi?** Kamera görüntülerini ve katmanları izlemek fork’un sürüşünü değiştirmez. Bir [hedef göndermeyi](/tr/guides/navigation#step-send) seçerseniz fork, rotadaki dönüşlerden önce yavaşlayabilir.

@@ -5,9 +5,8 @@ topic: screens
 order: 5
 kind: walkthrough
 lede: "**Transmitir** envia o que o Live View mostra, a via e a tela de condução, do seu celular para o YouTube, X, Twitch, Kick, Facebook ou qualquer servidor RTMP, em 720p ou 1080p. Configure uma vez nas Configurações e depois inicie pelo Live View."
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "O Live View funciona"
     text: "O CommaView no seu celular Android, iPhone ou iPad, emparelhado com seu comma. Ainda não? [Configurar o CommaView](/pt-br/guides/setup)."
@@ -41,7 +40,7 @@ steps:
         screen: settings-live-streaming
         pins:
           - target: destination-row
-            text: "**Destino**: seu canal, conectado."
+            text: "Entrar com o YouTube"
         note: "As páginas de login do próprio Google não aparecem na imagem."
       - label: "Uma chave de transmissão ou servidor"
         body: |
@@ -67,42 +66,32 @@ steps:
       - **Título e descrição** (com a conta do YouTube conectada): o nome de cada transmissão, com chips para a data, o carro e mais.
       - **Qualidade**: 720p ou 1080p, com quantos dados móveis cada uma usa por hora, aproximadamente.
       - **Som**: desativado, a menos que você escolha o microfone do seu comma ou o deste celular. Todos no carro são ouvidos, inclusive passageiros. Ele só vai para a sua transmissão e as suas cópias ao vivo, nunca para o CommaView.
+      - **Silenciar o microfone durante ligações** Ativado por padrão. Só detecta chamadas neste dispositivo e pode deixar algumas passar. A música por si só não silencia o microfone.
 
       **Antes de transmitir** resume tudo: uso de dados, a câmera do motorista e quando a transmissão para.
     screen: settings-live-streaming
     pins:
-      - text: "**Título e descrição**."
       - target: sound-row
         text: "**Som**."
   - id: go
     title: "Toque em Transmitir no Live View"
     body: |
-      Abra o Live View e toque em **Transmitir**. Aparece **Iniciando…** e depois há quanto tempo você está ao vivo. Inicie antes de sair e depois deixe em paz.
-    screen: phone-live-view
-    pins:
-      - target: go-live-button
-        text: "**Transmitir**. Onde não cabe, fica em **Mais**."
+      Abra o [Live View](/pt-br/guides/live-view#step-open) e toque em **Transmitir**. Aparece **Iniciando…** e depois há quanto tempo você está ao vivo. Inicie antes de sair e depois deixe em paz.
+
+      Confira o ícone do microfone ao lado do contador. Toque no contador para abrir os controles. Antes de uma conversa particular ou chamada em outro dispositivo, toque em **Silenciar**. Isso também silencia a cópia ao vivo em andamento. Se o microfone foi silenciado automaticamente, espere a chamada terminar e toque em **Ativar som** para voltar a compartilhar o som. Em telas pequenas, procure em [Mais](/pt-br/guides/live-view#step-controls).
     warn: "A transmissão mostra a câmera do motorista sempre que **Câm. int.** está ativada, e **Câm. int.** então mostra **Ao vivo**. Desative **Câm. int.** para deixar a câmera do motorista fora da transmissão."
   - id: share
     title: "Compartilhe o link para assistir"
     body: |
       Nos **Detalhes**, a linha da transmissão mostra **Transmitindo** e há quanto tempo, com a taxa enviada, os dados usados e a rede. Com a conta do YouTube conectada, **Compartilhar link**, logo abaixo, compartilha o link `youtu.be` da sua transmissão.
-    screen: phone-live-view-go-live
-    pins:
-      - target: stop-live
-        text: "**Transmitir**, ao vivo, com o cronômetro."
-      - target: streaming
-        text: "**Transmitindo** e há quanto tempo."
-      - target: share-watch-link
-        text: "**Compartilhar link**."
   - id: stop
     title: "Pare a transmissão depois de estacionar"
     body: |
-      Toque em **Transmitir** de novo para parar. A transmissão também para quando você sai do Live View, e sozinha um minuto depois de o vídeo parar. No Android, ela continua quando você troca de app ou bloqueia o celular, e a notificação tem **Parar**. No iPhone e no iPad, ative antes **Continuar com a tela apagada** em Configurações › Transmissão ao vivo: o CommaView passa a usar a localização do celular enquanto você transmite, e assim continua funcionando com a tela apagada ou com outro app na frente.
+      Toque no contador, escolha **Parar a transmissão** e confirme. A transmissão também para quando você sai do Live View, e sozinha um minuto depois de o vídeo parar. No Android, ela continua quando você troca de app ou bloqueia o celular, e a notificação tem **Parar**. No iPhone e no iPad, ative antes **Continuar com a tela apagada** em Configurações › Transmissão ao vivo: o CommaView passa a usar a localização do celular enquanto você transmite, e assim continua funcionando com a tela apagada ou com outro app na frente.
 check: "O **Transmitir** do Live View mostra um cronômetro correndo nas cores de ao vivo, os Detalhes dizem **Transmitindo** e sua transmissão aparece no YouTube, X, Twitch, Kick, Facebook ou no seu servidor."
 fixes:
   - q: "Não há Transmitir no Live View"
-    a: "A transmissão ao vivo ainda não está configurada: os Detalhes dizem **Configure a transmissão ao vivo nas Configurações para transmitir daqui**. Ou ele está em **Mais**, onde nem todos os controles cabem."
+    a: "A transmissão ao vivo ainda não está configurada: os Detalhes dizem **Configure a transmissão ao vivo nas Configurações para transmitir daqui**. Ou ele está em **Mais**, onde nem todos os controles cabem. [Mostrar controles ocultos](/pt-br/guides/live-view#step-controls)"
   - q: "“Adicione sua chave de transmissão em Configurações › Transmissão ao vivo”"
     a: "Transmitir não tem para onde enviar. Entre com o YouTube, ou adicione uma chave de transmissão, em **Configurações › Transmissão ao vivo**."
   - q: "A transmissão do YouTube não começa com uma chave de transmissão"
@@ -111,22 +100,24 @@ fixes:
     a: "Inicie cada transmissão no Media Studio Producer depois que Transmitir estiver enviando. Entre ao vivo no Live Producer do Facebook quando a transmissão chegar lá."
   - q: "“Essa chave tem um espaço”"
     a: "Copie a chave de novo do seu serviço de transmissão e cole."
-  - q: "“Sem som: o Browser View está rodando sem som”"
-    a: "Transmitir compartilha a imagem do Browser View, que não tem som. Pare o Browser View antes de transmitir para ter som. O mesmo vale para uma gravação que começou sem som."
+  - q: "Sem som"
+    a: "Pode deixar o Browser View aberto. Pare a gravação ou transmissão sem som, selecione um microfone e comece de novo."
   - q: "A transmissão para sozinha"
-    a: "O Live View sempre diz o motivo em uma mensagem. Uma transmissão também para um minuto depois de o vídeo parar, e quando você sai do Live View."
+    a: "Se o envio cair, você verá a tentativa de reconexão. Um minuto sem vídeo da câmera encerra a transmissão. Se ela terminar inesperadamente, o aviso permanece na tela."
+  - q: "A transmissão no YouTube terminou quando o app travou?"
+    a: "Com login no YouTube, o CommaView aguarda a confirmação do YouTube ao iniciar ou reconectar. O encerramento automático fica desativado. Se o app travar, encerre transmissões ainda ativas no YouTube Studio. Com uma chave, valem suas configurações."
 related: [live-view, browser-view, live-copy]
 blogPost: commaview-0-0-165-go-live-send-to-commaview
 ---
 
 ## Guarde uma cópia de cada transmissão
 
-**Configurações › Gravações › Salvar cada transmissão ao vivo** salva em Gravações um MP4 de cada transmissão, como foi enviada, na qualidade da transmissão. Ele fica no seu celular. Veja [Guardar uma cópia ao vivo](/pt-br/guides/live-copy).
+[Salvar cópias MP4 automaticamente na qualidade da transmissão](/pt-br/guides/live-copy#enquanto-você-está-ao-vivo)
 
 ## O que está na transmissão, e o que não está
 
 - **Está:** a via e a tela de condução desenhada por cima, e a câmera do motorista enquanto **Câm. int.** está ativada.
-- **Não está:** os controles do Live View, os Detalhes e as mensagens. O mapa da navegação só com **Mapa na transmissão** ativado, onde as Configurações oferecem, e só o mapa do canto do CommaView.
+- **Não está:** os controles do Live View, os Detalhes e as mensagens. O mapa da navegação só com **Mapa na transmissão** ativado, onde as Configurações oferecem, e só o mapa do canto do CommaView. [O mapa no Live View](/pt-br/guides/navigation#o-mapa-no-live-view)
 - Gravar e Transmitir são independentes: você pode gravar e transmitir uma viagem ao mesmo tempo.
 
 ## Segurança

@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Live View**, comma'nızın yol kamerasını canlı olarak, üzerine çizilmiş sürüş ekranıyla gösterir: comma four'unki, comma 3X'inki veya CommaView'un kendisi. Görüntü internetten değil, kendi ağınız üzerinden doğrudan comma'dan gelir."
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "CommaView kurulmuş"
     text: "Telefonunuzda, comma'nızla eşleştirilmiş CommaView. Henüz değil mi? [CommaView'u kurun](/tr/guides/setup)."
@@ -29,69 +29,26 @@ steps:
     body: |
       Dikey konumda video kullanılabilir genişliği doldurur. Kontroller videonun altındadır.
 
-      - **Kayıt**, sürüşün bu bölümünü kaydeder. [Bir sürüşü kaydedin](/tr/guides/record) sayfasına bakın.
-      - **Kaydet**, sürüşün son 3 dakikasını ve sonraki dakikasını tutar. Her iki süreyi de **Ayarlar › Kayıtlar** bölümünden değiştirebilirsiniz.
-      - Gösterdiği ekranın adını taşıyan sürüş ekranı anahtarı (**CommaView**, **comma 4**, **comma 3X**), her dokunuşta bir sonrakine geçer. [Sürüş ekranını seçin](/tr/guides/overlays) sayfasına bakın.
-      - **Yayına başla**, ayarladıktan sonra Live View'un gösterdiğini yayınlar. [Yayına başlayın](/tr/guides/go-live) sayfasına bakın.
-      - **Sürücü kamerası**, sürücü kamerasını görüntünün bir köşesinde gösterir.
+      - [**Kayıt**](/tr/guides/live-copy#step-record) Live View görüntüsünü telefondaki kayıtlara ekler.
+      - [**Kaydet**](/tr/guides/record#step-recording) daha sonra klip oluşturmak için sürüşte bir anı işaretler.
+      - [Sürüş ekranını seçin](/tr/guides/overlays#step-switch)
+      - **Yayına başla**, ayarladıktan sonra Live View'un gösterdiğini yayınlar. [Yayına başlayın](/tr/guides/go-live#step-go) sayfasına bakın. Yayın sırasında yayın kontrollerini açmak için mikrofon simgesinin yanındaki sayaca dokunun.
+      - **Sürücü kamerası**, sürücü kamerasını görüntünün bir köşesinde gösterir. İzleyiciler bu görüntüyü görebilir ve görüntü canlı kopyalara da dahil olabilir.
       - **Ayrıntılar**, Live View'un bilgilerini açar.
       - Desteklenen iPhone ve iPad modellerinde Live View’u Resim İçinde Resim modunda diğer uygulamaların üzerinde görmek için **Yüzdür** düğmesine dokunun.
 
       Telefonunuzun genişliğine ve yazı boyutuna sığmayanlar **Daha fazla**'ya gider. Hiçbir şey küçültülmez veya kesilmez.
-    screen: phone-live-view
-    pins:
-      - target: record-button
-        text: "**Kayıt**."
-      - target: onroad-screen-button
-        text: "Sürüş ekranı anahtarı."
-      - target: driver-cam-button
-        text: "**Sürücü kamerası**."
-      - target: go-live-button
-        text: "Canlı yayın ayarlandıktan sonra **Yayına başla**."
-      - text: "**Daha fazla**, sığmayanları tutar."
     note: "Bir kayıt sürerken sürüş ekranı anahtarı ve **Sürücü kamerası** soluktur: **Kayıt**'a dokunmadan önce seçin."
   - id: details
     title: "Ayrıntılar'ı açın"
     body: |
-      **Ayrıntılar**'a dokunun veya ekranın altındaki sayfayı yukarı kaldırın. Akışın durumunu, videoyu, çalışma ortamını, comma'nızın yazılımını ve adresini, yayın yapıp yapmadığınızı gösterir. **Browser View** panelini açmak için ilgili satıra dokunun. Bağlantıları **Kayıtlar**'ı ve comma'nızın **Cihaz ayarları**'nı açar.
-    screen: phone-live-view-details
-    pins:
-      - target: details
-        text: "**Ayrıntılar** sayfası."
-      - text: "Özet: akışın durumu, video ve çalışma ortamı."
-      - target: recordings-link
-        text: "**Kayıtlar**."
-      - target: device-settings-link
-        text: "Bu comma'nın **Cihaz ayarları**."
+      **Ayrıntılar**'a dokunun veya ekranın altındaki sayfayı yukarı kaldırın. Akışın durumunu, videoyu, çalışma ortamını, comma'nızın yazılımını ve adresini, yayın yapıp yapmadığınızı gösterir. [**Browser View**](/tr/guides/browser-view#step-start) panelini açmak için ilgili satıra dokunun. Bağlantıları **Kayıtlar**'ı ve comma'nızın **Cihaz ayarları**'nı açar.
+
+      Kaynakları görmek için köşedeki haritada ⓘ simgesine dokunun. Simge sığmıyorsa **Ayrıntılar › Harita kaynakları** bölümünü açın.
   - id: turn
     title: "Telefonu çevirin veya daha büyük bir ekran kullanın"
     body: |
-      Telefonu yan çevirdiğinizde video ekranı kaplar, kontroller sürücü tarafındaki bir şeritte yer alır. **Ayrıntılar** görüntünün yanında açılır ve **Çık** Live View'dan çıkar.
-    tabs:
-      - label: "Yan çevrilmiş telefon"
-        body: "Şerit aynı kontrolleri tutar. Kısa bir ekranda kompakt hâle gelir."
-        screen: phone-live-view-landscape
-        pins:
-          - target: record-button
-            text: "Şeridin üstünde **Kayıt**."
-          - target: more
-            text: "**Daha fazla**, **Sürücü kamerası** ve **Ayrıntılar**'ı tutar."
-          - target: exit
-            text: "**Çık**, Live View'dan çıkar."
-      - label: "Tablet veya araç ekranı"
-        body: "Geniş bir ekranda şerit sürücü tarafında kalır. [CommaView'u bir araç ekranında kullanın](/tr/guides/car-screens) sayfasına bakın."
-        screen: car-live-view
-        pins:
-          - target: record-button
-            text: "**Kayıt**."
-          - target: onroad-screen-button
-            text: "Sürüş ekranı anahtarı."
-          - target: driver-cam-button
-            text: "**Sürücü kamerası**."
-          - target: details
-            text: "**Ayrıntılar**."
-          - target: exit
-            text: "**Çık**."
+      Telefonu yan çevirdiğinizde video ekranı kaplar, kontroller sürücü tarafındaki bir şeritte yer alır. **Ayrıntılar** görüntünün yanında açılır ve **Çık** Live View'dan çıkar. Şerit aynı kontrolleri tutar. Kısa bir ekranda kompakt hâle gelir. [CommaView'u bir araç ekranında kullanın](/tr/guides/car-screens#step-live-view)
   - id: auto
     title: "Live View'un kendiliğinden açılmasına izin verin"
     body: |
@@ -105,13 +62,13 @@ steps:
   - id: leave
     title: "İşiniz bitince Live View'dan çıkın"
     body: |
-      Park ettikten sonra **Çık**'a veya geri tuşuna dokunun. Live View'dan çıkmak canlı yayını, Browser View'u ve canlı kopyaları da sonlandırır. Live View aynı anda tek bir telefonda veya multimedya ünitesinde açıktır; başka birinde açmadan önce birinden çıkın.
+      Park ettikten sonra **Çık**'a veya geri tuşuna dokunun. Live View'dan çıkmak canlı yayını, Browser View'u ve [canlı kopyaları](/tr/guides/live-copy#step-choose) da sonlandırır. Live View aynı anda tek bir telefonda veya multimedya ünitesinde açıktır; başka birinde açmadan önce birinden çıkın.
 check: "Akış etiketi **Canlı** der, yol hareket eder ve Ayrıntılar'daki akış durumu **İyi** der."
 fixes:
   - q: "“comma'nız çevrimiçi ama sürüşte değil”"
     a: "Araç kapalı veya openpilot başlamadı. Live View araç çalıştıktan sonraki 30 saniye içinde kendiliğinden geri gelir ya da **Yenile**'ye dokunun."
   - q: "“Bu comma'ya ulaşılamıyor”"
-    a: "Telefonunuz comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda olmalı. comma yanıt verdiğinde Live View yeniden bağlanır ya da **Yeniden dene**'ye dokunun. Hâlâ bir şey yok mu? [CommaView comma'nızı bulamıyor](/tr/guides/comma-not-found) sayfasına bakın."
+    a: "Telefonunuz comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda olmalı. comma yanıt verdiğinde Live View yeniden bağlanır ya da **Yeniden dene**'ye dokunun. Hâlâ bir şey yok mu? [CommaView comma'nızı bulamıyor](/tr/guides/comma-not-found#step-network) sayfasına bakın."
   - q: "“Live View başka bir cihazda açık”"
     a: "comma'nız aynı anda tek bir telefona veya multimedya ünitesine yayın yapar. Diğerinde CommaView'da Ana sayfa'ya dönün; Live View burada kendiliğinden başlar."
   - q: "“Araç verileri gelmiyor”"
@@ -125,7 +82,7 @@ related: [navigation, overlays, record, browser-view, car-screens]
 
 ## Live View'da navigasyon
 
-Ana sayfa'da **Nereye?** ile bir yolculuk başlatın, Live View size yol göstersin: bir sonraki dönüş, kendi dilinizde sesli komutlar ve CommaView'un kendi sürüş ekranında, harita videonun köşesine harmanlanmış olarak şeridinize çizilen oklar. Rotalar kendi Stadia Maps veya Mapbox anahtarınızla gelir. Her adım için [CommaView ile yol tarifi alın](/tr/guides/navigation) sayfasına bakın.
+[CommaView ile yol tarifi alın](/tr/guides/navigation#step-where-to)
 
 ## Güvenlik
 

@@ -4,10 +4,9 @@ description: "Elige cómo dibuja Live View la carretera: la pantalla del comma f
 topic: screens
 order: 6
 kind: walkthrough
-lede: "Live View dibuja una pantalla de conducción sobre la cámara de carretera: la del **comma four**, la del **comma 3X** o la propia de **CommaView**. Las pantallas de comma se dibujan con el aspecto de tu fork. Los **paquetes de superposición** añaden lo que dibuja la pantalla de tu fork y CommaView no, como los indicadores híbridos de BluePilot o la trayectoria arcoíris de dragonpilot."
-appVersion: "0.0.166"
+lede: "[Elegir pantalla](/es/guides/overlays#step-switch) · [Añadir un paquete opcional](/es/guides/overlays#step-store)"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-26
 needs:
   - title: "Live View funciona"
     text: "CommaView en tu teléfono, emparejado con tu comma. ¿Aún no? [Configurar CommaView](/es/guides/setup)."
@@ -17,42 +16,22 @@ steps:
   - id: switch
     title: "Cambia de pantalla en Live View"
     body: |
-      En Live View, toca el selector de pantalla de conducción. Lleva el nombre de la pantalla que muestra, y cada toque pasa a la siguiente: **comma 4**, **comma 3X**, **CommaView**, y vuelta a empezar. La que dejes elegida se conserva para la próxima vez.
-    screen: phone-live-view
-    clip: onroad-screen
-    pins:
-      - target: onroad-screen-button
-        text: "El selector de pantalla de conducción, con el nombre de la pantalla que muestra."
+      En Live View, toca el botón con el nombre de la pantalla actual hasta llegar al diseño que quieras.
     note: "Donde no cabe junto a los demás controles, está en **Más**, como **Pantalla de conducción**. Mientras se graba aparece atenuado: una grabación conserva la pantalla con la que empezó."
   - id: display
     title: "O elígela en Ajustes › Pantalla"
     body: |
       Para ver todas las pantallas antes de elegir, abre **Ajustes › Pantalla**. La tarjeta **Pantalla de conducción** muestra una vista previa de la pantalla elegida sobre una foto de carretera, encuadrada según las cámaras de tu comma y dibujada con el aspecto de tu fork. **Activado**, **Intervención** y **Desactivado**, debajo, cambian el momento que se muestra; no guardan nada.
-    screen: settings-display
-    pins:
-      - target: onroad-screen-card
-        text: "La vista previa de la pantalla elegida."
-      - target: onroad-screen
-        text: "**Pantalla de conducción**: tócala para ver la lista."
   - id: pick
     title: "Elige una pantalla"
     body: |
-      Cada pantalla de la lista tiene una pequeña imagen y una nota:
+      Toca **Pantalla de conducción** para abrir la lista.
 
       - **comma four**: MÁX sobre la carretera mientras cambia, con el volante y la confianza al lado.
       - **comma 3X**: un borde de estado, el recuadro MÁX, una velocidad grande y alertas en la parte inferior.
       - **CommaView**: una trayectoria fluida, un enganche al vehículo delantero y la velocidad, el estado y las alertas propios de CommaView.
 
       Elegir una la guarda y cambia la vista previa, sus opciones y Live View. Cualquier pantalla funciona en ambos commas.
-    screen: settings-display-onroad-screens
-    clip: display-pick
-    pins:
-      - target: comma-four-option
-        text: "**comma four**."
-      - target: comma-3x-option
-        text: "**comma 3X**."
-      - target: commaview-option
-        text: "**CommaView**."
     note: "Las alertas, los avisos y el estado de la supervisión del conductor siempre usan los colores propios de tu comma, elijas la pantalla que elijas."
   - id: store
     title: "Abre la tienda de paquetes de superposición"
@@ -62,15 +41,6 @@ steps:
       - label: "Sesión iniciada"
         body: |
           La tienda muestra primero los paquetes **Oficiales** de CommaView y luego los de la **Comunidad**, todos revisados por CommaView. **Para tu comma** ofrece el paquete oficial del fork que usa tu comma. Busca, o filtra la lista con **Todos**, **Oficiales**, **Comunidad** y **Para mis commas**.
-        screen: overlay-packs-store
-        pins:
-          - target: search
-            text: "**Buscar paquetes**."
-          - text: "**Para tu comma**: el paquete oficial para el fork de tu comma."
-          - target: bluepilot-row
-            text: "Los paquetes **Oficiales**, como BluePilot HUD."
-          - target: yours
-            text: "**Tus paquetes**: lo que hay en este teléfono."
       - label: "Desde un archivo o un enlace"
         body: |
           ¿Alguien compartió un archivo `.cvpack` o un enlace (GitHub, un gist, un adjunto de Discord)? Abre **Tus paquetes** y, en **Añadir un paquete tú mismo**, toca **Instalar desde un archivo** o **Pegar un enlace**. CommaView no ha revisado un paquete añadido así, y el diálogo de instalación lo indica.
@@ -78,24 +48,22 @@ steps:
     title: "Instala un paquete"
     body: |
       Toca un paquete para ver su vista previa, los forks en los que funciona (**Funciona en**) y lo que añade a Live View. Toca **Instalar** y luego **Instalar** otra vez en el diálogo. El paquete va a este teléfono y a tus commas emparejados.
-    screen: overlay-pack-detail
-    pins:
-      - text: "La vista previa: Live View con el paquete. Tócala para ampliarla."
-      - target: install
-        text: "**Instalar**."
     note: "Un paquete oficial solo funciona en los forks para los que está hecho. Si ninguno de tus commas emparejados usa uno, el diálogo lo indica; se instala igualmente, pero no aparece en Live View hasta que alguno lo use."
   - id: drive
     title: "Míralo en tu próximo viaje"
     body: |
-      Una vez instalado, la tienda indica que el paquete llega a tu comma cuando este teléfono lo alcanza, y que empieza ahí cuando el coche está apagado. En tu próximo viaje, abre Live View: el paquete dibuja en las pantallas comma four, comma 3X y CommaView, bajo las alertas propias de la pantalla de conducción.
+      Conecta el teléfono a tu comma para transferir el paquete. Apaga el coche para que se active. Al volver a encenderlo, comprueba Live View sin mover el coche.
 
       Para desactivar un paquete, abre **Tus paquetes**: cada paquete tiene un único interruptor, para este teléfono y todos los commas emparejados a la vez.
-check: "En **Detalles** de Live View, la línea **Paquetes de superposición** nombra el paquete y dice que está **en ejecución**."
+check: |
+  Vuelve a abrir Live View y comprueba que se mantenga tu elección.
+
+  En [Detalles](/es/guides/live-view#step-details) de Live View, la línea **Paquetes de superposición** nombra el paquete y dice que está **en ejecución**.
 fixes:
   - q: "El selector de pantalla de conducción está atenuado"
     a: "Hay una grabación en curso. Detenla, o espera a que termine, y luego cambia."
   - q: "Detalles dice que el paquete «no es para este fork»"
-    a: "El paquete está hecho para la pantalla de otro fork y no dibuja nada en la tuya. Los paquetes oficiales indican para qué forks son en **Funciona en**."
+    a: "El paquete está hecho para la pantalla de otro fork y no dibuja nada en la tuya. Los paquetes oficiales indican para qué forks son en **Funciona en**. [Identifica tu fork](/es/guides/forks#step-details)"
   - q: "El paquete aún no aparece en Live View"
     a: "Llega a tu comma cuando tu teléfono se conecta a él, y empieza ahí cuando el coche está apagado. Apaga y vuelve a encender el coche con tu teléfono en la red del comma, y luego abre Live View."
   - q: "«Inicia sesión para ver los paquetes de CommaView»"
@@ -114,9 +82,7 @@ Bajo la vista previa, **Ajustes › Pantalla** muestra las opciones propias de l
 - **Opciones de CommaView**: **Encuadre de la cámara** (**Rellenar** recorta la cámara para llenar una pantalla horizontal; **Cámara completa** la muestra entera, con franjas negras donde haga falta) y **Reducir movimiento**, que deja quietos la trayectoria, la velocidad y el enganche de CommaView.
 - **comma 3X**: ninguna. Se dibuja como la dibuja el comma.
 
-Después, **En todas las pantallas**: **Posición del conductor**, que refleja los controles, **Tema**, **Contraste diurno** para el sol y los reflejos, y **Bordes de la pantalla** para una pantalla del coche que corta los bordes de la imagen ([pantallas del coche](/es/guides/car-screens)).
-
-Una reproducción que creas en Grabaciones dibuja lo que Live View dibujaba mientras grababas, elijas lo que elijas después.
+Después, **En todas las pantallas**: **Posición del conductor**, que refleja los controles, **Tema**, **Contraste diurno** para el sol y los reflejos, y **Bordes de la pantalla** para una pantalla del coche que corta los bordes de la imagen ([pantallas del coche](/es/guides/ai-box#step-edges)).
 
 ## De dónde viene una superposición
 
@@ -124,4 +90,4 @@ CommaView no adivina qué dibujar. El entorno de ejecución de tu comma envía, 
 
 ## Seguridad
 
-Elige la pantalla e instala paquetes estacionado. No manejes CommaView mientras conduces: mantén la vista en la carretera y las manos en el volante, como pide openpilot. Una superposición es algo que mirar, no una ayuda a la conducción: las alertas de tu comma y los instrumentos de tu coche van primero. El icono de supervisión del conductor no demuestra atención, y la superposición de una reproducción sirve para repasar un viaje, no como prueba de lo que pasó exactamente.
+Elige la pantalla e instala paquetes estacionado. No manejes CommaView mientras conduces: mantén la vista en la carretera y las manos en el volante, como pide openpilot. Una superposición es algo que mirar, no una ayuda a la conducción: las alertas de tu comma y los instrumentos de tu coche van primero. El icono de supervisión del conductor no demuestra atención.

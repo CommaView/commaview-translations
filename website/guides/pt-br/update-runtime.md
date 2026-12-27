@@ -1,11 +1,11 @@
 ---
 title: "Atualizar o runtime do seu comma"
-description: "Atualize o runtime do CommaView no seu comma pelo Início ou pelas Configurações do dispositivo. A Atualização segura espera o carro em P, então nunca interrompe uma viagem."
+description: "Atualize o runtime pelo Início ou pelas configurações do dispositivo. Mantenha o comma ligado até o fim."
 topic: account
 order: 1
 kind: walkthrough
-lede: "O runtime do CommaView no seu comma é atualizado pelo app, nunca sozinho. Atualize primeiro o CommaView e depois o runtime quando o app oferecer. Se o carro estiver em movimento, a **Atualização segura** coloca a atualização na fila do comma e a instala quando o carro estiver em P com o openpilot desativado."
-updated: 2026-12-13
+lede: "Atualize o runtime pelo Início ou pelas configurações do dispositivo. Mantenha o comma ligado até o fim."
+updated: 2026-12-26
 needs:
   - title: "O celular e o comma juntos"
     text: "No mesmo Wi-Fi que o comma, ou no ponto de acesso dele."
@@ -13,9 +13,9 @@ needs:
     text: "Mantenha o carro ligado, em P. Sem um chicote de alimentação, desligá-lo também desliga o comma."
 howItWorks:
   - title: "CommaView"
-    text: "Cada versão do app indica o runtime com que foi testada e oferece exatamente esse."
+    text: "Mostra a versão instalada do runtime e a versão disponível."
   - title: "Seu comma"
-    text: "Baixa, verifica e instala o runtime quando o carro está em P."
+    text: "Pare, coloque em P e desative o openpilot. Aguarde 10 segundos em P."
     edge: "reinício"
   - title: "Live View"
     text: "Volta a funcionar depois que o comma reinicia."
@@ -23,19 +23,13 @@ steps:
   - id: app-first
     title: "Atualize primeiro o CommaView"
     body: |
-      O app instala o runtime com que foi testado, então atualize o app antes do runtime. No Android, quando o Google Play tem uma versão mais nova, **Atualizar** aparece no topo do Início e em Configurações › **Sobre**, e abre a atualização do Google Play. No iPhone e no iPad, instale o build mais recente pelo TestFlight.
+      [Atualize o app](/pt-br/guides/releases#step-app-update) antes de aceitar a atualização do runtime.
     note: "Atualize o CommaView em todos os celulares, tablets e telas do carro que assistem a este comma antes de atualizar o runtime dele."
   - id: open
     title: "Abra a atualização do runtime"
     tabs:
       - label: "Pelo Início"
-        body: "O Início mostra **Atualização do runtime pronta** quando há um novo runtime para este comma. Toque em **Revisar atualização**: o cartão **Atualização do runtime** mostra as versões **Instalado** e **Disponível** e se o carro está pronto. Toque em **Atualizar runtime**, ou em **Colocar na fila** enquanto o carro está em movimento."
-        screen: home-runtime-update-review
-        pins:
-          - target: update-card
-            text: "**Atualização do runtime**: Instalado, Disponível e se o carro está pronto."
-          - target: update-runtime
-            text: "**Atualizar runtime** (**Colocar na fila** com o carro em movimento)."
+        body: "Compare **Instalado** e **Disponível**. Em **Atualização do runtime pronta**, toque em **Atualizar runtime** para enviar a solicitação imediatamente. O comma aguarda se necessário. Se o Início indicar que o runtime é antigo demais, toque em **Revisar atualização** se essa opção aparecer. Confira o estado do carro. Toque em **Atualizar runtime** se estiver pronto ou em **Colocar na fila** para aguardar."
       - label: "Pelas Configurações do dispositivo"
         body: "Abra as **Configurações do dispositivo** do comma e depois **Runtime** (ele mostra **Atualizar** quando há uma pronta). A página mostra o runtime instalado e o disponível. Toque em **Atualizar agora**."
         screen: device-runtime
@@ -43,59 +37,45 @@ steps:
           - target: update-now
             text: "**Atualizar agora**."
   - id: install
-    title: "Instale, ou deixe a Atualização segura colocar na fila"
+    title: "Instalar atualização / Colocar na fila"
     body: |
-      Pelas Configurações do dispositivo, a caixa de diálogo **Atualização do runtime** diz se o carro está pronto.
-    tabs:
-      - label: "O carro está em P"
-        body: "Ela diz “O carro está em P e o openpilot não está ativado. É seguro iniciar a atualização do runtime.” Toque em **Instalar atualização**."
-        screen: runtime-update-dialog
-        pins:
-          - target: install-update
-            text: "**Instalar atualização**."
-          - target: close
-            text: "**Fechar** deixa para depois."
-      - label: "O carro está em movimento"
-        body: "Ela diz “O carro está em movimento. A Atualização segura coloca a atualização na fila do comma e a instala quando o carro estiver em P com o openpilot desativado.” Toque em **Atualização segura…**, leia a nota e toque em **Iniciar atualização segura** quando a contagem regressiva curta terminar. O mesmo acontece quando o CommaView não conseguiu confirmar se o carro está em movimento."
-        screen: runtime-update-safe-update
-        pins:
-          - target: safe-update
-            text: "**Atualização segura…** e depois **Iniciar atualização segura**."
-    note: "O CommaView nunca para o openpilot nem o seu fork: uma atualização na fila espera o carro em P, e uma viagem nunca é interrompida."
+      **Pelas Configurações do dispositivo** · Toque em **Instalar atualização** se estiver tudo pronto ou em **Colocar na fila** se o carro estiver em movimento ou com estado desconhecido.
+
+      Pare, coloque em P e desative o openpilot. Aguarde 10 segundos em P. Nos indicadores ao vivo, confira **Marcha** → **Em P** e openpilot → **Desativado**. O comma verifica os sinais a cada segundo. Se perder algum, a contagem recomeça. Com a ignição desligada, aguarde cerca de um minuto. Se o comma confirmar que não há carro conectado, não há espera.
+
+      Antes do envio, as verificações são atualizadas a cada dois segundos. Durante a espera, acompanhe a barra e os segundos indicados pelo comma.
+  - id: queued
+    title: "Executar em segundo plano"
+    body: |
+      Use **Executar em segundo plano** durante a espera ou **Dispensar** durante a pausa. Toque no cartão do Início para reabrir. Após dois minutos, o Início assume o acompanhamento se você fechou a janela das configurações. O pedido continua na fila.
+
+      **Atualização pausada** — O sinal do carro caiu. O comma continua verificando. Fique em Park para a nova contagem.
+
+      **Reconectando…** — Reconecte-se ao comma e confira o Início antes de tentar de novo. A instalação pode estar em andamento.
   - id: progress
     title: "Deixe rodar"
     body: |
+      **Baixando** → **Instalando** → **Reiniciar o comma**
+
       O comma baixa a versão, verifica se ela está completa e inalterada, instala e reinicia o CommaView, e o app mostra cada passo. No Android, você pode trocar de app ou bloquear o celular: a atualização continua, e a notificação mostra o progresso. No iPhone e no iPad, o iOS só mantém por um tempo um app que saiu da tela, então deixe o CommaView aberto; se a atualização terminar com ele fora da tela, uma notificação avisa.
 
       Até o comma começar a instalar, **Cancelar atualização** a interrompe, e nada muda no seu comma.
-    screen: runtime-update-progress
-    clip: safe-update
-    pins:
-      - text: "Os passos: Baixando, Verificando, Instalando, Reiniciando o CommaView, Reconectando."
-  - id: queued
-    title: "Uma atualização na fila espera o carro em P"
-    body: |
-      Uma atualização na fila aparece no cartão **Atualização do runtime** do Início como **Aguardando o carro estar em P**. Ela é instalada quando o carro fica alguns segundos em P com o openpilot desativado. Deixe o carro ligado enquanto ela instala.
-    screen: home-runtime-update-queued
-    pins:
-      - target: update-card
-        text: "**Aguardando o carro estar em P**, com o passo."
   - id: reboot
     title: "Reinicie o comma para concluir"
     body: |
       Depois de uma atualização do runtime, o comma precisa reiniciar antes de o CommaView voltar a transmitir dele: o openpilot só carrega o novo código de tela do CommaView quando o comma reinicia. O app nunca o reinicia sozinho.
 
       Toque em **Reiniciar comma** no cartão do Início, ou em **Reiniciar comma agora** na caixa de diálogo, com o carro desligado ou em P. O openpilot para por cerca de um minuto. Você também pode reiniciar pelo próprio comma: **Configurações → Dispositivo → Reiniciar**.
-check: "O último passo da atualização mostra **Atualizado**, e as Configurações do dispositivo mostram o novo runtime **Atualizado**. Depois do reinício, o Live View roda com a sobreposição."
+check: "**Atualizado** · Depois do reinício, o Live View roda com a sobreposição."
 fixes:
   - q: "“O runtime deste comma é mais novo do que este app instala”"
     a: "Atualize o CommaView e tente de novo. Nada foi alterado no comma."
   - q: "“Atualização necessária”"
     a: "Este app e o runtime deste comma não são novos o bastante um para o outro. Atualize primeiro o CommaView e depois o runtime."
   - q: "“O comma não instalou …: ele usa …, que o CommaView não lista”"
-    a: "O comma não mudou nada e manteve o runtime que tinha. Para adicionar o CommaView a esse fork sem garantia, faça a configuração deste comma de novo: ela verifica o fork e pergunta antes."
+    a: "O runtime anterior continua instalado. Confira as [opções para forks fora da lista](/pt-br/guides/forks#step-unlisted). [Escolha seu comma na configuração](/pt-br/guides/setup#step-choose-comma) e toque em **Reinstalar ou reparar com SSH** se essa opção aparecer."
   - q: "“O carro voltou a andar toda vez que começou, então o comma parou de tentar”"
-    a: "Coloque o carro em P com o openpilot desativado e tente de novo."
+    a: "Se sair com o carro interromper o início da instalação cinco vezes, estacione e toque em **Tentar de novo**."
   - q: "“Atualização do runtime revertida”"
     a: "O comma voltou ao runtime que tinha. Tente de novo e, se falhar outra vez, [envie um pacote de suporte](/pt-br/guides/support-bundle)."
   - q: "“O CommaView já está atualizando ou desinstalando um runtime”"
@@ -104,9 +84,3 @@ fixes:
     a: "O comma ainda não reiniciou. Reinicie com o carro desligado ou em P."
 related: [releases, uninstall, another-phone]
 ---
-
-## Por que as atualizações esperam o carro em P
-
-Instalar o runtime para o CommaView no comma enquanto os arquivos são substituídos e reinicia os serviços dele, então o comma só faz isso com o carro em P e o openpilot desativado. A Atualização segura não pede ao openpilot para parar: ela coloca o trabalho na fila do comma, que o executa quando o carro está em P. Você não precisa desligar o carro; mantenha-o ligado, em P.
-
-Antes de mudar qualquer coisa no comma, ele baixa a versão e verifica se está completa e inalterada. Se uma instalação falhar depois disso, o comma volta ao runtime que tinha.

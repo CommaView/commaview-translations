@@ -6,12 +6,12 @@ order: 4
 kind: walkthrough
 lede: "Aracınızda fabrikadan **kablolu** CarPlay veya Android Auto varsa, bir **Android AI box** CommaView'un Live View'unu yeni bir teyp veya kablolama olmadan aracın kendi ekranına taşıyabilir. Kutu, telefonunuzu taktığınız USB bağlantı noktasına takılan küçük bir Android bilgisayardır. CommaView kutuda çalışır, böylece telefonunuz aramalar ve haritalar için boş kalır."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "Kablolu CarPlay veya Android Auto"
     text: "Veri taşıyan bir USB bağlantı noktası üzerinden fabrikadan kablolu CarPlay veya kablolu Android Auto. Kutunun aracınızdakini desteklediğini kontrol edin."
   - title: "Gerçek Android çalıştıran bir kutu"
-    text: "Bir dosyadan uygulama yüklemenize izin veren Android 8 veya üstü. Kapalı “video” kutuları ve sıradan kablosuz adaptörler CommaView'u çalıştıramaz. [Hangi kutuyu almalı](/blog/android-ai-box-commaview)."
+    text: "Google Play yüklü Android 8 veya üstü gerekir. my.commaview.com’da belirtilen Google hesabıyla oturum açabildiğinizden emin olun. [Hangi kutuyu almalı](/blog/android-ai-box-commaview)."
   - title: "Telefonunuzda CommaView"
     text: "Önce comma'nızı telefonunuzdan kurun, sonra kutuyu eşleştirin. [CommaView'u kurun](/tr/guides/setup)."
 howItWorks:
@@ -29,24 +29,19 @@ steps:
     body: |
       Kutuyu aracın CarPlay veya Android Auto USB bağlantı noktasına takın ve başlamasını bekleyin. Şimdilik internetli bir Wi‑Fi'a bağlayın.
 
-      Kutunun tarayıcısında, davetinizin geldiği e-postayla [my.commaview.com](https://my.commaview.com) adresinde giriş yapın ve **Get the app** altında **Get it on Google Play**'e dokunun. Sayfanın adını verdiği Google hesabıyla giriş yapmış olarak CommaView'u Google Play'den yükleyin. CommaView'u açın ve giriş yapın.
+      [Uygulamayı edinin ve giriş yapın](/tr/guides/setup#step-get-the-app)
     note: "CommaView'u, telefonunuzun CarPlay'i aktarılırken değil, kutunun Android modunda çalıştırın."
   - id: network
     title: "Kutuyu ve comma'yı aynı ağa alın"
     body: |
-      Live View internet üzerinden değil, yerel bir ağ üzerinden doğrudan comma'dan kutuya gider ve ikisinin de bulunduğu herhangi bir ağ iş görür.
-    tabs:
-      - label: "Kutunun hotspot'u"
-        body: "SIM kartlı kutular genellikle hotspot paylaşabilir. Açın ve comma'yı comma'nın **Ayarlar › Ağ** bölümünden ona bağlayın."
-      - label: "Telefonunuzun hotspot'u"
-        body: "Kutuyu ve comma'yı telefonunuzun hotspot'una bağlayın. İnterneti de buradan alırlar."
-      - label: "comma'nın hotspot'u"
-        body: "comma'nın hotspot'unu açın (openpilot buna tethering der) ve kutudan ona katılın."
+      Kutu, telefon ve comma yerel ağda birbirleriyle iletişim kurabilmelidir. [Diğer bağlantı seçenekleri](/tr/guides/connect-in-the-car#step-network)
+
+      SIM kartlı kutular genellikle hotspot paylaşabilir. Açın ve comma'yı comma'nın **Ayarlar › Ağ** bölümünden ona bağlayın.
     note: "Çoğu kutu, kablosuz CarPlay için telefonunuzu bağlamak üzere de Wi‑Fi kullanır ve bazıları bunu yaparken Wi‑Fi internetini keser. Kutudaki VPN'i kapatın."
   - id: pair
     title: "Kutuyu comma'nızla eşleştirin"
     body: |
-      Telefonunuzda comma'nın **Cihaz ayarları**'nı açın, **Başka bir telefon eşleştir**'e dokunun ve **Başka bir telefon ekle** altında **Davet göster**'e dokunun. Kutuda **CommaView çalıştıran bir comma eşleştirin**'e dokunun, comma'nızı seçin ve kodu yazın ya da **QR kodunu tara**'ya dokunun. Her adım: [CommaView'u bir tablette veya araç ekranında kullanın](/tr/guides/car-screens#step-pair).
+      [Eşleştirilmiş telefonda daveti gösterin](/tr/guides/another-phone#step-device-settings). Kutuda comma’nızı seçin ve 12 karakterin tamamını dörderli üç grup hâlinde girin. Kamera gerekmez.
   - id: edges
     title: "Uygulamayı aracın kestiği kenarlardan içeri alın"
     body: |
@@ -57,7 +52,6 @@ steps:
     pins:
       - target: done
         text: "**−** ve **+** her kenarı içeri taşır; **Bitti** saklar."
-      - text: "Yine **Ayarlar › Ekran**'daki **Tema**: **Bu cihazla aynı** kutuyu izler."
   - id: auto
     title: "Kendiliğinden açılmasına izin verin"
     body: |
@@ -67,32 +61,26 @@ steps:
       - **Bluetooth bağlandığında CommaView'u aç**, telefonunuzu seçerek, bunun yerine uyuyan bir kutu için.
       - **Bağlanınca Live View'u aç**, araç açıkken comma'nız bağlandığında doğrudan Live View'a geçmek için.
 
-      CommaView'un kendiliğinden açılabilmesi için **Diğer uygulamaların üzerinde göster** izni verin. Olmadan, bir bildirim açmayı önerir.
-    screen: settings-display-opening-live-view
-    pins:
-      - target: open-live-view-when-connected
-        text: "**Bağlanınca Live View'u aç**."
+      [Kendiliğinden açılmasına izin verin](/tr/guides/car-screens#step-auto)
   - id: check
     title: "Live View'un oynadığını kontrol edin, sonra sürün"
     body: |
       Araç açıkken kutuda Live View'u açın. Kontrolleri sürücü tarafında bir şeritte durur; kısa bir ekranda kompakt olur. Sürmeden önce görüntünün oynadığını ve hiçbir şeyin kesilmediğini kontrol edin.
     screen: ai-box-live-view
     pins:
-      - target: record-button
-        text: "Şeridin üstünde **Kayıt**."
-      - target: details
-        text: "Şeridin aşağısında **Ayrıntılar**."
+      - target: exit
+        text: "En alttaki düğmenin tamamının göründüğünü kontrol edin."
     note: "Kutunun ekranı araca video olarak ulaşır, bu yüzden Live View yolda bir kez daha kodlanır. Elinizdeki bir telefondakinden biraz daha yumuşak ve biraz daha geç olmasını bekleyin."
-check: "Aracın ekranı CommaView'un Ana sayfa'sını, ardından akış etiketi **Canlı** diyen Live View'u gösterir ve **Ekran kenarları**'ndaki çizgi baştan sona görünür."
+check: "**Canlı** yazısının göründüğünü, videonun oynadığını ve kontrol çubuğunun tamamının ekrana sığdığını kontrol edin."
 fixes:
   - q: "Kutu CommaView'u yükleyemiyor"
     a: "CommaView Google Play'den gelir; bu yüzden kutuda, my.commaview.com'un adını verdiği Google hesabıyla giriş yapılmış Google Play olmalı. Google Play'i olmayan ya da kapalı sistemli ve sabit uygulama listeli bir kutu onu şimdilik yükleyemez."
   - q: "Kutu comma'yı bulamıyor"
-    a: "İkisinin aynı ağda olduğunu ve kutunun kablosuz CarPlay için Wi‑Fi'ını kesmediğini kontrol edin. Gerekirse comma'nın IP adresini girin: comma'nın kendi hotspot'unda 192.168.43.1. Daha fazlası [Araçta bağlanın](/tr/guides/connect-in-the-car) sayfasında."
+    a: "İkisinin aynı ağda olduğunu ve kutunun kablosuz CarPlay için Wi‑Fi'ını kesmediğini kontrol edin. [comma’nın IP adresini girin](/tr/guides/connect-in-the-car#step-address)"
   - q: "Görüntü takılıyor veya oynamıyor"
-    a: "comma yol kamerasını 1928 × 1208 HEVC (H.265) olarak gönderir ve en ucuz kutuların kod çözücüleri yetersiz kalabilir. Bir kod çözücü başarısız olursa CommaView kutunun diğerlerini kendiliğinden dener. Hiçbiri oynatamadığında Live View **Bu comma'nın videosu oynatılamıyor** der: kutudan bir destek raporu gönderin."
+    a: "comma yol kamerasını 1928 × 1208 HEVC (H.265) olarak gönderir ve en ucuz kutuların kod çözücüleri yetersiz kalabilir. Bir kod çözücü başarısız olursa CommaView kutunun diğerlerini kendiliğinden dener. Hiçbiri oynatamadığında Live View **Bu comma'nın videosu oynatılamıyor** der: kutudan bir destek raporu gönderin. [Destek ve tanılama'yı açın](/tr/guides/support-bundle#step-open)"
   - q: "“Live View başka bir cihazda açık”"
-    a: "comma'nız aynı anda tek bir telefona veya multimedya ünitesine yayın yapar. Telefonunuzdaki CommaView'da Ana sayfa'ya dönün; Live View kutuda kendiliğinden başlar."
+    a: "comma'nız aynı anda tek bir telefona veya multimedya ünitesine yayın yapar. Telefonunuzdaki CommaView'da Ana sayfa'ya dönün; Live View kutuda kendiliğinden başlar. [İşiniz bitince Live View'dan çıkın](/tr/guides/live-view#step-leave)"
   - q: "Telefonumdan CarPlay'i hâlâ kullanabilir miyim?"
     a: "Evet. Çoğu kutu telefonunuzun CarPlay veya Android Auto'sunu kablosuz aktarır ve onunla kutunun Android'i arasında geçiş yaparsınız. CommaView kutunun Android modunda çalışır."
   - q: "Kutunun SIM karta ihtiyacı var mı?"
@@ -116,7 +104,7 @@ Mağazalar aynı adla oldukça farklı dört şey satar. Yalnızca biri CommaVie
 
 Carlinkit ya da Ottocast kutusu mu alacaksınız? [Carlinkit'in kendi mağazası](https://carlinkitmall.com/?ref=Rhyno_Tech) ve [Ottocast'inki](https://www.ottocast.com/Rhyno_Tech) yönlendirme bağlantılarımızdır: oradan alırsanız CommaView, size ek maliyet olmadan komisyon kazanır.
 
-comma'nızın çalışma ortamını güncellediğinizde, comma'nızı izleyen her cihazda olduğu gibi önce kutudaki CommaView'u güncelleyin.
+comma'nızın çalışma ortamını güncellediğinizde, comma'nızı izleyen her cihazda olduğu gibi önce kutudaki CommaView'u güncelleyin. [Önce CommaView'u güncelleyin](/tr/guides/update-runtime#step-app-first)
 
 ## Güvenlik
 

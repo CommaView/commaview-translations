@@ -6,12 +6,12 @@ order: 4
 kind: walkthrough
 lede: "Hat Ihr Auto ab Werk **kabelgebundenes** CarPlay oder Android Auto, kann eine **Android-AI-Box** Live View von CommaView auf den Bildschirm des Autos bringen, ohne neues Radio und ohne Verkabelung. Die Box ist ein kleiner Android-Computer, den Sie in den USB-Anschluss stecken, an den Sie sonst Ihr Handy anschließen. CommaView läuft auf der Box, Ihr Handy bleibt also frei für Anrufe und Karten."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "Kabelgebundenes CarPlay oder Android Auto"
     text: "Kabelgebundenes CarPlay oder Android Auto ab Werk, über einen USB-Anschluss, der Daten überträgt. Prüfen Sie, ob die Box das unterstützt, was Ihr Auto hat."
   - title: "Eine Box mit echtem Android"
-    text: "Android 8 oder neuer, mit dem Sie eine App aus einer Datei installieren können. Geschlossene „Video“-Boxen und einfache Funkadapter können CommaView nicht ausführen. [Welche Box Sie kaufen sollten](/blog/android-ai-box-commaview)."
+    text: "Android 8 oder neuer mit Google Play. Sie müssen sich mit dem auf my.commaview.com angegebenen Google-Konto anmelden können. [Welche Box Sie kaufen sollten](/blog/android-ai-box-commaview)."
   - title: "CommaView auf Ihrem Handy"
     text: "Richten Sie Ihr comma zuerst von Ihrem Handy aus ein und koppeln Sie dann die Box. [CommaView einrichten](/de/guides/setup)."
 howItWorks:
@@ -29,24 +29,19 @@ steps:
     body: |
       Stecken Sie die Box in den CarPlay- oder Android-Auto-USB-Anschluss des Autos und lassen Sie sie starten. Verbinden Sie sie fürs Erste mit einem WLAN mit Internet.
 
-      Melden Sie sich im Browser der Box unter [my.commaview.com](https://my.commaview.com) mit der E-Mail-Adresse an, an die Ihre Einladung ging, und tippen Sie unter **Get the app** auf **Get it on Google Play**. Installieren Sie CommaView über Google Play, angemeldet mit dem Google-Konto, das die Seite nennt. Öffnen Sie CommaView und melden Sie sich an.
+      [App holen und anmelden](/de/guides/setup#step-get-the-app)
     note: "Führen Sie CommaView im Android-Modus der Box aus, nicht mit durchgereichtem CarPlay Ihres Handys."
   - id: network
     title: "Box und comma ins selbe Netzwerk bringen"
     body: |
-      Live View geht über ein lokales Netzwerk direkt vom comma zur Box, nicht über das Internet, und jedes Netz, in dem beide sind, reicht.
-    tabs:
-      - label: "Hotspot der Box"
-        body: "Boxen mit SIM-Karte können meist einen Hotspot teilen. Schalten Sie ihn ein und verbinden Sie das comma unter **Einstellungen › Netzwerk** auf dem comma damit."
-      - label: "Hotspot Ihres Handys"
-        body: "Verbinden Sie Box und comma mit dem Hotspot Ihres Handys. Darüber bekommen sie auch Internet."
-      - label: "Hotspot des comma"
-        body: "Schalten Sie den Hotspot des comma ein (openpilot nennt ihn Tethering) und verbinden Sie die Box damit."
+      Box, Handy und comma müssen sich im lokalen Netz gegenseitig erreichen können. [Weitere Hotspot-Optionen](/de/guides/connect-in-the-car#step-network)
+
+      Boxen mit SIM-Karte können meist einen Hotspot teilen. Schalten Sie ihn ein und verbinden Sie das comma unter **Einstellungen › Netzwerk** auf dem comma damit.
     note: "Die meisten Boxen nutzen das WLAN auch, um Ihr Handy für kabelloses CarPlay zu verbinden, und manche verlieren dabei ihr WLAN-Internet. Schalten Sie jedes VPN auf der Box aus."
   - id: pair
     title: "Die Box mit Ihrem comma koppeln"
     body: |
-      Öffnen Sie auf Ihrem Handy die **Einstellungen des Geräts** des comma, tippen Sie auf **Weiteres Handy koppeln** und unter **Weiteres Handy hinzufügen** auf **Einladung zeigen**. Tippen Sie auf der Box auf **comma mit CommaView koppeln**, wählen Sie Ihr comma und geben Sie den Code ein oder tippen Sie auf **QR-Code scannen**. Alle Schritte: [CommaView auf einem Tablet oder Bildschirm im Auto nutzen](/de/guides/car-screens#step-pair).
+      [Zeigen Sie auf dem gekoppelten Handy eine Einladung an](/de/guides/another-phone#step-device-settings). Wählen Sie auf der Box Ihr comma aus und geben Sie alle 12 Zeichen in drei Vierergruppen ein. Eine Kamera ist dafür nicht nötig.
   - id: edges
     title: "Die App von Rändern fernhalten, die das Auto abschneidet"
     body: |
@@ -57,7 +52,6 @@ steps:
     pins:
       - target: done
         text: "**−** und **+** schieben jeden Rand nach innen; **Fertig** übernimmt es."
-      - text: "**Design**, ebenfalls unter **Einstellungen › Anzeige**: **Wie dieses Gerät** folgt der Box."
   - id: auto
     title: "Von selbst öffnen lassen"
     body: |
@@ -67,32 +61,26 @@ steps:
       - **CommaView öffnen, wenn sich Bluetooth verbindet**, mit Ihrem Handy als Gerät, für eine Box, die stattdessen schläft.
       - **Live View bei Verbindung öffnen**, um direkt in Live View zu gehen, sobald sich Ihr comma bei eingeschaltetem Auto verbindet.
 
-      Erlauben Sie **Über anderen Apps einblenden**, damit sich CommaView von selbst öffnen kann. Ohne das bietet eine Benachrichtigung an, es zu öffnen.
-    screen: settings-display-opening-live-view
-    pins:
-      - target: open-live-view-when-connected
-        text: "**Live View bei Verbindung öffnen**."
+      [Von selbst öffnen lassen](/de/guides/car-screens#step-auto)
   - id: check
     title: "Prüfen, ob Live View läuft, dann losfahren"
     body: |
       Öffnen Sie bei eingeschaltetem Auto Live View auf der Box. Seine Bedienelemente liegen in einer Leiste auf der Fahrerseite, kompakt auf einem niedrigen Bildschirm. Prüfen Sie vor der Fahrt, ob das Bild läuft und nichts abgeschnitten ist.
     screen: ai-box-live-view
     pins:
-      - target: record-button
-        text: "**Aufnehmen**, oben in der Leiste."
-      - target: details
-        text: "**Details**, weiter unten in der Leiste."
+      - target: exit
+        text: "Prüfen Sie, ob die unterste Taste vollständig sichtbar ist."
     note: "Der Bildschirm der Box erreicht das Auto als Video, Live View wird unterwegs also noch einmal kodiert. Rechnen Sie mit einem etwas weicheren und etwas späteren Bild als auf einem Handy in der Hand."
-check: "Der Bildschirm des Autos zeigt die Startseite von CommaView, dann Live View mit der Stream-Anzeige **Live**, und die Linie von **Ränder des Bildschirms** ist rundum zu sehen."
+check: "Prüfen Sie, ob **Live** erscheint, das Bild läuft und die ganze Bedienleiste sichtbar ist."
 fixes:
   - q: "Die Box kann CommaView nicht installieren"
     a: "CommaView kommt über Google Play, deshalb braucht die Box Google Play, angemeldet mit dem Google-Konto, das my.commaview.com nennt. Eine Box ohne Google Play oder mit geschlossenem System und fester App-Liste kann es vorerst nicht installieren."
   - q: "Die Box findet das comma nicht"
-    a: "Prüfen Sie, ob beide im selben Netz sind und ob die Box ihr WLAN nicht für kabelloses CarPlay aufgegeben hat. Geben Sie bei Bedarf die IP-Adresse des comma ein: 192.168.43.1 im eigenen Hotspot des comma. Mehr unter [Im Auto verbinden](/de/guides/connect-in-the-car)."
+    a: "Prüfen Sie, ob beide im selben Netz sind und ob die Box ihr WLAN nicht für kabelloses CarPlay aufgegeben hat. [IP-Adresse des comma eingeben](/de/guides/connect-in-the-car#step-address)"
   - q: "Das Bild ruckelt oder läuft nicht"
-    a: "Das comma sendet seine Straßenkamera als 1928 × 1208 HEVC (H.265), und die Decoder der billigsten Boxen schaffen das manchmal nicht. Scheitert ein Decoder, probiert CommaView von selbst die anderen der Box. Kann keiner es abspielen, meldet Live View **Video dieses comma nicht abspielbar**: Senden Sie einen Support-Bericht von der Box."
+    a: "Das comma sendet seine Straßenkamera als 1928 × 1208 HEVC (H.265), und die Decoder der billigsten Boxen schaffen das manchmal nicht. Scheitert ein Decoder, probiert CommaView von selbst die anderen der Box. Kann keiner es abspielen, meldet Live View **Video dieses comma nicht abspielbar**: Senden Sie einen Support-Bericht von der Box. [Support & Diagnose öffnen](/de/guides/support-bundle#step-open)"
   - q: "„Live View ist auf einem anderen Gerät offen“"
-    a: "Ihr comma streamt immer nur an ein Handy oder Infotainment. Gehen Sie in CommaView auf Ihrem Handy zurück zur Startseite, dann startet Live View auf der Box von selbst."
+    a: "Ihr comma streamt immer nur an ein Handy oder Infotainment. Gehen Sie in CommaView auf Ihrem Handy zurück zur Startseite, dann startet Live View auf der Box von selbst. [Live View verlassen, wenn Sie fertig sind](/de/guides/live-view#step-leave)"
   - q: "Kann ich CarPlay von meinem Handy weiter nutzen?"
     a: "Ja. Die meisten Boxen reichen CarPlay oder Android Auto Ihres Handys kabellos durch, und Sie wechseln zwischen diesem und dem Android der Box. CommaView läuft im Android-Modus der Box."
   - q: "Braucht die Box eine SIM-Karte?"
@@ -116,7 +104,7 @@ Im Handel heißen vier ganz verschiedene Dinge gleich. Nur eines führt CommaVie
 
 Sie kaufen eine Carlinkit- oder Ottocast-Box? [Carlinkits eigener Shop](https://carlinkitmall.com/?ref=Rhyno_Tech) und [der von Ottocast](https://www.ottocast.com/Rhyno_Tech) sind unsere Empfehlungslinks: Kaufen Sie dort, erhält CommaView eine Provision, ohne Mehrkosten für Sie.
 
-Wenn Sie die Runtime Ihres comma aktualisieren, aktualisieren Sie zuerst CommaView auf der Box, wie auf jedem Gerät, das Ihr comma ansieht.
+Wenn Sie die Runtime Ihres comma aktualisieren, aktualisieren Sie zuerst CommaView auf der Box, wie auf jedem Gerät, das Ihr comma ansieht. [Zuerst CommaView aktualisieren](/de/guides/update-runtime#step-app-first)
 
 ## Sicherheit
 

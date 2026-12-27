@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "**Live View** shows your comma’s road camera, live, with the onroad screen drawn over it: the comma four’s, the comma 3X’s or CommaView’s own. It comes straight from the comma over your own network, not the internet."
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "CommaView is set up"
     text: "CommaView on your phone, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
@@ -29,69 +29,26 @@ steps:
     body: |
       In portrait, the video fills the available width. The controls sit below it.
 
-      - **Record** saves this stretch of the drive. See [Record a drive](/guides/record).
-      - **Save** keeps the last 3 minutes and the next minute of the drive. Change either duration in **Settings › Recordings**.
-      - The onroad screen switch, named for the screen it shows (**CommaView**, **comma 4**, **comma 3X**), moves to the next one with each tap. See [Choose the onroad screen](/guides/overlays).
-      - **Go live** streams what Live View shows, once you’ve set it up. See [Go live](/guides/go-live).
-      - **Driver cam** shows the driver camera in a corner of the picture.
+      - [**Record**](/guides/live-copy#step-record) saves Live View on your phone in Recordings.
+      - [**Save**](/guides/record#step-recording) marks a moment in Drives so you can make a clip later.
+      - [Choose the onroad screen](/guides/overlays#step-switch)
+      - **Go live** streams what Live View shows, once you’ve set it up. See [Go live](/guides/go-live#step-go). During a broadcast, tap the timer beside the mic icon to open the stream controls.
+      - **Driver cam** shows the driver camera in a corner of the picture. Viewers may see the inset, and live copies can include it.
       - **Details** opens Live View’s facts.
       - On supported iPhones and iPads, tap **Float** to keep Live View over other apps in Picture in Picture.
 
       What doesn’t fit at your phone’s width and text size goes into **More**. Nothing is shrunk or cut off.
-    screen: phone-live-view
-    pins:
-      - target: record-button
-        text: "**Record**."
-      - target: onroad-screen-button
-        text: "The onroad screen switch."
-      - target: driver-cam-button
-        text: "**Driver cam**."
-      - target: go-live-button
-        text: "**Go live**, once live streaming is set up."
-      - text: "**More** holds what doesn’t fit."
     note: "While a recording runs, the onroad screen switch and **Driver cam** are dimmed: choose them before you tap **Record**."
   - id: details
     title: "Open Details"
     body: |
-      Tap **Details**, or lift the sheet at the foot of the screen. It shows how the stream is doing, the video, the runtime, your comma’s software and its address and whether you’re streaming. Tap the **Browser View** row to open its sheet. Its links open **Recordings** and your comma’s **Device settings**.
-    screen: phone-live-view-details
-    pins:
-      - target: details
-        text: "The **Details** sheet."
-      - text: "The summary: the stream’s health, the video and the runtime."
-      - target: recordings-link
-        text: "**Recordings**."
-      - target: device-settings-link
-        text: "**Device settings** for this comma."
+      Tap **Details**, or lift the sheet at the foot of the screen. It shows how the stream is doing, the video, the runtime, your comma’s software and its address and whether you’re streaming. Tap the [**Browser View**](/guides/browser-view#step-start) row to open its sheet. Its links open **Recordings** and your comma’s **Device settings**.
+
+      For map sources, tap ⓘ on the corner map. If it’s too small to show ⓘ, open **Details › Map credits**.
   - id: turn
     title: "Turn the phone, or use a bigger screen"
     body: |
-      Turn the phone on its side and the video takes the screen, with the controls in a rail on the driver’s side. **Details** opens beside the picture, and **Exit** leaves Live View.
-    tabs:
-      - label: "Phone on its side"
-        body: "The rail holds the same controls. On a short screen it turns compact."
-        screen: phone-live-view-landscape
-        pins:
-          - target: record-button
-            text: "**Record**, at the top of the rail."
-          - target: more
-            text: "**More** holds **Driver cam** and **Details**."
-          - target: exit
-            text: "**Exit** leaves Live View."
-      - label: "Tablet or car screen"
-        body: "On a wide screen the rail stays on the driver’s side. See [Use CommaView on a car screen](/guides/car-screens)."
-        screen: car-live-view
-        pins:
-          - target: record-button
-            text: "**Record**."
-          - target: onroad-screen-button
-            text: "The onroad screen switch."
-          - target: driver-cam-button
-            text: "**Driver cam**."
-          - target: details
-            text: "**Details**."
-          - target: exit
-            text: "**Exit**."
+      Turn the phone on its side and the video takes the screen, with the controls in a rail on the driver’s side. **Details** opens beside the picture, and **Exit** leaves Live View. The rail holds the same controls. On a short screen it turns compact. [Use CommaView on a car screen](/guides/car-screens#step-live-view)
   - id: auto
     title: "Let Live View open by itself"
     body: |
@@ -105,13 +62,13 @@ steps:
   - id: leave
     title: "Leave Live View when you’re done"
     body: |
-      Tap **Exit**, or back, once you’ve parked. Leaving Live View ends Go live, Browser View and live copies too. Live View is open on one phone or head unit at a time, so leave it on one before you open it on another.
+      Tap **Exit**, or back, once you’ve parked. Leaving Live View ends Go live, Browser View and [live copies](/guides/live-copy#step-choose) too. Live View is open on one phone or head unit at a time, so leave it on one before you open it on another.
 check: "The stream pill says **Live**, the road moves, and Details’ stream health says **Good**."
 fixes:
   - q: "“Your comma is online but not driving”"
     a: "The car is off, or openpilot hasn’t started. Live View comes back by itself within 30 seconds of the car starting, or tap **Refresh**."
   - q: "“Can’t reach this comma”"
-    a: "Your phone must be on the same Wi‑Fi as the comma, or on its hotspot. Live View reconnects when the comma answers, or tap **Retry**. Still nothing? See [CommaView can’t find your comma](/guides/comma-not-found)."
+    a: "Your phone must be on the same Wi‑Fi as the comma, or on its hotspot. Live View reconnects when the comma answers, or tap **Retry**. Still nothing? See [CommaView can’t find your comma](/guides/comma-not-found#step-network)."
   - q: "“Live View is open on another device”"
     a: "Your comma streams to one phone or head unit at a time. Go back to Home in CommaView on the other one, and Live View starts here by itself."
   - q: "“Car data isn’t coming through”"
@@ -125,7 +82,7 @@ related: [navigation, overlays, record, browser-view, car-screens]
 
 ## Navigation in Live View
 
-Start a trip from **Where to?** on Home and Live View guides you: the next turn, spoken prompts in your language, and, in CommaView’s own onroad screen, chevrons painted in your lane with the map blended into the video’s corner. Routes come from your own Stadia Maps or Mapbox key. [Navigate with CommaView](/guides/navigation) has each step.
+[Navigate with CommaView](/guides/navigation#step-where-to)
 
 ## Safety
 

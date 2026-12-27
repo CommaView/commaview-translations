@@ -1,17 +1,17 @@
 ---
 title: "CommaView ne trouve pas votre comma"
-description: "L'accueil indique Hors ligne ou Live View ne joint pas votre comma ? Vérifiez le réseau, l'adresse du comma et son association, dans cet ordre."
+description: "Commencez sur l’accueil ou dans Live View. L’appairage reste valable quand vous changez de réseau. Vérifiez d’abord le réseau et l’adresse IP."
 topic: troubleshooting
 order: 2
 kind: fixes
-lede: "CommaView parle directement à votre comma sur votre réseau local, sans service cloud entre les deux. Quand il ne le trouve pas, c'est presque toujours que votre téléphone et le comma sont sur des réseaux différents, que le comma est en veille avec la voiture éteinte, ou que son adresse a changé. Vérifiez cela d'abord, puis son association."
+lede: "Commencez sur l’accueil ou dans Live View. L’appairage reste valable quand vous changez de réseau. Vérifiez d’abord le réseau et l’adresse IP."
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "La voiture allumée"
     text: "Le comma se met en veille quand la voiture est éteinte. Allumez la voiture, en position P."
   - title: "Un seul réseau"
-    text: "Votre téléphone sur le même Wi‑Fi que le comma, ou sur son point d'accès. En voiture : [se connecter en voiture](/fr/guides/connect-in-the-car)."
+    text: "Votre téléphone sur le même Wi‑Fi que le comma, ou sur son point d'accès. En voiture : [se connecter en voiture](/fr/guides/connect-in-the-car#step-network)."
 steps:
   - id: home
     title: "Voir ce que dit l'accueil"
@@ -50,7 +50,7 @@ steps:
     body: |
       Le comma reçoit une nouvelle adresse quand il rejoint un autre réseau, ou quand un routeur lui en donne une nouvelle. CommaView le retrouve tout seul quand il le voit sur le réseau ; sinon, enregistrez vous-même son adresse.
 
-      Sur le comma, trouvez son adresse IP dans **Paramètres → Réseau**. Dans CommaView, ouvrez les **Paramètres de l'appareil** depuis l'accueil, touchez **Changer le nom ou l'adresse**, modifiez **Adresse IP**, tapez l'adresse du comma et touchez **Enregistrer**.
+      Ouvrez les **Paramètres de l'appareil** du comma, puis **Nom et adresse**, et modifiez son adresse IP. Sur le point d'accès du comma, c'est **192.168.43.1** (la même pour tous les comma). Sur tout autre réseau, c'est l'adresse que le comma affiche dans **Paramètres › Réseau** : sous le nom du réseau sur le bouton Wi‑Fi d'un comma four, ou sous **Avancé** sur un comma 3X. Touchez **Enregistrer**.
     screen: device-name-address
     pins:
       - target: comma-ip
@@ -58,30 +58,15 @@ steps:
       - target: save
         text: "**Enregistrer**."
   - id: add
-    title: "Toujours introuvable ? L'ajouter à nouveau"
+    title: "Vérifiez la connexion"
     body: |
-      Sur l'accueil, touchez **Ajouter un comma**. **Sur ce réseau** liste les comma qui exécutent CommaView sur le réseau de votre téléphone : touchez le vôtre. S'il n'y est pas, touchez **Saisir l'adresse et le code**, ou **Scanner le code QR** sur un téléphone déjà associé.
-    screen: add-comma
-    pins:
-      - target: found-comma
-        text: "**Sur ce réseau** : un comma trouvé à proximité."
-      - target: enter-address
-        text: "**Saisir l'adresse et le code**."
-      - target: scan-qr
-        text: "**Scanner le code QR**."
-  - id: pair
-    title: "Associer avec son adresse et un nouveau code"
-    body: |
-      Tapez l'IP du comma et un code d'association ou une invitation, puis touchez **Associer le comma**. Les codes expirent vite : un téléphone déjà associé au comma en affiche un nouveau dans **Paramètres de l'appareil**, sous **Associer un autre téléphone ou une tablette**.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "L'IP du comma."
-      - target: pair-code
-        text: "**Code d'association ou invitation**."
-      - target: pair
-        text: "**Associer le comma**."
+      L'accueil affiche votre comma **Connecté**, et **Ouvrir Live View** ouvre l'image.
     note: "Si saisir son adresse fonctionne mais que le comma n'apparaît jamais tout seul, le réseau masque la détection de CommaView. Ce n'est pas grave : c'est l'adresse qui compte."
+  - id: pair
+    title: "Quand faut-il une invitation ?"
+    body: |
+      Si ce téléphone a besoin d’une clé, [affichez l’invitation](/fr/guides/another-phone#step-show-invitation) sur un téléphone appairé et [scannez le code QR](/fr/guides/another-phone#step-add-comma) avec celui-ci. Aucun téléphone appairé ? [Suivez la configuration initiale](/fr/guides/setup#step-choose-comma).
+      [Problèmes d’invitation](/fr/guides/another-phone#fixes)
 check: "L'accueil affiche votre comma **Connecté**, et **Ouvrir Live View** ouvre l'image."
 fixes:
   - q: "« Impossible de joindre ce comma »"
@@ -91,17 +76,13 @@ fixes:
   - q: "« Aucune vidéo de ce comma »"
     a: "Il répond, mais sa vidéo n'est pas revenue. Réessayez, ou revenez en arrière et vérifiez le comma : openpilot est peut-être encore en train de démarrer."
   - q: "« Live View est ouvert sur un autre appareil »"
-    a: "Ce comma ne diffuse que vers un téléphone ou système multimédia à la fois. Revenez à l'accueil dans CommaView sur l'autre appareil, et Live View démarre ici tout seul."
+    a: "[Vérifier Live View](/fr/guides/live-view#fixes)"
   - q: "« Le comma n'a pas répondu à temps. »"
     a: "Une liaison faible ou chargée. Vérifiez que votre téléphone est sur le Wi‑Fi ou le point d'accès du comma, plus près si possible, puis réessayez."
   - q: "« Le comma a refusé la connexion. CommaView est peut-être en train de redémarrer dessus. »"
     a: "Attendez un instant qu'il revienne, puis réessayez."
   - q: "« Les données de la voiture n'arrivent pas »"
-    a: "La vidéo arrive, mais pas la vitesse, les clignotants ni les alertes de la voiture. Redémarrez le comma pour corriger cela."
-  - q: "« Échec de l'association : code d'association expiré. Générez un nouveau code et réessayez. »"
-    a: "Obtenez un nouveau code sur un téléphone déjà associé au comma, dans **Paramètres de l'appareil › Associer un autre téléphone ou une tablette**, et associez de nouveau."
-  - q: "« Échec de l'association : code d'association invalide. Vérifiez le code ou scannez le QR. »"
-    a: "Vérifiez le code tapé (les tirets sont facultatifs), ou scannez plutôt son code QR."
+    a: "[Vérifier Live View](/fr/guides/live-view#fixes)"
   - q: "« Mettre à jour le runtime de ce comma » ou « Mettre à jour CommaView »"
     a: "Cette application et le runtime du comma sont trop éloignés pour communiquer. Mettez à jour celui qui est nommé : le runtime depuis Paramètres de l'appareil ([Mettre à jour le runtime](/fr/guides/update-runtime)), ou l'application."
   - q: "« Impossible de lire vos comma enregistrés »"

@@ -5,21 +5,20 @@ topic: navigation
 order: 1
 kind: walkthrough
 lede: "La **navigation** vous guide vers un lieu dans Live View. Cherchez-le depuis l'accueil avec **Où allez-vous ?**, ou partagez-le depuis Google Maps ou Apple Maps, choisissez un itinéraire et touchez **Démarrer**. Suivez ensuite la prochaine manœuvre, les annonces vocales dans votre langue et les chevrons que CommaView peint dans votre voie, avec la carte à côté de la vidéo ou dans un coin de celle-ci. Les itinéraires viennent de Stadia Maps, ou de Mapbox avec le trafic en direct, avec votre propre clé, chiffrée sur votre téléphone. **Envoyer au comma** transmet le lieu à la navigation de votre fork. Le guidage est uniquement affiché et ne contrôle jamais la voiture."
-appVersion: "0.0.167"
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "Connecté"
     text: "CommaView 0.0.167 ou ultérieur, connecté avec votre compte bêta. La navigation n'est pas proposée hors connexion."
   - title: "Une clé Stadia Maps ou un jeton Mapbox"
-    text: "De votre propre compte Stadia Maps ou Mapbox. Les itinéraires sont demandés sous votre compte et ses conditions. L'offre gratuite de Mapbox couvre environ 100 000 itinéraires par mois."
+    text: "De votre propre compte Stadia Maps ou Mapbox. Les itinéraires sont demandés sous votre compte et ses conditions."
   - title: "Position du véhicule activée"
     text: "Le guidage suit le GPS de votre comma. Activez **Position du véhicule** pour votre comma sur l'accueil."
   - title: "Internet sur votre téléphone"
     text: "Pour les recherches et les itinéraires. Ils passent par les données mobiles quand le Wi‑Fi du comma n'a pas Internet."
 howItWorks:
   - title: "Où allez-vous ?"
-    text: "La recherche standard utilise Photon près de votre comma. Avec **Navigation Mapbox**, les recherches passent par Mapbox Search Box."
+    text: "**Cartes ouvertes** → Photon · Mapbox → Mapbox Search Box"
     edge: "votre clé"
   - title: "Stadia Maps ou Mapbox"
     text: "Calcule les itinéraires, demandés par votre téléphone avec votre clé : ceux de Mapbox avec le trafic en direct. Rien ne passe par CommaView."
@@ -29,7 +28,7 @@ steps:
   - id: open
     title: "Ouvrir Cartes et navigation"
     body: |
-      Touchez **Paramètres**, puis **Cartes et navigation**. Une fois connecté, c'est la ligne où se trouvaient auparavant les Cartes hors ligne.
+      Touchez **Paramètres**, puis **Cartes et navigation**.
     screen: support-settings
     pins:
       - target: maps-row
@@ -37,36 +36,23 @@ steps:
   - id: get-key
     title: "Choisir Stadia Maps ou Mapbox, et obtenir une clé"
     body: |
-      Utilisez votre clé Stadia Maps ou votre jeton Mapbox. Si **Navigation Mapbox** apparaît, commencez ici pour Mapbox. Sinon, choisissez **Mapbox** sous **Itinéraires par**.
+      **Fournisseur de cartes** · Choisissez les cartes ouvertes pour Stadia. Si votre compte et votre appareil prennent en charge Mapbox, ce choix change à la fois la carte, la recherche et les itinéraires.
     tabs:
       - label: "Stadia Maps"
         body: |
           Sous **Votre clé Stadia Maps**, **Clé API** indique **Non ajoutée**. Touchez **Obtenir une clé Stadia Maps** : cela ouvre l'inscription de Stadia dans votre navigateur. Inscrivez-vous, puis copiez votre clé API depuis votre tableau de bord Stadia Maps.
-        screen: settings-maps-navigation
-        pins:
-          - target: own-key-panel
-            text: "**Votre clé Stadia Maps** : « Les itinéraires demandent votre propre clé Stadia Maps… »"
-          - target: get-key
-            text: "**Obtenir une clé Stadia Maps** ouvre l'inscription de Stadia."
-          - target: add-key
-            text: "**Ajouter**, une fois votre clé copiée."
-        note: "Le site de Stadia n'est pas illustré : c'est le leur. Son tableau de bord affiche l'usage, le forfait et les limites de votre clé."
       - label: "Mapbox"
         body: |
           Copiez un jeton public depuis account.mapbox.com. Un **Jeton public (pk.)** sert aux itinéraires ici, et à la navigation d'openpilot et de carrot sur votre comma. Seule la navigation de StarPilot sur votre comma nécessite le jeton secret facultatif (sk.). Ses droits doivent inclure Directions.
-        screen: settings-maps-navigation-mapbox
-        pins:
-          - target: get-token
-            text: "**Obtenir un jeton Mapbox**"
         note: "**Votre compte Mapbox** ouvre account.mapbox.com, pour les jetons, l'usage et la facturation."
   - id: add-key
     title: "La coller, puis Vérifier et enregistrer"
     body: |
-      De retour dans CommaView, touchez **Ajouter**. Touchez **Coller** pour mettre votre clé dans le champ, puis **Vérifier et enregistrer**. Pour vérifier la clé, CommaView demande un court itinéraire entre deux points fixes, rien qui vous concerne. Une fois acceptée, elle s'affiche masquée, par exemple **•••• e1f0**.
+      **Coller** → **Vérifier et enregistrer** → •••• e1f0
     tabs:
       - label: "Stadia Maps"
         body: |
-          **Vérification auprès de Stadia Maps…**, puis **Clé API** affiche votre clé masquée.
+          **Votre clé Stadia Maps** → **Ajouter**. **Vérification auprès de Stadia Maps…**, puis **Clé API** affiche votre clé masquée. **Itinéraires selon le trafic** · Cette option consomme des crédits supplémentaires à chaque calcul ou recalcul. Vérifiez votre forfait.
         screen: stadia-key-dialog
         clip: stadia-key
         pins:
@@ -78,24 +64,14 @@ steps:
             text: "**Vérifier et enregistrer**."
       - label: "Mapbox"
         body: |
-          Touchez **Ajouter** à côté de **Navigation Mapbox** ou de **Jetons Mapbox** / **Jeton public (pk.)**. Touchez **Coller** pour le jeton public, puis **Vérifier et enregistrer**. Une fois l’option activée, Mapbox reçoit vos recherches, votre position approximative, vos itinéraires et vos demandes de cartes via votre compte. Si le commutateur apparaît et que vous êtes d’accord, activez **Navigation Mapbox** après l’enregistrement.
-        screen: mapbox-token-dialog
-        pins:
-          - target: token-field
-            text: "**Jeton public (pk.)**"
-          - target: paste
-            text: "**Coller**"
-          - target: check-and-save
-            text: "**Vérifier et enregistrer**"
-    note: "Vos clés ne sont jamais dans un paquet d'assistance ni dans un rapport de plantage, et ne vont jamais à CommaView."
+          **Jeton public (pk.)** · Confirmez uniquement si vous acceptez de transmettre vos recherches, position approximative, itinéraires et demandes de cartes à Mapbox. **Utiliser Mapbox**. **Mise à jour automatique du trafic** · Vérifier le trafic et chercher des itinéraires plus rapides toutes les 5 minutes pendant le guidage. Chaque vérification envoie une requête à Mapbox Directions.
   - id: where-to
     title: "Toucher Où allez-vous ? sur l'accueil"
     body: |
       Garé, touchez **Où allez-vous ?** sur l'accueil, sous la carte de votre comma. Tapez un lieu ou une adresse, ou touchez le micro pour le dire, dans la langue de l'app : « emmène-moi au travail » fonctionne, tout comme « take me to work ». Une fois enregistrés, **Domicile** et **Travail** sont à un toucher sur la carte.
 
-      Vous l'avez déjà trouvé dans Google Maps ou Apple Maps ? Partagez-le et choisissez **Naviguer avec CommaView** (**CommaView** sur iPhone et iPad) : son aperçu d'itinéraire s'ouvre sur l'accueil.
+      Dans Google Maps ou Apple Maps, partagez un lieu et choisissez **Naviguer avec CommaView** (**CommaView** sur iPhone et iPad). Son aperçu d'itinéraire s'ouvre sur l'accueil, sur la carte de votre comma ; une adresse sans position ouvre la recherche avec l'adresse déjà saisie. Les liens courts (maps.app.goo.gl) sont d'abord suivis jusqu'au lieu.
     screen: home-where-to
-    clip: navigation-search
     pins:
       - target: search
         text: "**Où allez-vous ?** ouvre la recherche."
@@ -108,80 +84,36 @@ steps:
     body: |
       Les résultats sont près de votre comma, chacun avec son adresse et sa distance, puis viennent vos lieux enregistrés et récents. Touchez celui que vous voulez.
 
-      Activez **Navigation Mapbox** pour voir les résultats sur la carte et les filtrer avec **Ouvert maintenant**. Seuls vos termes de recherche sont enregistrés. Choisissez un résultat à chaque fois. Ces résultats ne peuvent pas être envoyés au comma.
-    screen: navigation-search
-    pins:
-      - target: search-field
-        text: "**Rechercher un lieu ou une adresse**."
-      - target: first-result
-        text: "Un résultat, avec son adresse et sa distance par rapport à votre comma."
+      Vérifiez que le repère correspond à l’adresse. Agrandissez la carte si besoin, comparez les durées et choisissez un itinéraire. **Agrandir la carte**
     note: "La saisie est désactivée quand la voiture roule : « La saisie est désactivée quand la voiture roule. Utilisez la voix ou un lieu enregistré. »"
   - id: start
     title: "Choisir un itinéraire et toucher Démarrer"
     body: |
-      L'aperçu de l'itinéraire affiche l'itinéraire sur une carte, la durée, la distance et l'heure d'arrivée. Chaque itinéraire a une puce : **Le plus rapide**, **Itinéraire 2**, etc. Touchez **Démarrer** : le guidage commence et Live View s'ouvre.
+      **Démarrer** → Live View. **Enregistrer les cartes de ce trajet** · Gérez ces sections dans Cartes hors ligne.
 
       Pour la recherche standard, **Enregistrer comme domicile** et **Enregistrer comme travail** gardent le lieu à un toucher sur l'accueil. Pour les résultats Mapbox, ces boutons enregistrent uniquement les termes de recherche. Sélectionnez à nouveau un résultat la prochaine fois.
-    screen: navigation-route-preview
-    pins:
-      - target: routes
-        text: "Les itinéraires : **Le plus rapide**, **Itinéraire 2**…"
-      - target: start
-        text: "**Démarrer**."
-      - target: save-home
-        text: "**Enregistrer comme domicile**, et **Enregistrer comme travail** à côté."
   - id: follow
     title: "Le suivre dans Live View"
     body: |
-      La flèche, la distance et la rue de la prochaine manœuvre figurent en haut de la carte. En bas, l’heure d’arrivée, le temps et la distance restants côtoient les boutons ronds du haut-parleur et de **Terminer le trajet**. Dans un petit panneau, la manœuvre tient sur une ligne et la distance restante disparaît. Une annonce vocale arrive environ 20 secondes avant chaque manœuvre, une autre juste avant, et une à l'arrivée, dans la langue de l'app et vos unités de distance.
+      Au départ, Live View affiche le prochain virage. Le réglage du haut-parleur reste valable pour les prochains trajets. En cas d’arrêt involontaire, vous avez huit secondes pour reprendre. **Trajet terminé** → **Reprendre**
 
       Touchez la carte standard pour voir tout l’itinéraire en bleu. Un repère indique la destination si elle est visible. Touchez **Recentrer** ou attendez dix secondes pour suivre à nouveau la voiture au contour bleu.
 
-      Sur Mapbox, les tronçons orange signalent des ralentissements. Touchez le retard pour consulter le détail du trafic et la dernière estimation. L’absence de données ne garantit pas une circulation fluide.
+      Mapbox · **Autres itinéraires** → **Choisir cet itinéraire** / **Garder**. **Ajouter un arrêt** → **Gérer l’arrêt** → **Remplacer l’arrêt** / **Retirer l’arrêt**. Sur Mapbox, les tronçons orange signalent des ralentissements. Touchez le retard pour consulter le détail du trafic et la dernière estimation. L’absence de données ne garantit pas une circulation fluide.
 
       À l’approche de la destination, touchez **Stationnement** ou **Recharge** pour afficher des lieux numérotés sur la carte. Chaque recherche peut utiliser jusqu’à sept requêtes sur votre compte Mapbox. Comparez le temps de trajet en voiture jusqu’à chaque lieu et la distance à pied jusqu’à la destination initiale. La distance à vol d’oiseau est indiquée séparément. Vérifiez la disponibilité et la compatibilité de la prise.
 
       Choisissez un lieu et confirmez **Itinéraire vers …** pour modifier la destination dans l’app. **Après le stationnement** affiche la destination initiale. Touchez **Annuler** pendant le guidage pour la rétablir. L’app ne mémorise pas le lieu temporaire et ne l’envoie pas à votre comma.
-
-      Sur l'écran de conduite de CommaView, l'itinéraire est dessiné sur la route elle-même : des chevrons peints dans votre voie et en travers de la sortie de la manœuvre, avec la carte fondue dans le coin de la vidéo.
-
-      Ratez une sortie et un nouvel itinéraire arrive en quelques secondes. Le trajet se termine tout seul une fois arrivé et la voiture éteinte.
     tabs:
       - label: "Écran CommaView"
         body: |
           Avec **Écran de conduite** réglé sur celui de CommaView, les chevrons montrent le chemin dans votre voie et en travers de la sortie, et avec **Carte de Live View** réglée sur **Dans le coin**, la carte se place dans le coin de la vidéo, pour que la route garde toute la largeur.
-        screen: car-live-view-navigation-corner
-        pins:
-          - target: chevrons
-            text: "Des chevrons dans votre voie, et en travers de la sortie de la manœuvre."
-          - target: map-corner
-            text: "La carte, fondue dans le coin de la vidéo."
-          - target: turn-card
-            text: "La carte de direction."
       - label: "Téléphone"
         body: |
           En mode portrait, la carte se trouve sous la vidéo et la prochaine manœuvre se superpose à la carte.
-        screen: phone-live-view-navigation
-        pins:
-          - target: turn-card
-            text: "La prochaine manœuvre."
-          - target: end
-            text: "**Terminer le trajet**"
-          - target: mute
-            text: "**Couper la voix du guidage**."
-          - target: map-button
-            text: "**Carte** masque la carte pour le trajet, et la fait revenir."
       - label: "Écran de voiture"
         body: |
-          Si la place le permet, l’écran de la voiture affiche la carte dans un panneau à côté de la vidéo, avec la prochaine manœuvre en surimpression. Sinon, l'écran CommaView fond la carte dans le coin de la vidéo. Faites glisser le séparateur pour changer la largeur du panneau.
-        screen: car-live-view-navigation
-        pins:
-          - target: turn-card
-            text: "La prochaine manœuvre."
-          - target: divider
-            text: "Le séparateur, pour changer la largeur de la carte."
-          - target: map-button
-            text: "**Carte**."
+          Faites glisser la séparation pour redimensionner la carte. Dans le coin, le guidage peut remplacer la caméra du conducteur. Réactivez-la lors du partage.
     warn: "Préparez le trajet garé. Ne manipulez pas CommaView en conduisant : la prochaine manœuvre et la voix sont là pour que vous n'ayez pas à le faire, et les alertes d'openpilot et de votre voiture passent en premier."
   - id: send
     title: "Envoyer le lieu à votre comma, si votre fork en accepte un"
@@ -196,10 +128,10 @@ steps:
       - target: send
         text: "**Envoyer**."
     note: "**Envoyer chaque trajet à ce comma**, sous Envoyer au comma, envoie les destinations compatibles quand vous touchez Démarrer. Il se met en pause tout seul si les réglages de conduite du fork changent, jusqu'à ce que vous donniez à nouveau votre accord."
-check: "Dans **Cartes et navigation**, votre clé s'affiche masquée, et l'aperçu de l'itinéraire indique **Itinéraires par Stadia Maps** ou **Itinéraires par Mapbox**, puis **Le guidage est uniquement affiché et ne contrôle jamais la voiture.**"
+check: "**Démarrer** → Live View · Couper la voix du guidage / Réactiver la voix du guidage"
 fixes:
-  - q: "« Ajoutez votre propre clé Stadia Maps ou Mapbox pour obtenir des itinéraires : Paramètres › Cartes et navigation. »"
-    a: "Aucune clé n'est encore gardée. Touchez **Ajouter votre clé** dans l'aperçu de l'itinéraire, ou suivez [les étapes 2 et 3](#step-get-key). Où allez-vous ?, la recherche et les lieux fonctionnent sans clé."
+  - q: "Ajoutez votre clé Stadia Maps pour rechercher des destinations avec les cartes ouvertes."
+    a: "[Choisir Stadia Maps ou Mapbox, et obtenir une clé](#step-get-key). Mapbox · Ajoutez votre jeton public Mapbox (pk.) pour rechercher des destinations."
   - q: "« Stadia Maps n'a pas accepté cette clé (401). Vérifiez qu'elle est copiée en entier depuis votre tableau de bord. »"
     a: "Copiez à nouveau la clé en entier depuis votre tableau de bord Stadia Maps, et collez-la encore une fois."
   - q: "« Ce n'est pas une clé Stadia Maps. »"
@@ -231,7 +163,7 @@ fixes:
   - q: "**Envoyer au comma** n'est pas là"
     a: "Il n'apparaît que dans l'aperçu de l'itinéraire, et seulement pour un fork dont la navigation accepte une destination : StarPilot, carrotpilot, ou la navigation (alpha) d'openpilot ou de sunnypilot. Les résultats temporaires de Mapbox ne peuvent pas être envoyés, même automatiquement."
   - q: "« Impossible de joindre votre comma pour lui envoyer ce trajet. »"
-    a: "Connectez ce téléphone au même réseau que votre comma, puis touchez **Réessayer**."
+    a: "Connectez ce téléphone au même réseau que votre comma, puis touchez **Réessayer**. [Mettre le téléphone et le comma sur un même réseau](/fr/guides/connect-in-the-car#step-network)"
   - q: "« La navigation (alpha) d'openpilot est désactivée sur votre comma. »"
     a: "Touchez **Activer la navigation (alpha)**, garé. Sur les versions publiées qui la désactivent à chaque démarrage, elle ne peut pas encore rester activée."
 related: [live-view, car-screens, overlays]
@@ -241,28 +173,29 @@ related: [live-view, car-screens, overlays]
 
 **Paramètres › Cartes et navigation › Carte de Live View** choisit où elle s'affiche :
 
-- **Disposition** : **Automatique** (à côté de la vidéo quand il y a la place, sinon dans le coin), **À côté de la vidéo**, ou **Dans le coin**. Les écrans comma 3X, comma four, StarPilot et Surround affichent toujours la carte à côté de la vidéo.
-- **Largeur à côté de la vidéo** se règle en faisant glisser le séparateur dans Live View. **Réinitialiser** la remet par défaut.
-- **Dans le coin**, sur l'écran de conduite de CommaView, fond la carte dans le coin de la vidéo, à côté des chevrons dans votre voie.
+- **Automatique** · **À côté de la vidéo** · **Sous la vidéo** · **Dans le coin**. À côté de la vidéo si la hauteur est insuffisante. **Réinitialiser les dimensions de la carte**
+- [CommaView](/fr/guides/overlays#step-display) · Seul l’écran CommaView peut afficher la carte dans le coin. Sous **Disposition**, choisissez **Taille de la carte en coin**. Avec **Adaptative**, la carte s’agrandit à l’approche d’un virage. **Compacte** / **Adaptative** / **Agrandie**
+- Touchez ⓘ sur la carte en coin pour voir les sources. Si le bouton manque de place, ouvrez **Détails** → **Crédits de la carte**.
 - **Thème de carte** : **Comme l'app** (par défaut : clair quand CommaView est clair, sombre quand il est sombre), **Auto** (clair du lever au coucher du soleil là où est votre comma), **Comme le téléphone**, **Clair** ou **Sombre**. Il s'applique à toutes les cartes : celle de Live View, la carte de position de l'accueil, **Position du véhicule** et l'aperçu de l'itinéraire.
 
 ## Guidage vocal et vos lieux
 
-- **Guidage vocal** active et désactive les annonces. Le haut-parleur à côté de la carte, **Couper la voix du guidage**, est le même réglage.
 - **Dans votre langue** : la prochaine manœuvre et la voix suivent la langue de l'app, en allemand, espagnol, français, japonais, coréen, portugais, turc, ukrainien ou chinois simplifié. Les services d'itinéraires n'ont pas encore le thaï ni le chinois traditionnel : le guidage y reste donc en anglais. Un téléphone sans voix de synthèse vocale pour la langue parle avec sa voix anglaise ; la page explique comment en ajouter une.
 - **Vos lieux** : **Domicile** et **Travail**, et **Lieux récents**, gardés sur ce téléphone. **Effacer** retire les lieux récents.
 
-## Un lieu depuis une autre application
+## Téléchargements
 
-Dans Google Maps ou Apple Maps, partagez un lieu et choisissez **Naviguer avec CommaView** (**CommaView** sur iPhone et iPad). Son aperçu d'itinéraire s'ouvre sur l'accueil, sur la carte de votre comma ; une adresse sans position ouvre la recherche avec l'adresse déjà saisie. Les liens courts (maps.app.goo.gl) sont d'abord suivis jusqu'au lieu.
+**Cartes hors ligne** → **Ajouter une carte**. Les téléchargements sont conservés si vous changez de fournisseur. Live View utilise les cartes du fournisseur choisi. La recherche et les nouveaux itinéraires nécessitent Internet. Les cartes ouvertes enregistrées restent visibles sans clé. Le recalcul nécessite Internet. Rouvrez l’application pour reprendre les téléchargements en arrière-plan. Le plafond mobile est réinitialisé le premier du mois.
 
-## Mapbox
-
-**Navigation Mapbox** calcule les itinéraires avec le trafic en direct sur votre propre compte Mapbox. Vos jetons restent chiffrés sur votre téléphone et ne vont qu'à Mapbox et à la navigation de votre propre comma, jamais à CommaView. Leur usage est décompté sur votre compte Mapbox, selon les conditions de Mapbox. **Effacer** supprime les deux jetons du téléphone. Un jeton envoyé à votre comma y reste jusqu'à ce que vous l'effaciez du comma.
+- **Cartes ouvertes** · **Région entière** / **Choisir sur la carte** → **Vue d’ensemble** / **Détail des rues**. Routes locales et libellés selon disponibilité. Le téléchargement des grandes régions peut prendre des heures. Espace insuffisant. Sélectionnez une zone plus petite ou libérez de l’espace.
+- Mapbox · Faites glisser la carte et ajustez le zoom pour cadrer la zone à enregistrer. Les téléchargements Mapbox utilisent votre jeton public et sont décomptés du quota hors ligne de votre compte. Les ressources partagées peuvent modifier la taille. **Limite Mapbox atteinte** → **Choisir une zone plus petite**
+- **Cartes hors ligne** → **Pause** / **Reprendre** / **Mettre à jour la carte** / **Supprimer la carte**. **Limitations de vitesse hors ligne** · Ajoutez un pays ou un État américain. Les cartes téléchargées fournissent automatiquement les limitations de vitesse quand la position de votre comma est activée.
+- **Cartes automatiques** → **Près de votre véhicule** / **Le long du trajet en cours**. Pendant cette session, la vue en direct utilise la position du véhicule pour télécharger jusqu’à six zones. Seules les cartes automatiques sont remplacées.
+- **Préférences de téléchargement** → **Wi-Fi uniquement** / **Wi-Fi ou données mobiles**. **Cartes automatiques · Plafond mensuel de données mobiles** · Estimation pour les deux fournisseurs. Les transferts en cours et le trafic réseau peuvent augmenter la consommation. Plafond atteint · Wi-Fi uniquement.
 
 ## Confidentialité
 
-Votre clé Stadia Maps et vos jetons Mapbox sont gardés sur ce téléphone, chiffrés, et ne sont jamais journalisés ni mis dans un paquet d'assistance. Les itinéraires vont de votre téléphone à Stadia Maps ou à Mapbox avec eux ; rien ne va au service de compte de CommaView. La recherche standard utilise Photon près de votre comma. Avec **Navigation Mapbox**, les recherches passent par Mapbox Search Box. Mapbox reçoit les termes de recherche et la position à proximité pour Search Box, ainsi que les demandes de cartes. Pour **Stationnement** et **Recharge**, Mapbox reçoit la catégorie et les coordonnées de la destination initiale. Le trajet en voiture utilise la position actuelle et le lieu proposé, le trajet à pied utilise ce lieu et la destination initiale. Effacer votre clé, ou vous déconnecter, la retire du téléphone.
+Votre clé Stadia Maps et vos jetons Mapbox sont gardés sur ce téléphone, chiffrés, et ne sont jamais journalisés ni mis dans un paquet d'assistance. Les itinéraires vont de votre téléphone à Stadia Maps ou à Mapbox avec eux ; rien ne va au service de compte de CommaView. La recherche standard utilise Photon près de votre comma. Avec **Mapbox**, les recherches passent par Mapbox Search Box. Mapbox reçoit les termes de recherche et la position à proximité pour Search Box, ainsi que les demandes de cartes. Pour **Stationnement** et **Recharge**, Mapbox reçoit la catégorie et les coordonnées de la destination initiale. Le trajet en voiture utilise la position actuelle et le lieu proposé, le trajet à pied utilise ce lieu et la destination initiale. Effacer votre clé, ou vous déconnecter, la retire du téléphone. Supprimez séparément sur le comma tout jeton que vous lui avez envoyé.
 
 ## Sécurité
 

@@ -1,30 +1,23 @@
 ---
 title: "Partager et exporter des enregistrements"
-description: "Partagez une relecture ou une copie en direct depuis Enregistrements, ouvrez-la dans une autre application, ou exportez un trajet complet de votre comma en un seul MP4 sur votre téléphone."
+description: "Partagez une vidéo enregistrée, ouvrez-la dans une autre application ou exportez la vidéo de la route de votre comma sans HUD."
 topic: recordings
 order: 3
 kind: walkthrough
-lede: "Chaque enregistrement sur votre téléphone est un MP4 que vous pouvez partager, enregistrer dans vos fichiers ou ouvrir dans une autre application, depuis son menu **Actions de l'enregistrement** › **Garder ou partager…** dans Enregistrements. **Exporter le trajet complet…** copie aussi la vidéo route d'un trajet complet de votre comma vers votre téléphone, telle que le comma l'a enregistrée."
+lede: "Partagez une vidéo enregistrée, ouvrez-la dans une autre application ou exportez la vidéo de la route de votre comma sans HUD."
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Un enregistrement sur votre téléphone"
-    text: "Une relecture ou une copie en direct dans Enregistrements. Pas encore ? [Enregistrer un trajet](/fr/guides/record) ou [enregistrer une copie en direct](/fr/guides/live-copy)."
+    text: "[Créer un extrait dans Trajets](/fr/guides/record) · [enregistrer une copie en direct](/fr/guides/live-copy)"
   - title: "Pour un trajet complet"
     text: "Le comma qui l'a enregistré, associé à ce téléphone, garé et à portée, et un runtime qui liste ses trajets."
 steps:
   - id: open
     title: "Ouvrir l'enregistrement"
     body: |
-      Ouvrez **Enregistrements** depuis la barre du bas (le rail sur un plus grand écran) et touchez le trajet. Il s'ouvre dans le lecteur, avec ses informations.
-    screen: phone-recordings
-    pins:
-      - text: "Une relecture. Touchez n'importe quel trajet pour l'ouvrir."
-      - target: live-copy-row
-        text: "Une copie en direct, marquée **Copie en direct**."
-      - target: filter
-        text: "**Filtrer** : **Prêts** n'affiche que les trajets qui ont une vidéo à partager."
-    note: "Si la création d’une relecture se met en pause en arrière-plan sur iPhone ou iPad, rouvrez CommaView et touchez **Reprendre** sur sa ligne dans la file d’attente. Le rendu reprend depuis le début avec la vidéo déjà téléchargée."
+      Ouvrez **Trajets** › **Extraits** et touchez une relecture ou un trajet complet. Pour une copie en direct, touchez la vidéo dans **Enregistrements**.
+    note: "[Avec le HUD](/fr/guides/record#step-make-replay)"
   - id: actions
     title: "Ouvrir Actions de l'enregistrement"
     body: |
@@ -37,23 +30,23 @@ steps:
   - id: save-or-share
     title: "Garder ou partager…"
     body: |
-      Touchez **Garder ou partager…**.
+      Touchez **Garder ou partager…**. Partagez la vidéo enregistrée et arrêtez-vous là, ou passez à l’étape 5 pour obtenir la vidéo originale sans HUD.
     screen: recordings-watch-menu
     pins:
       - target: save-or-share
         text: "**Garder ou partager…**"
       - target: send
-        text: "**Envoyer à…** › **CommaView** · [Envoyer un paquet d'assistance](/fr/guides/support-bundle)"
+        text: "**Envoyer à…** › **CommaView** · [Envoyer un paquet d'assistance](/fr/guides/support-bundle#step-open-send)"
   - id: share
     title: "Le partager, ou l'ouvrir dans une autre application"
     body: |
-      **Partager** confie la vidéo au menu de partage de votre téléphone, où vous pouvez l'envoyer ou l'enregistrer dans vos fichiers. **Ouvrir dans une autre application** la lit dans un autre lecteur vidéo ; sur iPhone et iPad, il ouvre aussi le menu de partage, avec les applications qui peuvent ouvrir la vidéo.
+      **Partager la relecture** confie la vidéo au menu de partage de votre téléphone, où vous pouvez l'envoyer ou l'enregistrer dans vos fichiers. **Ouvrir dans une autre application** la lit dans un autre lecteur vidéo ; sur iPhone et iPad, il ouvre aussi le menu de partage, avec les applications qui peuvent ouvrir la vidéo.
 
       **Détails** › **Fichiers**, quand un trajet en a plusieurs, liste chaque fichier à partager séparément, comme chaque partie d'un long trajet complet.
     screen: recordings-save-or-share
     pins:
       - target: share
-        text: "**Partager** : le menu de partage de votre téléphone."
+        text: "**Partager la relecture** : le menu de partage de votre téléphone."
       - target: open-in
         text: "**Ouvrir dans une autre application**."
     note: "Le menu de partage n'est pas illustré : il vient d'Android ou d'iOS, et diffère d'un téléphone à l'autre."
@@ -61,7 +54,7 @@ steps:
   - id: export
     title: "Exporter un trajet complet"
     body: |
-      Pour un trajet enregistré par votre comma, **Actions de l'enregistrement** › **Garder ou partager…** propose **Exporter le trajet complet…**. Cela copie la caméra route du comma pour tout le trajet dans un seul MP4 sur votre téléphone, exactement tel que le comma l'a enregistré. Il n'a pas de HUD : **Créer la relecture** dessine l'écran de conduite sur les parties enregistrées.
+      Pour un trajet enregistré par votre comma, **Actions de l'enregistrement** › **Garder ou partager…** propose **Exporter le trajet complet…**. Cela copie la caméra route du comma pour tout le trajet dans des fichiers MP4 sur votre téléphone, exactement tel que le comma l'a enregistré. Il n'a pas de HUD : [Avec le HUD](/fr/guides/record#step-make-replay) dessine l'écran de conduite sur les parties enregistrées.
     screen: recordings-save-or-share
     pins:
       - target: export-drive
@@ -69,7 +62,7 @@ steps:
   - id: export-sheet
     title: "Vérifier la taille, puis toucher Exporter"
     body: |
-      La fenêtre indique quelle part du trajet le comma possède, par exemple **23 min · environ 1,7 GB**, et l'espace libre sur votre téléphone. Touchez **Exporter** : « Export du trajet complet. Il sera sauvegardé dans Enregistrements une fois le comma garé. »
+      La fenêtre indique quelle part du trajet le comma possède, par exemple **23 min · environ 1,7 GB**, et l'espace libre sur votre téléphone. Touchez **Exporter**.
 
       Rien n'est téléchargé avant que vous touchiez Exporter. À partir de là, le comma garde le trajet pendant la copie ; avant, il peut encore le supprimer pour faire de la place, les plus anciens trajets d'abord.
     screen: recordings-export
@@ -79,12 +72,9 @@ steps:
       - target: cancel
         text: "**Annuler** le laisse."
   - id: whole-drive
-    title: "Trouver le trajet complet dans Enregistrements"
+    title: "Trouver le trajet complet dans Extraits"
     body: |
       L'export a sa propre ligne, **Trajet complet**, à côté de l'enregistrement depuis lequel vous l'avez demandé. Pendant qu'il attend, il dit pourquoi, par exemple **En attente de votre arrêt**, puis **Sauvegarde depuis le comma** avec sa progression. Une fois sauvegardé, il se lit et se partage comme n'importe quel enregistrement.
-    screen: phone-recordings
-    pins:
-      - text: "La ligne **Trajet complet**, intitulée selon l'heure de début du trajet."
     note: "Un trajet de plus de 45 minutes environ de vidéo route est sauvegardé en parties de 3,5 GB : **Fichiers** les liste."
 check: "Le menu de partage de votre téléphone s'ouvre avec la vidéo. Pour un trajet complet, sa ligne se lit, et l'information **Sauvegarde** du lecteur indique **Le trajet complet · sur ce téléphone**."
 fixes:
@@ -101,7 +91,7 @@ fixes:
   - q: "Le trajet complet indique « En attente de votre arrêt », « En attente du comma » ou « En attente pendant que Live View est ouvert »"
     a: "Il n'est copié que pendant que le comma est garé, à portée de votre téléphone, et n'affiche pas Live View. Il reprend tout seul dès que c'est possible."
   - q: "« Aucun lecteur vidéo trouvé »"
-    a: "Il n'y a pas d'autre application vidéo sur cet appareil pour **Ouvrir dans une autre application**. Lisez-la dans Enregistrements, ou utilisez **Partager** pour l'enregistrer dans vos fichiers."
+    a: "Il n'y a pas d'autre application vidéo sur cet appareil pour **Ouvrir dans une autre application**. Lisez-la dans Extraits, ou utilisez **Partager** pour l'enregistrer dans vos fichiers."
   - q: "« Cette relecture ne peut pas être lue ici. Essayez une autre application. »"
     a: "Utilisez **Ouvrir dans une autre application**, ou partagez-la vers une application qui la lit."
 related: [record, live-copy, support-bundle]
@@ -113,8 +103,8 @@ Appuyez longuement sur un trajet pour le sélectionner, puis touchez-en d'autres
 
 ## Récupérer les nouveaux trajets automatiquement
 
-**Paramètres › Enregistrement › Récupérer les nouveaux trajets** rapatrie la caméra route de chaque nouveau trajet sans rien toucher : environ toutes les demi-heures, tant que votre téléphone et votre comma sont sur un Wi‑Fi que vous choisissez sous **Réseaux Wi-Fi** et que la voiture est garée. Chaque trajet récupéré est une ligne **Depuis le comma** dans Enregistrements, sans HUD, comme un trajet complet. **Espace pour les trajets récupérés** plafonne la place qu'ils prennent : 10, 20 ou 50 GB, ou **Aucune limite**. Ils ne sont jamais supprimés pour faire de la place.
+**Paramètres › Trajets › Récupérer les nouveaux trajets** rapatrie la caméra route de chaque nouveau trajet sans rien toucher : sur Android, environ toutes les demi-heures, tant que votre téléphone et votre comma sont sur un Wi‑Fi que vous choisissez sous **Réseaux Wi-Fi** et que la voiture est garée. Chaque trajet récupéré est une ligne **Depuis le comma** dans Extraits, sans HUD, comme un trajet complet. **Espace pour les trajets récupérés** plafonne la place qu'ils prennent : 10, 20 ou 50 GB, ou **Aucune limite**. Ils ne sont jamais supprimés pour faire de la place. Sur iOS, CommaView recherche les trajets quand l’application est ouverte et parfois en arrière-plan.
 
 ## Où ils vont
 
-Les fichiers partagés ne vont que là où vous les envoyez. Les enregistrements restent sur votre téléphone. Sur Android, sa sauvegarde et le transfert vers un nouveau téléphone les laissent de côté. Sur iPhone et iPad, ils font partie de votre sauvegarde iCloud ou sur ordinateur tant que vous ne la désactivez pas pour CommaView, ils apparaissent dans l'app Fichiers, et chaque relecture que vous créez est aussi enregistrée dans Photos si vous l'autorisez.
+Les fichiers partagés ne vont que là où vous les envoyez.

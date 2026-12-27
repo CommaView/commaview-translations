@@ -1,30 +1,23 @@
 ---
 title: "Kayıtları paylaşın ve dışa aktarın"
-description: "Kayıtlar'dan bir tekrar oynatmayı veya canlı kopyayı paylaşın, başka bir uygulamada açın ya da comma'nızdaki tüm bir sürüşü telefonunuza tek bir MP4 olarak dışa aktarın."
+description: "Kayıtlı videoyu paylaşın, başka bir uygulamada açın veya comma’nın yol videosunu HUD olmadan dışa aktarın."
 topic: recordings
 order: 3
 kind: walkthrough
-lede: "Telefonunuzdaki her kayıt, Kayıtlar'daki **Kayıt işlemleri** › **Kaydet veya paylaş…** menüsünden paylaşabileceğiniz, dosyalarınıza kaydedebileceğiniz veya başka bir uygulamada açabileceğiniz bir MP4'tür. **Tüm sürüşü dışa aktar…** de tüm bir sürüşün yol videosunu comma'nın kaydettiği gibi comma'nızdan telefonunuza kopyalar."
+lede: "Kayıtlı videoyu paylaşın, başka bir uygulamada açın veya comma’nın yol videosunu HUD olmadan dışa aktarın."
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Telefonunuzda bir kayıt"
-    text: "Kayıtlar'da bir tekrar oynatma veya canlı kopya. Henüz yok mu? [Bir sürüşü kaydedin](/tr/guides/record) veya [canlı kopya kaydedin](/tr/guides/live-copy)."
+    text: "[Sürüşler bölümünde klip oluşturun](/tr/guides/record) · [canlı kopya kaydedin](/tr/guides/live-copy)"
   - title: "Tüm bir sürüş için"
     text: "Onu kaydeden comma; bu telefonla eşleştirilmiş, park hâlinde ve erişilebilir, sürüşlerini listeleyen bir çalışma ortamıyla."
 steps:
   - id: open
     title: "Kaydı açın"
     body: |
-      Alttaki çubuktan (daha büyük bir ekranda şeritten) **Kayıtlar**'ı açın ve sürüşe dokunun. Oynatıcısı ve bilgileriyle izleme ekranında açılır.
-    screen: phone-recordings
-    pins:
-      - text: "Bir tekrar oynatma. Açmak için herhangi bir sürüşe dokunun."
-      - target: live-copy-row
-        text: "**Canlı kopya** olarak işaretli bir canlı kopya."
-      - target: filter
-        text: "**Filtre**: **Hazır** yalnızca paylaşılacak videosu olan sürüşleri gösterir."
-    note: "iPhone veya iPad’de arka planda tekrar oynatma oluşturma duraklarsa CommaView’u yeniden açın ve kuyrukta ilgili satırdaki **Sürdür** düğmesine dokunun. Görüntü işleme, indirilen video kullanılarak baştan başlar."
+      **Sürüşler** › **Klipler** bölümünde tekrar oynatmaya veya tüm sürüşe dokunun. Canlı kopya için **Kayıtlar** bölümündeki videoya dokunun.
+    note: "[HUD ile](/tr/guides/record#step-make-replay)"
   - id: actions
     title: "Kayıt işlemleri'ni açın"
     body: |
@@ -37,23 +30,23 @@ steps:
   - id: save-or-share
     title: "Kaydet veya paylaş…"
     body: |
-      **Kaydet veya paylaş…** seçeneğine dokunun.
+      **Kaydet veya paylaş…** seçeneğine dokunun. Kayıtlı videoyu paylaştığınızda işlem tamamlanır. HUD içermeyen orijinal yol videosu için doğrudan 5. adıma geçin.
     screen: recordings-watch-menu
     pins:
       - target: save-or-share
         text: "**Kaydet veya paylaş…**"
       - target: send
-        text: "**Gönder…** › **CommaView** · [Destek paketi gönderin](/tr/guides/support-bundle)"
+        text: "**Gönder…** › **CommaView** · [Destek paketi gönderin](/tr/guides/support-bundle#step-open-send)"
   - id: share
     title: "Paylaşın veya başka bir uygulamada açın"
     body: |
-      **Paylaş**, videoyu telefonunuzun paylaşım sayfasına verir; oradan gönderebilir veya dosyalarınıza kaydedebilirsiniz. **Başka bir uygulamada aç** başka bir video oynatıcıda oynatır; iPhone ve iPad'de o da paylaşım sayfasını, videoyu açabilen uygulamalarla açar.
+      **Tekrar oynatmayı paylaş**, videoyu telefonunuzun paylaşım sayfasına verir; oradan gönderebilir veya dosyalarınıza kaydedebilirsiniz. **Başka bir uygulamada aç** başka bir video oynatıcıda oynatır; iPhone ve iPad'de o da paylaşım sayfasını, videoyu açabilen uygulamalarla açar.
 
       **Ayrıntılar** › **Dosyalar**, bir sürüşün birkaç dosyası olduğunda her birini ayrı paylaşmak için listeler; örneğin uzun bir tüm sürüşün her parçası.
     screen: recordings-save-or-share
     pins:
       - target: share
-        text: "**Paylaş**: telefonunuzun paylaşım sayfası."
+        text: "**Tekrar oynatmayı paylaş**: telefonunuzun paylaşım sayfası."
       - target: open-in
         text: "**Başka bir uygulamada aç**."
     note: "Paylaşım sayfası gösterilmiyor: Android'e veya iOS'e aittir ve her telefonda farklı görünür."
@@ -61,7 +54,7 @@ steps:
   - id: export
     title: "Tüm bir sürüşü dışa aktarın"
     body: |
-      comma'nızın kaydettiği bir sürüş için **Kayıt işlemleri** › **Kaydet veya paylaş…** menüsünde **Tüm sürüşü dışa aktar…** bulunur. comma'nın tüm sürüş boyunca yol kamerasını, comma'nın kaydettiği gibi telefonunuzda tek bir MP4'e kopyalar. HUD'u yoktur: **Tekrar oynatma oluştur** sürüş ekranını kaydettiğiniz bölümlerin üzerine çizer.
+      comma'nızın kaydettiği bir sürüş için **Kayıt işlemleri** › **Kaydet veya paylaş…** menüsünde **Tüm sürüşü dışa aktar…** bulunur. comma'nın tüm sürüş boyunca yol kamerasını, comma'nın kaydettiği gibi telefonunuzda MP4’e kopyalar. HUD'u yoktur: [HUD ile](/tr/guides/record#step-make-replay) sürüş ekranını kaydettiğiniz bölümlerin üzerine çizer.
     screen: recordings-save-or-share
     pins:
       - target: export-drive
@@ -69,7 +62,7 @@ steps:
   - id: export-sheet
     title: "Boyutu kontrol edin, ardından Dışa aktar'a dokunun"
     body: |
-      Sayfa, comma'da sürüşün ne kadarı olduğunu, örneğin **23 dk · yaklaşık 1,7 GB**, ve telefonunuzdaki boş alanı söyler. **Dışa aktar**'a dokunun: “Tüm sürüş dışa aktarılıyor. comma park edildiğinde Kayıtlar'a kaydedilir.”
+      Sayfa, comma'da sürüşün ne kadarı olduğunu, örneğin **23 dk · yaklaşık 1,7 GB**, ve telefonunuzdaki boş alanı söyler. **Dışa aktar**'a dokunun.
 
       Dışa aktar'a dokunana kadar hiçbir şey indirilmez. O andan itibaren comma sürüşü kopyalanırken saklar; o zamana kadar yer açmak için, en eski sürüşlerden başlayarak, onu yine silebilir.
     screen: recordings-export
@@ -79,12 +72,9 @@ steps:
       - target: cancel
         text: "**İptal**, dışa aktarmaz."
   - id: whole-drive
-    title: "Tüm sürüşü Kayıtlar'da bulun"
+    title: "Tüm sürüşü Klipler'de bulun"
     body: |
       Dışa aktarma, istediğiniz kaydın yanında kendi satırıdır: **Tüm sürüş**. Beklerken nedenini söyler, örneğin **Park etmeniz bekleniyor**, ardından ne kadar ilerlediğiyle **comma'dan kaydediliyor**. Kaydedildiğinde herhangi bir kayıt gibi oynar ve paylaşılır.
-    screen: phone-recordings
-    pins:
-      - text: "Sürüşün başladığı zamanla adlandırılmış **Tüm sürüş** satırı."
     note: "Yaklaşık 45 dakikadan uzun yol videosu olan bir sürüş 3,5 GB'lık parçalar hâlinde kaydedilir: **Dosyalar** her birini listeler."
 check: "Telefonunuzun paylaşım sayfası videoyla açılır. Tüm bir sürüş için satırı oynar ve izleme ekranındaki **Kaydedildi** bilgisi **Tüm sürüş · bu telefonda** der."
 fixes:
@@ -101,7 +91,7 @@ fixes:
   - q: "Tüm sürüş “Park etmeniz bekleniyor”, “comma'ya ulaşmak bekleniyor” veya “Live View açıkken bekleniyor” diyor"
     a: "Yalnızca comma park hâlindeyken, telefonunuzun erişiminde ve Live View göstermiyorken kopyalanır. Mümkün olduğunda kendiliğinden devam eder."
   - q: "“Video oynatıcı bulunamadı”"
-    a: "Bu cihazda **Başka bir uygulamada aç** için başka bir video uygulaması yok. Kayıtlar'da oynatın veya dosyalarınıza kaydetmek için **Paylaş**'ı kullanın."
+    a: "Bu cihazda **Başka bir uygulamada aç** için başka bir video uygulaması yok. Klipler'de oynatın veya dosyalarınıza kaydetmek için **Paylaş**'ı kullanın."
   - q: "“Bu tekrar oynatma burada oynatılamıyor. Başka bir uygulama deneyin.”"
     a: "**Başka bir uygulamada aç**'ı kullanın veya onu oynatan bir uygulamayla paylaşın."
 related: [record, live-copy, support-bundle]
@@ -113,8 +103,8 @@ Seçmek için bir sürüşe basılı tutun, ardından eklemek için diğerlerine
 
 ## Yeni sürüşleri otomatik çekin
 
-**Ayarlar › Kayıtlar › Yeni sürüşleri çek**, her yeni sürüşün yol kamerasını dokunmadan eve getirir: telefonunuz ve comma'nız **Wi‑Fi ağları** altında seçtiğiniz bir Wi‑Fi'dayken ve araç park hâlindeyken yaklaşık her yarım saatte bir. Çekilen her sürüş, Kayıtlar'da tüm bir sürüş gibi HUD'suz bir **comma'dan** satırıdır. **Çekilen sürüşler için alan** kapladıkları alanı sınırlar: 10, 20 veya 50 GB ya da **Sınır yok**. Yer açmak için asla silinmezler.
+**Ayarlar › Sürüşler › Yeni sürüşleri çek**, her yeni sürüşün yol kamerasını dokunmadan eve getirir: telefonunuz ve comma'nız **Wi‑Fi ağları** altında seçtiğiniz bir Wi‑Fi'dayken ve araç park hâlindeyken Android’de yaklaşık her yarım saatte bir. Çekilen her sürüş, Klipler'de tüm bir sürüş gibi HUD'suz bir **comma'dan** satırıdır. **Çekilen sürüşler için alan** kapladıkları alanı sınırlar: 10, 20 veya 50 GB ya da **Sınır yok**. Yer açmak için asla silinmezler. iOS’ta CommaView açıkken ve bazen arka planda yeni sürüşleri kontrol eder.
 
 ## Nereye gider
 
-Paylaşılan dosyalar yalnızca gönderdiğiniz yere gider. Kayıtlar telefonunuzda kalır. Android'de yedekleme ve yeni bir telefona aktarım onları dışarıda bırakır. iPhone ve iPad'de, CommaView için kapatmadığınız sürece iCloud veya bilgisayar yedeğinizin parçasıdır, Dosyalar uygulamasında görünürler ve oluşturduğunuz her tekrar oynatma, izin verirseniz Fotoğraflar'a da kaydedilir.
+Paylaşılan dosyalar yalnızca gönderdiğiniz yere gider.

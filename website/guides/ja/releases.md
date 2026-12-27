@@ -4,13 +4,13 @@ description: "CommaView アプリと comma のランタイムのリリース方�
 topic: account
 order: 2
 kind: reference
-lede: "CommaView には、一緒にアップデートされる 2 つの部分があります。アプリと、comma で動く小さなランタイムです。リリースがどのように届くか、アップデートがどのように安全に保たれるかを説明します。"
-updated: 2026-12-08
+lede: "まず CommaView をアップデートします。comma のランタイムは、アプリに案内が表示された場合のみアップデートしてください。"
+updated: 2026-12-26
 steps:
   - id: version
     title: "使っているバージョンを確認する"
     body: |
-      設定 › **このアプリについて** に、アプリのバージョンと、**最新です** か、アップデートがあればそのバージョンが表示されます。Android では、CommaView が Google Play に新しいリリースを確認し、準備ができたら知らせます。
+      設定 › **このアプリについて** でインストール済みのバージョンを確認します。Android では、その下に **最新です** または利用可能なアップデートが表示されます。
     screen: support-about
     pins:
       - target: version
@@ -20,17 +20,13 @@ steps:
   - id: app-update
     title: "ストアからアプリをアップデートする"
     body: |
-      CommaView は Android では Google Play から、iPhone と iPad では TestFlight から入手し、アップデートもそれぞれがインストールします。Android では、Google Play に新しいバージョンがあると、ホームの上部と **このアプリについて** に **アップデート** が表示され、Google Play のアップデートを開きます。iPhone と iPad では、TestFlight が新しいビルドを知らせ、インストールします。
+      Android では、ホーム上部または **このアプリについて** に **アップデート** が表示されたらタップし、Google Play の案内に従います。iPhone や iPad では TestFlight を開き、利用可能な最新の CommaView をインストールします。
 
-      2026 年 12 月より前に当サイトから CommaView をインストールしましたか？ 最後のアップデートが一度だけ案内され、comma、設定、録画をそのままに Google Play へ移行します。
+      当サイトからインストールした旧 Android 版で最後のアップデートが案内されたら、指示に従って Google Play に移行してください。登録した comma、設定、録画はそのまま残ります。
   - id: runtime
-    title: "次に comma のランタイムをアップデートする"
+    title: "ホームでランタイムの更新を確認する"
     body: |
-      アプリの各リリースには、テストに使ったランタイムが決まっています。アプリをアップデートすると、ホームに **ランタイムのアップデートの準備ができました** とそのランタイムが表示されます。ランタイムのアップデートは必ずアプリから始まり、勝手に始まることはありません。各ステップは[comma のランタイムをアップデートする](/ja/guides/update-runtime)にあります。
-    screen: home-runtime-update
-    pins:
-      - target: update-card
-        text: "**ランタイムのアップデート**：インストール済みのランタイムと利用可能なランタイム。"
+      ホームに **ランタイムのアップデートの準備ができました** と表示されたら、[事前の準備](/ja/guides/update-runtime)を確認し、[アップデートの詳細を開きます](/ja/guides/update-runtime#step-open)。
 related: [update-runtime, uninstall, setup]
 ---
 
@@ -38,7 +34,7 @@ related: [update-runtime, uninstall, setup]
 
 - 各バージョンは、まず少数のテスター向けに一連のアルファとしてリリースされます。
 - アルファが問題なく使えると、そのバージョンのベータになり、招待された全員に届きます。
-- Google Play と TestFlight が、あなたに合ったリリースを届けます。入手先は [my.commaview.com](https://my.commaview.com) に表示されます。
+- Google Play と TestFlight が、あなたに合ったリリースを届けます。入手先は [my.commaview.com](https://my.commaview.com) に表示されます。 [CommaView を初めてインストールする](/ja/guides/setup#step-get-the-app)
 
 ## 署名付きで、対になっている
 
@@ -48,9 +44,7 @@ related: [update-runtime, uninstall, setup]
 
 ## comma を安全にアップデートする
 
-- ランタイムのアップデートは必ずホームかデバイス設定から始まり、勝手に始まることはありません。
-- アップデートが走行を中断することはありません。車が走行中なら、「安全なアップデート」がアップデートを予約し、openpilot を解除して車が P レンジに入ってから comma がインストールします。車の電源を切る必要はありません。
-- ランタイムのアップデート後、CommaView がまた配信するには comma の再起動が必要です。アプリが再起動を求めます。
+- [アップデートの待機中](/ja/guides/update-runtime#step-queued) · [comma の再起動](/ja/guides/update-runtime#step-reboot)
 - ランタイムはデバイス設定からいつでも削除できます：[comma から CommaView を削除する](/ja/guides/uninstall)。
 
 ## お知らせの届き方

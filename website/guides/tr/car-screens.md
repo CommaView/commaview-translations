@@ -6,7 +6,7 @@ order: 3
 kind: walkthrough
 lede: "comma 3X'in ve comma four'un ekranları küçüktür. CommaView, comma'nızın Live View'unu daha büyük bir ekranda gösterir: bir Android multimedya ünitesi, aracın kendi ekranındaki bir Android AI box veya tutucudaki bir telefon ya da tablet. Araç ekranı, comma'nızla eşleştirilmiş kendi CommaView kopyasını çalıştırır."
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Android 8 veya üstü ya da bir iPad"
     text: "Android 8 veya üstü çalıştıran ve uygulama yüklemenize izin veren bir multimedya ünitesi, AI box, telefon veya tablet. Tutucudaki bir iPad veya iPhone da olur."
@@ -22,52 +22,37 @@ howItWorks:
     text: "comma'nızla eşleştirilmiş kendi CommaView'unu çalıştırır."
 steps:
   - id: install
-    title: "CommaView'u araç ekranına yükleyin"
+    title: "Ekranınızı seçin"
     body: |
-      Multimedya ünitesinde, AI box'ta, telefonda veya tablette web tarayıcısını açın ve davetinizin geldiği e-postayla [my.commaview.com](https://my.commaview.com) adresinde giriş yapın. **Get the app** altında **Get it on Google Play**'e dokunun ve [kurulum rehberindeki](/tr/guides/setup) gibi, Google Play'de sayfanın adını verdiği Google hesabıyla giriş yapmış olarak CommaView'u Google Play'den yükleyin. Bir iPad onu TestFlight'tan yükler.
+      - **Bir Android multimedya ünitesi.** Android 8 veya üstü çalıştıran sonradan takılan bir multimedya ünitesi: CommaView bir telefondaki gibi yüklenir ve sürerken aracın ekranında çalışır.
+      - **Bir Android “AI box”.** Aracın kablolu CarPlay veya Android Auto bağlantı noktasına takılan ve orada kendi Android ekranını çizen küçük bir Android bilgisayar. CommaView telefonunuzda değil, kutuda çalışır. [CommaView'u bir Android AI box'ta çalıştırın](/tr/guides/ai-box) sayfasına bakın.
+      - **Tutucudaki bir telefon veya tablet.** Görüşünüzü engellemeyen bir torpido veya havalandırma tutucusunda herhangi bir Android telefon veya tablet, bir iPhone ya da bir iPad. En basit yol ve çoğu kişinin kullandığı.
+      - [Live View'u aracınızın tarayıcısında gösterin](/tr/guides/browser-view)
 
-      CommaView'u açın ve giriş yapın. Beta süresince erişim hakkını yenilemek için ara sıra internete ihtiyaç duyar; bu yüzden ona arada bir internetli Wi‑Fi verin.
-    note: "Araç ekranında, o Google hesabıyla giriş yapılmış Google Play olmalı. Google Play'i olmayan bir multimedya ünitesi veya kutu şimdilik CommaView'u yükleyemez."
+      **Neler çalışmaz ve neden**
+
+      - **Telefonunuzdan CarPlay ve Android Auto.** CommaView bir CarPlay veya Android Auto uygulaması değildir. Bu platformlar telefon uygulamalarının araç hareket ederken video göstermesine izin vermez.
+      - **Telefonunuzu araca yansıtma.** Bir telefonun ekranını CarPlay veya Android Auto üzerinden yansıtan adaptörler desteklenmez. Bunun yerine CommaView'u kendisi çalıştıran bir Android AI box veya multimedya ünitesi kullanın.
+      - **Google built-in (Android Automotive).** Bu araçlar uygulamaları yalnızca CommaView'un bulunmadığı kendi Play Store'larından yükler.
+
+      [Uygulamayı edinin ve giriş yapın](/tr/guides/setup#step-get-the-app)
+
+      Android için Google Play gerekir. comma’nız zaten kuruluysa oturum açtıktan sonra durun.
+
+      Beta süresince erişim hakkını yenilemek için ara sıra internete ihtiyaç duyar; bu yüzden ona arada bir internetli Wi‑Fi verin.
   - id: network
     title: "comma ile aynı ağa alın"
     body: |
       Live View yerel bir ağ üzerinden doğrudan comma'dan araç ekranına gider. Yalnızca aynı ağda olmaları gerekir; araçta bu genellikle bir hotspot'tur. Araçla birlikte kendiliğinden açılanı seçin: genellikle en zahmetsizidir.
-    tabs:
-      - label: "Araç ekranının hotspot'u"
-        body: "AI box veya multimedya ünitesi hotspot paylaşabiliyorsa (SIM kartlı pek çoğu yapabilir), açın ve comma'yı comma'nın **Ayarlar › Ağ** bölümünden ona bağlayın."
-      - label: "Telefonunuzun hotspot'u"
-        body: "comma'yı ve araç ekranını telefonunuzun hotspot'una bağlayın. İnterneti de buradan alırlar."
-      - label: "comma'nın hotspot'u"
-        body: "comma'nın hotspot'unu açın (openpilot buna tethering der: comma four'da **Ayarlar › Ağ › tethering'i etkinleştir**; comma 3X'te **Ayarlar › Ağ › Gelişmiş › Tethering'i etkinleştir**) ve araç ekranından ona katılın."
-      - label: "Ev Wi‑Fi'ı"
-        body: "Evde ikisi de Wi‑Fi'nızda. Kurulum için kullanışlı ama yola çıktığınızda biter."
-    note: "Araç ekranındaki VPN'i kapatın. Bazı hotspot'lar bağlı cihazları birbirinden ayırır: araç ekranı birinde comma'yı bulamazsa başkasını deneyin. Daha fazlası [Araçta bağlanın](/tr/guides/connect-in-the-car) sayfasında."
+    note: "Araç ekranındaki VPN'i kapatın. Bazı hotspot'lar bağlı cihazları birbirinden ayırır: araç ekranı birinde comma'yı bulamazsa başkasını deneyin. Daha fazlası [Araçta bağlanın](/tr/guides/connect-in-the-car#step-network) sayfasında."
   - id: pair
     title: "comma'nızla eşleştirin"
     body: |
       comma'nız telefonunuzdan zaten CommaView çalıştırıyorsa, araç ekranını yeniden kurmak yerine eşleştirin. Kendi anahtarını alır.
-    tabs:
-      - label: "Telefonunuzda"
-        body: |
-          comma'nın **Cihaz ayarları**'nı, ardından **Başka bir telefon eşleştir**'i açın. **Başka bir telefon ekle** altında **Davet göster**'e dokunun: yazılacak bir kod veya bir QR kodu, 10 dakika geçerli ve bir kez kullanılır.
-        screen: device-pairing
-        pins:
-          - target: show-invitation
-            text: "**Davet göster**."
-          - target: this-phone
-            text: "Anahtarı olan telefonlar, bu telefon **Bu telefon** olarak işaretli. Araç ekranı onlara katılır."
-      - label: "Araç ekranında"
-        body: |
-          **comma'nızı bağlayın** ekranında **CommaView çalıştıran bir comma eşleştirin**'e dokunun (zaten bir comma eklenmişse bunun yerine **comma ekle**'yi açın). comma'nızı seçin ve **Eşleştirme kodunu girin**'e veya **QR kodunu tara**'ya dokunun. Listede yoksa **Adres ve kod girin**'e dokunun. Daveti **Eşleştirme kodu veya davet** alanına yazın ve **comma eşleştir**'e dokunun.
-        screen: add-comma
-        pins:
-          - target: found-comma
-            text: "Bu ağda bulunan comma'nız."
-          - target: scan-qr
-            text: "**QR kodunu tara**."
-          - target: enter-address
-            text: "Listede yoksa **Adres ve kod girin**."
-    note: "Ardından telefonunuz **Yeni bir telefonun anahtarı var** der. **Benim**'e dokunun. Her adım: [Başka bir telefon veya tablet ekleyin](/tr/guides/another-phone)."
+
+      [Telefonunuzda Başka bir telefon eşleştir'i açın](/tr/guides/another-phone#step-device-settings)
+
+      Kamera yoksa comma’nın IP adresini ve 12 karakterlik **Davet kodu** bilgisini girin. Kısa çizgileri atlayabilirsiniz.
   - id: fit
     title: "Ekranınıza sığdırın"
     body: |
@@ -76,28 +61,18 @@ steps:
       Live View'un kontrolleri sürücü tarafındadır. **Otomatik**'te CommaView comma'nızın bildirdiği tarafı izler; kendiniz ayarlamak için **Ayarlar › Ekran › Sürücü konumu**'nu seçin: **Otomatik**, **Soldan direksiyonlu** veya **Sağdan direksiyonlu**. Kontrolleri her ekranda aynalar.
     tabs:
       - label: "Tablet"
-        body: "Ana sayfa aracı, haftanızı, haritayı ve sürüşlerinizi yan yana, şerit yandayken gösterir."
-        screen: tablet-home
-        pins:
-          - target: home-tab
-            text: "Şerit: **Ana sayfa**, **Kayıtlar**, **Ayarlar**."
-          - target: open-live-view
-            text: "**Live View'u aç**."
+        body: "Varsayılan düzende yer varsa ilk satırda iki widget yan yana görünür. Altlarında derece kürsüsü tüm genişliği kaplar."
       - label: "Multimedya ünitesi"
-        body: "Yer varsa ana ekranda haftalık toplamların altında her gün katettiğiniz mesafeyi görürsünüz. Tekrar oynatmayı oluşturmadan önce ilk kare ve sürüş bilgileri oynatma düğmelerinin yanında görünür."
+        body: "Yer varsa ana ekranda haftalık toplamların altında her gün katettiğiniz mesafeyi görürsünüz."
         screen: car-home
         pins:
           - target: home-tab
-            text: "Şerit: **Ana sayfa**, **Kayıtlar**, **Ayarlar**."
+            text: "**Ana sayfa**"
           - target: open-live-view
             text: "**Live View'u aç**."
       - label: "Bir AI box üzerinden"
         body: |
-          Bazı araçlar bir AI box'ın gönderdiği görüntünün kenarlarını keser ve Android bunu anlayamaz. **Ayarlar › Ekran › Ekran kenarları**'nı açın ve çizgiyi baştan sona görene kadar her kenarı içeri taşıyın. Ardından Ana sayfa'nın, Live View'un ve Ayarlar'ın içine sığdığını kontrol edin. Oradaki **Tema** araç ekranını izleyebilir: **Bu cihazla aynı**.
-        screen: settings-screen-edges
-        pins:
-          - target: done
-            text: "**−** ve **+** her kenarı içeri taşır; **Bitti** saklar."
+          [Uygulamayı aracın kestiği kenarlardan içeri alın](/tr/guides/ai-box#step-edges)
   - id: live-view
     title: "Live View'u açın ve oynadığını kontrol edin"
     body: |
@@ -132,7 +107,7 @@ steps:
     body: |
       **Ayarlar › Ekran**'da, **Live View açılıyor** altında:
 
-      - **Bağlanınca Live View'u aç**, araç açıkken comma'nız bağlandığında Live View'u kendiliğinden açar.
+      - [Bağlanınca Live View'u aç](/tr/guides/live-view#step-auto), araç açıkken comma'nız bağlandığında Live View'u kendiliğinden açar.
       - **Bu cihaz başladığında CommaView'u aç**, araçla birlikte yeniden başlayan bir multimedya ünitesi için. Bunun yerine uyuyan birinin başlatılacak uygulamalar için kendi listesi olabilir.
       - **Bluetooth bağlandığında CommaView'u aç**: seçtiğiniz cihaz bağlandığında; aracınız veya bir multimedya ünitesinde telefonunuz.
 
@@ -141,41 +116,18 @@ steps:
       Son ikisi yalnızca Android'dedir: iOS bir uygulamanın kendiliğinden açılmasına izin vermez. Bir iPad veya iPhone'da onların yerinde **Live View'u Kestirmeler ile aç** ve **Bağlanınca bildir** bulunur.
     screen: settings-display-opening-live-view
     pins:
-      - target: open-live-view-when-connected
-        text: "**Bağlanınca Live View'u aç**."
+      - target: opening-live-view
+        text: "Bu cihaz başladığında CommaView'u aç · Bluetooth bağlandığında CommaView'u aç"
 check: "Araç açıkken araç ekranı Live View'u açar, akış etiketi **Canlı** der ve her kontrol ekranın kenarlarının içindedir."
 fixes:
-  - q: "CommaView'u CarPlay veya Android Auto üzerinden kullanabilir miyim?"
-    a: "Telefonunuzdan değil. CommaView bir CarPlay veya Android Auto uygulaması değildir ve bu platformlar telefon uygulamalarının araç hareket ederken video göstermesine izin vermez. Bir Android AI box bunu aşar, çünkü kendisi bir Android cihazıdır: CommaView kutuda çalışır ve araç kutunun ekranını gösterir. [CommaView'u bir Android AI box'ta çalıştırın](/tr/guides/ai-box) sayfasına bakın."
-  - q: "Aracımın yerleşik Android Automotive'inde (Google built-in) çalışır mı?"
-    a: "Henüz değil. Google built-in olan araçlar uygulamaları yalnızca CommaView'un bulunmadığı kendi Play Store'larından yükler. Başka bir yolla denerseniz nasıl gittiğini bize anlatın."
   - q: "Aynı comma ile bir araç ekranı ve telefonumu kullanabilir miyim?"
     a: "Evet: her birini comma ile eşleştirin. Live View aynı anda birinde açıktır; bu yüzden önce diğerinde Live View'dan çıkın. Live View **Live View başka bir cihazda açık** der ve diğerinde Ana sayfa'ya döndüğünüzde kendiliğinden başlar."
-  - q: "Aracım görüntünün kenarlarını kesiyor"
-    a: "Bazı araçlar bir AI box'ın gönderdiği görüntüyü kırpar ve Android bunu anlayamaz. **Ayarlar › Ekran › Ekran kenarları**, uygulamayı ayarladığınız her kenardan uzak tutar."
   - q: "Araç ekranı comma'yı bulamıyor"
-    a: "CommaView aynı ağda comma'yı kendiliğinden bulur, adresi değişse bile. Bulamazsa comma'nın IP adresini girin: comma'nın kendi hotspot'unda 192.168.43.1 (her comma'da aynıdır) veya başka herhangi bir ağda comma'nın **Ayarlar › Ağ** altında gösterdiği IP adresi: comma four'da Wi‑Fi düğmesindeki ağ adının altında, comma 3X'te **Gelişmiş** altında."
+    a: "[comma’nın IP adresini bulun](/tr/guides/comma-not-found#step-address)"
   - q: "Bir çalışma ortamı güncellemesinden sonra araç ekranına video gelmiyor"
-    a: "comma'nızın çalışma ortamını güncellediğinizde önce onu izleyen her cihazda, araç ekranı dahil, CommaView'u güncelleyin. Eski bir CommaView kullanan bir araç ekranı, comma'nın ilk telefonu anahtarını aldıktan sonra 90 gün çalışmaya devam eder; bundan sonra CommaView 0.0.166 veya üstüne ve bir davete ihtiyaç duyar."
+    a: "[Önce CommaView'u güncelleyin](/tr/guides/update-runtime#step-app-first) · Ek süre sadece önceden eşleştirilmiş cihazlar için geçerlidir ve erken sona erebilir. [Eski bir CommaView kullanan telefonlar](/tr/guides/another-phone#eski-bir-commaview-kullanan-telefonlar)"
 related: [ai-box, browser-view, another-phone, connect-in-the-car]
 ---
-
-## Sürerken neler çalışır
-
-CommaView Android, iPhone ve iPad'de çalışır, bu yüzden önünüzde bunlardan biri gerekir. Bunlardan herhangi biri sürerken onu çalıştırabilir:
-
-- **Bir Android multimedya ünitesi.** Android 8 veya üstü çalıştıran sonradan takılan bir multimedya ünitesi: CommaView bir telefondaki gibi yüklenir ve sürerken aracın ekranında çalışır.
-- **Bir Android “AI box”.** Aracın kablolu CarPlay veya Android Auto bağlantı noktasına takılan ve orada kendi Android ekranını çizen küçük bir Android bilgisayar. CommaView telefonunuzda değil, kutuda çalışır. [CommaView'u bir Android AI box'ta çalıştırın](/tr/guides/ai-box) sayfasına bakın.
-- **Tutucudaki bir telefon veya tablet.** Görüşünüzü engellemeyen bir torpido veya havalandırma tutucusunda herhangi bir Android telefon veya tablet, bir iPhone ya da bir iPad. En basit yol ve çoğu kişinin kullandığı.
-
-Tesla gibi web tarayıcısı olan bir araç bunun yerine Live View'u tarayıcıda gösterebilir: [Live View'u aracınızın tarayıcısında gösterin](/tr/guides/browser-view) sayfasına bakın.
-
-## Neler çalışmaz ve neden
-
-- **Telefonunuzdan CarPlay ve Android Auto.** CommaView bir CarPlay veya Android Auto uygulaması değildir. Bu platformlar telefon uygulamalarının araç hareket ederken video göstermesine izin vermez.
-- **CarPlay ve Android Auto'da park hâlinde video.** Apple ve Google bazı araçlar için video ekliyor, ama yalnızca park hâlindeyken; bu yüzden yolda Live View gösteremez.
-- **Telefonunuzu araca yansıtma.** Bir telefonun ekranını CarPlay veya Android Auto üzerinden yansıtan adaptörler desteklenmez. Bunun yerine CommaView'u kendisi çalıştıran bir Android AI box veya multimedya ünitesi kullanın.
-- **Google built-in (Android Automotive).** Bu araçlar uygulamaları yalnızca CommaView'un bulunmadığı kendi Play Store'larından yükler.
 
 ## Test edilen donanım
 

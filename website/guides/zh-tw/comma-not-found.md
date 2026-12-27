@@ -1,17 +1,17 @@
 ---
 title: "CommaView 找不到您的 comma"
-description: "首頁顯示「離線」，或 Live View 連不到您的 comma？請依序檢查網路、comma 的位址和配對。"
+description: "從首頁或 Live View 開始。切換網路後仍會保留配對。請先檢查網路和 IP 位址。"
 topic: troubleshooting
 order: 2
 kind: fixes
-lede: "CommaView 透過區域網路直接和您的 comma 溝通，中間沒有任何雲端服務。找不到它時，幾乎都是因為手機和 comma 不在同一個網路、車輛熄火後 comma 進入休眠，或它的位址變了。請先檢查這幾項，再檢查配對。"
+lede: "從首頁或 Live View 開始。切換網路後仍會保留配對。請先檢查網路和 IP 位址。"
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "車輛已發動"
     text: "車輛熄火時 comma 會進入休眠。請發動車輛並打入 P 檔。"
   - title: "同一個網路"
-    text: "您的手機和 comma 連上同一個 Wi‑Fi，或連上它的熱點。在車上：[在車上連線](/zh-tw/guides/connect-in-the-car)。"
+    text: "您的手機和 comma 連上同一個 Wi‑Fi，或連上它的熱點。在車上：[在車上連線](/zh-tw/guides/connect-in-the-car#step-network)。"
 steps:
   - id: home
     title: "看看首頁顯示什麼"
@@ -50,7 +50,7 @@ steps:
     body: |
       comma 連上其他網路，或路由器分配新位址給它時，它的位址就會改變。CommaView 在網路上看到它時會自行重新找到它；如果沒有，請自己儲存它的位址。
 
-      在 comma 上，到 **設定 → 網路** 找到它的 IP 位址。在 CommaView 中，從首頁開啟 **裝置設定**，輕觸 **變更名稱或位址**，再編輯 **IP 位址**，輸入 comma 的位址並輕觸 **儲存**。
+      開啟 comma 的 **裝置設定**，再輕觸 **名稱與位址**，編輯它的 IP 位址。在 comma 自己的熱點上，位址是 **192.168.43.1**（每台 comma 都一樣）。在其他網路上，則是 comma 在 **設定 › 網路** 中顯示的位址：comma four 上在 Wi‑Fi 按鈕的網路名稱底下，comma 3X 上在 **進階** 中。輕觸 **儲存**。
     screen: device-name-address
     pins:
       - target: comma-ip
@@ -58,30 +58,15 @@ steps:
       - target: save
         text: "**儲存**。"
   - id: add
-    title: "還是找不到？重新新增"
+    title: "檢查連線"
     body: |
-      在首頁輕觸 **新增 comma**。**在這個網路上** 會列出手機所在網路中執行 CommaView 的 comma：輕觸您的那一台。如果沒有，請輕觸 **輸入位址與配對碼**，或在已經和它配對的手機上使用 **掃描 QR 碼**。
-    screen: add-comma
-    pins:
-      - target: found-comma
-        text: "**在這個網路上**：在附近找到的 comma。"
-      - target: enter-address
-        text: "**輸入位址與配對碼**。"
-      - target: scan-qr
-        text: "**掃描 QR 碼**。"
-  - id: pair
-    title: "用它的位址和新的代碼配對"
-    body: |
-      輸入 comma 的 IP，以及配對碼或邀請碼，然後輕觸 **配對 comma**。代碼很快就會過期：已經和 comma 配對的手機可以在 **裝置設定** 的 **配對另一支手機或平板** 底下顯示新的代碼。
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "comma 的 IP。"
-      - target: pair-code
-        text: "**配對碼或邀請碼**。"
-      - target: pair
-        text: "**配對 comma**。"
+      首頁顯示您的 comma **已連線**，**開啟 Live View** 也能開啟畫面。
     note: "如果輸入位址就能連線，但 comma 從來不會自動出現，表示網路擋住了 CommaView 的搜尋功能。這沒關係：重點是位址。"
+  - id: pair
+    title: "何時需要邀請？"
+    body: |
+      如果這支手機需要金鑰，請在已配對的手機上[顯示邀請](/zh-tw/guides/another-phone#step-show-invitation)，再用這支手機[掃描 QR 碼](/zh-tw/guides/another-phone#step-add-comma)。沒有已配對的手機？請依照[初始設定步驟](/zh-tw/guides/setup#step-choose-comma)操作。
+      [解決邀請問題](/zh-tw/guides/another-phone#fixes)
 check: "首頁顯示您的 comma **已連線**，**開啟 Live View** 也能開啟畫面。"
 fixes:
   - q: "「連不到這台 comma」"
@@ -91,17 +76,13 @@ fixes:
   - q: "「這台 comma 沒有影像」"
     a: "它有回應，但影像沒有傳回來。請重試，或返回檢查 comma：openpilot 可能還在啟動。"
   - q: "「Live View 已在另一部裝置上開啟」"
-    a: "這台 comma 一次只會串流到一支手機或一台車機。在另一部裝置的 CommaView 回到首頁，這裡的 Live View 就會自行開始。"
+    a: "[排解 Live View 問題](/zh-tw/guides/live-view#fixes)"
   - q: "「comma 沒有及時回應。」"
     a: "連線訊號弱或網路忙碌。請確認手機連上的是 comma 的 Wi‑Fi 或熱點，盡量靠近一點，再重試。"
   - q: "「comma 拒絕了連線。CommaView 可能正在它上面重新啟動。」"
     a: "稍等一下讓它恢復，再重試。"
   - q: "「收不到車輛資料」"
-    a: "影像收得到，但車速、方向燈和警示收不到。重新啟動 comma 即可解決。"
-  - q: "「配對失敗：配對碼已過期。請產生新的配對碼後再試一次。」"
-    a: "請在已經和 comma 配對的手機上，從 **裝置設定 › 配對另一支手機或平板** 取得新的代碼，再重新配對。"
-  - q: "「配對失敗：配對碼無效。請檢查配對碼或掃描 QR 碼。」"
-    a: "請檢查您輸入的代碼（連字號可省略），或改為掃描它的 QR 碼。"
+    a: "[排解 Live View 問題](/zh-tw/guides/live-view#fixes)"
   - q: "「更新這台 comma 的執行環境」或「更新 CommaView」"
     a: "這個 App 和 comma 的執行環境版本差太多，無法溝通。請更新它指出的那一項：從裝置設定更新執行環境（[更新執行環境](/zh-tw/guides/update-runtime)），或更新 App。"
   - q: "「無法讀取您已儲存的 comma」"

@@ -4,9 +4,9 @@ description: "CommaView çalışma ortamını Cihaz ayarları'ndan comma'nızdan
 topic: account
 order: 3
 kind: walkthrough
-lede: "**Çalışma ortamını kaldır**, CommaView'u comma'nızdan kaldırır: CommaView'un kancalarını geri alır, çalışma ortamını durdurur ve `/data/commaview`'u siler. Fork'unuz her zamanki gibi sürmeye devam eder. CommaView'u kaldırmak veya rehberli kurulumu baştan yeniden çalıştırmak için kullanın."
+lede: "**Çalışma ortamını kaldır**, CommaView'u comma'nızdan kaldırır: CommaView'un kancalarını geri alır, çalışma ortamını durdurur ve `/data/commaview`'u siler. Diğer seçenekler · [Bu telefonun eşleştirme anahtarını silin](#step-forget) · [Başka bir telefonun erişimini iptal edin](/tr/guides/another-phone#bir-telefonu-kaldırın)"
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "Telefon ve comma bir arada"
     text: "comma ile aynı Wi‑Fi'da veya comma'nın hotspot'unda. Cihaz ayarları'nın güncellemeleri ve kaldırmayı yönetmek için comma'ya ihtiyacı var."
@@ -24,7 +24,7 @@ steps:
   - id: uninstall
     title: "Çalışma ortamını kaldır'a dokunun"
     body: |
-      Çalışma ortamı güncellemesinin altındaki **Çalışma ortamını kaldır**, CommaView'u bu comma'dan kaldırır. Ardından rehberli kurulum baştan yeniden çalışabilir.
+      Çalışma ortamı güncellemesinin altındaki **Çalışma ortamını kaldır**, CommaView'u bu comma'dan kaldırır.
     screen: device-runtime
     pins:
       - target: uninstall
@@ -39,18 +39,25 @@ steps:
         text: "**CommaView kaldırılacak** ve bunun yaptıkları."
       - text: "Geri sayımdan sonra **Çalışma ortamını kaldır**. **İptal** CommaView'u tutar."
     note: "Araç sürülüyorsa comma kaldırmayı sıraya alır: CommaView, araç P konumuna alınıp openpilot devre dışı olduğunda kaldırılır ve o zamana kadar çalışmaya devam eder."
+  - id: verify
+    title: "İşe yaradığını nasıl anlarsınız"
+    body: |
+      İletişim kutusu **Çalışma ortamı kaldırıldı** der ve Cihaz ayarları çalışma ortamını **Kaldırıldı** olarak gösterir.
+    screen: runtime-uninstalled
+    pins:
+      - target: uninstalled
+        text: "**Çalışma ortamı kaldırıldı**"
   - id: forget
     title: "İsterseniz comma'yı telefonunuzda unutun"
     body: |
-      Cihaz ayarları artık çalışma ortamının kaldırıldığını söyler. comma'yı telefonunuzdan da kaldırmak için Cihaz ayarları'nın sonundaki **Bu comma'yı unut**'a dokunun: CommaView bu comma'yı göstermeyi bırakır ve eşleştirme anahtarını siler. Uygulamanın kendisini kaldırmak için CommaView'u, her uygulamada olduğu gibi telefonunuzdan kaldırın.
+      comma'yı telefonunuzdan da kaldırmak için Cihaz ayarları'nın sonundaki **Bu comma'yı unut**'a dokunun: CommaView bu comma'yı göstermeyi bırakır ve eşleştirme anahtarını siler. Uygulamanın kendisini kaldırmak için CommaView'u, her uygulamada olduğu gibi telefonunuzdan kaldırın.
     screen: device-settings-forget
     pins:
       - target: forget-row
         text: "**Bu comma'yı unut**."
-check: "İletişim kutusu **Çalışma ortamı kaldırıldı** der ve Cihaz ayarları çalışma ortamını **Kaldırıldı** olarak gösterir: “CommaView, comma'nızdan kaldırıldı. Yeniden yüklemek için rehberli kurulumu çalıştırın.”"
 fixes:
   - q: "“SSH izin hatası nedeniyle kaldırma başarısız oldu”"
-    a: "comma bu telefonun SSH ile girmesine izin vermedi. comma'da **Ayarlar → Cihaz → SSH** altında SSH'nin açık olduğunu ve GitHub kullanıcı adında bu telefonun anahtarı bulunduğunu kontrol edin, ardından **Yeniden kaldır**'a dokunun."
+    a: "[SSH ayarlarını kontrol edin](/tr/guides/setup#step-comma-ssh) → [comma üzerindeki anahtarları yenileyin](/tr/guides/setup-troubleshooting#fixes) → **Yeniden kaldır**'a dokunun."
   - q: "“comma, CommaView'u kaldıramadı ve olduğu gibi bıraktı”"
     a: "Hiçbir şey kaldırılmadı. Araç P konumundayken yeniden deneyin."
   - q: "“Kaldırma, araç P konumuna alınana kadar sırada”"
@@ -66,7 +73,7 @@ related: [setup, update-runtime, forks]
 - **CommaView'un listelemediği bir fork'ta** (sınırlı destek), fork'un dosyalarını eski hâline getirir.
 - **Yalnızca video**, fork'un dosyalarında hiçbir şeyi değiştirmedi; kaldırma çalışma ortamını kaldırır.
 
-SunnyPilot-TeslaHW1'de, CommaView kancası yüklüyken fork'u taşıyamayan `op fork update` komutundan önce çalışma ortamını kaldırın. Daha fazlası [comma'nızın ve fork'unuzun desteklendiğini kontrol edin](/tr/guides/forks) sayfasında.
+[SunnyPilot-TeslaHW1'de fork değiştirme](/tr/guides/forks#sunnypilot-teslahw1)
 
 ## CommaView'u yeniden kurmak
 

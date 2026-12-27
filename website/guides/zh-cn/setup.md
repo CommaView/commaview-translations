@@ -6,15 +6,15 @@ order: 1
 kind: walkthrough
 lede: "CommaView 由两部分组成：您的 Android 手机、平板或车机，或 iPhone、iPad 上的应用，以及 comma 上的小型运行环境。先安装应用，再由应用中的引导设置把运行环境装到 comma 上、检查并完成配对。整个过程只需几分钟，请在车辆挂入 P 挡、openpilot 未启用时进行。"
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "一台 comma 3X 或 comma four"
     text: "运行 openpilot 或[支持的分支版本](/zh-cn/guides/forks)。不支持 comma 3：它的 openpilot 版本已在上游冻结，画面的绘制方式也不同，因此 CommaView 无法显示它的叠加图层。[为什么不支持 comma 3](/#faq-comma-3)。"
   - title: "一部手机和您的邀请"
     text: "装有 Google Play 的 Android 8 或更高版本，或者 iPhone 或 iPad，以及收到邀请的电子邮箱。CommaView 目前处于 Beta 阶段：请使用受邀的账号登录。"
   - title: "同一个网络"
-    text: "您的手机和 comma 在同一个本地网络中：您的 Wi‑Fi、手机热点、comma 自己的热点，或两者都能加入的任何其他网络。在车上？请看[不用家里的 Wi‑Fi，在车上连接](/zh-cn/guides/connect-in-the-car)。"
-  - title: "一个 GitHub 账号"
+    text: "您的手机和 comma 在同一个本地网络中：您的 Wi‑Fi、手机热点、comma 自己的热点，或两者都能加入的任何其他网络。在车上？请看[不用家里的 Wi‑Fi，在车上连接](/zh-cn/guides/connect-in-the-car#step-network)。 comma 的热点无法上网。请等 comma 从 GitHub 获取密钥后再切换到该热点。"
+  - title: "一个 GitHub 账号 (引导设置)"
     text: "comma 会接受您提供的 GitHub 用户名下的 SSH 密钥。CommaView 会生成密钥，您在设置过程中把它添加到 GitHub。"
 howItWorks:
   - title: "您的手机"
@@ -36,18 +36,16 @@ steps:
 
       邀请可能需要一点时间才能送达；您加入后，页面会显示出来。
 
-      打开 CommaView。它会询问一次是否要 **帮助改进 CommaView**：选择 **发送** 或 **不发送**。然后它会请您登录：点按 **登录**，使用收到邀请的电子邮箱。之后，只要访问通行证有效，它就可以离线使用。
+      阅读提示，勾选您了解这是非官方软件、并由您负责安全使用，然后点按 **我了解 — 继续**。
+
+      如果看到 **Share feature usage**，请单独选择是否分享您在登录期间每天使用了哪些功能。
+
+      诊断信息共享默认开启。 您可以将其关闭，然后点按 **继续**。 然后它会请您登录：点按 **登录**，使用收到邀请的电子邮箱。之后，只要访问通行证有效，它就可以离线使用。
     tabs:
       - label: "帮助改进 CommaView"
-        body: "崩溃报告，以及您的 comma 运行的驾驶软件，绝不包括视频、行程、地点或名称。您可以随时在设置 › **隐私与分享** 中更改。"
-        screen: improve-commaview
-        pins:
-          - target: send
-            text: "**发送** 崩溃报告，帮助修复问题。"
-          - target: dont-send
-            text: "**不发送** 则把报告留在手机上。"
+        body: "崩溃报告，以及您的 comma 运行的驾驶软件，绝不包括视频、行程、地点或名称。您可以随时在设置 › **隐私与分享** 中更改。 启用诊断后，登录期间的错误报告将包含经过假名化处理的账户 ID，供 Sentry 跨设备统计受影响的账户数。不会发送姓名或电子邮箱地址。"
       - label: "登录"
-        body: "Beta 期间，CommaView 需要您的受邀账号。**登录** 会打开您的浏览器。"
+        body: "Beta 期间，CommaView 需要您的受邀账号。**登录** 会打开您的浏览器。 在 Android 12 或更高版本中，如果登录后仍停留在浏览器中，请在 CommaView 中点按 **打开链接设置**（如有）。启用 **打开支持的链接**，选择应用中提示的域名。"
         screen: sign-in
         pins:
           - target: sign-in
@@ -56,8 +54,6 @@ steps:
   - id: connect
     title: "开始设置您的 comma"
     body: |
-      阅读提示，勾选您了解这是非官方软件、并由您负责安全使用，然后点按 **我了解 — 继续**。
-
       在 **连接您的 comma** 页面，点按 **在您的 comma 上设置 CommaView**。
     screen: onboarding-connect
     pins:
@@ -66,6 +62,8 @@ steps:
       - target: pair-runs
         text: "已经通过另一部手机运行 CommaView？请改为点按 **配对已运行 CommaView 的 comma**：见[添加另一部手机或平板](/zh-cn/guides/another-phone)。"
   - id: setup-path
+    body: |
+      已有 12 位邀请码？[配对 comma](#step-choose-comma) 后直接前往 [CommaView 已就绪](#step-ready)
     title: "选择设置方式"
     tabs:
       - label: "引导设置"
@@ -77,12 +75,7 @@ steps:
           - target: continue
             text: "**继续引导设置**。"
       - label: "手动设置"
-        body: "仅适用于您的电脑已经能以用户 `comma` 通过 SSH 连接 comma 的情况。选择 **手动设置**，再点按 **继续手动设置**，然后在终端运行命令。安装程序显示一次性配对码后，点按 **我已运行命令**，输入 comma 的 IP 和配对码，再点按 **添加 comma**。[通过终端手动设置](#通过终端手动设置) 列出了每一步。"
-        screen: setup-manual-instructions
-        pins:
-          - text: "**轻点即可复制** 会复制命令。"
-          - target: ran-command
-            text: "安装程序显示配对码后，点按 **我已运行命令**。"
+        body: "仅适用于您的电脑已经能以用户 `comma` 通过 SSH 连接 comma 的情况。 [通过终端手动设置](#通过终端手动设置)"
   - id: ssh-key
     title: "将 SSH 密钥添加到 GitHub"
     body: |
@@ -90,7 +83,6 @@ steps:
 
       在 GitHub 上，把密钥粘贴到 **Key** 字段，标题随意填写（CommaView 会预先填好一个），然后点按 **Add SSH key** 保存。回到 CommaView，点按 **继续**。
     screen: setup-ssh-key
-    clip: setup-key
     pins:
       - target: copy-key
         text: "**复制密钥并打开 GitHub**。它会显示“已复制 SSH 密钥。正在打开 GitHub…”"
@@ -102,31 +94,24 @@ steps:
   - id: comma-ssh
     title: "在 comma 上开启 SSH"
     body: |
-      在 comma 的屏幕上，前往 **设置 → 设备 → SSH**：
+      在 comma 的屏幕上，前往 **设置 → Developer**：
 
-      1. 输入您的 GitHub 用户名。
+      1. 在 comma 3X 上，点按 **SSH Keys** 旁的 **ADD**。在 comma four 上，点按 **ssh keys**。请只输入您自己的 GitHub 用户名。
       2. 等待 comma 获取您的 GitHub 密钥。
       3. 开启 SSH。
 
       然后回到 CommaView，点按 **继续**。
-    screen: setup-enable-comma-ssh
-    pins:
-      - target: continue
-        text: "SSH 开启后，点按 **继续**。"
     note: "comma 只会在您输入用户名时获取一次密钥。如果是在添加密钥之前输入的用户名，请移除后重新输入，让 comma 再获取一次密钥。"
   - id: choose-comma
     title: "选择您的 comma"
     body: |
-      CommaView 会列出这个 Wi‑Fi 网络中已运行 CommaView 的 comma，所以第一次设置的 comma 通常还不在列表里。点按 **列表中没有我的 comma**，输入它的 IP 地址，然后点按 **安装 CommaView**。
+      CommaView 会列出这个 Wi‑Fi 网络中已运行 CommaView 的 comma，所以第一次设置的 comma 通常还不在列表里。点按 **列表中没有我的 comma**，输入它的 IP 地址，然后点按 **继续**。 如果已显示地址栏，请直接输入 IP 地址。
 
       IP 地址可在 comma 的 **设置 → 网络** 中找到：comma four 上在 Wi‑Fi 按钮的网络名称下方，comma 3X 上在 **高级** 中。
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "已运行 CommaView 的 comma。保存在这部手机上的会标为 **已保存在这部手机上**。"
-      - text: "**列表中没有我的 comma**：输入它的 IP 地址。"
-      - target: install
-        text: "**安装 CommaView**。"
+
+      使用安装时或已配对手机提供的 12 位邀请码。没有邀请码时可使用 SSH。将保留已安装的兼容新版本。 [添加另一部手机或平板](/zh-cn/guides/another-phone#step-show-invitation)
+
+      **配对已安装的系统** — 确认 comma 的 IP 地址，输入 12 位邀请码，然后点按 **添加 comma**。 配对成功后，跳过安装，直接前往 [CommaView 已就绪](#step-ready)
   - id: safe-install
     title: "开始安全安装"
     body: |
@@ -163,20 +148,18 @@ steps:
         pins:
           - target: restart
             text: "**重启 comma 并完成**。"
-check: "首页会显示您的车辆，其 comma 为 **已连接**，以及运行环境和 comma 的地址。点按 **打开 Live View**：道路画面实时播放，上面画着行驶路径和前车。从此以后，只要手机和 comma 在同一个网络中，即使 comma 的地址变了，应用也会自行找到它。"
+check: "上路前，先在停车时试一试。 首页会显示您的车辆，其 comma 为 **已连接**，以及运行环境和 comma 的地址。 [从首页打开 Live View](/zh-cn/guides/live-view#step-open) → 确认能看到道路画面。 如果应用显示警告或要求修复，请在行驶前处理好。 把一切设置好，让它在行驶中不需要您操作。"
 fixes:
   - q: "无法通过 SSH 连接"
-    a: "请检查 comma 上 **设置 → 设备 → SSH** 已开启，GitHub 用户名是您自己的，且 CommaView 密钥已添加到该 GitHub 账号。如果是在输入用户名之后才添加的密钥，请移除用户名再重新输入，让 comma 获取密钥。"
+    a: "[设置中途停止时的解决方法](/zh-cn/guides/setup-troubleshooting#fixes)"
   - q: "列表里没有我的 comma"
-    a: "第一次设置时这很正常：列表只显示已运行 CommaView 的 comma。点按 **列表中没有我的 comma**，输入它的 IP 地址（comma 上的 **设置 → 网络**：comma four 上在 Wi‑Fi 按钮的网络名称下方，comma 3X 上在 **高级** 中）。请确认手机与 comma 在同一个网络中，且没有使用 VPN。"
-  - q: "设置显示“已安排安装”"
-    a: "comma 检测到车辆正在行驶，所以会等待。请将车辆挂入 P 挡并让 openpilot 处于未启用状态，等一分钟，然后点按 **完成设置**。请保持车辆通电：没有常电线时，车辆熄火也会让 comma 关机。"
+    a: "[选择您的 comma](#step-choose-comma) · [检查 comma 的地址](/zh-cn/guides/setup-troubleshooting#step-address)"
   - q: "设置显示我的 comma 不受支持"
     a: "在 comma 3 上，设置会停止，并提供 **在 comma 3X 或 comma four 上设置 CommaView**。如果分支版本的画面无法加入 CommaView 的画面，设置会如实说明，并且不做任何更改。[检查您的 comma 和分支版本是否受支持](/zh-cn/guides/forks)。"
   - q: "配对码无效"
-    a: "配对码只能使用一次，而且很快就会过期。请重新运行安装程序获取新的配对码，并确认输入与显示的一致（连字符可省略）。"
+    a: "[显示邀请码](/zh-cn/guides/another-phone#step-show-invitation) · [用新的配对码配对](/zh-cn/guides/setup-troubleshooting#step-pair-code)"
   - q: "已连接，但没有视频"
-    a: "设置和配对都已完成，问题出在视频流。请确认 comma 已开机并可以行驶，让手机保持在同一个网络中，然后重新打开 Live View。如果显示 **连接不到这台 comma**，请看 [CommaView 找不到您的 comma](/zh-cn/guides/comma-not-found)。"
+    a: "[已安装并配对，但没有视频](/zh-cn/guides/setup-troubleshooting#step-no-video) · [CommaView 找不到您的 comma](/zh-cn/guides/comma-not-found)"
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
 ---
 
@@ -191,17 +174,8 @@ related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
      | ssh comma@COMMA_IP bash
    ```
 
-2. 在与 comma 处于同一个 Wi‑Fi 网络的电脑上运行它，并把 `COMMA_IP` 替换为 comma 的 IP 地址（comma 上的 **设置 → 网络**：comma four 上在 Wi‑Fi 按钮的网络名称下方，comma 3X 上在 **高级** 中）。您的电脑会下载安装程序，再通过 SSH 以用户 `comma` 在 comma 上运行它。
-3. 安装程序完成后，CommaView 会在 comma 上启动，并显示一次性配对码。
+2. 在与 comma 处于同一个 Wi‑Fi 网络的电脑上运行它，并把 `COMMA_IP` 替换为 comma 的 IP 地址 ([选择您的 comma](#step-choose-comma))。您的电脑会下载安装程序，再通过 SSH 以用户 `comma` 在 comma 上运行它。
+3. 安装程序完成后，CommaView 会在 comma 上启动，并显示一次性配对码。 请在 10 分钟内、comma 重启前输入邀请码的全部 12 个字符。
 4. 回到 CommaView，点按 **我已运行命令**。在 **添加您的 comma** 页面，选择您的 comma 或输入它的 IP，输入配对码，然后点按 **添加 comma**。应用会检查运行环境并保存这台 comma。
-
-## 第一次行驶之前
-
-上路前，先在停车时试一试。
-
-- 首页显示您的 comma 为 **已连接**。
-- Live View 可以播放，行驶路径会随车辆移动。
-- 如果应用显示警告或要求修复，请在行驶前处理好。
-- 把一切设置好，让它在行驶中不需要您操作。
 
 还是没解决？请在 [CommaView Discord](https://discord.gg/UuMhz9K8ft) 提问，或从应用中发送反馈。如果支持人员需要日志，请[发送支持数据包](/zh-cn/guides/support-bundle)。

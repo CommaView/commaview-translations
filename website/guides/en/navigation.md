@@ -4,22 +4,21 @@ description: "Route on your own Stadia Maps or Mapbox key, follow the next turn,
 topic: navigation
 order: 1
 kind: walkthrough
-lede: "**Navigation** guides you to a place in Live View. Search for it on Home with **Where to?**, or share it from Google Maps or Apple Maps, pick a route and tap **Start**. Then follow the next turn, the spoken prompts in your language, and the chevrons CommaView paints in your lane, with the map beside the video or in its corner. Routes come from Stadia Maps, or Mapbox with live traffic, on your own key, sealed on your phone. **Send to comma** hands the place to your fork’s own navigation. Guidance is display only and never controls the car."
-appVersion: "0.0.167"
+lede: "While parked, find a destination on Home and start guidance in Live View. Your phone shows the next turn and speaks directions. It never controls the car. Sending a place to your comma is a separate choice that can affect how your fork drives."
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "Signed in"
     text: "CommaView 0.0.167 or later, signed in with your beta account. Navigation isn’t offered signed out."
   - title: "A Stadia Maps key or a Mapbox token"
-    text: "From your own Stadia Maps or Mapbox account. Routes are asked for under your account and its terms. Mapbox’s free tier covers about 100,000 routes a month."
+    text: "From your own Stadia Maps or Mapbox account. Routes are asked for under your account and its terms."
   - title: "Vehicle location on"
     text: "Guidance follows your comma’s GPS. Turn on **Vehicle location** for your comma on Home."
   - title: "Internet on your phone"
     text: "For searches and routes. They go over mobile data when the comma’s Wi‑Fi has no internet."
 howItWorks:
   - title: "Where to?"
-    text: "Standard search uses Photon near your comma. With **Mapbox navigation** on, searches go to Mapbox Search Box."
+    text: "**Open maps** → Photon · Mapbox → Mapbox Search Box"
     edge: "your key"
   - title: "Stadia Maps or Mapbox"
     text: "Plans the routes, asked by your phone with your key: Mapbox’s with live traffic. Nothing goes through CommaView."
@@ -29,7 +28,7 @@ steps:
   - id: open
     title: "Open Maps & navigation"
     body: |
-      Tap **Settings**, then **Maps & navigation**. Signed in, it’s the row where Offline maps used to be.
+      Tap **Settings**, then **Maps & navigation**.
     screen: support-settings
     pins:
       - target: maps-row
@@ -37,36 +36,23 @@ steps:
   - id: get-key
     title: "Choose Stadia Maps or Mapbox, and get a key"
     body: |
-      Use your own Stadia Maps key or Mapbox token. If you see **Mapbox navigation**, start there for Mapbox. Otherwise choose **Mapbox** under **Routes from**.
+      Choose **Open maps** for Stadia. If your account and device support Mapbox, **Map provider** lets you switch maps, search and directions together.
     tabs:
       - label: "Stadia Maps"
         body: |
           Under **Your Stadia Maps key**, **API key** says **Not added**. Tap **Get a key from Stadia Maps**: it opens Stadia’s sign-up in your browser. Sign up, then copy your API key from your Stadia Maps dashboard.
-        screen: settings-maps-navigation
-        pins:
-          - target: own-key-panel
-            text: "**Your Stadia Maps key**: “Routes need your own Stadia Maps key…”"
-          - target: get-key
-            text: "**Get a key from Stadia Maps** opens Stadia’s sign-up."
-          - target: add-key
-            text: "**Add**, once you’ve copied your key."
-        note: "Stadia’s site isn’t pictured: it’s theirs. Its dashboard shows your key’s use, plan and limits."
       - label: "Mapbox"
         body: |
           Copy a public token from account.mapbox.com. A **Public token (pk.)** is for routes here, and for openpilot’s and carrot’s navigation on your comma. Only StarPilot’s navigation on your comma needs the optional **Secret token (sk.)**. Its scopes must include Directions.
-        screen: settings-maps-navigation-mapbox
-        pins:
-          - target: get-token
-            text: "**Get a Mapbox token**"
         note: "**Your Mapbox account** opens account.mapbox.com, for tokens, usage and billing."
   - id: add-key
     title: "Paste it, then Check and save"
     body: |
-      Back in CommaView, tap **Add**. Tap **Paste** to put your key in the field, then **Check and save**. CommaView asks for one short route between two fixed points, nothing of yours, to check the key. Once it’s taken, it shows masked, such as **•••• e1f0**.
+      For Stadia, tap **Add**. Selecting **Mapbox** opens its token field if needed. Use **Paste**, then **Check and save**. Check that only the last few characters of your saved key are visible.
     tabs:
       - label: "Stadia Maps"
         body: |
-          **Checking with Stadia Maps…**, then **API key** shows your key masked.
+          Under **Your Stadia Maps key**, wait for **API key** to show a masked value. Check your plan before enabling **Traffic-aware routing**. Each route and reroute uses extra credits.
         screen: stadia-key-dialog
         clip: stadia-key
         pins:
@@ -78,24 +64,14 @@ steps:
             text: "**Check and save**."
       - label: "Mapbox"
         body: |
-          Tap **Add** beside **Mapbox navigation** when available. In the **Routes from** layout, tap **Add** beside **Mapbox tokens** or **Public token (pk.)**. Use **Paste** for the public token, then tap **Check and save**. Enabling Mapbox sends searches, nearby location, routes and map requests to Mapbox on your account. If you agree and see the switch, turn on **Mapbox navigation** after saving.
-        screen: mapbox-token-dialog
-        pins:
-          - target: token-field
-            text: "**Public token (pk.)**"
-          - target: paste
-            text: "**Paste**"
-          - target: check-and-save
-            text: "**Check and save**"
-    note: "Your keys are never in a support bundle or a crash report, and never go to CommaView."
+          Enter your **Public token (pk.)**. Confirm **Use Mapbox** only if you agree to send searches, nearby location, routes and map requests to Mapbox. **Automatic traffic updates** uses a Directions request every five minutes on eligible trips. Turn it off to skip those checks. New routes and reroutes still use traffic.
   - id: where-to
     title: "Tap Where to? on Home"
     body: |
       Parked, tap **Where to?** on Home, under your comma’s card. Type a place or an address, or tap the microphone to say it, in the app’s language: “take me to work” works, and so does “bring mich zur Arbeit”. Once you’ve saved them, **Home** and **Work** are one tap away on the card.
 
-      Found it in Google Maps or Apple Maps already? Share it and choose **Navigate with CommaView** (**CommaView** on iPhone and iPad): its route preview opens on Home.
+      In Google Maps or Apple Maps, share a place and choose **Navigate with CommaView** (**CommaView** on iPhone and iPad). Its route preview opens on Home, on your comma’s card; an address without a position opens Search with it typed in. Short links (maps.app.goo.gl) are followed to the place first.
     screen: home-where-to
-    clip: navigation-search
     pins:
       - target: search
         text: "**Where to?** opens the search."
@@ -108,80 +84,38 @@ steps:
     body: |
       Results are near your comma, each with its address and distance, then your saved and recent places. Tap the one you want.
 
-      Turn on **Mapbox navigation** to see matches on the map and filter by **Open now**. Only your search words are saved. Choose a match each time. These results cannot be sent to your comma.
-    screen: navigation-search
-    pins:
-      - target: search-field
-        text: "**Search places or addresses**."
-      - target: first-result
-        text: "A result, with its address and distance from your comma."
+      Use **Expand map** to check the pin against the address. With Mapbox you can filter results by **Open now**.
     note: "Typing is off while the car moves: “Typing is off while the car moves. Use voice or a saved place.”"
   - id: start
     title: "Choose a route and tap Start"
     body: |
-      The route preview shows the route on a map, the time, the distance and when you’d arrive. Each route has a chip: **Fastest**, **Route 2** and so on. Tap **Start**: guidance begins and Live View opens.
+      Compare travel times and select a route. To keep a copy of the map, tap **Save maps for this trip** and review the sections in **Offline maps**. Tap **Start** to open Live View.
 
       For standard search results, **Save as Home** and **Save as Work** keep the place for one tap on Home. For Mapbox matches, these buttons save only the search words. Choose a match again next time.
-    screen: navigation-route-preview
-    pins:
-      - target: routes
-        text: "The routes: **Fastest**, **Route 2**…"
-      - target: start
-        text: "**Start**."
-      - target: save-home
-        text: "**Save as Home**, and **Save as Work** beside it."
   - id: follow
     title: "Follow it in Live View"
     body: |
-      The arrow, distance and street for the next turn appear at the top of the map. At the bottom you’ll see your arrival time, time left and distance left, beside the round speaker and **End trip** buttons. Small panels fit the turn on one line and omit the remaining distance. A spoken prompt comes about 20 seconds before each turn, another just before it, and one as you arrive, in the app’s language and your distance units.
+      Check the next turn and arrival time. Tap the speaker to mute or restore spoken guidance. Your choice applies to future trips. If you tap **End** by mistake, choose **Resume** within eight seconds of seeing **Trip ended**.
 
       Tap the standard map panel to see the whole blue route. A pin marks the destination when it’s in view. Tap **Recenter** to follow the outlined blue car again, or wait ten seconds.
 
-      On the Mapbox panel, amber stretches mark slower traffic. Tap the delay chip to see traffic details and the latest estimate. Without traffic data, you can’t tell whether the road is clear.
+      With Mapbox, amber marks slower traffic. With a fresh position and no pending stop, look for **Alternate routes** before you approach your destination. Preview a route and tap **Use this route**, or close the preview to stay on your current route.
+
+      For a detour, tap **Add stop**, compare the extra driving time and confirm the stop. Use **Manage stop** to replace or remove it.
 
       Near your destination, tap **Parking** or **Charging** to see numbered places on a map. Each search can use up to seven requests on your Mapbox account. Compare the drive time to each place and the walking distance from there to your original destination. Straight-line distances are labeled separately. Check availability and connector compatibility yourself.
 
       Select a place and confirm **Route to …** to change where the app guides you. **After parking** shows your original destination. Tap **Undo** during guidance to return to it. The app neither saves the temporary place nor sends it to your comma.
-
-      In CommaView’s own onroad screen, the route is drawn into the road itself: chevrons painted in your lane, and across the turn’s exit, with an optional map in the video’s corner.
-
-      Miss a turn and a new route comes within seconds. The trip ends by itself once you’ve arrived and switched off.
     tabs:
       - label: "CommaView’s screen"
         body: |
           With **Onroad screen** set to CommaView’s own, the chevrons show the way in your lane and across the exit, and with **Live View map** set to **In the corner**, the map sits in the video’s corner, so the road stays full width.
-        screen: car-live-view-navigation-corner
-        pins:
-          - target: chevrons
-            text: "Chevrons in your lane, and across the turn’s exit."
-          - target: map-corner
-            text: "The map, blended into the video’s corner."
-          - target: turn-card
-            text: "The turn card."
       - label: "Phone"
         body: |
           In portrait, the map sits below the video with the next turn over the map.
-        screen: phone-live-view-navigation
-        pins:
-          - target: turn-card
-            text: "The next turn."
-          - target: end
-            text: "**End trip**"
-          - target: mute
-            text: "**Mute guidance voice**."
-          - target: map-button
-            text: "**Map** hides the map for the trip, and brings it back."
       - label: "Car screen"
         body: |
-          Where there’s room, the car screen shows the map in its own panel beside the video, with the next turn over the map. Where there isn’t, CommaView’s screen blends the map into the video’s corner. Drag the divider to change the panel’s width.
-        screen: car-live-view-navigation
-        pins:
-          - target: turn-card
-            text: "The next turn."
-          - target: divider
-            text: "The divider, to change the map’s width."
-          - target: map-button
-            text: "**Map**."
+          Drag the divider to resize the map. In the corner, guidance can replace the driver camera. Turn it back on explicitly when sharing.
     warn: "Set the trip up parked. Don’t tap through CommaView while you drive: the next turn and the voice are there so you don’t have to, and openpilot’s and your car’s own alerts come first."
   - id: send
     title: "Send the place to your comma, if your fork takes one"
@@ -196,10 +130,10 @@ steps:
       - target: send
         text: "**Send**."
     note: "**Send every trip to this comma**, under Send to comma, sends eligible destinations when you tap Start. It pauses by itself if the fork’s driving settings change, until you agree again."
-check: "In **Maps & navigation**, your key shows masked, and the route preview says **Routing by Stadia Maps** or **Routing by Mapbox**, then **Guidance is display only and never controls the car.**"
+check: "After **Start**, Live View shows the next turn. If you’re waiting for GPS, check **Vehicle location** on Home."
 fixes:
-  - q: "“Add your own Stadia Maps or Mapbox key to get routes: Settings › Maps & navigation.”"
-    a: "No key is kept yet. Tap **Add your key** in the route preview, or follow [steps 2 and 3](#step-get-key). Where to?, search and places work without one."
+  - q: "Add your Stadia Maps key to search for destinations with Open maps."
+    a: "[Choose Stadia Maps or Mapbox, and get a key](#step-get-key). Mapbox · Add your public Mapbox token (pk.) to search for destinations."
   - q: "“Stadia Maps didn’t accept this key (401). Check that it’s copied whole from your dashboard.”"
     a: "Copy the key again from your Stadia Maps dashboard, whole, and paste it once more."
   - q: "“That isn’t a Stadia Maps key.”"
@@ -231,7 +165,7 @@ fixes:
   - q: "**Send to comma** isn’t there"
     a: "It shows only in the route preview, and only for a fork whose navigation takes a destination: StarPilot, carrotpilot, or openpilot’s or sunnypilot’s navigation (alpha). Temporary Mapbox matches cannot be sent, even automatically."
   - q: "“Can’t reach your comma to send it this trip.”"
-    a: "Connect this phone to the same network as your comma, then tap **Try again**."
+    a: "Connect this phone to the same network as your comma, then tap **Try again**. [Put the phone and the comma on one network](/guides/connect-in-the-car#step-network)"
   - q: "“openpilot’s navigation (alpha) is off on your comma.”"
     a: "Tap **Turn on navigation (alpha)**, parked. On release builds that turn it off each time they start, it can’t be kept on yet."
 related: [live-view, car-screens, overlays]
@@ -241,28 +175,29 @@ related: [live-view, car-screens, overlays]
 
 **Settings › Maps & navigation › Live View map** chooses where it goes:
 
-- **Layout**: **Automatic** (beside the video where there’s room, else in the corner), **Beside the video**, or **In the corner**. The comma 3X, comma four, StarPilot and Surround screens always show the map beside the video.
-- **Width beside the video** is set by dragging the divider in Live View. **Reset** puts it back.
-- **In the corner**, in CommaView’s own onroad screen, blends the map into the video’s corner, beside the chevrons in your lane.
+- Choose **Automatic**, **Beside the video** or **Below the video**. Short windows move the map to the side. Drag the divider to change the height or width. **Reset** restores both.
+- For **In the corner**, [choose the CommaView onroad screen](/guides/overlays#step-display). Below **Layout**, open **Corner map size** and choose **Compact**, **Adaptive** or **Expanded**. Adaptive enlarges the map near turns. Where space permits, the turn appears beside the speed display.
+- Tap ⓘ on the corner map to see the sources. If there’s no room for the button, open **Details** → **Map credits**.
 - **Map theme**: **Same as the app** (the default: light maps while CommaView is light, dark while it’s dark), **Auto** (light from sunrise to sunset where your comma is), **Same as the phone**, **Light** or **Dark**. It applies to every map: Live View’s, Home’s location card, Vehicle location and the route preview.
 
 ## Spoken guidance and your places
 
-- **Spoken guidance** turns the prompts off and on. The speaker beside the map, **Mute guidance voice**, is the same setting.
 - **In your language**: the turn instructions and voice follow the app’s language, in German, Spanish, French, Japanese, Korean, Portuguese, Turkish, Ukrainian or Simplified Chinese. The route services have no Thai or Traditional Chinese yet, so guidance there stays in English. A phone without a text-to-speech voice for the language speaks with its English one; the page says how to add one.
 - **Your places**: **Home** and **Work**, and **Recent places**, kept on this phone. **Clear** takes the recent ones off.
 
-## A place from another app
+## Downloads
 
-In Google Maps or Apple Maps, share a place and choose **Navigate with CommaView** (**CommaView** on iPhone and iPad). Its route preview opens on Home, on your comma’s card; an address without a position opens Search with it typed in. Short links (maps.app.goo.gl) are followed to the place first.
+On supported devices, open **Offline maps** and tap **Add map**. Switch back to the provider that saved an area to see it offline. Saved Open maps work without a key. Search, directions and rerouting still need internet.
 
-## Mapbox
-
-**Mapbox navigation** plans routes with live traffic on your own Mapbox account. Your phone stores the tokens encrypted. Only **Send your Mapbox key** copies a token to your comma. CommaView never receives it. Their use counts against your Mapbox account, under Mapbox’s terms. **Clear** deletes both tokens from your phone. A token you sent to your comma stays there until you clear it from the comma.
+- For **Open maps**, search for a region or use **Select on map**. Choose **Overview** for main roads or **Street detail** for local roads. Check free space against the estimate.
+- For **Mapbox**, search or start near your vehicle and drag the area into the frame. Your public token and offline limits apply. If Mapbox refuses the area, shrink it or delete a saved Mapbox region. File size alone can’t predict acceptance.
+- In **Offline maps**, pause, resume or delete downloads. Reopen the app if a background transfer stalls. Choose **Update map** from a saved area’s menu to keep using the previous map during the update. Download **Offline speed limits** separately.
+- **Automatic maps** → **Near your vehicle** / **Along the active route**. During this session, Live View uses vehicle location to download up to six areas. New areas replace only automatic maps.
+- **Download preferences** defaults to Wi-Fi. To allow mobile data, select **Wi-Fi or mobile data** and confirm **Allow mobile** for automatic maps. Review usage and the monthly limit shared by both providers. It resets on the first of the month. In-flight data can exceed the limit, then downloads continue on Wi-Fi. Manual downloads and other traffic fall outside this limit.
 
 ## Privacy
 
-Your Stadia Maps key and Mapbox tokens are kept on this phone, sealed, and are never logged or put in a support bundle. Routes go from your phone to Stadia Maps or Mapbox with them; nothing goes to CommaView’s account service. Standard search uses Photon near your comma. With **Mapbox navigation** on, searches go to Mapbox Search Box. Mapbox receives your search words and nearby location for Search Box, plus map requests. For **Parking** and **Charging** it receives the category and original destination coordinates. Driving directions use your current position and each proposed place. Walking directions use that place and original destination. Clearing a key or signing out removes it from the phone. Clear any token you sent to your comma separately on that device.
+Your Stadia Maps key and Mapbox tokens are kept on this phone, sealed, and are never logged or put in a support bundle. Routes go from your phone to Stadia Maps or Mapbox with them; nothing goes to CommaView’s account service. Standard search uses Photon near your comma. With **Mapbox** on, searches go to Mapbox Search Box. Mapbox receives your search words and nearby location for Search Box, plus map requests. For **Parking** and **Charging** it receives the category and original destination coordinates. Driving directions use your current position and each proposed place. Walking directions use that place and original destination. Clearing a key or signing out removes it from the phone. Clear any token you sent to your comma separately on that device.
 
 ## Safety
 

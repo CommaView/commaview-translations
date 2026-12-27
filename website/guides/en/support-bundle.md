@@ -5,9 +5,8 @@ topic: troubleshooting
 order: 3
 kind: walkthrough
 lede: "A support bundle is a small zip of what the CommaView app saw on your phone, and what its runtime saw on your comma. It lets us find a problem without being in your car. It holds logs only: no video, no location."
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Diagnostics on"
     text: "**Keep diagnostics on this phone**, on unless someone turned it off. Check it before the problem happens again."
@@ -19,7 +18,7 @@ howItWorks:
   - title: "Your phone"
     text: "Keeps its logs and counters from your last 10 drives."
   - title: "Your comma"
-    text: "Adds its runtime’s logs when you tap Send, with location, VIN, IDs, Wi‑Fi names and tokens removed."
+    text: "Adds its runtime’s logs when you tap Send, with location, VIN, Wi‑Fi names and tokens removed."
     edge: "when you tap Send"
   - title: "CommaView’s team"
     text: "Reads it in private storage, and replies by email."
@@ -40,18 +39,18 @@ steps:
     pins:
       - target: keep-diagnostics
         text: "**Keep diagnostics on this phone**."
-    note: "Diagnostics stay on this phone until you send a report: they’re never uploaded automatically."
+    note: "The app keeps these logs locally and never uploads a support bundle automatically. [Share diagnostics](/guides/setup#step-get-the-app) is a separate setting for crash reports."
   - id: happen-again
     title: "Make it happen again, parked"
     body: |
-      Connect to your comma as usual: your phone on the comma’s Wi‑Fi or hotspot, and Home showing your comma **Connected**. Do what went wrong; for example, open Live View, switch to the onroad screen that misbehaves, and leave it there for 10 to 20 seconds. Note roughly when it happened and what you did. A screen recording helps too.
+      [Choose a network](/guides/connect-in-the-car#step-network) and check that Home shows your comma as **Connected**. Repeat the action that caused the problem. For example, open the affected Live View screen for 10 to 20 seconds. Note roughly when it happened and what you did. A screen recording helps too.
     warn: "Make it happen in Park. If it only happens on the road, let it happen and send the report once you’ve parked: the record waits for you. Never tap through the app while driving."
   - id: open-send
     title: "Open Send to CommaView"
     body: |
       On **Support & diagnostics**, tap **Report a problem or send an idea**.
 
-      Or start from the problem: where the app shows a failure, tap its **Report**; for a recording, choose **Send to…** › **CommaView** in its **Recording actions**. Each opens the same sheet, with what’s relevant filled in.
+      You can also tap **Report** on an error message or choose **Send to…** › **CommaView** in [Recording actions](/guides/export-share#step-actions). Both open the same form with relevant details filled in.
     screen: support-diagnostics
     pins:
       - target: report
@@ -81,15 +80,15 @@ steps:
   - id: afterwards
     title: "Read our reply"
     body: |
-      When we answer, the reply comes by email, and it’s on [Your feedback](https://my.commaview.com/feedback) at my.commaview.com with your report. Answer us there until we close it; you can reopen it for 30 days after. **Your requests**, on **Support & diagnostics**, lists them too.
+      If you sent a report directly from the app, look for replies by email, in **Support & diagnostics** › **Your requests** or on [Your feedback](https://my.commaview.com/feedback). You can reply there until we close the report and reopen it for 30 days after that.
     screen: support-diagnostics
     pins:
       - target: your-requests
         text: "**Your requests**: replies and your conversations with CommaView."
-check: "The sheet closes with “Sending. It goes in the background and waits for a connection.”, and the report shows under **Your requests** once it’s sent."
+check: "Direct reports appear in **Your requests** after delivery over the internet. Saving a ZIP opens your phone’s share sheet. Choose where to share it."
 fixes:
   - q: "The bundle has no comma logs"
-    a: "The app couldn’t reach your comma when you tapped Send, or its row under **Attached** was off. Check Home shows your comma **Connected** before you open Send to CommaView, and leave your comma’s row on. If the app asks you to pair your comma again, pair it first, then send again."
+    a: "Leave your comma’s row on under **Attached**. If the app couldn’t reach your comma, [check the connection on Home](/guides/comma-not-found#step-home). If prompted, [pair again](/guides/comma-not-found#step-pair). Wait for **Connected** before sending again."
   - q: "Send reads **Sign in to send**"
     a: "You’re signed out. Tap it to sign in with your beta account, or use **Save as a file**."
   - q: "“The attachments come to more than the 25 MB a report can carry. Turn one off, or use Save as a file.”"

@@ -4,13 +4,13 @@ description: "Comment l'application CommaView et le runtime de votre comma sont 
 topic: account
 order: 2
 kind: reference
-lede: "CommaView a deux parties qui se mettent à jour ensemble : l'application et le petit runtime sur votre comma. Voici comment une version vous parvient, et comment les mises à jour restent sûres."
-updated: 2026-12-08
+lede: "Mettez d’abord CommaView à jour. Le runtime de votre comma ne nécessite une mise à jour que si l’application vous la propose."
+updated: 2026-12-26
 steps:
   - id: version
     title: "Voir quelle version vous avez"
     body: |
-      Paramètres › **À propos** affiche la version de l'application, et si elle est **À jour** ou si une mise à jour est disponible, avec sa version. Sur Android, CommaView demande à Google Play s'il y a une nouvelle version et vous prévient quand elle est prête.
+      Ouvrez Paramètres › **À propos** pour voir la version installée. Sur Android, la ligne suivante indique **À jour** ou affiche la mise à jour disponible.
     screen: support-about
     pins:
       - target: version
@@ -20,17 +20,13 @@ steps:
   - id: app-update
     title: "Mettre à jour l'application depuis sa boutique"
     body: |
-      CommaView vient de Google Play sur Android et de TestFlight sur iPhone et iPad, qui installent ses mises à jour. Sur Android, quand Google Play a une version plus récente, **Mettre à jour** apparaît en haut de l'accueil et dans **À propos**, et ouvre la mise à jour dans Google Play. Sur iPhone et iPad, TestFlight vous signale un nouveau build et l'installe.
+      Sur Android, touchez **Mettre à jour** lorsque le bouton apparaît en haut de l’accueil ou dans **À propos**. Suivez les instructions de Google Play. Sur iPhone ou iPad, ouvrez TestFlight et installez la dernière version de CommaView qui vous est proposée.
 
-      Vous avez installé CommaView depuis notre site avant décembre 2026 ? Il propose une dernière mise à jour, qui le fait passer à Google Play et garde vos commas, paramètres et enregistrements.
+      Si une ancienne version Android installée depuis notre site propose une dernière mise à jour, suivez les instructions pour passer à Google Play. Vous conserverez vos commas, vos paramètres et vos enregistrements.
   - id: runtime
-    title: "Puis mettre à jour le runtime de votre comma"
+    title: "Vérifier si une mise à jour est proposée sur l’accueil"
     body: |
-      Chaque version de l'application nomme le runtime avec lequel elle a été testée. Une fois l'application à jour, l'accueil propose ce runtime avec **Mise à jour du runtime prête**. Les mises à jour du runtime partent toujours de l'application, jamais d'elles-mêmes. [Mettre à jour le runtime de votre comma](/fr/guides/update-runtime) détaille chaque étape.
-    screen: home-runtime-update
-    pins:
-      - target: update-card
-        text: "**Mise à jour du runtime** : le runtime installé et le runtime disponible."
+      Si l’accueil affiche **Mise à jour du runtime prête**, vérifiez les [prérequis](/fr/guides/update-runtime), puis [consultez la mise à jour](/fr/guides/update-runtime#step-open).
 related: [update-runtime, uninstall, setup]
 ---
 
@@ -38,7 +34,7 @@ related: [update-runtime, uninstall, setup]
 
 - Chaque version sort d'abord sous forme d'une série d'alphas pour quelques testeurs.
 - Quand une alpha tient la route, elle devient la bêta de cette version et va à toutes les personnes invitées.
-- Google Play et TestFlight vous donnent la version qui vous convient : [my.commaview.com](https://my.commaview.com) indique où l'obtenir.
+- Google Play et TestFlight vous donnent la version qui vous convient : [my.commaview.com](https://my.commaview.com) indique où l'obtenir. [Installer CommaView pour la première fois](/fr/guides/setup#step-get-the-app)
 
 ## Signée et assortie
 
@@ -48,9 +44,7 @@ related: [update-runtime, uninstall, setup]
 
 ## Mettre à jour votre comma en toute sécurité
 
-- Les mises à jour du runtime partent de l'accueil ou de Paramètres de l'appareil, jamais d'elles-mêmes.
-- Les mises à jour n'interrompent jamais un trajet. Si la voiture roule, la mise à jour sûre met la mise à jour en attente et le comma l'installe dès que la voiture est en position P avec openpilot désengagé. Inutile d'éteindre la voiture.
-- Après une mise à jour du runtime, le comma doit redémarrer avant que CommaView diffuse à nouveau. L'application vous le demande.
+- [Mises à jour en attente](/fr/guides/update-runtime#step-queued) · [Redémarrer votre comma](/fr/guides/update-runtime#step-reboot)
 - Vous pouvez retirer le runtime depuis Paramètres de l'appareil à tout moment : [Retirer CommaView](/fr/guides/uninstall).
 
 ## Où vous en entendez parler

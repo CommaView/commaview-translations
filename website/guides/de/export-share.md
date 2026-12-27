@@ -1,30 +1,23 @@
 ---
 title: "Aufnahmen teilen und exportieren"
-description: "Teilen Sie eine Wiedergabe oder Live-Kopie aus „Aufnahmen“, öffnen Sie sie in einer anderen App, oder exportieren Sie eine ganze Fahrt von Ihrem comma als eine MP4 auf Ihr Handy."
+description: "Teilen Sie ein gespeichertes Video, öffnen Sie es in einer anderen App oder exportieren Sie das Straßenvideo des comma ohne HUD."
 topic: recordings
 order: 3
 kind: walkthrough
-lede: "Jede Aufnahme auf Ihrem Handy ist eine MP4, die Sie teilen, in Ihren Dateien speichern oder in einer anderen App öffnen können, über ihr Menü **Aktionen für Aufnahmen** › **Speichern oder teilen…** in „Aufnahmen“. **Ganze Fahrt exportieren…** kopiert außerdem das Straßenvideo einer ganzen Fahrt von Ihrem comma auf Ihr Handy, so wie das comma es aufgenommen hat."
+lede: "Teilen Sie ein gespeichertes Video, öffnen Sie es in einer anderen App oder exportieren Sie das Straßenvideo des comma ohne HUD."
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Eine Aufnahme auf Ihrem Handy"
-    text: "Eine Wiedergabe oder Live-Kopie in „Aufnahmen“. Noch nicht? [Eine Fahrt aufnehmen](/de/guides/record) oder [eine Live-Kopie aufnehmen](/de/guides/live-copy)."
+    text: "[Einen Clip aus Fahrten erstellen](/de/guides/record) · [eine Live-Kopie aufnehmen](/de/guides/live-copy)"
   - title: "Für eine ganze Fahrt"
     text: "Das comma, das sie aufgenommen hat, gekoppelt mit diesem Handy, geparkt und in Reichweite, und eine Runtime, die ihre Fahrten auflistet."
 steps:
   - id: open
     title: "Die Aufnahme öffnen"
     body: |
-      Öffnen Sie **Aufnahmen** in der Leiste unten (auf einem größeren Bildschirm in der Seitenleiste) und tippen Sie auf die Fahrt. Sie öffnet sich in der Ansicht, mit ihrem Player und ihren Angaben.
-    screen: phone-recordings
-    pins:
-      - text: "Eine Wiedergabe. Tippen Sie auf eine Fahrt, um sie zu öffnen."
-      - target: live-copy-row
-        text: "Eine Live-Kopie, markiert als **Live-Kopie**."
-      - target: filter
-        text: "**Filter**: **Bereit** zeigt nur Fahrten mit einem Video zum Teilen."
-    note: "Wenn die Erstellung einer Wiedergabe auf dem iPhone oder iPad im Hintergrund pausiert, öffnen Sie CommaView wieder und tippen Sie in der Warteschlange bei dieser Wiedergabe auf **Fortsetzen**. Das Rendern beginnt mit dem bereits geladenen Video von vorn."
+      Öffnen Sie **Fahrten** › **Clips** und tippen Sie auf eine Wiedergabe oder ganze Fahrt. Eine Live-Kopie öffnen Sie unter **Aufnahmen**.
+    note: "[Mit HUD](/de/guides/record#step-make-replay)"
   - id: actions
     title: "„Aktionen für Aufnahmen“ öffnen"
     body: |
@@ -37,23 +30,23 @@ steps:
   - id: save-or-share
     title: "Speichern oder teilen…"
     body: |
-      Tippen Sie auf **Speichern oder teilen…**.
+      Tippen Sie auf **Speichern oder teilen…**. Teilen Sie das gespeicherte Video und schließen Sie damit ab oder springen Sie für das Originalvideo ohne HUD zu Schritt 5.
     screen: recordings-watch-menu
     pins:
       - target: save-or-share
         text: "**Speichern oder teilen…**"
       - target: send
-        text: "**Senden an…** › **CommaView** · [Ein Support-Paket senden](/de/guides/support-bundle)"
+        text: "**Senden an…** › **CommaView** · [Ein Support-Paket senden](/de/guides/support-bundle#step-open-send)"
   - id: share
     title: "Teilen oder in einer anderen App öffnen"
     body: |
-      **Teilen** übergibt das Video an das Teilen-Menü Ihres Handys, wo Sie es senden oder in Ihren Dateien speichern können. **In anderer App öffnen** spielt es in einem anderen Videoplayer ab; auf iPhone und iPad öffnet es ebenfalls das Teilen-Menü, mit den Apps, die das Video öffnen können.
+      **Wiedergabe teilen** übergibt das Video an das Teilen-Menü Ihres Handys, wo Sie es senden oder in Ihren Dateien speichern können. **In anderer App öffnen** spielt es in einem anderen Videoplayer ab; auf iPhone und iPad öffnet es ebenfalls das Teilen-Menü, mit den Apps, die das Video öffnen können.
 
       **Details** › **Dateien** listet bei einer Fahrt mit mehreren Dateien jede einzeln zum Teilen, etwa jeden Teil einer langen ganzen Fahrt.
     screen: recordings-save-or-share
     pins:
       - target: share
-        text: "**Teilen**: das Teilen-Menü Ihres Handys."
+        text: "**Wiedergabe teilen**: das Teilen-Menü Ihres Handys."
       - target: open-in
         text: "**In anderer App öffnen**."
     note: "Das Teilen-Menü ist nicht abgebildet: Es gehört zu Android oder iOS und sieht auf jedem Handy anders aus."
@@ -61,7 +54,7 @@ steps:
   - id: export
     title: "Eine ganze Fahrt exportieren"
     body: |
-      Für eine Fahrt, die Ihr comma aufgenommen hat, enthält **Aktionen für Aufnahmen** › **Speichern oder teilen…** den Punkt **Ganze Fahrt exportieren…**. Er kopiert die Straßenkamera des comma für die ganze Fahrt als eine MP4 auf Ihr Handy, genau so, wie das comma sie aufgenommen hat. Sie hat kein HUD: **Wiedergabe erstellen** zeichnet die Fahransicht über die aufgenommenen Teile.
+      Für eine Fahrt, die Ihr comma aufgenommen hat, enthält **Aktionen für Aufnahmen** › **Speichern oder teilen…** den Punkt **Ganze Fahrt exportieren…**. Er kopiert die Straßenkamera des comma für die ganze Fahrt als MP4-Dateien auf Ihr Handy, genau so, wie das comma sie aufgenommen hat. Sie hat kein HUD: [Mit HUD](/de/guides/record#step-make-replay) zeichnet die Fahransicht über die aufgenommenen Teile.
     screen: recordings-save-or-share
     pins:
       - target: export-drive
@@ -69,7 +62,7 @@ steps:
   - id: export-sheet
     title: "Die Größe prüfen, dann auf „Exportieren“ tippen"
     body: |
-      Das Blatt sagt, wie viel von der Fahrt das comma hat, etwa **23 Min. · etwa 1,7 GB**, und wie viel auf Ihrem Handy frei ist. Tippen Sie auf **Exportieren**: „Die ganze Fahrt wird exportiert. Sie wird unter Aufnahmen gespeichert, sobald das comma parkt.“
+      Das Blatt sagt, wie viel von der Fahrt das comma hat, etwa **23 Min. · etwa 1,7 GB**, und wie viel auf Ihrem Handy frei ist. Tippen Sie auf **Exportieren**.
 
       Nichts wird heruntergeladen, bevor Sie auf „Exportieren“ tippen. Ab dann behält das comma die Fahrt, während sie kopiert wird; bis dahin kann es sie noch löschen, um Platz zu schaffen, die ältesten Fahrten zuerst.
     screen: recordings-export
@@ -79,12 +72,9 @@ steps:
       - target: cancel
         text: "**Abbrechen** lässt es."
   - id: whole-drive
-    title: "Die ganze Fahrt in „Aufnahmen“ finden"
+    title: "Die ganze Fahrt in „Clips“ finden"
     body: |
       Der Export ist eine eigene Zeile, **Ganze Fahrt**, neben der Aufnahme, aus der Sie ihn angefordert haben. Während er wartet, sagt er warum, etwa **Wartet, bis Sie parken**, dann **Wird vom comma gespeichert** mit dem Fortschritt. Ist er gespeichert, lässt er sich wie jede Aufnahme abspielen und teilen.
-    screen: phone-recordings
-    pins:
-      - text: "Die Zeile **Ganze Fahrt**, benannt nach dem Beginn der Fahrt."
     note: "Eine Fahrt mit mehr als etwa 45 Minuten Straßenvideo wird in Teilen zu 3,5 GB gespeichert: **Dateien** listet jeden."
 check: "Das Teilen-Menü Ihres Handys öffnet sich mit dem Video. Bei einer ganzen Fahrt läuft ihre Zeile, und die Angabe **Gespeichert** meldet **Die ganze Fahrt · auf diesem Handy**."
 fixes:
@@ -101,7 +91,7 @@ fixes:
   - q: "Die ganze Fahrt meldet „Wartet, bis Sie parken“, „Wartet auf das comma“ oder „Wartet, solange Live View offen ist“"
     a: "Sie wird nur kopiert, solange das comma geparkt ist, in Reichweite Ihres Handys und Live View nicht zeigt. Sie läuft von selbst weiter, sobald das möglich ist."
   - q: "„Kein Videoplayer gefunden“"
-    a: "Für **In anderer App öffnen** gibt es auf diesem Gerät keine andere Video-App. Spielen Sie es in „Aufnahmen“ ab, oder speichern Sie es mit **Teilen** in Ihren Dateien."
+    a: "Für **In anderer App öffnen** gibt es auf diesem Gerät keine andere Video-App. Spielen Sie es in „Clips“ ab, oder speichern Sie es mit **Teilen** in Ihren Dateien."
   - q: "„Diese Wiedergabe lässt sich hier nicht abspielen. Versuchen Sie eine andere App.“"
     a: "Nutzen Sie **In anderer App öffnen**, oder teilen Sie sie mit einer App, die sie abspielt."
 related: [record, live-copy, support-bundle]
@@ -113,8 +103,8 @@ Halten Sie eine Fahrt gedrückt, um sie auszuwählen, und tippen Sie dann auf we
 
 ## Neue Fahrten automatisch abrufen
 
-**Einstellungen › Aufnahmen › Neue Fahrten abrufen** holt die Straßenkamera jeder neuen Fahrt ohne Tippen nach Hause: etwa jede halbe Stunde, solange Ihr Handy und Ihr comma in einem WLAN sind, das Sie unter **WLANs** wählen, und das Auto geparkt ist. Jede abgerufene Fahrt ist in „Aufnahmen“ eine Zeile **Vom comma**, ohne HUD, wie eine ganze Fahrt. **Platz für abgerufene Fahrten** begrenzt ihren Speicher: 10, 20 oder 50 GB, oder **Kein Limit**. Sie werden nie gelöscht, um Platz zu schaffen.
+**Einstellungen › Fahrten › Neue Fahrten abrufen** holt die Straßenkamera jeder neuen Fahrt ohne Tippen nach Hause: unter Android etwa jede halbe Stunde, solange Ihr Handy und Ihr comma in einem WLAN sind, das Sie unter **WLANs** wählen, und das Auto geparkt ist. Jede abgerufene Fahrt ist in „Clips“ eine Zeile **Vom comma**, ohne HUD, wie eine ganze Fahrt. **Platz für abgerufene Fahrten** begrenzt ihren Speicher: 10, 20 oder 50 GB, oder **Kein Limit**. Sie werden nie gelöscht, um Platz zu schaffen. Unter iOS prüft CommaView bei geöffneter App und gelegentlich im Hintergrund, ob neue Fahrten vorliegen.
 
 ## Wohin sie gehen
 
-Geteilte Dateien gehen nur dorthin, wohin Sie sie senden. Aufnahmen bleiben auf Ihrem Handy. Unter Android lassen die Sicherung und ein Umzug auf ein neues Handy sie aus. Auf iPhone und iPad gehören sie zu Ihrem iCloud- oder Computer-Backup, solange Sie das für CommaView nicht ausschalten, sie erscheinen in der App Dateien, und jede Wiedergabe, die Sie erstellen, wird auch in Fotos gesichert, wenn Sie es erlauben.
+Geteilte Dateien gehen nur dorthin, wohin Sie sie senden.

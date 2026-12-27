@@ -5,10 +5,10 @@ topic: start
 order: 2
 kind: reference
 lede: "CommaView は comma の道路カメラを、comma で動くソフトウェアの運転オーバーレイと一緒に表示します。comma 3X と comma four で openpilot と 9 つのフォークに対応し、その他の openpilot フォークにもベストエフォートで対応します。セットアップは何かを変更する前に、comma がどのフォークを動かしているかを確認します。"
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "comma 3X または comma four"
-    text: "comma 3 には対応していません。xnor-c3 のようなフォークの comma 3 向けビルドも同様です。[comma 3 に対応していない理由](/ja/#faq-comma-3)。"
+    text: "comma 3 には対応していません。xnor-c3 のようなフォークの comma 3 向けビルドも同様です。[comma 3 に対応していない理由](/ja#faq-comma-3)。 アプリは Google Play が使える Android のスマートフォン、タブレット、カーナビと、iPhone、iPad で動きます。"
   - title: "いつもどおり動いているフォーク"
     text: "通常どおりインストールされ、動いていること。CommaView はその横にランタイムを追加します。"
 steps:
@@ -16,6 +16,8 @@ steps:
     title: "CommaView の一覧にないフォークでは、セットアップが先に確認します"
     body: |
       ガイド付きセットアップは、comma のソフトウェアがどのリポジトリからインストールされたかを確認し、そのフォーク用の CommaView のフックをインストールします。一覧にないフォークでは、何も変更せずに、まずフォークを確認します。
+
+      [安全なインストールを開始](/ja/guides/setup#step-safe-install)
     tabs:
       - label: "ベストエフォート"
         body: "CommaView が表示を追加できる場合、セットアップに **CommaView はこのフォークを検証していません** と表示されます。フォークをリポジトリ名で示し、描画されるもの（カメラ、走行経路、車線、先行車、アラート、速度）と、描画されないもの（フォーク独自のボタン、色、ウィジェット）を説明します。**それでもインストール** を押すと、そのフォークにだけインストールします。**戻る** で comma の選択に戻ります。何もインストールされていません。"
@@ -24,7 +26,7 @@ steps:
           - target: install-anyway
             text: "**それでもインストール**：このフォークに CommaView の表示をベストエフォートで追加します。"
       - label: "映像のみ"
-        body: "FrogPilot、KisaPilot と hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) では、セットアップに **このフォークでは映像のみ** と表示されます。CommaView はカメラを配信し、運転データから独自の表示を描画します。フォークには何も変更を加えません。まだ comma で試されていません。"
+        body: "**このフォークでは映像のみ**。 Live View ではカメラ映像に CommaView 独自のオーバーレイを重ねます。フォークは変更しません。 映像を表示するには、FrogPilot の **Disable Logging** をオフにしてください。"
         screen: setup-video-only
         pins:
           - target: install-video-only
@@ -33,12 +35,7 @@ steps:
   - id: details
     title: "Live View が描画しているフォークを確認する"
     body: |
-      Live View で **詳細** を開きます。**ソフトウェア** の行に comma のフォークが表示されます。CommaView の一覧にないフォークは、「crwusiz/openpilot · best effort」のようにリポジトリ名で表示されます。
-    screen: phone-live-view-details
-    pins:
-      - target: details
-        text: "映像の下の **詳細**。"
-      - text: "**ソフトウェア**：comma が動かしているフォーク。"
+      Live View で [詳細](/ja/guides/live-view#step-details) を開きます。**ソフトウェア** の行に comma のフォークが表示されます。CommaView の一覧にないフォークは、「crwusiz/openpilot · best effort」のようにリポジトリ名で表示されます。
 related: [setup, overlays, uninstall]
 ---
 
@@ -57,8 +54,6 @@ related: [setup, overlays, uninstall]
 | **dragonpilot** | github.com/dragonpilot/dragonpilot | 0.0.166 |
 | **OPGM** | github.com/opgm/openpilot | 0.0.166 |
 
-一覧にないフォークでは、CommaView が表示を追加できるかをセットアップが確認し、先にあなたに尋ねます。
-
 ## 各フォークの表示内容
 
 ### openpilot
@@ -71,7 +66,7 @@ CommaView は sunnypilot の画面を、sunnypilot が加えた要素と一緒�
 
 ### StarPilot
 
-StarPilot は運転モードを色で示し、CommaView は StarPilot が選んだ色を使います。comma four と comma 3X の画面での枠、走行経路、ウィジェット、アラート、そしてドライバーカメラを含むカメラの選択です。
+StarPilot は運転モードを色で示し、CommaView は StarPilot が選んだ色を使います。comma four と comma 3X の画面での枠、走行経路、ウィジェット、アラート、そしてドライバーカメラを含むカメラの選択です。StarPilot 7 は comma 3X で Horizon レイアウト、comma four でコンパクトなレイアウトを使います。
 
 StarPilot の **Disable Logging** 設定はオフにしてください。Live View の配信元であるビデオエンコーダーが止まってしまいます。
 
@@ -91,26 +86,25 @@ AdventurePilot は独自の車種対応を持つ sunnypilot のフォークで�
 
 ### SunnyPilot-TeslaHW1
 
-SunnyPilot-TeslaHW1 は、Tesla の HW1（Autopilot 1）の車に対応する sunnypilot のフォークです。画面は sunnypilot のものなので、CommaView は sunnypilot が加えた要素をすべて含めて sunnypilot の画面を描画し、アプリではフォーク名を表示します。
+SunnyPilot-TeslaHW1 は、Tesla の HW1（Autopilot 1）の車に対応する sunnypilot のフォークです。TeslaHW1 1.0 では comma four にサイドパネルが表示されます。comma 3X ではトルクバーが中央にあり、実験モードのボタンはありません。
 
-CommaView のフックがインストールされている間は、このフォークの `op fork update` でフォークを切り替えられません。先に [CommaView のランタイムをアンインストール](/ja/guides/uninstall)するか、comma の画面にあるフォーク切り替え機能を使ってください。こちらは通常どおり動きます。
+CommaView のフックがインストールされている間は、このフォークの `op fork update` でフォークを切り替えられません。先に [CommaView のランタイムをアンインストール](/ja/guides/uninstall#step-uninstall)するか、comma の画面にあるフォーク切り替え機能を使ってください。こちらは通常どおり動きます。
 
 ### carrotpilot
 
-carrotpilot は Hyundai、Kia、Genesis の車向けの openpilot フォークで、`i.carrotpilot.app` からインストールします。CommaView はこのフォークに openpilot の画面を描画し、速度、走行経路、車線、先行車を表示します。carrotpilot が自身の画面に加えるナビ、速度取締カメラ、HUD などはまだ描画しません。
+carrotpilot は Hyundai、Kia、Genesis の車向けの openpilot フォークで、`i.carrotpilot.app` からインストールします。どちらの機種でも Live View は carrotpilot 独自のレイアウトを使います。comma 3X では左下に速度パネルがあります。
 
 carrotpilot の自動アップデートと、Web ページにある Git ツールは、comma が再起動するまで CommaView のフックを外してしまいます。アプリが再起動を求め、再起動後に Live View が戻ります。
 
 ### BluePilot、dragonpilot、OPGM
 
-CommaView 0.0.166 とそのランタイムから一覧に加わりました。CommaView はそれぞれのフォーク名を表示し、ベースとなるソフトウェアの見た目で描画します。BluePilot は sunnypilot、dragonpilot と OPGM は openpilot として描画し、dragonpilot の ALKA はステアリングとして表示します。いずれかをベストエフォートで動かしていた comma は、ランタイムのアップデート後の起動時に一覧のフォークとして扱われるようになります。どれもまだ CommaView を使って走行したことはありません。CommaView 公式の[オーバーレイパック](/ja/guides/overlays)を使うと、BluePilot と dragonpilot 独自の画面をさらに多く描画できます。
+CommaView 0.0.166 とそのランタイムから一覧に加わりました。CommaView はそれぞれのフォーク名を表示し、ベースとなるソフトウェアの見た目で描画します。BluePilot は sunnypilot、dragonpilot と OPGM は openpilot として描画し、dragonpilot の ALKA はステアリングとして表示します。いずれかをベストエフォートで動かしていた comma は、ランタイムのアップデート後の起動時に一覧のフォークとして扱われるようになります。CommaView 公式の[オーバーレイパック](/ja/guides/overlays#step-store)を使うと、BluePilot と dragonpilot 独自の画面をさらに多く描画できます。
 
 ## CommaView の一覧にないフォーク
 
-CommaView 0.0.165 以降、そのランタイムが comma にあれば、セットアップは一覧にない openpilot フォークにもベストエフォートで CommaView の表示を追加できます。Live View はフォークを openpilot の見た目で描画し、sunnypilot の画面をベースにしたフォークなら sunnypilot の見た目で描画します。元に戻すには、デバイス設定の **ランタイムをアンインストール** でフォークのファイルを元の状態に戻します。
+CommaView 0.0.165 以降、そのランタイムが comma にあれば、セットアップは一覧にない openpilot フォークにもベストエフォートで CommaView の表示を追加できます。Live View はフォークを openpilot の見た目で描画し、sunnypilot の画面をベースにしたフォークなら sunnypilot の見た目で描画します。元に戻すには、デバイス設定の [ランタイムをアンインストール](/ja/guides/uninstall#step-uninstall) でフォークのファイルを元の状態に戻します。
 
 - **ベストエフォート。** CommaView のリリースは、あなたのフォークではテストされていません。フォークが CommaView の追従できない形に自動でアップデートされた場合、CommaView の表示はオフになり、CommaView のリリースが変更に対応するまで、フォークはいつもどおり運転し、自身の画面を表示します。
-- **映像のみ** FrogPilot、KisaPilot と hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) では、セットアップで「映像のみ」を選べます。
 - **同意はそのフォークに対してのみ有効です。** comma が一覧にない別のフォークに切り替わった場合、CommaView はそこに表示を追加する前に、セットアップでもう一度尋ねます。
 
 ### インストールチェックを通過したフォーク（ベストエフォート）
@@ -138,9 +132,7 @@ CommaView 0.0.165 以降、そのランタイムが comma にあれば、セッ�
 
 - **FrogPilot**（github.com/FrogAi/FrogPilot）。openpilot の古いネイティブ（Qt）画面で動いており、CommaView の表示を入れる場所がありません。セットアップで「映像のみ」を選べます。
 - **KisaPilot**（github.com/kisapilot/openpilot）。Python の画面がオフになっており、openpilot の古いネイティブ（Qt）画面で動いています。セットアップで「映像のみ」を選べます。
-- **hikee9123**（github.com/hikee9123/openpilot）。openpilot の古いネイティブ（Qt）画面で動いています。commaviewd v0.0.65-beta（canary）では、comma 3X の master ブランチでのみ「映像のみ」を利用できます。
-
-Live View ではカメラ映像に CommaView 独自のオーバーレイを重ねます。フォークは変更しません。まだ comma で試されていません。
+- **hikee9123** (github.com/hikee9123/openpilot). 確認環境 `master` · comma 3X (commaviewd v0.0.65-beta canary).
 
 ### 対応していないフォーク
 
@@ -148,9 +140,6 @@ Live View ではカメラ映像に CommaView 独自のオーバーレイを重�
 
 - **IQ.Pilot**（github.com/IQLvbs/iqpilot）。2026 年 10 月から独自の IQ.OS で動いています。CommaView が独立したフォークとして対応できるようになるまで、対応は保留です。
 
-## 対応する comma デバイス
-
-comma 3X と comma four です。comma 3 には対応していません。xnor-c3 のようなフォークの comma 3 向けビルドも同様です：[comma 3 に対応していない理由](/ja/#faq-comma-3)。アプリは Google Play が使える Android のスマートフォン、タブレット、カーナビと、iPhone、iPad で動きます。
 
 ## リリースブランチと開発ブランチ
 
@@ -162,10 +151,4 @@ comma 3X と comma four です。comma 3 には対応していません。xnor-c
 
 ## よくある質問
 
-**CommaView はフォークの運転のしかたを変えますか？** カメラ映像やオーバーレイを表示しても、フォークの運転動作は変わりません。目的地を送信すると、フォークがルート上の右左折の手前で減速することがあります。
-
-**CommaView は StarPilot で動きますか？** はい、CommaView 0.0.162 から対応しています。Live View には StarPilot 独自の色、ウィジェット、カメラの選択が表示されます。StarPilot の **Disable Logging** 設定はオフにしてください。CommaView の配信元であるビデオエンコーダーが止まってしまいます。
-
-**CommaView は carrotpilot で動きますか？** はい、CommaView 0.0.164 から対応しています。Live View は openpilot の画面を描画します。carrotpilot が自身の画面に加えるナビや速度取締カメラなどは、まだ描画しません。carrotpilot が自動でアップデートした後は、アプリが再起動を求め、再起動すると Live View が戻ります。
-
-**CommaView は FrogPilot で動きますか？** FrogPilot、KisaPilot と hikee9123 (master, comma 3X, commaviewd v0.0.65-beta canary) では、セットアップで「映像のみ」を選べます。Live View ではカメラ映像に CommaView 独自のオーバーレイを重ねます。フォークは変更しません。
+**CommaView はフォークの運転のしかたを変えますか？** カメラ映像やオーバーレイを表示しても、フォークの運転動作は変わりません。[目的地を送信](/ja/guides/navigation#step-send)すると、フォークがルート上の右左折の手前で減速することがあります。

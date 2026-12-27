@@ -5,9 +5,8 @@ topic: screens
 order: 5
 kind: walkthrough
 lede: "**Go live** streams what Live View shows, the road and its onroad screen, from your phone to YouTube, X, Twitch, Kick, Facebook or any RTMP server, at 720p or 1080p. Set it up once in Settings, then start it from Live View."
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Live View works"
     text: "CommaView on your Android phone, iPhone or iPad, paired with your comma. Not yet? [Set up CommaView](/guides/setup)."
@@ -41,7 +40,7 @@ steps:
         screen: settings-live-streaming
         pins:
           - target: destination-row
-            text: "**Destination**: your channel, signed in."
+            text: "Sign in with YouTube"
         note: "Google’s own sign-in pages aren’t pictured."
       - label: "A stream key or server"
         body: |
@@ -67,42 +66,32 @@ steps:
       - **Title and description** (signed in to YouTube): what each broadcast is called, with chips for the date, the car and more.
       - **Quality**: 720p or 1080p, with about how much mobile data an hour each uses.
       - **Sound**: off unless you choose your comma’s microphone or this phone’s. Everyone in the car is heard, passengers too. It goes only into your stream and your live copies, never to CommaView.
+      - **Mute mic during calls** is on by default. It can miss calls and only detects them on this device. Music alone won’t mute the mic.
 
       **Before you go live** sums it all up: data use, the driver camera and when the stream stops.
     screen: settings-live-streaming
     pins:
-      - text: "**Title and description**."
       - target: sound-row
         text: "**Sound**."
   - id: go
     title: "Tap Go live in Live View"
     body: |
-      Open Live View and tap **Go live**. It says **Starting…**, then shows how long you’ve been live. Start it before you set off, then leave it alone.
-    screen: phone-live-view
-    pins:
-      - target: go-live-button
-        text: "**Go live**. Where it doesn’t fit, it’s in **More**."
+      Open [Live View](/guides/live-view#step-open) and tap **Go live**. It says **Starting…**, then shows how long you’ve been live. Start it before you set off, then leave it alone.
+
+      Check the mic icon beside the timer. Tap the timer to open the controls. Tap **Mute** before a private conversation or a call on another device. This also silences a simultaneous live copy. If a call muted the mic, wait until it ends, then tap **Unmute** to share sound again. On small screens, look in [More](/guides/live-view#step-controls).
     warn: "The stream shows the driver camera whenever **Driver cam** is on, and **Driver cam** then says **Live**. Turn **Driver cam** off to keep the driver camera out of the stream."
   - id: share
     title: "Share the watch link"
     body: |
       In **Details**, the stream’s row says **Streaming** and how long, with the rate it sends, the data used and the network. Signed in to YouTube, **Share watch link** under it shares your broadcast’s `youtu.be` link.
-    screen: phone-live-view-go-live
-    pins:
-      - target: stop-live
-        text: "**Go live**, live, with its timer."
-      - target: streaming
-        text: "**Streaming** and how long."
-      - target: share-watch-link
-        text: "**Share watch link**."
   - id: stop
     title: "Stop the stream once you’ve parked"
     body: |
-      Tap **Go live** again to stop. The stream also stops when you leave Live View, and by itself a minute after its video does. On Android it keeps going when you switch apps or lock the phone, and its notification has **Stop**. On iPhone and iPad, turn on **Keep running with the screen off** in Settings › Live streaming first: CommaView then uses the phone’s location while you stream, so it keeps running with the screen off or another app in front.
+      Tap the timer, choose **Stop live stream** and confirm. The stream also stops when you leave Live View, and by itself a minute after its video does. On Android it keeps going when you switch apps or lock the phone, and its notification has **Stop**. On iPhone and iPad, turn on **Keep running with the screen off** in Settings › Live streaming first: CommaView then uses the phone’s location while you stream, so it keeps running with the screen off or another app in front.
 check: "Live View’s **Go live** shows a running timer in the live colours, Details says **Streaming**, and your broadcast plays on YouTube, X, Twitch, Kick, Facebook or your server."
 fixes:
   - q: "There’s no Go live in Live View"
-    a: "Live streaming isn’t set up yet: Details says **Set up live streaming in Settings to go live from here**. Or it’s in **More**, where the controls don’t all fit."
+    a: "Live streaming isn’t set up yet: Details says **Set up live streaming in Settings to go live from here**. Or it’s in **More**, where the controls don’t all fit. [Show hidden controls](/guides/live-view#step-controls)"
   - q: "“Add your stream key in Settings › Live streaming”"
     a: "Go live has nowhere to stream to. Sign in with YouTube, or add a stream key, in **Settings › Live streaming**."
   - q: "The YouTube broadcast doesn’t start with a stream key"
@@ -111,22 +100,24 @@ fixes:
     a: "Start each broadcast in Media Studio Producer once Go live is streaming. Go live in Facebook’s Live Producer once the stream arrives there."
   - q: "“That key has a space in it”"
     a: "Copy the key again from your streaming service and paste it."
-  - q: "“No sound: Browser View is running without it”"
-    a: "Go live shares Browser View’s picture, which has no sound. Stop Browser View before going live for sound. The same goes for a recording that started without sound."
+  - q: "No sound"
+    a: "Leave Browser View running. Stop any silent recording or stream, select a mic and start again."
   - q: "The stream stops by itself"
-    a: "Live View says why in a message every time. A stream also stops a minute after its video does, and when you leave Live View."
+    a: "If the upload drops, watch for a retry. A minute without camera video ends the stream. An unexpected stop leaves a warning on screen."
+  - q: "Did my YouTube broadcast end after a crash?"
+    a: "With YouTube sign-in, CommaView waits for YouTube to confirm the broadcast after starting or reconnecting. Auto-stop is off. After a crash, end any active broadcast in YouTube Studio. Stream keys use your own settings."
 related: [live-view, browser-view, live-copy]
 blogPost: commaview-0-0-165-go-live-send-to-commaview
 ---
 
 ## Keep a copy of each stream
 
-**Settings › Recordings › Save each live stream** saves an MP4 of every Go live in Recordings, as it was sent, at the stream’s quality. It stays on your phone. See [Keep a live copy](/guides/live-copy).
+[Save automatic MP4 copies at stream quality](/guides/live-copy#while-youre-live)
 
 ## What’s in the stream, and what isn’t
 
 - **In it:** the road and the onroad screen drawn over it, and the driver camera while **Driver cam** is on.
-- **Not in it:** Live View’s controls, Details and messages. Navigation’s map only with **Map in the stream** on, where Settings offers it, and only the map in CommaView’s corner.
+- **Not in it:** Live View’s controls, Details and messages. Navigation’s map only with **Map in the stream** on, where Settings offers it, and only the map in CommaView’s corner. [The map in Live View](/guides/navigation#the-map-in-live-view)
 - Record and Go live are independent: you can record and stream a drive at once.
 
 ## Safety

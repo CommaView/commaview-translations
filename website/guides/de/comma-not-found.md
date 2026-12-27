@@ -1,17 +1,17 @@
 ---
 title: "CommaView findet Ihr comma nicht"
-description: "Die Startseite meldet Offline, oder Live View erreicht Ihr comma nicht? Prüfen Sie das Netzwerk, die Adresse des comma und seine Kopplung, in dieser Reihenfolge."
+description: "Beginnen Sie auf der Startseite oder in Live View. Beim Netzwechsel bleibt die Kopplung erhalten. Prüfen Sie zuerst Netzwerk und IP-Adresse."
 topic: troubleshooting
 order: 2
 kind: fixes
-lede: "CommaView spricht direkt über Ihr lokales Netzwerk mit Ihrem comma, ohne Cloud-Dienst dazwischen. Findet es das comma nicht, sind Ihr Handy und das comma fast immer in verschiedenen Netzen, das comma schläft bei ausgeschaltetem Auto, oder seine Adresse hat sich geändert. Prüfen Sie das zuerst, dann die Kopplung."
+lede: "Beginnen Sie auf der Startseite oder in Live View. Beim Netzwechsel bleibt die Kopplung erhalten. Prüfen Sie zuerst Netzwerk und IP-Adresse."
 parked: true
-updated: 2026-12-13
+updated: 2026-12-26
 needs:
   - title: "Das Auto an"
     text: "Das comma schläft, wenn das Auto aus ist. Schalten Sie das Auto ein, in P."
   - title: "Ein Netzwerk"
-    text: "Ihr Handy im selben WLAN wie das comma oder in seinem Hotspot. Im Auto: [im Auto verbinden](/de/guides/connect-in-the-car)."
+    text: "Ihr Handy im selben WLAN wie das comma oder in seinem Hotspot. Im Auto: [im Auto verbinden](/de/guides/connect-in-the-car#step-network)."
 steps:
   - id: home
     title: "Sehen, was die Startseite meldet"
@@ -50,7 +50,7 @@ steps:
     body: |
       Das comma bekommt eine neue Adresse, wenn es einem anderen Netz beitritt oder ein Router ihm eine neue gibt. CommaView findet es von selbst wieder, wenn es das comma im Netz sieht; wenn nicht, speichern Sie die Adresse selbst.
 
-      Suchen Sie auf dem comma seine IP-Adresse unter **Einstellungen → Netzwerk**. Öffnen Sie in CommaView auf der Startseite die **Einstellungen des Geräts**, tippen Sie auf **Name oder Adresse ändern**, bearbeiten Sie **IP-Adresse**, geben Sie die Adresse des comma ein und tippen Sie auf **Speichern**.
+      Öffnen Sie die **Einstellungen des Geräts** des comma, dann **Name und Adresse**, und bearbeiten Sie seine IP-Adresse. Im eigenen Hotspot des comma ist sie **192.168.43.1** (bei jedem comma dieselbe). In jedem anderen Netz ist es die Adresse, die das comma unter **Einstellungen › Netzwerk** zeigt: beim comma four unter dem Netzwerknamen auf der WLAN-Schaltfläche, beim comma 3X unter **Erweitert**. Tippen Sie auf **Speichern**.
     screen: device-name-address
     pins:
       - target: comma-ip
@@ -58,30 +58,15 @@ steps:
       - target: save
         text: "**Speichern**."
   - id: add
-    title: "Immer noch nicht gefunden? Erneut hinzufügen"
+    title: "Verbindung prüfen"
     body: |
-      Tippen Sie auf der Startseite auf **comma hinzufügen**. **In diesem Netz** listet commas mit CommaView im Netz Ihres Handys: Tippen Sie auf Ihres. Steht es nicht dort, tippen Sie auf **Adresse und Code eingeben**, oder auf **QR-Code scannen**, mit einem Handy, das schon damit gekoppelt ist.
-    screen: add-comma
-    pins:
-      - target: found-comma
-        text: "**In diesem Netz**: ein comma in der Nähe."
-      - target: enter-address
-        text: "**Adresse und Code eingeben**."
-      - target: scan-qr
-        text: "**QR-Code scannen**."
-  - id: pair
-    title: "Mit seiner Adresse und einem neuen Code koppeln"
-    body: |
-      Geben Sie die IP-Adresse des comma und einen Kopplungscode oder eine Einladung ein und tippen Sie auf **comma koppeln**. Codes laufen schnell ab: Ein Handy, das schon mit dem comma gekoppelt ist, zeigt einen neuen in den **Einstellungen des Geräts** unter **Weiteres Handy oder Tablet koppeln**.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "Die IP-Adresse des comma."
-      - target: pair-code
-        text: "**Kopplungscode oder Einladung**."
-      - target: pair
-        text: "**comma koppeln**."
+      Die Startseite zeigt Ihr comma als **Verbunden**, und **Live View öffnen** öffnet das Bild.
     note: "Klappt es mit der eingegebenen Adresse, aber das comma erscheint nie von selbst, verbirgt das Netz die Suche von CommaView. Das ist in Ordnung: Entscheidend ist die Adresse."
+  - id: pair
+    title: "Wann brauche ich eine Einladung?"
+    body: |
+      Falls dieses Handy einen Schlüssel braucht, [zeigen Sie die Einladung](/de/guides/another-phone#step-show-invitation) auf einem gekoppelten Handy an und [scannen Sie den QR-Code](/de/guides/another-phone#step-add-comma) mit diesem Handy. Kein gekoppeltes Handy? [Zur Einrichtung](/de/guides/setup#step-choose-comma).
+      [Probleme mit Einladungen](/de/guides/another-phone#fixes)
 check: "Die Startseite zeigt Ihr comma als **Verbunden**, und **Live View öffnen** öffnet das Bild."
 fixes:
   - q: "„Dieses comma ist nicht erreichbar“"
@@ -91,17 +76,13 @@ fixes:
   - q: "„Kein Video von diesem comma“"
     a: "Es antwortet, aber sein Video kam nicht zurück. Versuchen Sie es erneut, oder gehen Sie zurück und prüfen Sie das comma: openpilot startet vielleicht noch."
   - q: "„Live View ist auf einem anderen Gerät offen“"
-    a: "Dieses comma streamt immer nur an ein Handy oder Infotainment. Gehen Sie in CommaView auf dem anderen Gerät zurück zur Startseite, dann startet Live View hier von selbst."
+    a: "[Live View prüfen](/de/guides/live-view#fixes)"
   - q: "„Das comma hat nicht rechtzeitig geantwortet.“"
     a: "Eine schwache oder ausgelastete Verbindung. Prüfen Sie, ob Ihr Handy im WLAN oder Hotspot des comma ist, gehen Sie wenn möglich näher heran und versuchen Sie es erneut."
   - q: "„Das comma hat die Verbindung abgelehnt. CommaView startet darauf vielleicht neu.“"
     a: "Warten Sie einen Moment, bis es zurück ist, und versuchen Sie es dann erneut."
   - q: "„Fahrzeugdaten kommen nicht an“"
-    a: "Das Video kommt an, aber Geschwindigkeit, Signale und Warnungen des Autos nicht. Starten Sie das comma neu, um das zu beheben."
-  - q: "„Kopplung fehlgeschlagen: Kopplungscode abgelaufen. Erzeugen Sie einen neuen Code und versuchen Sie es erneut.“"
-    a: "Holen Sie einen neuen Code von einem Handy, das schon mit dem comma gekoppelt ist, unter **Einstellungen des Geräts › Weiteres Handy oder Tablet koppeln**, und koppeln Sie erneut."
-  - q: "„Kopplung fehlgeschlagen: ungültiger Kopplungscode. Prüfen Sie den Code oder scannen Sie den QR-Code.“"
-    a: "Prüfen Sie den eingegebenen Code (Bindestriche sind optional) oder scannen Sie stattdessen seinen QR-Code."
+    a: "[Live View prüfen](/de/guides/live-view#fixes)"
   - q: "„Runtime dieses comma aktualisieren“ oder „CommaView aktualisieren“"
     a: "Diese App und die Runtime des comma liegen zu weit auseinander, um miteinander zu sprechen. Aktualisieren Sie das Genannte: die Runtime in den Einstellungen des Geräts ([Die Runtime aktualisieren](/de/guides/update-runtime)) oder die App."
   - q: "„Gespeicherte commas unlesbar“"

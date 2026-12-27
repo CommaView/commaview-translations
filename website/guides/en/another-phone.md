@@ -5,14 +5,13 @@ topic: start
 order: 4
 kind: walkthrough
 lede: "Each phone that watches your comma has a key of its own. To add another phone, tablet or car screen, show an invitation on a phone that already has your comma, and type or scan it on the new one. No SSH, no setting up again."
-appVersion: "0.0.166"
 parked: true
-updated: 2026-11-27
+updated: 2026-12-26
 needs:
   - title: "A phone with a key"
-    text: "One phone already paired with your comma, on CommaView 0.0.166 or later with its runtime. Not yet? [Set up CommaView](/guides/setup)."
+    text: "A phone already paired with your comma. [Set up CommaView](/guides/setup#step-choose-comma)"
   - title: "CommaView on the new one"
-    text: "Installed and signed in, on 0.0.166 or later. [Get the app](/guides/setup#step-get-the-app)."
+    text: "Installed and signed in. [Get the app](/guides/setup#step-get-the-app)."
   - title: "The same network"
     text: "Both on the same Wi‑Fi as the comma, or on its hotspot."
 howItWorks:
@@ -45,7 +44,7 @@ steps:
   - id: invitation
     title: "Keep the invitation on screen"
     body: |
-      **Add another phone** shows a code in three groups, a QR code and the comma’s IP address. It’s good for 10 minutes and works once. When it runs out, show a new one.
+      **Add another phone** shows a code in three groups, a QR code and the comma’s IP address. It’s good for 10 minutes and works once. When it runs out, show a new one. Enter all 12 characters in three groups of four. Hyphens are optional.
     screen: invitation-dialog
     pins:
       - target: code
@@ -58,7 +57,7 @@ steps:
     body: |
       On the new phone, tap **Pair a comma that runs CommaView** on **Connect your comma**. With a comma already on it, tap **Add a comma** on Home instead.
 
-      Your comma shows **On this network**. Tap it, or tap **Scan QR code** and scan the invitation. If it isn’t listed, tap **Enter address and code**.
+      Your comma shows **On this network**. Tap it, or tap **Scan QR code** and scan the invitation. If it isn’t listed, tap **Enter address and code**. [Find the comma’s IP address](/guides/comma-not-found#step-address)
     screen: add-comma
     pins:
       - target: found-comma
@@ -70,17 +69,7 @@ steps:
   - id: pair
     title: "Type the invitation and pair"
     body: |
-      Check the **Comma IP**, type the invitation into **Pair code or invitation** (or tap the QR button to scan it), and tap **Pair comma**. The new phone gets a key of its own and shows your comma on Home.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "**Comma IP**, filled in for a comma it found."
-      - target: pair-code
-        text: "**Pair code or invitation**."
-      - target: scan-qr
-        text: "**Scan pairing QR**."
-      - target: pair
-        text: "**Pair comma**."
+      Check the **Comma IP**. If you didn’t scan the QR code, type all 12 characters into **Invitation code**. Tap **Pair comma**. The new phone gets its own key.
   - id: new-key
     title: "Confirm it on your other phones"
     body: |
@@ -94,27 +83,25 @@ steps:
 check: "The new phone shows your comma on Home and opens Live View. On your first phone, **Pair another phone** lists it under **Phones with a key**."
 fixes:
   - q: "“Couldn’t join with that invitation”"
-    a: "It may be mistyped, have run out, or have been used. Show a new one on the phone that already has this comma (its Device settings, **Pair another phone**, **Add another phone**)."
+    a: "Check the IP and all 12 characters. For a used or expired invitation, tap [Show invitation](/guides/another-phone#step-show-invitation) on the paired phone."
   - q: "“This comma’s runtime is from before phone keys”"
-    a: "Update the comma’s runtime first: [Update your comma’s runtime](/guides/update-runtime). Then show the invitation."
+    a: "[Update the apps and runtime](/guides/update-runtime#step-app-first), then show the invitation."
   - q: "“Can’t reach this comma”"
     a: "Both phones must be on the same Wi‑Fi as the comma, or on its hotspot. [Connect in the car](/guides/connect-in-the-car)."
-  - q: "“Pairing failed: this comma no longer pairs by code”"
-    a: "The comma has stopped taking the old shared token. Add the phone from one that already has a key (its settings, **Add another phone**), or run setup for the comma again."
+  - q: "No paired phone available?"
+    a: "[Set up CommaView](/guides/setup#step-choose-comma)"
 related: [car-screens, update-runtime, connect-in-the-car, setup]
 blogPost: commaview-0-0-166-languages-browser-view
 ---
 
 ## Remove a phone
 
-On a phone with a key, open the comma’s **Device settings**, then **Pair another phone**. Tap **Remove** beside a phone in the list. It can’t reach this comma again until it is added again, with an invitation or by setting the comma up.
+On a phone with a key, open the comma’s **Device settings**, then **Pair another phone**. Select the phone in the list, then tap **Remove**. It can’t reach this comma again until it is added again, with an invitation or by setting the comma up.
 
 ## Phones on an older CommaView
 
-Before 0.0.166, every phone sent the comma the same shared token. A phone on 0.0.166 gets its key the next time it connects, without pairing again.
+[Update CommaView on every device first, including car screens.](/guides/update-runtime#step-app-first)
 
-- **Older CommaView apps** on **Pair another phone** says how many more days a phone with an older CommaView can still use this comma with the shared token: 90 days after its first phone gets a key. Until then, **Pair code for an older app** pairs a phone on an older CommaView.
-- **Stop now** stops the comma taking the shared token, once every phone that uses it has a key. Phones with an older CommaView stop working with this comma then, and can’t pair again until they’re updated.
-- After that, a phone without a key needs CommaView 0.0.166 or later and an invitation.
+Already paired phones can keep using the shared token for 90 days after the first phone gets a key. Update each phone and reconnect it during that time to get its own key.
 
-When you update your comma’s runtime, update CommaView on every device that watches it first, car screens too.
+**Stop now** ends access immediately for phones without a key. Check the list first.

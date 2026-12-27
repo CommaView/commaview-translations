@@ -5,9 +5,8 @@ topic: troubleshooting
 order: 3
 kind: walkthrough
 lede: "Destek paketi, CommaView uygulamasının telefonunuzda ve çalışma ortamının comma'nızda gördüklerinin küçük bir zip'idir. Aracınızda olmadan bir sorunu bulmamızı sağlar. Yalnızca günlük içerir: video yok, konum yok."
-appVersion: "0.0.165"
 parked: true
-updated: 2026-12-17
+updated: 2026-12-26
 needs:
   - title: "Tanılama açık"
     text: "**Tanılamayı sakla (bu telefon)**, biri kapatmadıysa açıktır. Sorun yeniden olmadan önce kontrol edin."
@@ -19,7 +18,7 @@ howItWorks:
   - title: "Telefonunuz"
     text: "Son 10 sürüşünüzden günlüklerini ve sayaçlarını tutar."
   - title: "comma'nız"
-    text: "Gönder'e dokunduğunuzda çalışma ortamının günlüklerini ekler; konum, VIN, kimlikler, Wi‑Fi adları ve belirteçler çıkarılmış olarak."
+    text: "Gönder'e dokunduğunuzda çalışma ortamının günlüklerini ekler; konum, VIN, Wi‑Fi adları ve belirteçler çıkarılmış olarak."
     edge: "Gönder'e dokunduğunuzda"
   - title: "CommaView ekibi"
     text: "Özel depolamada okur ve e-postayla yanıt verir."
@@ -40,18 +39,18 @@ steps:
     pins:
       - target: keep-diagnostics
         text: "**Tanılamayı sakla (bu telefon)**."
-    note: "Tanılama verileri siz bir rapor gönderene kadar bu telefonda kalır: asla otomatik olarak yüklenmez."
+    note: "Uygulama günlükleri telefonda saklar ve paketi otomatik olarak yüklemez. Kilitlenme raporları için [tanılama verilerinin paylaşımı](/tr/guides/setup#step-get-the-app) ayrı bir ayardır."
   - id: happen-again
     title: "Park hâlinde yeniden oluşturun"
     body: |
-      comma'nıza her zamanki gibi bağlanın: telefonunuz comma'nın Wi‑Fi'ında veya hotspot'unda ve Ana sayfa comma'nızı **Bağlı** gösteriyor. Yanlış gideni yapın; örneğin Live View'u açın, sorunlu sürüş ekranına geçin ve orada 10 ila 20 saniye bırakın. Yaklaşık ne zaman olduğunu ve ne yaptığınızı not edin. Bir ekran kaydı da yardımcı olur.
+      [Bir ağ seçin](/tr/guides/connect-in-the-car#step-network) ve Ana sayfa’da comma’nızın **Bağlı** göründüğünü kontrol edin. Yanlış gideni yapın; örneğin Live View'u açın, sorunlu sürüş ekranına geçin ve orada 10 ila 20 saniye bırakın. Yaklaşık ne zaman olduğunu ve ne yaptığınızı not edin. Bir ekran kaydı da yardımcı olur.
     warn: "P konumunda yeniden oluşturun. Yalnızca yolda oluyorsa, olmasına izin verin ve park ettikten sonra raporu gönderin: kayıt sizi bekler. Sürerken asla uygulamada dokunarak gezinmeyin."
   - id: open-send
     title: "CommaView'a gönder'i açın"
     body: |
       **Destek ve tanılama**'da **Sorun bildirin veya fikir gönderin**'e dokunun.
 
-      Ya da sorundan başlayın: uygulamanın bir hata gösterdiği yerde **Bildir**'e dokunun; bir kayıt için **Kayıt işlemleri**'nde **Gönder…** › **CommaView**'u seçin. Her biri, ilgili bilgiler doldurulmuş aynı sayfayı açar.
+      Ya da sorundan başlayın: uygulamanın bir hata gösterdiği yerde **Bildir**'e dokunun; bir kayıt için [Kayıt işlemleri](/tr/guides/export-share#step-actions)'nde **Gönder…** › **CommaView**'u seçin. Her biri, ilgili bilgiler doldurulmuş aynı sayfayı açar.
     screen: support-diagnostics
     pins:
       - target: report
@@ -81,15 +80,15 @@ steps:
   - id: afterwards
     title: "Yanıtımızı okuyun"
     body: |
-      Yanıt verdiğimizde yanıt e-postayla gelir ve raporunuzla birlikte my.commaview.com'daki [Your feedback](https://my.commaview.com/feedback) sayfasında bulunur. Biz kapatana kadar bize oradan yanıt verin; sonrasında 30 gün boyunca yeniden açabilirsiniz. **Destek ve tanılama**'daki **Talepleriniz** de bunları listeler.
+      Bu bölüm doğrudan uygulamadan gönderilen raporlar içindir. Yanıt verdiğimizde yanıt e-postayla gelir ve raporunuzla birlikte my.commaview.com'daki [Your feedback](https://my.commaview.com/feedback) sayfasında bulunur. Biz kapatana kadar bize oradan yanıt verin; sonrasında 30 gün boyunca yeniden açabilirsiniz. **Destek ve tanılama**'daki **Talepleriniz** de bunları listeler.
     screen: support-diagnostics
     pins:
       - target: your-requests
         text: "**Talepleriniz**: yanıtlar ve CommaView ile konuşmalarınız."
-check: "Sayfa “Gönderiliyor. Arka planda gider ve bağlantı bekler.” ile kapanır ve rapor gönderildikten sonra **Talepleriniz** altında görünür."
+check: "Uygulamadan doğrudan gönderdiğiniz rapor internet üzerinden iletilince **Talepleriniz** altında görünür. ZIP dosyasını kaydedince telefonun paylaşım menüsü açılır."
 fixes:
   - q: "Pakette comma günlükleri yok"
-    a: "Gönder'e dokunduğunuzda uygulama comma'nıza ulaşamadı veya **Ekler** altındaki satırı kapalıydı. CommaView'a gönder'i açmadan önce Ana sayfa'nın comma'nızı **Bağlı** gösterdiğini kontrol edin ve comma'nızın satırını açık bırakın. Uygulama comma'nızı yeniden eşleştirmenizi isterse önce eşleştirin, sonra yeniden gönderin."
+    a: "Gönder'e dokunduğunuzda uygulama comma'nıza ulaşamadı veya **Ekler** altındaki satırı kapalıydı. CommaView'a gönder'i açmadan önce [Ana sayfa](/tr/guides/comma-not-found#step-home)'nın comma'nızı **Bağlı** gösterdiğini kontrol edin ve comma'nızın satırını açık bırakın. Uygulama comma'nızı yeniden eşleştirmenizi isterse [önce eşleştirin](/tr/guides/comma-not-found#step-pair), sonra yeniden gönderin."
   - q: "Gönder düğmesi **Göndermek için giriş yapın** diyor"
     a: "Çıkış yapmışsınız. Beta hesabınızla giriş yapmak için dokunun veya **Dosya olarak kaydet**'i kullanın."
   - q: "“Ekler, bir raporun taşıyabileceği 25 MB'ı aşıyor. Birini kapatın veya Dosya olarak kaydet'i kullanın.”"
