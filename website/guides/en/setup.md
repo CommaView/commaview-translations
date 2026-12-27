@@ -113,7 +113,7 @@ steps:
 
       If you see **Pair existing installation**, use the invitation from setup or [a paired phone](/guides/another-phone). Without an invitation, choose **Reinstall or repair with SSH**. A newer compatible runtime stays installed.
 
-      Confirm the comma’s IP, enter the 12-character invitation and tap **Add a comma**. If pairing succeeds, skip Safe Install and go to [CommaView is ready](#step-ready)
+      **Pair existing installation** · Confirm the comma’s IP, enter the 12-character invitation and tap **Add a comma**. If pairing succeeds, skip Safe Install and go to [CommaView is ready](#step-ready)
   - id: safe-install
     title: "Start the Safe Install"
     body: |

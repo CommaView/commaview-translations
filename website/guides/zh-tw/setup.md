@@ -113,7 +113,7 @@ steps:
 
       **配對已安裝的系統** · 使用安裝時或已配對手機提供的 12 碼邀請碼。沒有邀請碼時可使用 SSH。將保留已安裝的相容新版本。 [新增另一支手機或平板](/zh-tw/guides/another-phone)
 
-      確認 comma 的 IP 位址，輸入 12 碼邀請碼，然後輕觸 **新增 comma**。 配對成功後，略過安裝，直接前往 [CommaView 已就緒](#step-ready)
+      **配對已安裝的系統** · 確認 comma 的 IP 位址，輸入 12 碼邀請碼，然後輕觸 **新增 comma**。 配對成功後，略過安裝，直接前往 [CommaView 已就緒](#step-ready)
   - id: safe-install
     title: "開始安全安裝"
     body: |

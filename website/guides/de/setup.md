@@ -113,7 +113,7 @@ steps:
 
       **Vorhandene Installation koppeln** · Verwenden Sie die 12-stellige Einladung aus der Einrichtung oder von einem gekoppelten Telefon. Ohne Einladung können Sie SSH nutzen. Eine neuere kompatible Runtime bleibt installiert. [Ein weiteres Handy oder Tablet hinzufügen](/de/guides/another-phone)
 
-      Bestätigen Sie die IP-Adresse des comma, geben Sie die 12-stellige Einladung ein und tippen Sie auf **comma hinzufügen**. Nach erfolgreicher Kopplung überspringen Sie die Installation und gehen direkt zu [CommaView ist bereit](#step-ready)
+      **Vorhandene Installation koppeln** · Bestätigen Sie die IP-Adresse des comma, geben Sie die 12-stellige Einladung ein und tippen Sie auf **comma hinzufügen**. Nach erfolgreicher Kopplung überspringen Sie die Installation und gehen direkt zu [CommaView ist bereit](#step-ready)
   - id: safe-install
     title: "Sichere Installation starten"
     body: |

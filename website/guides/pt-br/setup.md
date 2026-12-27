@@ -113,7 +113,7 @@ steps:
 
       **Parear instalação existente** · Use o convite de 12 caracteres da instalação ou de um celular pareado. Sem convite, use SSH. Uma versão compatível mais recente será mantida. [Adicionar outro celular ou tablet](/pt-br/guides/another-phone)
 
-      Confirme o IP do comma, digite os 12 caracteres do convite e toque em **Adicionar um comma**. Após parear, pule a instalação e vá para [O CommaView está pronto](#step-ready)
+      **Parear instalação existente** · Confirme o IP do comma, digite os 12 caracteres do convite e toque em **Adicionar um comma**. Após parear, pule a instalação e vá para [O CommaView está pronto](#step-ready)
   - id: safe-install
     title: "Inicie a Instalação segura"
     body: |
