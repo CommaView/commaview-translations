@@ -61,7 +61,7 @@ steps:
         text: "已经通过另一部手机运行 CommaView？请改为点按 **配对已运行 CommaView 的 comma**：见[添加另一部手机或平板](/zh-cn/guides/another-phone)。"
   - id: setup-path
     body: |
-      **配对已安装的系统** → [选择您的 comma](#step-choose-comma)
+      **配对已安装的系统** · 确认 comma 的 IP 地址，输入 12 位邀请码，然后点按 **添加 comma**。 配对成功后，跳过安装，直接前往 [CommaView 已就绪](#step-ready)
     title: "选择设置方式"
     tabs:
       - label: "引导设置"
@@ -113,7 +113,7 @@ steps:
 
       **配对已安装的系统** · 使用安装时或已配对手机提供的 12 位邀请码。没有邀请码时可使用 SSH。将保留已安装的兼容新版本。 [添加另一部手机或平板](/zh-cn/guides/another-phone)
 
-      配对成功后，跳过安装，直接前往 [CommaView 已就绪](#step-ready)
+      确认 comma 的 IP 地址，输入 12 位邀请码，然后点按 **添加 comma**。 配对成功后，跳过安装，直接前往 [CommaView 已就绪](#step-ready)
   - id: safe-install
     title: "开始安全安装"
     body: |
@@ -161,7 +161,7 @@ fixes:
   - q: "设置显示我的 comma 不受支持"
     a: "在 comma 3 上，设置会停止，并提供 **在 comma 3X 或 comma four 上设置 CommaView**。如果分支版本的画面无法加入 CommaView 的画面，设置会如实说明，并且不做任何更改。[检查您的 comma 和分支版本是否受支持](/zh-cn/guides/forks)。"
   - q: "配对码无效"
-    a: "请在 10 分钟内、comma 重启前输入邀请码的全部 12 个字符。可以省略连字符。要获取新邀请码，请通过 SSH 在 comma 上运行 `/data/commaview/commaviewd phones screen-invite`。"
+    a: "在已配对的手机上点按 **显示邀请码** 即可获取新邀请码。 请在 10 分钟内、comma 重启前输入邀请码的全部 12 个字符。可以省略连字符。要获取新邀请码，请通过 SSH 在 comma 上运行 `/data/commaview/commaviewd phones screen-invite`。"
   - q: "已连接，但没有视频"
     a: "设置和配对都已完成，问题出在视频流。请确认 comma 已开机并可以行驶，让手机保持在同一个网络中，然后重新打开 Live View。如果显示 **连接不到这台 comma**，请看 [CommaView 找不到您的 comma](/zh-cn/guides/comma-not-found)。"
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

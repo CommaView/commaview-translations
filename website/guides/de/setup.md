@@ -61,7 +61,7 @@ steps:
         text: "Läuft schon CommaView darauf, von einem anderen Handy aus? Dann stattdessen **comma mit CommaView koppeln**: [Ein weiteres Handy oder Tablet hinzufügen](/de/guides/another-phone)."
   - id: setup-path
     body: |
-      **Vorhandene Installation koppeln** → [Ihr comma auswählen](#step-choose-comma)
+      **Vorhandene Installation koppeln** · Bestätigen Sie die IP-Adresse des comma, geben Sie die 12-stellige Einladung ein und tippen Sie auf **comma hinzufügen**. Nach erfolgreicher Kopplung überspringen Sie die Installation und gehen direkt zu [CommaView ist bereit](#step-ready)
     title: "Einrichtungsweg wählen"
     tabs:
       - label: "Geführte Einrichtung"
@@ -113,7 +113,7 @@ steps:
 
       **Vorhandene Installation koppeln** · Verwenden Sie die 12-stellige Einladung aus der Einrichtung oder von einem gekoppelten Telefon. Ohne Einladung können Sie SSH nutzen. Eine neuere kompatible Runtime bleibt installiert. [Ein weiteres Handy oder Tablet hinzufügen](/de/guides/another-phone)
 
-      Nach erfolgreicher Kopplung überspringen Sie die Installation und gehen direkt zu [CommaView ist bereit](#step-ready)
+      Bestätigen Sie die IP-Adresse des comma, geben Sie die 12-stellige Einladung ein und tippen Sie auf **comma hinzufügen**. Nach erfolgreicher Kopplung überspringen Sie die Installation und gehen direkt zu [CommaView ist bereit](#step-ready)
   - id: safe-install
     title: "Sichere Installation starten"
     body: |
@@ -161,7 +161,7 @@ fixes:
   - q: "Die Einrichtung meldet, mein comma werde nicht unterstützt"
     a: "Auf einem comma 3 hält die Einrichtung an und bietet **CommaView auf einem comma 3X oder comma four einrichten** an. Auf einem Fork, dessen Bildschirm CommaView seine Ansicht nicht hinzufügen kann, sagt die Einrichtung das und ändert nichts. [Prüfen Sie, ob Ihr comma und Ihr Fork unterstützt werden](/de/guides/forks)."
   - q: "Der Kopplungscode hat nicht funktioniert"
-    a: "Geben Sie alle 12 Zeichen der Einladung innerhalb von 10 Minuten und vor dem Neustart des comma ein. Bindestriche sind optional. Für eine neue Einladung führen Sie `/data/commaview/commaviewd phones screen-invite` per SSH auf dem comma aus."
+    a: "Auf einem gekoppelten Telefon erhalten Sie über **Einladung zeigen** eine neue Einladung. Geben Sie alle 12 Zeichen der Einladung innerhalb von 10 Minuten und vor dem Neustart des comma ein. Bindestriche sind optional. Für eine neue Einladung führen Sie `/data/commaview/commaviewd phones screen-invite` per SSH auf dem comma aus."
   - q: "Verbunden, aber kein Video"
     a: "Einrichtung und Kopplung sind erledigt; es geht um den Videostream. Prüfen Sie, ob das comma eingeschaltet und bereit für die Fahrt ist, lassen Sie das Handy im selben Netzwerk und öffnen Sie Live View erneut. Steht dort **Dieses comma ist nicht erreichbar**, lesen Sie [Ihr comma wird nicht gefunden](/de/guides/comma-not-found)."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

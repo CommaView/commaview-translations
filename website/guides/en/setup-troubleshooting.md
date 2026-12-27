@@ -22,18 +22,8 @@ steps:
     tabs:
       - label: "The install failed"
         body: "Setup says what failed and offers **Copy details**."
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**Copy details**."
-          - target: install
-            text: "**Install CommaView** tries again once you’ve fixed the cause."
       - label: "SSH failed"
         body: "Before anything is installed, setup says why it couldn’t get onto the comma, such as **SSH authentication failed**, and what to check."
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "What went wrong, and what to check."
   - id: address
     title: "Check the comma’s address"
     body: |
@@ -48,6 +38,8 @@ steps:
     title: "Already installed? Pair instead"
     body: |
       If the comma already runs CommaView, from another phone or an earlier setup, you don’t need to install again. On Home, tap **Add a comma**, then **Enter address and code**, and pair with the comma’s IP and a fresh 12-character invitation.
+
+      Confirm the comma’s IP, enter the 12-character invitation and tap **Add a comma**.
   - id: no-video
     title: "Installed and paired, but no video"
     body: |
@@ -58,7 +50,7 @@ steps:
         text: "**Retry**."
 fixes:
   - q: "“SSH authentication failed.”"
-    a: "Check the CommaView key is on GitHub (any title), and SSH is on on the comma. If you entered your GitHub username on the comma before adding the key, remove it and enter it again, so the comma fetches your keys again."
+    a: "Check the CommaView key is on GitHub (any title), and SSH is on on the comma. If you entered your GitHub username on the comma before adding the key, remove it and enter it again, so the comma fetches your keys again. Tap **Try again** after fixing SSH. If the runtime is already running, [pair with an invitation](#step-runs) instead."
   - q: "“Connection refused at 192.168.1.50:22. Make sure SSH is enabled on your comma.”"
     a: "On the comma, go to **Settings → Device → SSH** and turn on SSH."
   - q: "“Connection timed out to …” or “No route to …”"
@@ -91,7 +83,7 @@ fixes:
     a: "Restart your comma, then try again. If it happens again, copy the details and send them to support@commaview.com."
   - q: "“Verify failed. Could not reach CommaView API at 192.168.1.50:5002.”"
     a: "The install finished, but your phone can’t reach the runtime. Check your phone is still on the comma’s network, then try again. If SSH works from a computer but not this, the computer is on a network your phone isn’t."
-  - q: "“Couldn’t join with that invitation.”"
+  - q: "Couldn’t join with that invitation."
     a: "The code expired, was used already or was typed wrong. Get a fresh one ([step 3](#step-pair-code))."
   - q: "“Pairing failed: CommaView runtime API was not reachable”"
     a: "Your phone can’t reach the comma on that address. Check the hotspot or network, then try again."

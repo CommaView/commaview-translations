@@ -61,7 +61,7 @@ steps:
         text: "Already runs CommaView from another phone? **Pair a comma that runs CommaView** instead: [Add another phone or tablet](/guides/another-phone)."
   - id: setup-path
     body: |
-      Already set up? Choose **Pair existing installation** if offered, then [pair with an invitation](#step-choose-comma).
+      **Pair existing installation** · Confirm the comma’s IP, enter the 12-character invitation and tap **Add a comma**. If pairing succeeds, skip Safe Install and go to [CommaView is ready](#step-ready)
     title: "Pick a setup path"
     tabs:
       - label: "Guided setup"
@@ -111,9 +111,9 @@ steps:
 
       You’ll find the IP on the comma under **Settings → Network**: under the network’s name on the Wi‑Fi button on a comma four, or under **Advanced** on a comma 3X.
 
-      If you see **Pair existing installation**, enter the 12-character invitation from setup or [a paired phone](/guides/another-phone). Without an invitation, choose **Reinstall or repair with SSH**. A newer compatible runtime stays installed.
+      If you see **Pair existing installation**, use the invitation from setup or [a paired phone](/guides/another-phone). Without an invitation, choose **Reinstall or repair with SSH**. A newer compatible runtime stays installed.
 
-      If pairing succeeds, skip Safe Install and go to [CommaView is ready](#step-ready)
+      Confirm the comma’s IP, enter the 12-character invitation and tap **Add a comma**. If pairing succeeds, skip Safe Install and go to [CommaView is ready](#step-ready)
   - id: safe-install
     title: "Start the Safe Install"
     body: |
@@ -161,7 +161,7 @@ fixes:
   - q: "Setup says my comma isn’t supported"
     a: "On a comma 3, setup stops and offers **Set up CommaView on a comma 3X or comma four**. On a fork whose screen CommaView can’t add its view to, setup says so and changes nothing. [Check your comma and fork are supported](/guides/forks)."
   - q: "The invitation didn’t work"
-    a: "Enter all 12 characters of the one-time invitation within 10 minutes, before the comma restarts. Hyphens are optional. For a new invitation, run `/data/commaview/commaviewd phones screen-invite` over SSH on the comma."
+    a: "For a new invitation from a paired phone, tap **Show invitation** on that phone. Enter all 12 characters of the one-time invitation within 10 minutes, before the comma restarts. Hyphens are optional. For a new invitation, run `/data/commaview/commaviewd phones screen-invite` over SSH on the comma."
   - q: "Connected, but no video"
     a: "Setup and pairing are done; this is the video stream. Check the comma is on and onroad-ready, keep the phone on the same network, and reopen Live View. If it says **Can’t reach this comma**, see [Can’t find your comma](/guides/comma-not-found)."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

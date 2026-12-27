@@ -22,18 +22,8 @@ steps:
     tabs:
       - label: "Die Installation ist gescheitert"
         body: "Die Einrichtung sagt, was gescheitert ist, und bietet **Details kopieren** an."
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**Details kopieren**."
-          - target: install
-            text: "**CommaView installieren** versucht es erneut, sobald Sie die Ursache behoben haben."
       - label: "SSH ist gescheitert"
         body: "Bevor etwas installiert wird, sagt die Einrichtung, warum sie nicht auf das comma kam, etwa **SSH-Anmeldung fehlgeschlagen**, und was zu prüfen ist."
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "Was schiefging und was zu prüfen ist."
   - id: address
     title: "Die Adresse des comma prüfen"
     body: |
@@ -43,11 +33,13 @@ steps:
   - id: pair-code
     title: "Mit einem neuen Code koppeln"
     body: |
-      Geben Sie alle 12 Zeichen der Einladung innerhalb von 10 Minuten und vor dem Neustart des comma ein. Bindestriche sind optional. Für eine neue Einladung führen Sie `/data/commaview/commaviewd phones screen-invite` per SSH auf dem comma aus.
+      Auf einem gekoppelten Telefon erhalten Sie über **Einladung zeigen** eine neue Einladung. Geben Sie alle 12 Zeichen der Einladung innerhalb von 10 Minuten und vor dem Neustart des comma ein. Bindestriche sind optional. Für eine neue Einladung führen Sie `/data/commaview/commaviewd phones screen-invite` per SSH auf dem comma aus.
   - id: runs
     title: "Schon installiert? Dann koppeln"
     body: |
       Läuft CommaView schon auf dem comma, von einem anderen Handy oder einer früheren Einrichtung, müssen Sie nicht neu installieren. Tippen Sie auf der Startseite auf **comma hinzufügen**, dann auf **Adresse und Code eingeben**, und koppeln Sie mit der IP-Adresse des comma und einer 12-stelligen Einladung.
+
+      Bestätigen Sie die IP-Adresse des comma, geben Sie die 12-stellige Einladung ein und tippen Sie auf **comma hinzufügen**.
   - id: no-video
     title: "Installiert und gekoppelt, aber kein Video"
     body: |
@@ -58,7 +50,7 @@ steps:
         text: "**Erneut versuchen**."
 fixes:
   - q: "„SSH-Anmeldung fehlgeschlagen.“"
-    a: "Prüfen Sie, ob der CommaView-Schlüssel bei GitHub hinzugefügt ist (beliebiger Titel) und SSH auf dem comma aktiviert ist. Haben Sie Ihren GitHub-Benutzernamen auf dem comma eingetragen, bevor Sie den Schlüssel hinzugefügt haben, entfernen Sie ihn und tragen Sie ihn neu ein, damit das comma Ihre Schlüssel erneut abruft."
+    a: "Prüfen Sie, ob der CommaView-Schlüssel bei GitHub hinzugefügt ist (beliebiger Titel) und SSH auf dem comma aktiviert ist. Haben Sie Ihren GitHub-Benutzernamen auf dem comma eingetragen, bevor Sie den Schlüssel hinzugefügt haben, entfernen Sie ihn und tragen Sie ihn neu ein, damit das comma Ihre Schlüssel erneut abruft. **Erneut versuchen** · [**Vorhandene Installation koppeln**](#step-runs)"
   - q: "„Verbindung zu 192.168.1.50:22 abgelehnt. Prüfen Sie, ob SSH auf Ihrem comma aktiviert ist.“"
     a: "Gehen Sie auf dem comma zu **Einstellungen → Gerät → SSH** und schalten Sie SSH ein."
   - q: "„Zeitüberschreitung bei der Verbindung zu …“ oder „Keine Route zu …“"
@@ -91,7 +83,7 @@ fixes:
     a: "Starten Sie Ihr comma neu und versuchen Sie es erneut. Passiert es wieder, kopieren Sie die Details und senden Sie sie an support@commaview.com."
   - q: "„Prüfung fehlgeschlagen. Die CommaView-API unter 192.168.1.50:5002 war nicht erreichbar.“"
     a: "Die Installation ist fertig, aber Ihr Handy erreicht die Runtime nicht. Prüfen Sie, ob Ihr Handy noch im Netz des comma ist, und versuchen Sie es erneut. Funktioniert SSH von einem Computer aus, aber dies nicht, ist der Computer in einem Netz, in dem Ihr Handy nicht ist."
-  - q: "„Kopplungscode konnte nicht eingelöst werden.“"
+  - q: "Kopplungscode konnte nicht eingelöst werden."
     a: "Der Code ist abgelaufen, wurde schon genutzt oder falsch eingegeben. Holen Sie einen neuen ([Schritt 3](#step-pair-code))."
   - q: "„Kopplung fehlgeschlagen: Die CommaView-Runtime-API war nicht erreichbar“"
     a: "Ihr Handy erreicht das comma unter dieser Adresse nicht. Prüfen Sie den Hotspot oder das Netz und versuchen Sie es erneut."

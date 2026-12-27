@@ -61,7 +61,7 @@ steps:
         text: "¿Ya usa CommaView desde otro teléfono? Elige **Emparejar un comma que ya usa CommaView**: [Añadir otro teléfono o tablet](/es/guides/another-phone)."
   - id: setup-path
     body: |
-      **Vincular instalación existente** → [Elige tu comma](#step-choose-comma)
+      **Vincular instalación existente** · Confirma la IP del comma, introduce la invitación de 12 caracteres y toca **Añadir un comma**. Si la vinculación funciona, omite la instalación y ve a [CommaView está listo](#step-ready)
     title: "Elige cómo configurarlo"
     tabs:
       - label: "Configuración guiada"
@@ -113,7 +113,7 @@ steps:
 
       **Vincular instalación existente** · Usa la invitación de 12 caracteres de la instalación o de un teléfono vinculado. Sin invitación, usa SSH. Se conserva la versión compatible más reciente. [Añadir otro teléfono o tablet](/es/guides/another-phone)
 
-      Si la vinculación funciona, omite la instalación y ve a [CommaView está listo](#step-ready)
+      Confirma la IP del comma, introduce la invitación de 12 caracteres y toca **Añadir un comma**. Si la vinculación funciona, omite la instalación y ve a [CommaView está listo](#step-ready)
   - id: safe-install
     title: "Inicia la instalación segura"
     body: |
@@ -161,7 +161,7 @@ fixes:
   - q: "La configuración dice que mi comma no es compatible"
     a: "En un comma 3, la configuración se detiene y ofrece **Configurar CommaView en un comma 3X o comma four**. En un fork a cuya pantalla CommaView no puede añadir su vista, la configuración lo indica y no cambia nada. [Comprueba que tu comma y tu fork son compatibles](/es/guides/forks)."
   - q: "El código de emparejamiento no funcionó"
-    a: "Introduce los 12 caracteres de la invitación en 10 minutos, antes de que se reinicie el comma. Los guiones son opcionales. Para obtener una nueva invitación, ejecuta `/data/commaview/commaviewd phones screen-invite` por SSH en el comma."
+    a: "En un teléfono vinculado, toca **Mostrar invitación** para obtener una invitación nueva. Introduce los 12 caracteres de la invitación en 10 minutos, antes de que se reinicie el comma. Los guiones son opcionales. Para obtener una nueva invitación, ejecuta `/data/commaview/commaviewd phones screen-invite` por SSH en el comma."
   - q: "Conectado, pero sin vídeo"
     a: "La configuración y el emparejamiento están hechos; el problema es la transmisión de vídeo. Comprueba que el comma está encendido y listo para conducir, mantén el teléfono en la misma red y vuelve a abrir Live View. Si dice **No se puede alcanzar este comma**, consulta [No se encuentra tu comma](/es/guides/comma-not-found)."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

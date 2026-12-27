@@ -22,18 +22,8 @@ steps:
     tabs:
       - label: "설치가 실패함"
         body: "설정이 실패한 내용을 알려 주고 **세부 정보 복사**를 제공합니다."
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**세부 정보 복사**."
-          - target: install
-            text: "원인을 해결했으면 **CommaView 설치**로 다시 시도합니다."
       - label: "SSH가 실패함"
         body: "아무것도 설치하기 전에, 설정이 comma에 들어갈 수 없었던 이유(**SSH 인증에 실패했습니다.** 등)와 확인할 것을 알려 줍니다."
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "무엇이 잘못됐는지, 무엇을 확인할지."
   - id: address
     title: "comma의 주소 확인하기"
     body: |
@@ -43,11 +33,13 @@ steps:
   - id: pair-code
     title: "새 코드로 페어링하기"
     body: |
-      comma가 다시 시작되기 전에 10분 안에 초대 코드 12자를 모두 입력하세요. 하이픈은 생략해도 됩니다. 새 초대 코드를 받으려면 SSH로 comma에 연결하여 `/data/commaview/commaviewd phones screen-invite` 명령을 실행하세요.
+      페어링된 휴대폰에서 **초대 코드 표시**를 눌러 새 초대 코드를 받으세요. comma가 다시 시작되기 전에 10분 안에 초대 코드 12자를 모두 입력하세요. 하이픈은 생략해도 됩니다. 새 초대 코드를 받으려면 SSH로 comma에 연결하여 `/data/commaview/commaviewd phones screen-invite` 명령을 실행하세요.
   - id: runs
     title: "이미 설치되어 있다면 페어링하기"
     body: |
       다른 휴대폰이나 이전 설정으로 comma에 이미 CommaView가 있다면 다시 설치할 필요가 없습니다. 홈에서 **comma 추가**를 누르고 **주소와 코드 입력**을 누른 다음, comma의 IP와 12자 초대 코드로 페어링하세요.
+
+      comma의 IP 주소를 확인하고 12자 초대 코드를 입력한 다음 **comma 추가**를 누르세요.
   - id: no-video
     title: "설치와 페어링은 됐지만 영상이 없을 때"
     body: |
@@ -58,7 +50,7 @@ steps:
         text: "**다시 시도**."
 fixes:
   - q: "“SSH 인증에 실패했습니다.”"
-    a: "CommaView 키가 GitHub에 있는지(제목은 자유), comma에서 SSH가 켜져 있는지 확인하세요. 키를 추가하기 전에 comma에 GitHub 사용자 이름을 입력했다면, 지우고 다시 입력해서 comma가 키를 다시 가져오게 하세요."
+    a: "CommaView 키가 GitHub에 있는지(제목은 자유), comma에서 SSH가 켜져 있는지 확인하세요. 키를 추가하기 전에 comma에 GitHub 사용자 이름을 입력했다면, 지우고 다시 입력해서 comma가 키를 다시 가져오게 하세요. **다시 시도** · [**기존 설치와 페어링**](#step-runs)"
   - q: "“192.168.1.50:22에서 연결이 거부되었습니다. comma에서 SSH가 켜져 있는지 확인하세요.”"
     a: "comma에서 **설정 → 장치 → SSH**로 가서 SSH를 켜세요."
   - q: "“… 연결 시간이 초과되었습니다.” 또는 “…에 연결할 경로가 없습니다.”"
@@ -91,7 +83,7 @@ fixes:
     a: "comma를 재시작한 다음 다시 시도하세요. 또 그러면 세부 정보를 복사해 support@commaview.com으로 보내 주세요."
   - q: "“확인 실패. 192.168.1.50:5002의 CommaView API에 연결하지 못했습니다.”"
     a: "설치는 끝났지만 휴대폰이 런타임에 연결할 수 없습니다. 휴대폰이 아직 comma의 네트워크에 있는지 확인한 다음 다시 시도하세요. 컴퓨터에서는 SSH가 되는데 이건 안 된다면, 컴퓨터가 휴대폰과 다른 네트워크에 있는 것입니다."
-  - q: "“페어링 코드를 사용할 수 없습니다. 새 코드를 만들어 다시 시도하세요.”"
+  - q: "페어링 코드를 사용할 수 없습니다."
     a: "코드가 만료됐거나, 이미 사용됐거나, 잘못 입력했습니다. 새 코드를 받으세요([3단계](#step-pair-code))."
   - q: "“페어링 실패: CommaView 런타임 API에 연결할 수 없습니다”"
     a: "휴대폰이 그 주소의 comma에 연결할 수 없습니다. 핫스팟이나 네트워크를 확인한 다음 다시 시도하세요."

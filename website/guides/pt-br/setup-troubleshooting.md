@@ -22,18 +22,8 @@ steps:
     tabs:
       - label: "A instalação falhou"
         body: "A configuração diz o que falhou e oferece **Copiar detalhes**."
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**Copiar detalhes**."
-          - target: install
-            text: "**Instalar o CommaView** tenta de novo depois que você corrigir a causa."
       - label: "O SSH falhou"
         body: "Antes de instalar qualquer coisa, a configuração diz por que não conseguiu entrar no comma, como **Falha na autenticação SSH**, e o que verificar."
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "O que deu errado e o que verificar."
   - id: address
     title: "Verifique o endereço do comma"
     body: |
@@ -43,11 +33,13 @@ steps:
   - id: pair-code
     title: "Emparelhe com um código novo"
     body: |
-      Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma. Os hífens são opcionais. Para gerar outro convite, execute `/data/commaview/commaviewd phones screen-invite` no comma via SSH.
+      Em um celular pareado, toque em **Mostrar convite** para gerar outro convite. Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma. Os hífens são opcionais. Para gerar outro convite, execute `/data/commaview/commaviewd phones screen-invite` no comma via SSH.
   - id: runs
     title: "Já instalado? Emparelhe em vez disso"
     body: |
       Se o comma já roda o CommaView, por outro celular ou por uma configuração anterior, você não precisa instalar de novo. No Início, toque em **Adicionar um comma**, depois em **Digitar endereço e código**, e emparelhe com o IP do comma e um convite de 12 caracteres.
+
+      Confirme o IP do comma, digite os 12 caracteres do convite e toque em **Adicionar um comma**.
   - id: no-video
     title: "Instalado e emparelhado, mas sem vídeo"
     body: |
@@ -58,7 +50,7 @@ steps:
         text: "**Tentar de novo**."
 fixes:
   - q: "“Falha na autenticação SSH.”"
-    a: "Verifique se a chave do CommaView está no GitHub (qualquer título) e se o SSH está ativado no comma. Se você digitou seu usuário do GitHub no comma antes de adicionar a chave, remova e digite de novo, para o comma buscar suas chaves outra vez."
+    a: "Verifique se a chave do CommaView está no GitHub (qualquer título) e se o SSH está ativado no comma. Se você digitou seu usuário do GitHub no comma antes de adicionar a chave, remova e digite de novo, para o comma buscar suas chaves outra vez. **Tentar de novo** · [**Parear instalação existente**](#step-runs)"
   - q: "“Conexão recusada em 192.168.1.50:22. Verifique se o SSH está ativado no seu comma.”"
     a: "No comma, vá em **Configurações → Dispositivo → SSH** e ative o SSH."
   - q: "“Tempo de conexão esgotado com …” ou “Sem rota para …”"
@@ -91,7 +83,7 @@ fixes:
     a: "Reinicie seu comma e tente de novo. Se acontecer outra vez, copie os detalhes e envie para support@commaview.com."
   - q: "“Falha na verificação. Não foi possível acessar a API do CommaView em 192.168.1.50:5002.”"
     a: "A instalação terminou, mas seu celular não alcança o runtime. Confira se o celular continua na rede do comma e tente de novo. Se o SSH funciona de um computador mas isto não, o computador está em uma rede em que seu celular não está."
-  - q: "“Não foi possível usar o código de emparelhamento. Gere um código novo e tente de novo.”"
+  - q: "Não foi possível usar o código de emparelhamento."
     a: "O código expirou, já foi usado ou foi digitado errado. Pegue um novo ([passo 3](#step-pair-code))."
   - q: "“Falha no emparelhamento: a API do runtime do CommaView não estava acessível”"
     a: "Seu celular não alcança o comma nesse endereço. Verifique o ponto de acesso ou a rede e tente de novo."

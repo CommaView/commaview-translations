@@ -61,7 +61,7 @@ steps:
         text: "別のスマートフォンからすでに CommaView を入れている場合は、代わりに **CommaView を実行している comma をペアリング**：[別のスマートフォンやタブレットを追加](/ja/guides/another-phone)。"
   - id: setup-path
     body: |
-      **既存の環境とペアリング** → [comma を選ぶ](#step-choose-comma)
+      **既存の環境とペアリング** · comma の IP アドレスを確認し、12 文字の招待コードを入力して **comma を追加** をタップします。 ペアリングが完了したら、インストールを省略して次に進みます → [CommaView の準備ができました](#step-ready)
     title: "セットアップ方法を選ぶ"
     tabs:
       - label: "ガイド付きセットアップ"
@@ -113,7 +113,7 @@ steps:
 
       **既存の環境とペアリング** · セットアップ時またはペアリング済みのスマートフォンからの12文字の招待を使用します。招待がない場合は SSH を使えます。互換性のある新しいランタイムはそのまま残ります。 [別のスマートフォンやタブレットを追加](/ja/guides/another-phone)
 
-      ペアリングが完了したら、インストールを省略して次に進みます → [CommaView の準備ができました](#step-ready)
+      comma の IP アドレスを確認し、12 文字の招待コードを入力して **comma を追加** をタップします。 ペアリングが完了したら、インストールを省略して次に進みます → [CommaView の準備ができました](#step-ready)
   - id: safe-install
     title: "安全なインストールを開始"
     body: |
@@ -161,7 +161,7 @@ fixes:
   - q: "comma が対応していないと表示される"
     a: "comma 3 ではセットアップが止まり、**comma 3X または comma four に CommaView をセットアップ** が表示されます。CommaView が画面に表示を追加できないフォークでは、セットアップがその旨を伝え、何も変更しません。[comma とフォークが対応しているか確認する](/ja/guides/forks)。"
   - q: "ペアリングコードが使えなかった"
-    a: "comma を再起動する前に、10 分以内に招待コードの 12 文字すべてを入力してください。ハイフンは省略できます。新しい招待コードを取得するには SSH で comma に接続し、`/data/commaview/commaviewd phones screen-invite` を実行してください。"
+    a: "ペアリング済みのスマートフォンで **招待を表示** をタップすると新しい招待コードが表示されます。 comma を再起動する前に、10 分以内に招待コードの 12 文字すべてを入力してください。ハイフンは省略できます。新しい招待コードを取得するには SSH で comma に接続し、`/data/commaview/commaviewd phones screen-invite` を実行してください。"
   - q: "接続済みなのに映像が出ない"
     a: "セットアップとペアリングは完了しており、問題は映像の配信です。comma の電源が入って走行可能な状態か確認し、スマートフォンを同じネットワークにつないだまま Live View を開き直してください。**この comma に接続できません** と表示される場合は、[comma が見つからない](/ja/guides/comma-not-found)をご覧ください。"
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

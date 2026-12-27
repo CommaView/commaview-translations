@@ -61,7 +61,7 @@ steps:
         text: "Já roda o CommaView a partir de outro celular? Use **Emparelhar um comma que já roda o CommaView**: [Adicionar outro celular ou tablet](/pt-br/guides/another-phone)."
   - id: setup-path
     body: |
-      **Parear instalação existente** → [Escolha seu comma](#step-choose-comma)
+      **Parear instalação existente** · Confirme o IP do comma, digite os 12 caracteres do convite e toque em **Adicionar um comma**. Após parear, pule a instalação e vá para [O CommaView está pronto](#step-ready)
     title: "Escolha um caminho de configuração"
     tabs:
       - label: "Configuração guiada"
@@ -113,7 +113,7 @@ steps:
 
       **Parear instalação existente** · Use o convite de 12 caracteres da instalação ou de um celular pareado. Sem convite, use SSH. Uma versão compatível mais recente será mantida. [Adicionar outro celular ou tablet](/pt-br/guides/another-phone)
 
-      Após parear, pule a instalação e vá para [O CommaView está pronto](#step-ready)
+      Confirme o IP do comma, digite os 12 caracteres do convite e toque em **Adicionar um comma**. Após parear, pule a instalação e vá para [O CommaView está pronto](#step-ready)
   - id: safe-install
     title: "Inicie a Instalação segura"
     body: |
@@ -161,7 +161,7 @@ fixes:
   - q: "A configuração diz que meu comma não é compatível"
     a: "Em um comma 3, a configuração para e oferece **Configure o CommaView em um comma 3X ou comma four**. Em um fork em cuja tela o CommaView não consegue adicionar sua visualização, a configuração avisa e não muda nada. [Verifique se seu comma e seu fork são compatíveis](/pt-br/guides/forks)."
   - q: "O código de emparelhamento não funcionou"
-    a: "Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma. Os hífens são opcionais. Para gerar outro convite, execute `/data/commaview/commaviewd phones screen-invite` no comma via SSH."
+    a: "Em um celular pareado, toque em **Mostrar convite** para gerar outro convite. Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma. Os hífens são opcionais. Para gerar outro convite, execute `/data/commaview/commaviewd phones screen-invite` no comma via SSH."
   - q: "Conectado, mas sem vídeo"
     a: "A configuração e o emparelhamento estão feitos; o problema é a transmissão de vídeo. Verifique se o comma está ligado e pronto para rodar, mantenha o celular na mesma rede e abra o Live View de novo. Se aparecer **Não é possível alcançar este comma**, veja [O CommaView não encontra seu comma](/pt-br/guides/comma-not-found)."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

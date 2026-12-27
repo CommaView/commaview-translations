@@ -61,7 +61,7 @@ steps:
         text: "Il exécute déjà CommaView depuis un autre téléphone ? Utilisez plutôt **Associer un comma qui exécute CommaView** : [Ajouter un autre téléphone ou une tablette](/fr/guides/another-phone)."
   - id: setup-path
     body: |
-      **Associer une installation existante** → [Choisir votre comma](#step-choose-comma)
+      **Associer une installation existante** · Confirmez l’adresse IP du comma, saisissez les 12 caractères de l’invitation et touchez **Ajouter un comma**. Une fois l’association réussie, passez directement à [CommaView est prêt](#step-ready)
     title: "Choisir une méthode de configuration"
     tabs:
       - label: "Configuration guidée"
@@ -113,7 +113,7 @@ steps:
 
       **Associer une installation existante** · Utilisez l’invitation à 12 caractères de la configuration ou d’un téléphone associé. Sans invitation, utilisez SSH. Une version compatible plus récente reste installée. [Ajouter un autre téléphone ou une tablette](/fr/guides/another-phone)
 
-      Une fois l’association réussie, passez directement à [CommaView est prêt](#step-ready)
+      Confirmez l’adresse IP du comma, saisissez les 12 caractères de l’invitation et touchez **Ajouter un comma**. Une fois l’association réussie, passez directement à [CommaView est prêt](#step-ready)
   - id: safe-install
     title: "Lancer l'installation sûre"
     body: |
@@ -161,7 +161,7 @@ fixes:
   - q: "La configuration indique que mon comma n'est pas pris en charge"
     a: "Sur un comma 3, la configuration s'arrête et propose **Installer CommaView sur un comma 3X ou un comma four**. Sur un fork dont CommaView ne peut pas compléter l'écran avec sa vue, la configuration le dit et ne change rien. [Vérifiez que votre comma et votre fork sont pris en charge](/fr/guides/forks)."
   - q: "Le code d'association n'a pas marché"
-    a: "Saisissez les 12 caractères de l’invitation dans les 10 minutes, avant le redémarrage du comma. Les tirets sont facultatifs. Pour une nouvelle invitation, exécutez `/data/commaview/commaviewd phones screen-invite` sur le comma via SSH."
+    a: "Sur un téléphone associé, touchez **Afficher l'invitation** pour obtenir une nouvelle invitation. Saisissez les 12 caractères de l’invitation dans les 10 minutes, avant le redémarrage du comma. Les tirets sont facultatifs. Pour une nouvelle invitation, exécutez `/data/commaview/commaviewd phones screen-invite` sur le comma via SSH."
   - q: "Connecté, mais pas de vidéo"
     a: "La configuration et l'association sont faites ; il s'agit du flux vidéo. Vérifiez que le comma est allumé et prêt à rouler, gardez le téléphone sur le même réseau, et rouvrez Live View. S'il indique **Impossible de joindre ce comma**, voyez [CommaView ne trouve pas votre comma](/fr/guides/comma-not-found)."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

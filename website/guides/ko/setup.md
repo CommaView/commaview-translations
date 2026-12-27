@@ -61,7 +61,7 @@ steps:
         text: "다른 휴대폰에서 이미 CommaView를 실행 중인가요? 대신 **CommaView를 실행 중인 comma 페어링**: [다른 휴대폰이나 태블릿 추가하기](/ko/guides/another-phone)."
   - id: setup-path
     body: |
-      **기존 설치와 페어링** → [comma 고르기](#step-choose-comma)
+      **기존 설치와 페어링** · comma의 IP 주소를 확인하고 12자 초대 코드를 입력한 다음 **comma 추가**를 누르세요. 페어링에 성공하면 설치를 건너뛰세요 → [CommaView 준비 완료](#step-ready)
     title: "설정 방법 고르기"
     tabs:
       - label: "안내 설정"
@@ -113,7 +113,7 @@ steps:
 
       **기존 설치와 페어링** · 설치 시 또는 페어링된 휴대전화에서 받은 12자 초대를 사용하세요. 초대가 없으면 SSH를 사용하세요. 더 최신인 호환 런타임은 유지됩니다. [다른 휴대폰이나 태블릿 추가하기](/ko/guides/another-phone)
 
-      페어링에 성공하면 설치를 건너뛰세요 → [CommaView 준비 완료](#step-ready)
+      comma의 IP 주소를 확인하고 12자 초대 코드를 입력한 다음 **comma 추가**를 누르세요. 페어링에 성공하면 설치를 건너뛰세요 → [CommaView 준비 완료](#step-ready)
   - id: safe-install
     title: "안전 설치 시작하기"
     body: |
@@ -161,7 +161,7 @@ fixes:
   - q: "설정에서 comma를 지원하지 않는다고 합니다"
     a: "comma 3에서는 설정이 멈추고 **comma 3X 또는 comma four에 CommaView 설정**을 안내합니다. CommaView가 화면을 추가할 수 없는 포크에서는 설정이 그렇게 알려 주고 아무것도 바꾸지 않습니다. [comma와 포크가 지원되는지 확인하기](/ko/guides/forks)."
   - q: "페어링 코드가 작동하지 않았습니다"
-    a: "comma가 다시 시작되기 전에 10분 안에 초대 코드 12자를 모두 입력하세요. 하이픈은 생략해도 됩니다. 새 초대 코드를 받으려면 SSH로 comma에 연결하여 `/data/commaview/commaviewd phones screen-invite` 명령을 실행하세요."
+    a: "페어링된 휴대폰에서 **초대 코드 표시**를 눌러 새 초대 코드를 받으세요. comma가 다시 시작되기 전에 10분 안에 초대 코드 12자를 모두 입력하세요. 하이픈은 생략해도 됩니다. 새 초대 코드를 받으려면 SSH로 comma에 연결하여 `/data/commaview/commaviewd phones screen-invite` 명령을 실행하세요."
   - q: "연결됐는데 영상이 나오지 않습니다"
     a: "설정과 페어링은 끝났고, 이건 영상 스트림 문제입니다. comma가 켜져 있고 주행할 준비가 됐는지 확인하고, 휴대폰을 같은 네트워크에 둔 채 Live View를 다시 여세요. **이 comma에 연결할 수 없음**이 표시되면 [comma를 찾을 수 없을 때](/ko/guides/comma-not-found)를 보세요."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]

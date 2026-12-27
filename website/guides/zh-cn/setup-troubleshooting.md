@@ -22,18 +22,8 @@ steps:
     tabs:
       - label: "安装失败"
         body: "设置会说明失败的原因，并提供 **复制详细信息**。"
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**复制详细信息**。"
-          - target: install
-            text: "解决原因后，点按 **安装 CommaView** 重试。"
       - label: "SSH 失败"
         body: "在安装任何东西之前，设置会说明它为什么无法登录 comma，例如 **SSH 验证失败**，以及需要检查什么。"
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "出了什么问题，以及需要检查什么。"
   - id: address
     title: "检查 comma 的地址"
     body: |
@@ -43,11 +33,13 @@ steps:
   - id: pair-code
     title: "用新的配对码配对"
     body: |
-      请在 10 分钟内、comma 重启前输入邀请码的全部 12 个字符。可以省略连字符。要获取新邀请码，请通过 SSH 在 comma 上运行 `/data/commaview/commaviewd phones screen-invite`。
+      在已配对的手机上点按 **显示邀请码** 即可获取新邀请码。 请在 10 分钟内、comma 重启前输入邀请码的全部 12 个字符。可以省略连字符。要获取新邀请码，请通过 SSH 在 comma 上运行 `/data/commaview/commaviewd phones screen-invite`。
   - id: runs
     title: "已经安装过？直接配对"
     body: |
       如果 comma 已经在运行 CommaView（来自另一部手机或之前的设置），就不需要重新安装。在首页点按 **添加 comma**，然后点按 **输入地址和配对码**，用 comma 的 IP 和12 位邀请码配对。
+
+      确认 comma 的 IP 地址，输入 12 位邀请码，然后点按 **添加 comma**。
   - id: no-video
     title: "已安装并配对，但没有视频"
     body: |
@@ -58,7 +50,7 @@ steps:
         text: "**重试**。"
 fixes:
   - q: "“SSH 验证失败。”"
-    a: "请确认 CommaView 密钥已添加到 GitHub（标题不限），并且 comma 已开启 SSH。如果您是在添加密钥之前在 comma 上输入的 GitHub 用户名，请移除后重新输入，让 comma 再获取一次您的密钥。"
+    a: "请确认 CommaView 密钥已添加到 GitHub（标题不限），并且 comma 已开启 SSH。如果您是在添加密钥之前在 comma 上输入的 GitHub 用户名，请移除后重新输入，让 comma 再获取一次您的密钥。 **重试** · [**配对已安装的系统**](#step-runs)"
   - q: "“192.168.1.50:22 拒绝连接。请确认您的 comma 已启用 SSH。”"
     a: "在 comma 上前往 **设置 → 设备 → SSH**，开启 SSH。"
   - q: "“连接 … 超时。”或“无法连接到 …。”"
@@ -91,7 +83,7 @@ fixes:
     a: "请重启 comma，然后重试。如果再次发生，请复制详细信息并发送到 support@commaview.com。"
   - q: "“确认失败。无法连接 192.168.1.50:5002 上的 CommaView API。”"
     a: "安装已完成，但您的手机无法连接到运行环境。请确认手机仍在 comma 的网络中，然后重试。如果电脑能通过 SSH 连接、手机却不行，说明电脑所在的网络手机不在。"
-  - q: "“无法兑换配对码。请生成新的配对码后重试。”"
+  - q: "无法兑换配对码。"
     a: "配对码已过期、已被使用或输入有误。请获取新的（[第 3 步](#step-pair-code)）。"
   - q: "“配对失败：无法连接 CommaView 运行环境 API”"
     a: "您的手机无法通过那个地址连接到 comma。请检查热点或网络，然后重试。"

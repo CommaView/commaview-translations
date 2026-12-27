@@ -61,7 +61,7 @@ steps:
         text: "Başka bir telefondan zaten CommaView mı çalıştırıyor? Bunun yerine **CommaView çalıştıran bir comma eşleştirin**: [Başka bir telefon veya tablet ekleyin](/tr/guides/another-phone)."
   - id: setup-path
     body: |
-      **Mevcut kurulumla eşleştir** → [comma'nızı seçin](#step-choose-comma)
+      **Mevcut kurulumla eşleştir** · comma’nın IP adresini doğrulayın, 12 karakterlik davet kodunu girin ve **comma ekle** düğmesine dokunun. Eşleştirme başarılıysa kurulumu atlayın → [CommaView hazır](#step-ready)
     title: "Bir kurulum yolu seçin"
     tabs:
       - label: "Rehberli kurulum"
@@ -113,7 +113,7 @@ steps:
 
       **Mevcut kurulumla eşleştir** · Kurulumdan veya eşleşmiş bir telefondan alınan 12 karakterli daveti kullanın. Davet yoksa SSH kullanın. Daha yeni ve uyumlu sürüm korunur. [Başka bir telefon veya tablet ekleyin](/tr/guides/another-phone)
 
-      Eşleştirme başarılıysa kurulumu atlayın → [CommaView hazır](#step-ready)
+      comma’nın IP adresini doğrulayın, 12 karakterlik davet kodunu girin ve **comma ekle** düğmesine dokunun. Eşleştirme başarılıysa kurulumu atlayın → [CommaView hazır](#step-ready)
   - id: safe-install
     title: "Güvenli yüklemeyi başlatın"
     body: |
@@ -161,7 +161,7 @@ fixes:
   - q: "Kurulum comma'mın desteklenmediğini söylüyor"
     a: "comma 3'te kurulum durur ve **CommaView'u bir comma 3X veya comma four'a kurun** önerir. CommaView'un görünümünü ekranına ekleyemediği bir fork'ta kurulum bunu söyler ve hiçbir şeyi değiştirmez. [comma'nızın ve fork'unuzun desteklendiğini kontrol edin](/tr/guides/forks)."
   - q: "Eşleştirme kodu çalışmadı"
-    a: "Davet kodunun 12 karakterini de 10 dakika içinde, comma yeniden başlamadan önce girin. Kısa çizgiler isteğe bağlıdır. Yeni bir davet için comma üzerinde SSH ile `/data/commaview/commaviewd phones screen-invite` komutunu çalıştırın."
+    a: "Yeni bir davet için eşleştirilmiş telefonda **Davet göster** düğmesine dokunun. Davet kodunun 12 karakterini de 10 dakika içinde, comma yeniden başlamadan önce girin. Kısa çizgiler isteğe bağlıdır. Yeni bir davet için comma üzerinde SSH ile `/data/commaview/commaviewd phones screen-invite` komutunu çalıştırın."
   - q: "Bağlı ama video yok"
     a: "Kurulum ve eşleştirme tamam; sorun video akışında. comma'nın açık ve sürüşe hazır olduğunu kontrol edin, telefonu aynı ağda tutun ve Live View'u yeniden açın. **Bu comma'ya ulaşılamıyor** diyorsa [comma'nız bulunamıyor](/tr/guides/comma-not-found) sayfasına bakın."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
