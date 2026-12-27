@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Abre la tienda de paquetes de superposición"
     body: |
-      Abre **Ajustes › Paquetes de superposición**, o toca la tarjeta **Paquetes de superposición** en Inicio. Si ya tienes un paquete, se abre **Tus paquetes**. Toca **Explorar** para buscar otro. Sin paquetes, se abre **Explorar** primero.
+      Abre **Ajustes › Paquetes de superposición**. Si ya tienes un paquete, se abre **Tus paquetes**. Toca **Explorar** para buscar otro. Sin paquetes, se abre **Explorar** primero.
     tabs:
       - label: "Sesión iniciada"
         body: |

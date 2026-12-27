@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Open the overlay packs store"
     body: |
-      Open **Settings › Overlay packs**, or tap the **Overlay packs** card on Home. If you already have a pack, **Your packs** opens first. Tap **Browse** to find another. With no packs, **Browse** opens first.
+      Open **Settings › Overlay packs**. If you already have a pack, **Your packs** opens first. Tap **Browse** to find another. With no packs, **Browse** opens first.
     tabs:
       - label: "Signed in"
         body: |

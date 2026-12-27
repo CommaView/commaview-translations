@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Abra a loja de pacotes de sobreposição"
     body: |
-      Abra **Configurações › Pacotes de sobreposição**, ou toque no cartão **Pacotes de sobreposição** no Início. Se já tiver um pacote, **Seus pacotes** abre primeiro. Toque em **Explorar** para procurar outro. Sem pacotes, **Explorar** abre primeiro.
+      Abra **Configurações › Pacotes de sobreposição**. Se já tiver um pacote, **Seus pacotes** abre primeiro. Toque em **Explorar** para procurar outro. Sem pacotes, **Explorar** abre primeiro.
     tabs:
       - label: "Conta conectada"
         body: |

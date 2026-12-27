@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Katman paketleri mağazasını açın"
     body: |
-      **Ayarlar › Katman paketleri**'ni açın veya Ana sayfa'daki **Katman paketleri** kartına dokunun. Paket varsa önce **Paketleriniz** açılır. Başka paket bulmak için **Göz at** seçeneğine dokunun. Paket yoksa önce **Göz at** açılır.
+      **Ayarlar › Katman paketleri** bölümünü açın. Paket varsa önce **Paketleriniz** açılır. Başka paket bulmak için **Göz at** seçeneğine dokunun. Paket yoksa önce **Göz at** açılır.
     tabs:
       - label: "Giriş yapılmış"
         body: |

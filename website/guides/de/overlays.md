@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Den Store für Overlay-Pakete öffnen"
     body: |
-      Öffnen Sie **Einstellungen › Overlay-Pakete**, oder tippen Sie auf der Startseite auf die Karte **Overlay-Pakete**. Ist ein Paket vorhanden, öffnet sich zuerst **Ihre Pakete**. Tippen Sie auf **Durchsuchen**, um weitere zu finden. Ohne Pakete öffnet sich **Durchsuchen** zuerst.
+      Öffnen Sie **Einstellungen › Overlay-Pakete**. Ist ein Paket vorhanden, öffnet sich zuerst **Ihre Pakete**. Tippen Sie auf **Durchsuchen**, um weitere zu finden. Ohne Pakete öffnet sich **Durchsuchen** zuerst.
     tabs:
       - label: "Angemeldet"
         body: |

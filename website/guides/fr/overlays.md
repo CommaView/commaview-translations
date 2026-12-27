@@ -36,7 +36,7 @@ steps:
   - id: store
     title: "Ouvrir la boutique de packs de superposition"
     body: |
-      Ouvrez **Paramètres › Packs de superposition**, ou touchez la carte **Packs de superposition** sur l'accueil. Si vous avez déjà un pack, **Vos packs** s’ouvre en premier. Touchez **Parcourir** pour en trouver un autre. Sans pack, **Parcourir** s’ouvre en premier.
+      Ouvrez **Paramètres › Packs de superposition**. Si vous avez déjà un pack, **Vos packs** s’ouvre en premier. Touchez **Parcourir** pour en trouver un autre. Sans pack, **Parcourir** s’ouvre en premier.
     tabs:
       - label: "Connecté"
         body: |
