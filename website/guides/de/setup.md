@@ -76,6 +76,7 @@ steps:
             text: "**Weiter zur geführten Einrichtung**."
       - label: "Manuelle Einrichtung"
         body: "Nur wenn SSH von Ihrem Computer zum comma als Benutzer `comma` bereits funktioniert. [Manuelle Einrichtung im Terminal](#manuelle-einrichtung-im-terminal)"
+        screen: setup-manual-instructions
   - id: ssh-key
     title: "SSH-Schlüssel bei GitHub hinzufügen"
     body: |

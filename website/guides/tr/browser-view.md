@@ -33,10 +33,12 @@ steps:
       [Live View](/tr/guides/live-view#step-details) → **Ayrıntılar** → **Browser View**
 
       **Ayrıntılar** bölümünde **Browser View** satırına dokunun. Açılan paneldeki kartı okuyup alttaki **Başlat** düğmesine dokunun.
+    screen: live-view-browser-view
   - id: vpn
     title: "Kısa bağlantıyı bekleyin"
     body: |
       Telefonun yerel HTTPS sertifikasını ayarlamasını bekleyin. Doğrudan adresleri ve bağlantı durumunu görmek için **Ayrıntılar** bölümünü açın.
+    screen: live-view-browser-view-on
   - id: open
     title: "Kısa bağlantıyı aracın tarayıcısına yazın"
     body: |

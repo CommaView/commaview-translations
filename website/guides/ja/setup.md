@@ -76,6 +76,7 @@ steps:
             text: "**ガイド付きセットアップへ進む**。"
       - label: "手動セットアップ"
         body: "パソコンから comma にユーザー `comma` として SSH 接続できる場合のみ。 [ターミナルからの手動セットアップ](#ターミナルからの手動セットアップ)"
+        screen: setup-manual-instructions
   - id: ssh-key
     title: "SSH 鍵を GitHub に追加"
     body: |

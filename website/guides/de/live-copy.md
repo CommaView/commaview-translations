@@ -44,6 +44,7 @@ steps:
     title: "In „Aufnahmen“ finden"
     body: |
       Öffnen Sie **Aufnahmen** und suchen Sie das Datum der Fahrt. Warten Sie, bis die Kopie gespeichert ist, und prüfen Sie Dauer und Dateigröße.
+    screen: phone-recordings
   - id: watch
     title: "Ansehen, teilen oder löschen"
     body: |

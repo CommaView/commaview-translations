@@ -76,6 +76,7 @@ steps:
             text: "**안내 설정으로 계속**."
       - label: "수동 설정"
         body: "컴퓨터에서 comma에 사용자 `comma`로 SSH 접속이 이미 되는 경우에만 사용하세요. [터미널에서 수동 설정하기](#터미널에서-수동-설정하기)"
+        screen: setup-manual-instructions
   - id: ssh-key
     title: "GitHub에 SSH 키 추가하기"
     body: |

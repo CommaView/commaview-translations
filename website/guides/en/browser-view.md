@@ -33,10 +33,12 @@ steps:
       [Live View](/guides/live-view#step-details) → **Details** → **Browser View**
 
       Tap **Browser View** in **Details**. Read the card in the panel that opens, then tap **Start** at the bottom.
+    screen: live-view-browser-view
   - id: vpn
     title: "Wait for the short link"
     body: |
       Give the phone time to set up its certificate for local HTTPS. Expand **Details** for direct addresses and connection status.
+    screen: live-view-browser-view-on
   - id: open
     title: "Type the short link in the car’s browser"
     body: |

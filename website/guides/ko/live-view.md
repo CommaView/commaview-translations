@@ -46,10 +46,12 @@ steps:
       **세부 정보**를 누르거나 화면 아래쪽의 시트를 끌어 올리세요. 스트림 상태, 영상, 런타임, comma의 소프트웨어와 주소, 방송 중인지가 표시됩니다. [**Browser View**](/ko/guides/browser-view#step-start) 행을 누르면 전용 시트가 열립니다. 링크로 **녹화**와 comma의 **장치 설정**을 열 수 있습니다.
 
       지도 출처를 보려면 모서리에 있는 지도의 ⓘ를 누르세요. 지도가 작아 아이콘이 보이지 않으면 **세부 정보 › 지도 출처**를 여세요.
+    screen: phone-live-view-details
   - id: turn
     title: "휴대폰을 가로로 돌리거나 더 큰 화면 쓰기"
     body: |
       휴대폰을 가로로 돌리면 영상이 화면을 채우고, 조작 버튼은 운전석 쪽 레일로 갑니다. **세부 정보**는 화면 옆에 열리고, **나가기**로 Live View를 나갑니다. 레일에 같은 조작 버튼이 있습니다. 세로가 짧은 화면에서는 작아집니다. [차량 화면에서 CommaView 사용하기](/ko/guides/car-screens#step-live-view)
+    screen: phone-live-view-landscape
   - id: auto
     title: "Live View가 알아서 열리게 하기"
     body: |

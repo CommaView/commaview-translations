@@ -17,7 +17,8 @@ steps:
     title: "녹화 열기"
     body: |
       **주행** › **클립** 에서 다시 보기나 전체 주행을 누르세요. 실시간 사본은 **녹화**에서 선택하세요.
-    note: "[HUD 포함](/ko/guides/record#step-make-replay)"
+    note: "[HUD 포함](/ko/guides/record#step-export)"
+    screen: drives-clips
   - id: actions
     title: "녹화 작업 열기"
     body: |
@@ -54,7 +55,7 @@ steps:
   - id: export
     title: "전체 주행 내보내기"
     body: |
-      comma가 녹화한 주행이라면 **녹화 작업** › **저장 또는 공유…**에 **전체 주행 내보내기…**가 있습니다. 전체 주행의 comma 도로 카메라를 comma가 녹화한 그대로 휴대폰의 MP4로 복사합니다. HUD는 없습니다. 녹화한 부분에 주행 화면을 그리는 것은 [HUD 포함](/ko/guides/record#step-make-replay)입니다.
+      comma가 녹화한 주행이라면 **녹화 작업** › **저장 또는 공유…**에 **전체 주행 내보내기…**가 있습니다. 전체 주행의 comma 도로 카메라를 comma가 녹화한 그대로 휴대폰의 MP4로 복사합니다. HUD는 없습니다. 녹화한 부분에 주행 화면을 그리는 것은 [HUD 포함](/ko/guides/record#step-export)입니다.
     screen: recordings-save-or-share
     pins:
       - target: export-drive

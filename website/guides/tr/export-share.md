@@ -17,7 +17,8 @@ steps:
     title: "Kaydı açın"
     body: |
       **Sürüşler** › **Klipler** bölümünde tekrar oynatmaya veya tüm sürüşe dokunun. Canlı kopya için **Kayıtlar** bölümündeki videoya dokunun.
-    note: "[HUD ile](/tr/guides/record#step-make-replay)"
+    note: "[HUD ile](/tr/guides/record#step-export)"
+    screen: drives-clips
   - id: actions
     title: "Kayıt işlemleri'ni açın"
     body: |
@@ -54,7 +55,7 @@ steps:
   - id: export
     title: "Tüm bir sürüşü dışa aktarın"
     body: |
-      comma'nızın kaydettiği bir sürüş için **Kayıt işlemleri** › **Kaydet veya paylaş…** menüsünde **Tüm sürüşü dışa aktar…** bulunur. comma'nın tüm sürüş boyunca yol kamerasını, comma'nın kaydettiği gibi telefonunuzda MP4’e kopyalar. HUD'u yoktur: [HUD ile](/tr/guides/record#step-make-replay) sürüş ekranını kaydettiğiniz bölümlerin üzerine çizer.
+      comma'nızın kaydettiği bir sürüş için **Kayıt işlemleri** › **Kaydet veya paylaş…** menüsünde **Tüm sürüşü dışa aktar…** bulunur. comma'nın tüm sürüş boyunca yol kamerasını, comma'nın kaydettiği gibi telefonunuzda MP4’e kopyalar. HUD'u yoktur: [HUD ile](/tr/guides/record#step-export) sürüş ekranını kaydettiğiniz bölümlerin üzerine çizer.
     screen: recordings-save-or-share
     pins:
       - target: export-drive

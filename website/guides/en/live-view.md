@@ -46,10 +46,12 @@ steps:
       Tap **Details**, or lift the sheet at the foot of the screen. It shows how the stream is doing, the video, the runtime, your comma’s software and its address and whether you’re streaming. Tap the [**Browser View**](/guides/browser-view#step-start) row to open its sheet. Its links open **Recordings** and your comma’s **Device settings**.
 
       For map sources, tap ⓘ on the corner map. If it’s too small to show ⓘ, open **Details › Map credits**.
+    screen: phone-live-view-details
   - id: turn
     title: "Turn the phone, or use a bigger screen"
     body: |
       Turn the phone on its side and the video takes the screen, with the controls in a rail on the driver’s side. **Details** opens beside the picture, and **Exit** leaves Live View. The rail holds the same controls. On a short screen it turns compact. [Use CommaView on a car screen](/guides/car-screens#step-live-view)
+    screen: phone-live-view-landscape
   - id: auto
     title: "Let Live View open by itself"
     body: |

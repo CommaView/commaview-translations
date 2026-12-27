@@ -44,6 +44,7 @@ steps:
     title: "Kayıtlar'da bulun"
     body: |
       **Kayıtlar** bölümünde sürüş gününü bulun. Kopya kaydedilince süreyi ve dosya boyutunu kontrol edin.
+    screen: phone-recordings
   - id: watch
     title: "İzleyin, paylaşın veya silin"
     body: |

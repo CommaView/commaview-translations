@@ -33,10 +33,12 @@ steps:
       [Live View](/zh-tw/guides/live-view#step-details) → **詳細資訊** → **Browser View**
 
       在 **詳細資訊** 中輕觸 **Browser View**。閱讀開啟面板中的卡片，再輕觸底部的 **開始**。
+    screen: live-view-browser-view
   - id: vpn
     title: "等待短網址"
     body: |
       等待手機設定區域網路的 HTTPS 憑證。展開 **詳細資訊** 查看直連位址和連線狀態。
+    screen: live-view-browser-view-on
   - id: open
     title: "在車上的瀏覽器輸入短網址"
     body: |

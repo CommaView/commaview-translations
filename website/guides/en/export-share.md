@@ -17,7 +17,8 @@ steps:
     title: "Open the recording"
     body: |
       Open **Drives** › **Clips** and tap an exported clip or whole drive. For a live copy, open **Recordings** and tap the video.
-    note: "[With the HUD](/guides/record#step-make-replay)"
+    note: "[With the HUD](/guides/record#step-export)"
+    screen: drives-clips
   - id: actions
     title: "Open Recording actions"
     body: |
@@ -54,7 +55,7 @@ steps:
   - id: export
     title: "Export a whole drive"
     body: |
-      Choose **Export whole drive…** to copy the original road video from your comma without the HUD. Long drives can span several MP4 files. To add driving data to a clip, choose [With the HUD](/guides/record#step-make-replay) instead.
+      Choose **Export whole drive…** to copy the original road video from your comma without the HUD. Long drives can span several MP4 files. To add driving data to a clip, choose [With the HUD](/guides/record#step-export) instead.
     screen: recordings-save-or-share
     pins:
       - target: export-drive

@@ -33,10 +33,12 @@ steps:
       [Live View](/zh-cn/guides/live-view#step-details) → **详细信息** → **Browser View**
 
       在 **详细信息** 中点按 **Browser View**。阅读弹出面板中的卡片，然后点按底部的 **开始**。
+    screen: live-view-browser-view
   - id: vpn
     title: "等待短链接"
     body: |
       等待手机配置本地 HTTPS 证书。展开 **详细信息** 查看直连地址和连接状态。
+    screen: live-view-browser-view-on
   - id: open
     title: "在车上的浏览器中输入短链接"
     body: |

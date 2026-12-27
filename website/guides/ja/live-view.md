@@ -46,10 +46,12 @@ steps:
       **詳細** をタップするか、画面下端のシートを引き上げます。配信の状態、映像、ランタイム、comma のソフトウェアとアドレス、配信中かどうかが表示されます。[**Browser View**](/ja/guides/browser-view#step-start) の行をタップすると専用のシートが開きます。リンクから **録画** と comma の **デバイス設定** を開けます。
 
       地図の出典を見るには、画面の隅にある地図の ⓘ をタップします。地図が小さくて ⓘ が表示されない場合は、**詳細 › 地図のクレジット** を開きます。
+    screen: phone-live-view-details
   - id: turn
     title: "スマートフォンを横にする、または大きな画面を使う"
     body: |
       スマートフォンを横にすると映像が画面全体に広がり、操作ボタンは運転席側のレールに並びます。**詳細** は映像の横に開き、**終了** で Live View を離れます。レールには同じ操作ボタンが並びます。縦の短い画面ではコンパクトになります。[車の画面で CommaView を使う](/ja/guides/car-screens#step-live-view)
+    screen: phone-live-view-landscape
   - id: auto
     title: "Live View が自動で開くようにする"
     body: |

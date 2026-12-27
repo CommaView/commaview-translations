@@ -76,6 +76,7 @@ steps:
             text: "**Rehberli kuruluma devam et**."
       - label: "Manuel kurulum"
         body: "Yalnızca bilgisayarınızdan comma'ya `comma` kullanıcısıyla SSH zaten çalışıyorsa. [Terminalden manuel kurulum](#terminalden-manuel-kurulum)"
+        screen: setup-manual-instructions
   - id: ssh-key
     title: "SSH anahtarını GitHub'a ekleyin"
     body: |

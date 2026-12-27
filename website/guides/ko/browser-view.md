@@ -33,10 +33,12 @@ steps:
       [Live View](/ko/guides/live-view#step-details) → **세부 정보** → **Browser View**
 
       **세부 정보**에서 **Browser View**를 누르세요. 열린 패널의 카드를 읽고 하단의 **시작**을 누르세요.
+    screen: live-view-browser-view
   - id: vpn
     title: "짧은 링크 기다리기"
     body: |
       휴대폰에서 로컬 HTTPS 인증서 설정이 끝날 때까지 기다리세요. **세부 정보**에서 직접 연결 주소와 연결 상태를 확인하세요.
+    screen: live-view-browser-view-on
   - id: open
     title: "차량 브라우저에 짧은 링크 입력하기"
     body: |

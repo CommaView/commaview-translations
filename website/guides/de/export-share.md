@@ -17,7 +17,8 @@ steps:
     title: "Die Aufnahme öffnen"
     body: |
       Öffnen Sie **Fahrten** › **Clips** und tippen Sie auf eine Wiedergabe oder ganze Fahrt. Eine Live-Kopie öffnen Sie unter **Aufnahmen**.
-    note: "[Mit HUD](/de/guides/record#step-make-replay)"
+    note: "[Mit HUD](/de/guides/record#step-export)"
+    screen: drives-clips
   - id: actions
     title: "„Aktionen für Aufnahmen“ öffnen"
     body: |
@@ -54,7 +55,7 @@ steps:
   - id: export
     title: "Eine ganze Fahrt exportieren"
     body: |
-      Für eine Fahrt, die Ihr comma aufgenommen hat, enthält **Aktionen für Aufnahmen** › **Speichern oder teilen…** den Punkt **Ganze Fahrt exportieren…**. Er kopiert die Straßenkamera des comma für die ganze Fahrt als MP4-Dateien auf Ihr Handy, genau so, wie das comma sie aufgenommen hat. Sie hat kein HUD: [Mit HUD](/de/guides/record#step-make-replay) zeichnet die Fahransicht über die aufgenommenen Teile.
+      Für eine Fahrt, die Ihr comma aufgenommen hat, enthält **Aktionen für Aufnahmen** › **Speichern oder teilen…** den Punkt **Ganze Fahrt exportieren…**. Er kopiert die Straßenkamera des comma für die ganze Fahrt als MP4-Dateien auf Ihr Handy, genau so, wie das comma sie aufgenommen hat. Sie hat kein HUD: [Mit HUD](/de/guides/record#step-export) zeichnet die Fahransicht über die aufgenommenen Teile.
     screen: recordings-save-or-share
     pins:
       - target: export-drive

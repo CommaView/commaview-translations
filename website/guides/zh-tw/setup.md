@@ -76,6 +76,7 @@ steps:
             text: "**繼續進行引導設定**。"
       - label: "手動設定"
         body: "只適用於您的電腦已經能以使用者 `comma` 透過 SSH 連上 comma 的情況。 [從終端機手動設定](#從終端機手動設定)"
+        screen: setup-manual-instructions
   - id: ssh-key
     title: "把 SSH 金鑰加入 GitHub"
     body: |

@@ -76,6 +76,7 @@ steps:
             text: "**Continuar con la configuración guiada**."
       - label: "Configuración manual"
         body: "Solo si SSH ya funciona desde tu ordenador al comma como usuario `comma`. [Configuración manual desde un terminal](#configuración-manual-desde-un-terminal)"
+        screen: setup-manual-instructions
   - id: ssh-key
     title: "Añade la clave SSH a GitHub"
     body: |

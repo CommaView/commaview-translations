@@ -44,6 +44,7 @@ steps:
     title: "在“录像”中找到它"
     body: |
       打开**录像**，找到行程日期。等副本保存完毕后，检查时长和文件大小。
+    screen: phone-recordings
   - id: watch
     title: "观看、分享或删除"
     body: |

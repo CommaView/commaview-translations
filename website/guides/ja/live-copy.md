@@ -44,6 +44,7 @@ steps:
     title: "「録画」で見つける"
     body: |
       **録画** を開き、走行日を探します。保存が終わったら再生時間とファイルサイズを確認します。
+    screen: phone-recordings
   - id: watch
     title: "見る、シェアする、削除する"
     body: |

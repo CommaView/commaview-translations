@@ -33,10 +33,12 @@ steps:
       [Live View](/ja/guides/live-view#step-details) → **詳細** → **Browser View**
 
       **詳細** で **Browser View** をタップします。開いたパネルのカードを読み、下部の **開始** をタップします。
+    screen: live-view-browser-view
   - id: vpn
     title: "短いリンクを待つ"
     body: |
       スマートフォンがローカル HTTPS 用の証明書を設定するまで待ちます。**詳細** を開くと直接接続用アドレスと接続状況がわかります。
+    screen: live-view-browser-view-on
   - id: open
     title: "車のブラウザに短いリンクを入力する"
     body: |

@@ -46,10 +46,12 @@ steps:
       **Ayrıntılar**'a dokunun veya ekranın altındaki sayfayı yukarı kaldırın. Akışın durumunu, videoyu, çalışma ortamını, comma'nızın yazılımını ve adresini, yayın yapıp yapmadığınızı gösterir. [**Browser View**](/tr/guides/browser-view#step-start) panelini açmak için ilgili satıra dokunun. Bağlantıları **Kayıtlar**'ı ve comma'nızın **Cihaz ayarları**'nı açar.
 
       Kaynakları görmek için köşedeki haritada ⓘ simgesine dokunun. Simge sığmıyorsa **Ayrıntılar › Harita kaynakları** bölümünü açın.
+    screen: phone-live-view-details
   - id: turn
     title: "Telefonu çevirin veya daha büyük bir ekran kullanın"
     body: |
       Telefonu yan çevirdiğinizde video ekranı kaplar, kontroller sürücü tarafındaki bir şeritte yer alır. **Ayrıntılar** görüntünün yanında açılır ve **Çık** Live View'dan çıkar. Şerit aynı kontrolleri tutar. Kısa bir ekranda kompakt hâle gelir. [CommaView'u bir araç ekranında kullanın](/tr/guides/car-screens#step-live-view)
+    screen: phone-live-view-landscape
   - id: auto
     title: "Live View'un kendiliğinden açılmasına izin verin"
     body: |

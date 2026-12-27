@@ -46,10 +46,12 @@ steps:
       点按 **详细信息**，或向上拉起屏幕底部的面板。它会显示推流状况、视频、运行环境、comma 的软件和地址、以及是否正在推流。点按 [**Browser View**](/zh-cn/guides/browser-view#step-start) 这一行即可打开对应的面板。其中的链接可以打开 **录像** 和 comma 的 **设备设置**。
 
       点按角落地图上的 ⓘ 即可查看地图来源。如果地图太小，未显示 ⓘ，请打开 **详细信息 › 地图来源**。
+    screen: phone-live-view-details
   - id: turn
     title: "把手机横过来，或使用更大的屏幕"
     body: |
       把手机横过来，视频就会占满屏幕，控件位于驾驶员一侧的侧栏中。**详细信息** 会在画面旁打开，**退出** 会离开 Live View。侧栏中是同样的控件。屏幕较矮时会变得紧凑。[在车载屏幕上使用 CommaView](/zh-cn/guides/car-screens#step-live-view)
+    screen: phone-live-view-landscape
   - id: auto
     title: "让 Live View 自行打开"
     body: |
