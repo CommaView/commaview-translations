@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "O CommaView tem duas partes: o app no seu celular, tablet ou central multimídia Android, iPhone ou iPad, e o pequeno runtime dele no seu comma. Instale o app, e a configuração guiada coloca o runtime no seu comma, verifica e emparelha. Leva alguns minutos, com o carro em P e o openpilot desativado."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "Um comma 3X ou comma four"
     text: "Com openpilot ou um [fork compatível](/pt-br/guides/forks). O comma 3 não é compatível: a versão do openpilot dele está congelada e desenha a tela de outro jeito, então o CommaView não consegue mostrar a sobreposição. [Por que o comma 3 não é compatível](/pt-br#faq-comma-3)."
@@ -36,16 +36,10 @@ steps:
 
       Um convite pode levar um tempinho; a página avisa quando você estiver dentro.
 
-      Abra o CommaView. Ele pergunta uma vez se você quer **Ajude a melhorar o CommaView**: **Enviar** ou **Não enviar**. Depois pede para você entrar: toque em **Entrar** e use o e-mail que recebeu seu convite. A partir daí ele funciona offline enquanto o passe de acesso for válido.
+      O compartilhamento de diagnósticos vem ativado. Se quiser, desative-o e toque em **Continuar**. Depois pede para você entrar: toque em **Entrar** e use o e-mail que recebeu seu convite. A partir daí ele funciona offline enquanto o passe de acesso for válido.
     tabs:
       - label: "Ajude a melhorar o CommaView"
         body: "Relatórios de falhas e qual software de condução seu comma usa, nunca vídeo, viagens, lugares ou nomes. Você pode mudar isso quando quiser em Configurações › **Privacidade e dados**."
-        screen: improve-commaview
-        pins:
-          - target: send
-            text: "**Enviar** relatórios de falhas para ajudar a corrigir problemas."
-          - target: dont-send
-            text: "**Não enviar** os mantém no celular."
       - label: "Entrar"
         body: "Durante a beta, o CommaView precisa da sua conta convidada. **Entrar** abre seu navegador."
         screen: sign-in
@@ -66,6 +60,8 @@ steps:
       - target: pair-runs
         text: "Já roda o CommaView a partir de outro celular? Use **Emparelhar um comma que já roda o CommaView**: [Adicionar outro celular ou tablet](/pt-br/guides/another-phone)."
   - id: setup-path
+    body: |
+      **Parear instalação existente** · Confirme o IP do comma, digite os 12 caracteres do convite e toque em **Adicionar um comma**. Após parear, pule a instalação e vá para [O CommaView está pronto](#step-ready)
     title: "Escolha um caminho de configuração"
     tabs:
       - label: "Configuração guiada"
@@ -77,12 +73,7 @@ steps:
           - target: continue
             text: "**Continuar para a configuração guiada**."
       - label: "Configuração manual"
-        body: "Só se o SSH já funcionar do seu computador para o comma como usuário `comma`. Escolha **Configuração manual**, depois **Continuar para a configuração manual**, e rode o comando no seu terminal. Quando o instalador mostrar um código de emparelhamento de uso único, toque em **Executei o comando**, digite o IP do seu comma e o código, e toque em **Adicionar um comma**. [Configuração manual pelo terminal](#configuração-manual-pelo-terminal) tem cada passo."
-        screen: setup-manual-instructions
-        pins:
-          - text: "**Toque para copiar** copia o comando."
-          - target: ran-command
-            text: "**Executei o comando**, quando o instalador mostrar o código de emparelhamento."
+        body: "Só se o SSH já funcionar do seu computador para o comma como usuário `comma`. Escolha **Configuração manual**, depois **Continuar para a configuração manual**, e rode o comando no seu terminal. Quando o instalador mostrar um código de emparelhamento de uso único, toque em **Executei o comando**, digite o IP do seu comma e o código, e toque em **Adicionar um comma**. [Configuração manual pelo terminal](#configuração-manual-pelo-terminal) tem cada passo. Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma."
   - id: ssh-key
     title: "Adicione a chave SSH ao GitHub"
     body: |
@@ -90,7 +81,6 @@ steps:
 
       No GitHub, cole a chave no campo **Key**, dê qualquer título (o CommaView preenche um) e salve com **Add SSH key**. Volte ao CommaView e toque em **Continuar**.
     screen: setup-ssh-key
-    clip: setup-key
     pins:
       - target: copy-key
         text: "**Copiar chave e abrir o GitHub**. Aparece “Chave SSH copiada. Abrindo o GitHub…”"
@@ -117,16 +107,13 @@ steps:
   - id: choose-comma
     title: "Escolha seu comma"
     body: |
-      O CommaView lista os commas desta rede Wi-Fi que já rodam o CommaView, então um comma que você está configurando pela primeira vez normalmente ainda não aparece. Toque em **Meu comma não aparece** e digite o endereço IP dele. Depois toque em **Instalar o CommaView**.
+      O CommaView lista os commas desta rede Wi-Fi que já rodam o CommaView, então um comma que você está configurando pela primeira vez normalmente ainda não aparece. Toque em **Meu comma não aparece** e digite o endereço IP dele. Depois toque em **Continuar**.
 
       Você encontra o IP no comma em **Configurações → Rede**: abaixo do nome da rede no botão de Wi-Fi em um comma four, ou em **Avançado** em um comma 3X.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Um comma que já roda o CommaView. Um salvo neste celular aparece marcado como **Salvo neste celular**."
-      - text: "**Meu comma não aparece**: digite o endereço IP dele."
-      - target: install
-        text: "**Instalar o CommaView**."
+
+      **Parear instalação existente** · Use o convite de 12 caracteres da instalação ou de um celular pareado. Sem convite, use SSH. Uma versão compatível mais recente será mantida. [Adicionar outro celular ou tablet](/pt-br/guides/another-phone)
+
+      **Parear instalação existente** · Confirme o IP do comma, digite os 12 caracteres do convite e toque em **Adicionar um comma**. Após parear, pule a instalação e vá para [O CommaView está pronto](#step-ready)
   - id: safe-install
     title: "Inicie a Instalação segura"
     body: |
@@ -174,7 +161,7 @@ fixes:
   - q: "A configuração diz que meu comma não é compatível"
     a: "Em um comma 3, a configuração para e oferece **Configure o CommaView em um comma 3X ou comma four**. Em um fork em cuja tela o CommaView não consegue adicionar sua visualização, a configuração avisa e não muda nada. [Verifique se seu comma e seu fork são compatíveis](/pt-br/guides/forks)."
   - q: "O código de emparelhamento não funcionou"
-    a: "Os códigos de emparelhamento são de uso único e expiram rápido. Rode o instalador de novo para obter um código novo e confira se digitou como aparece (o hífen é opcional)."
+    a: "Em um celular pareado, toque em **Mostrar convite** para gerar outro convite. Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma. Os hífens são opcionais. Para gerar outro convite, execute `/data/commaview/commaviewd phones screen-invite` no comma via SSH."
   - q: "Conectado, mas sem vídeo"
     a: "A configuração e o emparelhamento estão feitos; o problema é a transmissão de vídeo. Verifique se o comma está ligado e pronto para rodar, mantenha o celular na mesma rede e abra o Live View de novo. Se aparecer **Não é possível alcançar este comma**, veja [O CommaView não encontra seu comma](/pt-br/guides/comma-not-found)."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
@@ -192,7 +179,7 @@ Só se o SSH já funcionar do seu computador para o comma como usuário `comma`.
    ```
 
 2. Rode o comando em um computador na mesma rede Wi-Fi que o seu comma, trocando `COMMA_IP` pelo endereço IP do comma (**Configurações → Rede** no comma: abaixo do nome da rede no botão de Wi-Fi em um comma four, ou em **Avançado** em um comma 3X). Seu computador baixa o instalador, e o SSH o executa no comma como usuário `comma`.
-3. Quando o instalador termina, o CommaView inicia no comma e mostra um código de emparelhamento de uso único.
+3. Quando o instalador termina, o CommaView inicia no comma e mostra um código de emparelhamento de uso único. Digite os 12 caracteres do convite em até 10 minutos, antes de reiniciar o comma.
 4. De volta ao CommaView, toque em **Executei o comando**. Em **Adicionar seu comma**, selecione seu comma ou digite o IP dele, digite o código de emparelhamento e toque em **Adicionar um comma**. O app verifica o runtime e salva o comma.
 
 ## Antes da primeira viagem

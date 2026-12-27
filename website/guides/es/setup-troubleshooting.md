@@ -22,51 +22,24 @@ steps:
     tabs:
       - label: "Falló la instalación"
         body: "La configuración dice qué falló y ofrece **Copiar detalles**."
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**Copiar detalles**."
-          - target: install
-            text: "**Instalar CommaView** lo vuelve a intentar cuando hayas corregido la causa."
       - label: "Falló SSH"
         body: "Antes de instalar nada, la configuración dice por qué no pudo entrar en el comma, como **Falló la autenticación SSH**, y qué revisar."
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "Qué salió mal y qué revisar."
   - id: address
     title: "Revisa la dirección del comma"
     body: |
       La configuración busca commas en la red de tu teléfono. Si el tuyo no aparece, toca **Mi comma no aparece** y escribe su dirección IP. En tu comma, está en **Ajustes → Red**: bajo el nombre de la red en el botón de Wi‑Fi en un comma four, o en **Avanzado** en un comma 3X.
 
       El comma tiene una dirección distinta en cada red: el Wi‑Fi de casa, un punto de acceso, una VPN. Usa la de la red en la que está ahora tu teléfono.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Un comma que la configuración encontró en esta red."
-      - text: "**Mi comma no aparece**: escribe la dirección IP cuando no lo encuentra."
   - id: pair-code
     title: "Empareja con un código nuevo"
     body: |
-      Los códigos de emparejamiento duran poco y funcionan una sola vez. Si rechaza uno, no lo vuelvas a escribir: consigue uno nuevo. Tras una instalación manual, el instalador muestra uno; un teléfono ya emparejado con el comma muestra uno en **Ajustes del dispositivo › Emparejar otro teléfono o tablet**.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**Dirección IP del comma**."
-      - target: pair-code
-        text: "**Código de emparejamiento**. El guion es opcional."
+      En un teléfono vinculado, toca **Mostrar invitación** para obtener una invitación nueva. Introduce los 12 caracteres de la invitación en 10 minutos, antes de que se reinicie el comma. Los guiones son opcionales. Para obtener una nueva invitación, ejecuta `/data/commaview/commaviewd phones screen-invite` por SSH en el comma.
   - id: runs
     title: "¿Ya está instalado? Empareja en su lugar"
     body: |
-      Si el comma ya usa CommaView, desde otro teléfono o por una configuración anterior, no hace falta volver a instalar. En Inicio, toca **Añadir un comma**, luego **Introducir dirección y código**, y empareja con la IP del comma y un código de emparejamiento o una invitación.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "La IP del comma."
-      - target: pair-code
-        text: "**Código o invitación**."
-      - target: pair
-        text: "**Emparejar comma**."
+      Si el comma ya usa CommaView, desde otro teléfono o por una configuración anterior, no hace falta volver a instalar. En Inicio, toca **Añadir un comma**, luego **Introducir dirección y código**, y empareja con la IP del comma y una invitación de 12 caracteres.
+
+      Confirma la IP del comma, introduce la invitación de 12 caracteres y toca **Añadir un comma**.
   - id: no-video
     title: "Instalado y emparejado, pero sin vídeo"
     body: |
@@ -77,7 +50,7 @@ steps:
         text: "**Reintentar**."
 fixes:
   - q: "«Falló la autenticación SSH.»"
-    a: "Comprueba que la clave de CommaView está en GitHub (con cualquier título) y que SSH está activado en el comma. Si introdujiste tu usuario de GitHub en el comma antes de añadir la clave, quítalo y vuelve a introducirlo para que el comma descargue tus claves de nuevo."
+    a: "Comprueba que la clave de CommaView está en GitHub (con cualquier título) y que SSH está activado en el comma. Si introdujiste tu usuario de GitHub en el comma antes de añadir la clave, quítalo y vuelve a introducirlo para que el comma descargue tus claves de nuevo. **Reintentar** · [**Vincular instalación existente**](#step-runs)"
   - q: "«Conexión rechazada en 192.168.1.50:22. Asegúrate de que SSH está activado en tu comma.»"
     a: "En el comma, ve a **Ajustes → Dispositivo → SSH** y activa SSH."
   - q: "«Se agotó el tiempo de conexión con …» o «No hay ruta a …»"
@@ -110,7 +83,7 @@ fixes:
     a: "Reinicia tu comma y vuelve a intentarlo. Si vuelve a pasar, copia los detalles y envíalos a support@commaview.com."
   - q: "«Falló la verificación. No se pudo acceder a la API de CommaView en 192.168.1.50:5002.»"
     a: "La instalación terminó, pero tu teléfono no alcanza el entorno de ejecución. Comprueba que tu teléfono sigue en la red del comma y vuelve a intentarlo. Si SSH funciona desde un ordenador pero esto no, el ordenador está en una red en la que tu teléfono no está."
-  - q: "«No se pudo canjear el código de emparejamiento. Genera un código nuevo y vuelve a intentarlo.»"
+  - q: "No se pudo canjear el código de emparejamiento."
     a: "El código caducó, ya se usó o se escribió mal. Consigue uno nuevo ([paso 3](#step-pair-code))."
   - q: "«Falló el emparejamiento: no se pudo acceder a la API del entorno de CommaView»"
     a: "Tu teléfono no alcanza el comma en esa dirección. Revisa el punto de acceso o la red y vuelve a intentarlo."

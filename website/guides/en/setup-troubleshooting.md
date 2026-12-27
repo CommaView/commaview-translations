@@ -4,7 +4,7 @@ description: "What CommaView’s setup messages mean, in the order setup goes: S
 topic: troubleshooting
 order: 1
 kind: fixes
-lede: "Setup goes in order: it signs in to your comma over SSH, installs CommaView’s runtime, then pairs your phone with it. When it stops, its message says which part failed, so fix that part first. SSH working only proves the first: a pair code can’t work while the runtime never started."
+lede: "Setup goes in order: it signs in to your comma over SSH, installs CommaView’s runtime, then pairs your phone with it. When it stops, its message says which part failed, so fix that part first. SSH working only proves the first: an invitation can’t work while the runtime never started."
 parked: true
 updated: 2026-12-18
 needs:
@@ -22,51 +22,24 @@ steps:
     tabs:
       - label: "The install failed"
         body: "Setup says what failed and offers **Copy details**."
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**Copy details**."
-          - target: install
-            text: "**Install CommaView** tries again once you’ve fixed the cause."
       - label: "SSH failed"
         body: "Before anything is installed, setup says why it couldn’t get onto the comma, such as **SSH authentication failed**, and what to check."
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "What went wrong, and what to check."
   - id: address
     title: "Check the comma’s address"
     body: |
       Setup looks for commas on your phone’s network. If yours isn’t listed, tap **My comma is not listed** and type its IP address. On your comma, it’s under **Settings → Network**: under the network’s name on the Wi‑Fi button on a comma four, or under **Advanced** on a comma 3X.
 
       The comma has a different address on each network: your home Wi‑Fi, a hotspot, a VPN. Use the one for the network your phone is on now.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "A comma setup found on this network."
-      - text: "**My comma is not listed**: type the IP address when it isn’t found."
   - id: pair-code
     title: "Pair with a fresh code"
     body: |
-      Pair codes are short-lived and work once. If one is refused, don’t type it again: get a fresh one. After a manual install, the installer shows one; a phone already paired with the comma shows one under **Device settings › Pair another phone or tablet**.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**Comma IP address**."
-      - target: pair-code
-        text: "**Pair code**. Hyphen optional."
+      Check the IP and all 12 characters of the invitation. Hyphens are optional. After a manual install, use the invitation within 10 minutes and before restarting. To replace it, run `/data/commaview/commaviewd phones screen-invite` over SSH on the comma. For a phone invitation, use **Show invitation** on the paired phone.
   - id: runs
     title: "Already installed? Pair instead"
     body: |
-      If the comma already runs CommaView, from another phone or an earlier setup, you don’t need to install again. On Home, tap **Add a comma**, then **Enter address and code**, and pair with the comma’s IP and a pair code or an invitation.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "The comma’s IP."
-      - target: pair-code
-        text: "**Pair code or invitation**."
-      - target: pair
-        text: "**Pair comma**."
+      If the comma already runs CommaView, from another phone or an earlier setup, you don’t need to install again. On Home, tap **Add a comma**, then **Enter address and code**, and pair with the comma’s IP and a fresh 12-character invitation.
+
+      Confirm the comma’s IP, enter the 12-character invitation and tap **Add a comma**.
   - id: no-video
     title: "Installed and paired, but no video"
     body: |
@@ -77,7 +50,7 @@ steps:
         text: "**Retry**."
 fixes:
   - q: "“SSH authentication failed.”"
-    a: "Check the CommaView key is on GitHub (any title), and SSH is on on the comma. If you entered your GitHub username on the comma before adding the key, remove it and enter it again, so the comma fetches your keys again."
+    a: "Check the CommaView key is on GitHub (any title), and SSH is on on the comma. If you entered your GitHub username on the comma before adding the key, remove it and enter it again, so the comma fetches your keys again. Tap **Try again** after fixing SSH. If the runtime is already running, [pair with an invitation](#step-runs) instead."
   - q: "“Connection refused at 192.168.1.50:22. Make sure SSH is enabled on your comma.”"
     a: "On the comma, go to **Settings → Device → SSH** and turn on SSH."
   - q: "“Connection timed out to …” or “No route to …”"
@@ -110,7 +83,7 @@ fixes:
     a: "Restart your comma, then try again. If it happens again, copy the details and send them to support@commaview.com."
   - q: "“Verify failed. Could not reach CommaView API at 192.168.1.50:5002.”"
     a: "The install finished, but your phone can’t reach the runtime. Check your phone is still on the comma’s network, then try again. If SSH works from a computer but not this, the computer is on a network your phone isn’t."
-  - q: "“Pair code could not be redeemed. Generate a fresh code and try again.”"
+  - q: "Couldn’t join with that invitation."
     a: "The code expired, was used already or was typed wrong. Get a fresh one ([step 3](#step-pair-code))."
   - q: "“Pairing failed: CommaView runtime API was not reachable”"
     a: "Your phone can’t reach the comma on that address. Check the hotspot or network, then try again."
@@ -126,7 +99,7 @@ Each part needs the one before it, so check them in this order:
 1. **SSH**, port 22: how setup gets onto the comma to install. It needs your GitHub key, your GitHub username on the comma, and SSH on.
 2. **The install**: The comma downloads and installs the runtime. If the download fails, your phone downloads it and sends it to the comma for installation. Read its result before anything later.
 3. **The runtime**, port 5002 on the comma: setup checks it answers, then pairs with it.
-4. **Pairing**: a one-time pair code gives your phone a key of its own for the comma.
+4. **Pairing**: a one-time invitation gives your phone a key of its own for the comma.
 5. **Video**, ports 8200 to 8202: Live View’s cameras.
 
 If discovery doesn’t find the comma but you know its address, typing it works just as well: discovery is a convenience, and reaching the comma is what matters.

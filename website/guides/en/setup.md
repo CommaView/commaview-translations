@@ -6,7 +6,7 @@ order: 1
 kind: walkthrough
 lede: "CommaView has two pieces: the app on your Android phone, tablet or head unit, iPhone or iPad, and its small runtime on your comma. Install the app, then guided setup in the app puts the runtime on your comma, checks it and pairs it. It takes a few minutes, in Park with openpilot disengaged."
 parked: true
-updated: 2026-12-08
+updated: 2026-12-26
 needs:
   - title: "A comma 3X or comma four"
     text: "On openpilot or a [supported fork](/guides/forks). The comma 3 isn’t supported: its openpilot release is frozen upstream and draws its screen differently, so CommaView can’t show its overlay. [Why the comma 3 isn’t supported](/#faq-comma-3)."
@@ -36,16 +36,10 @@ steps:
 
       An invitation can take a little while; the page says when you’re in.
 
-      Open CommaView. It asks once whether to **Help improve CommaView**: **Send** or **Don’t send**. Then it asks you to sign in: tap **Sign in** and use the email your invite came to. After that it works offline while its access pass is valid.
+      **Share diagnostics** is on by default. Turn it off if you prefer, then tap **Continue**. Tap **Sign in** and use the email your invite came to. After that it works offline while its access pass is valid.
     tabs:
       - label: "Help improve CommaView"
         body: "Crash reports and which driving software your comma runs, never video, drives, places or names. You can change it any time in Settings › **Privacy & sharing**."
-        screen: improve-commaview
-        pins:
-          - target: send
-            text: "**Send** crash reports to help fix problems."
-          - target: dont-send
-            text: "**Don’t send** keeps them on the phone."
       - label: "Sign in"
         body: "During the beta, CommaView needs your invited account. **Sign in** opens your browser."
         screen: sign-in
@@ -66,6 +60,8 @@ steps:
       - target: pair-runs
         text: "Already runs CommaView from another phone? **Pair a comma that runs CommaView** instead: [Add another phone or tablet](/guides/another-phone)."
   - id: setup-path
+    body: |
+      **Pair existing installation** · Confirm the comma’s IP, enter the 12-character invitation and tap **Add a comma**. If pairing succeeds, skip Safe Install and go to [CommaView is ready](#step-ready)
     title: "Pick a setup path"
     tabs:
       - label: "Guided setup"
@@ -77,12 +73,7 @@ steps:
           - target: continue
             text: "**Continue to guided setup**."
       - label: "Manual setup"
-        body: "Only if SSH already works from your computer to the comma as user `comma`. Choose **Manual setup**, then **Continue to manual setup**, and run the command from your terminal. When the installer shows a one-time pair code, tap **I ran the command**, enter your comma’s IP and the code, and tap **Add a comma**. [Manual setup from a terminal](#manual-setup-from-a-terminal) has each step."
-        screen: setup-manual-instructions
-        pins:
-          - text: "**Tap to copy** copies the command."
-          - target: ran-command
-            text: "**I ran the command**, once the installer shows its pair code."
+        body: "Only if SSH already works from your computer to the comma as user `comma`. Choose **Manual setup**, then **Continue to manual setup**, and run the command from your terminal. When the installer shows a 12-character invitation, tap **I ran the command**, enter your comma’s IP and the code, and tap **Add a comma**. [Manual setup from a terminal](#manual-setup-from-a-terminal) has each step."
   - id: ssh-key
     title: "Add the SSH key to GitHub"
     body: |
@@ -90,7 +81,6 @@ steps:
 
       On GitHub, paste the key into the **Key** field, give it any title (CommaView fills one in), then save with **Add SSH key**. Come back to CommaView and tap **Continue**.
     screen: setup-ssh-key
-    clip: setup-key
     pins:
       - target: copy-key
         text: "**Copy key and open GitHub**. It says “SSH key copied. Opening GitHub…”"
@@ -117,16 +107,13 @@ steps:
   - id: choose-comma
     title: "Choose your comma"
     body: |
-      CommaView lists the commas on this Wi‑Fi network that already run CommaView, so a comma you’re setting up for the first time usually isn’t there yet. Tap **My comma is not listed** and type its IP address. Then tap **Install CommaView**.
+      CommaView lists the commas on this Wi‑Fi network that already run CommaView, so a comma you’re setting up for the first time usually isn’t there yet. Tap **My comma is not listed** and type its IP address. Then tap **Continue**.
 
       You’ll find the IP on the comma under **Settings → Network**: under the network’s name on the Wi‑Fi button on a comma four, or under **Advanced** on a comma 3X.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "A comma that already runs CommaView. One saved on this phone is marked **Saved on this phone**."
-      - text: "**My comma is not listed**: enter its IP address."
-      - target: install
-        text: "**Install CommaView**."
+
+      If you see **Pair existing installation**, use the invitation from setup or [a paired phone](/guides/another-phone). Without an invitation, choose **Reinstall or repair with SSH**. A newer compatible runtime stays installed.
+
+      **Pair existing installation** · Confirm the comma’s IP, enter the 12-character invitation and tap **Add a comma**. If pairing succeeds, skip Safe Install and go to [CommaView is ready](#step-ready)
   - id: safe-install
     title: "Start the Safe Install"
     body: |
@@ -173,8 +160,8 @@ fixes:
     a: "The comma saw the car being driven, so it waits. Put the car in Park with openpilot disengaged, wait a minute, then tap **Finish setup**. Leave the car on: without a power harness, switching it off switches the comma off too."
   - q: "Setup says my comma isn’t supported"
     a: "On a comma 3, setup stops and offers **Set up CommaView on a comma 3X or comma four**. On a fork whose screen CommaView can’t add its view to, setup says so and changes nothing. [Check your comma and fork are supported](/guides/forks)."
-  - q: "The pair code didn’t work"
-    a: "Pair codes are one-time and expire quickly. Run the installer again for a fresh code, and check you typed it as shown (the hyphen is optional)."
+  - q: "The invitation didn’t work"
+    a: "For a new invitation from a paired phone, tap **Show invitation** on that phone. Enter all 12 characters of the one-time invitation within 10 minutes, before the comma restarts. Hyphens are optional. For a new invitation, run `/data/commaview/commaviewd phones screen-invite` over SSH on the comma."
   - q: "Connected, but no video"
     a: "Setup and pairing are done; this is the video stream. Check the comma is on and onroad-ready, keep the phone on the same network, and reopen Live View. If it says **Can’t reach this comma**, see [Can’t find your comma](/guides/comma-not-found)."
 related: [forks, connect-in-the-car, another-phone, setup-troubleshooting]
@@ -192,8 +179,8 @@ Only if SSH already works from your computer to the comma as user `comma`.
    ```
 
 2. Run it from a computer on the same Wi‑Fi network as your comma, with `COMMA_IP` replaced by the comma’s IP address (**Settings → Network** on the comma: under the network’s name on the Wi‑Fi button on a comma four, or under **Advanced** on a comma 3X). Your computer downloads the installer, and SSH runs it on the comma as user `comma`.
-3. When the installer finishes, CommaView starts on the comma and shows a one-time pair code.
-4. Back in CommaView, tap **I ran the command**. On **Add your comma**, select your comma or enter its IP, type the pair code, and tap **Add a comma**. The app checks the runtime and saves the comma.
+3. When the installer finishes, CommaView starts on the comma and shows a 12-character invitation.
+4. Back in CommaView, tap **I ran the command**. On **Add your comma**, select your comma or enter its IP, type all 12 characters of the invitation, and tap **Add a comma**. The app checks the runtime and saves the comma.
 
 ## Before your first drive
 

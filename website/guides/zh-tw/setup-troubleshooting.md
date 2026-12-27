@@ -22,51 +22,24 @@ steps:
     tabs:
       - label: "安裝失敗"
         body: "設定會說明失敗的原因，並提供 **複製詳細資料**。"
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**複製詳細資料**。"
-          - target: install
-            text: "排除原因後，輕觸 **安裝 CommaView** 再試一次。"
       - label: "SSH 失敗"
         body: "在安裝任何東西之前，設定會說明它為什麼無法登入 comma，例如 **SSH 驗證失敗**，以及要檢查什麼。"
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "出了什麼問題，以及要檢查什麼。"
   - id: address
     title: "檢查 comma 的位址"
     body: |
       設定會在您手機所在的網路上尋找 comma。如果清單中沒有您的那一台，請輕觸 **清單中沒有我的 comma**，輸入它的 IP 位址。在您的 comma 上，它位於 **設定 → 網路**：comma four 上在 Wi‑Fi 按鈕的網路名稱底下，comma 3X 上在 **進階** 中。
 
       comma 在每個網路上的位址都不同：家裡的 Wi‑Fi、熱點、VPN。請使用手機目前所在網路上的那個位址。
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "設定在這個網路上找到的 comma。"
-      - text: "**清單中沒有我的 comma**：找不到時輸入 IP 位址。"
   - id: pair-code
     title: "用新的配對碼配對"
     body: |
-      配對碼的有效時間很短，而且只能使用一次。如果被拒絕，不要再輸入同一組：請取得新的。手動安裝後，安裝程式會顯示一組；已經和 comma 配對的手機也可以在 **裝置設定 › 配對另一支手機或平板** 底下顯示一組。
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**comma IP 位址**。"
-      - target: pair-code
-        text: "**配對碼**。連字號可省略。"
+      在已配對的手機上輕觸 **顯示邀請碼** 即可取得新的邀請碼。 請在 10 分鐘內、comma 重新啟動前輸入邀請碼的全部 12 個字元。可以省略連字號。若要取得新的邀請碼，請透過 SSH 在 comma 上執行 `/data/commaview/commaviewd phones screen-invite`。
   - id: runs
     title: "已經安裝過了？直接配對"
     body: |
-      如果 comma 已經在執行 CommaView（來自另一支手機或之前的設定），就不需要重新安裝。在首頁輕觸 **新增 comma**，再輕觸 **輸入位址與配對碼**，用 comma 的 IP 和配對碼或邀請碼配對。
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "comma 的 IP。"
-      - target: pair-code
-        text: "**配對碼或邀請碼**。"
-      - target: pair
-        text: "**配對 comma**。"
+      如果 comma 已經在執行 CommaView（來自另一支手機或之前的設定），就不需要重新安裝。在首頁輕觸 **新增 comma**，再輕觸 **輸入位址與配對碼**，用 comma 的 IP 和12 碼邀請碼配對。
+
+      確認 comma 的 IP 位址，輸入 12 碼邀請碼，然後輕觸 **新增 comma**。
   - id: no-video
     title: "已安裝並配對，但沒有影像"
     body: |
@@ -77,7 +50,7 @@ steps:
         text: "**重試**。"
 fixes:
   - q: "「SSH 驗證失敗。」"
-    a: "請確認 CommaView 金鑰已加入 GitHub（標題不拘），而且 comma 已開啟 SSH。如果您是在加入金鑰之前在 comma 上輸入 GitHub 使用者名稱，請移除後重新輸入，讓 comma 再取得一次您的金鑰。"
+    a: "請確認 CommaView 金鑰已加入 GitHub（標題不拘），而且 comma 已開啟 SSH。如果您是在加入金鑰之前在 comma 上輸入 GitHub 使用者名稱，請移除後重新輸入，讓 comma 再取得一次您的金鑰。 **重試** · [**配對已安裝的系統**](#step-runs)"
   - q: "「192.168.1.50:22 拒絕連線。請確認您的 comma 已啟用 SSH。」"
     a: "在 comma 上前往 **設定 → 裝置 → SSH**，開啟 SSH。"
   - q: "「連線到 … 逾時。」或「無法連到 …。」"
@@ -110,7 +83,7 @@ fixes:
     a: "請重新啟動 comma，再試一次。如果再次發生，請複製詳細資料並寄到 support@commaview.com。"
   - q: "「確認失敗。無法連上 192.168.1.50:5002 上的 CommaView API。」"
     a: "安裝已完成，但您的手機連不到執行環境。請確認手機仍在 comma 的網路上，再試一次。如果電腦可以用 SSH 連線、手機卻不行，表示電腦所在的網路手機不在上面。"
-  - q: "「無法兌換配對碼。請產生新的配對碼後再試一次。」"
+  - q: "無法兌換配對碼。"
     a: "配對碼已過期、已被使用或輸入錯誤。請取得新的（[第 3 步](#step-pair-code)）。"
   - q: "「配對失敗：無法連上 CommaView 執行環境 API」"
     a: "您的手機無法透過那個位址連到 comma。請檢查熱點或網路，再試一次。"

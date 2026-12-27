@@ -22,51 +22,24 @@ steps:
     tabs:
       - label: "Yükleme başarısız oldu"
         body: "Kurulum neyin başarısız olduğunu söyler ve **Ayrıntıları kopyala** sunar."
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**Ayrıntıları kopyala**."
-          - target: install
-            text: "**CommaView'u yükle**, nedeni düzelttikten sonra yeniden dener."
       - label: "SSH başarısız oldu"
         body: "Bir şey yüklenmeden önce kurulum comma'ya neden giremediğini, örneğin **SSH kimlik doğrulaması başarısız**, ve neyi kontrol etmeniz gerektiğini söyler."
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "Neyin yanlış gittiği ve neyin kontrol edileceği."
   - id: address
     title: "comma'nın adresini kontrol edin"
     body: |
       Kurulum telefonunuzun ağında comma'ları arar. Sizinki listede yoksa **comma'm listede yok**'a dokunun ve IP adresini yazın. comma'nızda bu **Ayarlar → Ağ** altındadır: comma four'da Wi‑Fi düğmesindeki ağ adının altında, comma 3X'te **Gelişmiş** altında.
 
       comma'nın her ağda farklı bir adresi vardır: ev Wi‑Fi'ınız, bir hotspot, bir VPN. Telefonunuzun şu anda bulunduğu ağın adresini kullanın.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Kurulumun bu ağda bulduğu bir comma."
-      - text: "**comma'm listede yok**: bulunamadığında IP adresini yazın."
   - id: pair-code
     title: "Yeni bir kodla eşleştirin"
     body: |
-      Eşleştirme kodları kısa ömürlüdür ve bir kez çalışır. Biri reddedilirse yeniden yazmayın: yenisini alın. Manuel yüklemeden sonra yükleyici bir tane gösterir; comma ile zaten eşleştirilmiş bir telefon **Cihaz ayarları › Başka bir telefon veya tablet eşleştir** altında bir tane gösterir.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**comma IP adresi**."
-      - target: pair-code
-        text: "**Eşleştirme kodu**. Kısa çizgi isteğe bağlı."
+      Yeni bir davet için eşleştirilmiş telefonda **Davet göster** düğmesine dokunun. Davet kodunun 12 karakterini de 10 dakika içinde, comma yeniden başlamadan önce girin. Kısa çizgiler isteğe bağlıdır. Yeni bir davet için comma üzerinde SSH ile `/data/commaview/commaviewd phones screen-invite` komutunu çalıştırın.
   - id: runs
     title: "Zaten yüklü mü? Bunun yerine eşleştirin"
     body: |
-      comma başka bir telefondan veya önceki bir kurulumdan zaten CommaView çalıştırıyorsa yeniden yüklemeniz gerekmez. Ana sayfa'da **comma ekle**'ye, ardından **Adres ve kod girin**'e dokunun ve comma'nın IP'si ile bir eşleştirme kodu veya davetle eşleştirin.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "comma'nın IP'si."
-      - target: pair-code
-        text: "**Eşleştirme kodu veya davet**."
-      - target: pair
-        text: "**comma eşleştir**."
+      comma başka bir telefondan veya önceki bir kurulumdan zaten CommaView çalıştırıyorsa yeniden yüklemeniz gerekmez. Ana sayfa'da **comma ekle**'ye, ardından **Adres ve kod girin**'e dokunun ve comma'nın IP'si ile 12 karakterlik davet koduyla eşleştirin.
+
+      comma’nın IP adresini doğrulayın, 12 karakterlik davet kodunu girin ve **comma ekle** düğmesine dokunun.
   - id: no-video
     title: "Yüklendi ve eşleştirildi ama video yok"
     body: |
@@ -77,7 +50,7 @@ steps:
         text: "**Yeniden dene**."
 fixes:
   - q: "“SSH kimlik doğrulaması başarısız.”"
-    a: "CommaView anahtarının GitHub'da olduğunu (başlık fark etmez) ve comma'da SSH'nin açık olduğunu kontrol edin. GitHub kullanıcı adınızı comma'ya anahtarı eklemeden önce girdiyseniz, comma anahtarlarınızı yeniden alsın diye kaldırıp yeniden girin."
+    a: "CommaView anahtarının GitHub'da olduğunu (başlık fark etmez) ve comma'da SSH'nin açık olduğunu kontrol edin. GitHub kullanıcı adınızı comma'ya anahtarı eklemeden önce girdiyseniz, comma anahtarlarınızı yeniden alsın diye kaldırıp yeniden girin. **Yeniden dene** · [**Mevcut kurulumla eşleştir**](#step-runs)"
   - q: "“192.168.1.50:22 adresinde bağlantı reddedildi. comma'nızda SSH'nin etkin olduğundan emin olun.”"
     a: "comma'da **Ayarlar → Cihaz → SSH**'ye gidin ve SSH'yi açın."
   - q: "“… adresine bağlantı zaman aşımına uğradı” veya “… adresine rota yok”"
@@ -110,7 +83,7 @@ fixes:
     a: "comma'nızı yeniden başlatın, ardından yeniden deneyin. Tekrar olursa ayrıntıları kopyalayıp support@commaview.com adresine gönderin."
   - q: "“Doğrulama başarısız. 192.168.1.50:5002 adresindeki CommaView API'sine ulaşılamadı.”"
     a: "Yükleme bitti ama telefonunuz çalışma ortamına ulaşamıyor. Telefonunuzun hâlâ comma'nın ağında olduğunu kontrol edin, ardından yeniden deneyin. SSH bir bilgisayardan çalışıyor da bu çalışmıyorsa, bilgisayar telefonunuzun olmadığı bir ağdadır."
-  - q: "“Eşleştirme kodu kullanılamadı. Yeni bir kod oluşturup yeniden deneyin.”"
+  - q: "Eşleştirme kodu kullanılamadı."
     a: "Kodun süresi doldu, zaten kullanıldı veya yanlış yazıldı. Yenisini alın ([3. adım](#step-pair-code))."
   - q: "“Eşleştirme başarısız: CommaView çalışma ortamı API'sine ulaşılamadı”"
     a: "Telefonunuz o adreste comma'ya ulaşamıyor. Hotspot'u veya ağı kontrol edin, ardından yeniden deneyin."

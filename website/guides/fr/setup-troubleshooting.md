@@ -22,51 +22,24 @@ steps:
     tabs:
       - label: "L'installation a échoué"
         body: "La configuration dit ce qui a échoué et propose **Copier les détails**."
-        screen: setup-install-failed
-        pins:
-          - target: copy-details
-            text: "**Copier les détails**."
-          - target: install
-            text: "**Installer CommaView** réessaie une fois la cause corrigée."
       - label: "SSH a échoué"
         body: "Avant toute installation, la configuration dit pourquoi elle n'a pas pu accéder au comma, par exemple **Échec de l'authentification SSH**, et quoi vérifier."
-        screen: setup-ssh-failed
-        pins:
-          - target: error
-            text: "Ce qui n'a pas marché, et quoi vérifier."
   - id: address
     title: "Vérifier l'adresse du comma"
     body: |
       La configuration cherche les comma sur le réseau de votre téléphone. Si le vôtre n'est pas listé, touchez **Mon comma n'est pas listé** et tapez son adresse IP. Sur votre comma, elle se trouve dans **Paramètres → Réseau** : sous le nom du réseau sur le bouton Wi‑Fi d'un comma four, ou sous **Avancé** sur un comma 3X.
 
       Le comma a une adresse différente sur chaque réseau : votre Wi‑Fi domestique, un point d'accès, un VPN. Utilisez celle du réseau où se trouve votre téléphone en ce moment.
-    screen: setup-choose-comma
-    pins:
-      - target: found-comma
-        text: "Un comma que la configuration a trouvé sur ce réseau."
-      - text: "**Mon comma n'est pas listé** : tapez l'adresse IP quand il n'est pas trouvé."
   - id: pair-code
     title: "Associer avec un nouveau code"
     body: |
-      Les codes d'association sont temporaires et à usage unique. Si l'un est refusé, ne le retapez pas : obtenez-en un nouveau. Après une installation manuelle, l'installateur en affiche un ; un téléphone déjà associé au comma en affiche un dans **Paramètres de l'appareil › Associer un autre téléphone ou une tablette**.
-    screen: setup-manual-add
-    pins:
-      - target: comma-ip
-        text: "**Adresse IP du comma**."
-      - target: pair-code
-        text: "**Code d'association**. Tiret facultatif."
+      Sur un téléphone associé, touchez **Afficher l'invitation** pour obtenir une nouvelle invitation. Saisissez les 12 caractères de l’invitation dans les 10 minutes, avant le redémarrage du comma. Les tirets sont facultatifs. Pour une nouvelle invitation, exécutez `/data/commaview/commaviewd phones screen-invite` sur le comma via SSH.
   - id: runs
     title: "Déjà installé ? Associez plutôt"
     body: |
-      Si le comma exécute déjà CommaView, depuis un autre téléphone ou une configuration précédente, inutile de réinstaller. Sur l'accueil, touchez **Ajouter un comma**, puis **Saisir l'adresse et le code**, et associez avec l'IP du comma et un code d'association ou une invitation.
-    screen: pair-comma-dialog
-    pins:
-      - target: comma-ip
-        text: "L'IP du comma."
-      - target: pair-code
-        text: "**Code d'association ou invitation**."
-      - target: pair
-        text: "**Associer le comma**."
+      Si le comma exécute déjà CommaView, depuis un autre téléphone ou une configuration précédente, inutile de réinstaller. Sur l'accueil, touchez **Ajouter un comma**, puis **Saisir l'adresse et le code**, et associez avec l'IP du comma et une invitation à 12 caractères.
+
+      Confirmez l’adresse IP du comma, saisissez les 12 caractères de l’invitation et touchez **Ajouter un comma**.
   - id: no-video
     title: "Installé et associé, mais pas de vidéo"
     body: |
@@ -77,7 +50,7 @@ steps:
         text: "**Réessayer**."
 fixes:
   - q: "« Échec de l'authentification SSH. »"
-    a: "Vérifiez que la clé CommaView est sur GitHub (titre quelconque) et que SSH est activé sur le comma. Si vous avez saisi votre nom d'utilisateur GitHub sur le comma avant d'ajouter la clé, supprimez-le et saisissez-le à nouveau, pour que le comma récupère de nouveau vos clés."
+    a: "Vérifiez que la clé CommaView est sur GitHub (titre quelconque) et que SSH est activé sur le comma. Si vous avez saisi votre nom d'utilisateur GitHub sur le comma avant d'ajouter la clé, supprimez-le et saisissez-le à nouveau, pour que le comma récupère de nouveau vos clés. **Réessayer** · [**Associer une installation existante**](#step-runs)"
   - q: "« Connexion refusée à 192.168.1.50:22. Vérifiez que SSH est activé sur votre comma. »"
     a: "Sur le comma, allez dans **Paramètres → Appareil → SSH** et activez SSH."
   - q: "« Délai de connexion dépassé vers … » ou « Aucune route vers … »"
@@ -110,7 +83,7 @@ fixes:
     a: "Redémarrez votre comma, puis réessayez. Si cela se reproduit, copiez les détails et envoyez-les à support@commaview.com."
   - q: "« Échec de la vérification. Impossible de joindre l'API CommaView à 192.168.1.50:5002. »"
     a: "L'installation est terminée, mais votre téléphone ne joint pas le runtime. Vérifiez que votre téléphone est toujours sur le réseau du comma, puis réessayez. Si SSH fonctionne depuis un ordinateur mais pas ceci, l'ordinateur est sur un réseau où votre téléphone n'est pas."
-  - q: "« Le code d'association n'a pas pu être utilisé. »"
+  - q: "Le code d'association n'a pas pu être utilisé."
     a: "Le code a expiré, a déjà servi ou a été mal tapé. Obtenez-en un nouveau ([étape 3](#step-pair-code))."
   - q: "« Échec de l'association : l'API du runtime CommaView était injoignable »"
     a: "Votre téléphone ne joint pas le comma à cette adresse. Vérifiez le point d'accès ou le réseau, puis réessayez."
