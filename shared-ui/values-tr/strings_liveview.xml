@@ -31,4 +31,15 @@
     <string name="liveview_components_add_comma">comma ekle</string>
     <string name="liveview_snackbar_dismiss">Kapat</string>
     <string name="liveview_window_checking_beta">Beta erişimi denetleniyor</string>
+    <string name="liveview_car_screen_registering">Kod kaydediliyor… %1$d sn</string>
+    <string name="liveview_car_screen_issuing">Güvenlik sertifikası isteniyor… %1$d sn</string>
+    <string name="liveview_car_screen_ready">Güvenli bağlantı hazır</string>
+    <string name="liveview_car_screen_certificate_unavailable">Güvenilir bir sertifika alınamadı. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="liveview_car_screen_link_unavailable">Kod kaydedilemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="liveview_car_screen_restart_required">Güvenli bağlantıyı etkinleştirmek için Browser View’u yeniden başlatın. Kodunuz değişmez ve mevcut izleyicilerin bağlantısı kesilir.</string>
+    <string name="liveview_car_screen_restart">Browser View’u yeniden başlat</string>
+    <string name="liveview_car_screen_retry">Güvenli bağlantıyı tekrar dene</string>
+    <string name="liveview_car_screen_open_caption">Tarayıcınızda açın</string>
+    <string name="liveview_car_screen_best_caption">Bu doğrudan adres kendinden imzalı bir sertifika kullanır. Tarayıcınız adresi engellerse temel görüntüyü kullanın.</string>
+    <string name="liveview_car_screen_new_code_done">Yeni Browser View kodu oluşturuldu. Yeni adresi tarayıcınızda açın.</string>
 </resources>

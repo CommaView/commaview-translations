@@ -125,10 +125,6 @@
     <string name="setup_key_copied">已复制 SSH 密钥。正在打开 GitHub…</string>
     <string name="setup_ssh_key_prose">CommaView 会复制它的公钥，然后打开 GitHub 的 SSH 密钥页面。请将密钥粘贴到“Key”字段，任意填写标题，再点“Add SSH key”保存。这把密钥让%1$s能登录您的 comma，也能通过 SSH 登录 GitHub；它的私钥会安全地保存在%1$s上。</string>
     <string name="setup_use_own_key">使用我自己的 SSH 密钥</string>
-    <string name="setup_comma_ssh_title">在您的 comma 上：设置 → 设备 → SSH</string>
-    <string name="setup_comma_ssh_username">输入您的 GitHub 用户名</string>
-    <string name="setup_comma_ssh_wait">等待 comma 获取您的 GitHub 密钥</string>
-    <string name="setup_comma_ssh_turn_on">开启 SSH</string>
     <string name="setup_looking_for_commas">正在此 Wi‑Fi 网络中查找运行 CommaView 的 comma…</string>
     <string name="setup_select_discovered">请选择在此网络中找到的 comma。如果找不到您的 comma，请手动输入它的 IP。</string>
     <string name="setup_not_listed">列表中没有我的 comma</string>

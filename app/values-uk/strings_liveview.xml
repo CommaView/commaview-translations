@@ -139,7 +139,6 @@
     <string name="liveview_car_screen_start_with_live_view_subtitle">Browser View запускається щоразу, коли відкривається Live View, з VPN-адресою, якщо вона ввімкнена</string>
     <string name="liveview_car_screen_show_addresses">В авто немає інтернету? Показати адреси</string>
     <string name="liveview_car_screen_hide_addresses">Сховати адреси</string>
-    <string name="liveview_car_screen_best_caption">Найкраще зображення: браузер спершу попереджає, прийміть, щоб продовжити. Браузер Tesla далі не пустить</string>
     <string name="liveview_car_screen_basic_caption">Базове зображення: без попереджень у жодному браузері, зокрема Tesla, але нижчої якості</string>
     <string name="liveview_car_screen_tesla_open_caption">У браузері авто, зокрема Tesla, відкрийте</string>
     <string name="liveview_car_screen_other_open_caption">Інші браузери можуть відкрити</string>
@@ -149,7 +148,6 @@
     <string name="liveview_car_screen_off_caption">Показуйте те, що показує Live View (і камеру водія, коли ввімкнено «Камера водія»), у веббраузері авто в тій самій Wi‑Fi чи на точці доступу, що й %1$s</string>
     <string name="liveview_car_screen_privacy_caption">Через Browser View %1$s отримує випадкове ім’я в commaview.app з публічним сертифікатом, внесеним до публічних журналів; це ім’я й надалі має %2$s. Поки Browser View працює, він надсилає свій код, порти й приватну адресу, щоб commaview.app/&lt;code&gt; його знайшов; їх видаляють через 30 днів після останнього запуску.</string>
     <string name="liveview_car_screen_privacy_policy">Політика конфіденційності</string>
-    <string name="liveview_car_screen_open_caption">У браузері авто відкрийте</string>
     <string name="liveview_car_screen_no_network_caption">Увімкніть точку доступу, яку роздає %1$s, і підключіть до неї авто, або підключіть %1$s до Wi‑Fi авто</string>
     <string name="liveview_car_screen_address_clip_label">Адреса Browser View</string>
     <string name="liveview_car_screen_address_copied">Адресу скопійовано</string>
@@ -268,7 +266,6 @@
     <string name="liveview_recording_unable_to_start">Не вдалося почати запис</string>
     <string name="liveview_recording_live_copy_only">Записується лише жива копія. Повтор не вдалося почати: %1$s</string>
     <string name="liveview_recording_report">Повідомити</string>
-    <string name="liveview_car_screen_new_code_done">Новий код Browser View. Відкрийте нову адресу в браузері авто.</string>
     <string name="liveview_share_live_stream">Поділитися трансляцією</string>
     <string name="liveview_vpn_android_didnt_start">Android не запустив свій VPN</string>
     <string name="liveview_vpn_android_refused">Android не дозволив CommaView налаштувати VPN</string>

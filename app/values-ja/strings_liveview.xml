@@ -159,7 +159,6 @@
     <string name="liveview_car_screen_start_with_live_view_subtitle">Live View を開くたびに Browser View が始まります。VPN アドレスがオンの場合はそのアドレスで始まります</string>
     <string name="liveview_car_screen_show_addresses">車内にインターネットがない場合は？ アドレスを表示</string>
     <string name="liveview_car_screen_hide_addresses">アドレスを隠す</string>
-    <string name="liveview_car_screen_best_caption">最高画質：ブラウザが先に警告を表示するので、承諾して進んでください。Tesla のブラウザでは先に進めません</string>
     <string name="liveview_car_screen_basic_caption">標準画質：Tesla を含むどのブラウザでも警告は出ませんが、画質は低くなります</string>
     <string name="liveview_car_screen_tesla_open_caption">車のブラウザ（Tesla を含む）で開く</string>
     <string name="liveview_car_screen_other_open_caption">他のブラウザで開けるアドレス</string>
@@ -169,7 +168,6 @@
     <string name="liveview_car_screen_off_caption">Live View の表示（「ドライバーカメラ」がオンの間はドライバーカメラも）を、%1$sの Wi-Fi またはテザリングにつないだ車のウェブブラウザに表示します</string>
     <string name="liveview_car_screen_privacy_caption">Browser View は%1$sに commaview.app のランダムな名前と公開の証明書を付け、その証明書は公開のログに記載されます。名前は%2$sに残ります。実行中は、commaview.app/&lt;code&gt; で見つけられるよう、コード、ポート、プライベートアドレスを送信します。これらは最後に実行してから 30 日後に削除されます。</string>
     <string name="liveview_car_screen_privacy_policy">プライバシーポリシー</string>
-    <string name="liveview_car_screen_open_caption">車のブラウザで開く</string>
     <string name="liveview_car_screen_no_network_caption">%1$sのテザリングをオンにして車を接続するか、%1$sを車の Wi-Fi に接続してください</string>
     <string name="liveview_car_screen_address_clip_label">Browser View のアドレス</string>
     <string name="liveview_car_screen_address_copied">アドレスをコピーしました</string>
@@ -294,7 +292,6 @@
     <string name="liveview_recording_unable_to_start">録画を開始できません</string>
     <string name="liveview_recording_live_copy_only">ライブコピーのみ録画しています。リプレイを開始できませんでした：%1$s</string>
     <string name="liveview_recording_report">報告</string>
-    <string name="liveview_car_screen_new_code_done">Browser View の新しいコードです。車のブラウザで新しいアドレスを開いてください。</string>
     <string name="liveview_share_live_stream">ライブ配信をシェア</string>
 
     <!-- Why Browser View's VPN address is off (CarScreenVpn). -->

@@ -159,7 +159,6 @@
     <string name="liveview_car_screen_start_with_live_view_subtitle">Browser View démarre à chaque ouverture de Live View, avec l\'adresse VPN quand elle est activée</string>
     <string name="liveview_car_screen_show_addresses">Pas d\'Internet dans la voiture ? Afficher les adresses</string>
     <string name="liveview_car_screen_hide_addresses">Masquer les adresses</string>
-    <string name="liveview_car_screen_best_caption">Meilleure image : le navigateur avertit d\'abord, acceptez pour continuer. Le navigateur d\'une Tesla ne laisse pas passer</string>
     <string name="liveview_car_screen_basic_caption">Image simple : aucun avertissement dans aucun navigateur, Tesla compris, mais qualité moindre</string>
     <string name="liveview_car_screen_tesla_open_caption">Dans le navigateur de la voiture, Tesla compris, ouvrez</string>
     <string name="liveview_car_screen_other_open_caption">Les autres navigateurs peuvent ouvrir</string>
@@ -169,7 +168,6 @@
     <string name="liveview_car_screen_off_caption">Affichez ce que montre Live View, y compris la caméra conducteur quand Caméra cond. est activée, dans le navigateur d\'une voiture sur le Wi-Fi ou le point d\'accès de %1$s</string>
     <string name="liveview_car_screen_privacy_caption">Browser View donne à %1$s un nom aléatoire sous commaview.app avec un certificat public, qui figure dans des journaux publics ; le nom reste associé à %2$s. Pendant qu\'il fonctionne, il envoie son code, ses ports et son adresse privée pour que commaview.app/&lt;code&gt; le trouve ; ils sont supprimés 30 jours après sa dernière utilisation.</string>
     <string name="liveview_car_screen_privacy_policy">Politique de confidentialité</string>
-    <string name="liveview_car_screen_open_caption">Dans le navigateur de la voiture, ouvrez</string>
     <string name="liveview_car_screen_no_network_caption">Activez le point d\'accès de %1$s et connectez-y la voiture, ou connectez %1$s au Wi-Fi de la voiture</string>
     <string name="liveview_car_screen_address_clip_label">Adresse de Browser View</string>
     <string name="liveview_car_screen_address_copied">Adresse copiée</string>
@@ -302,7 +300,6 @@
     <string name="liveview_recording_unable_to_start">Impossible de démarrer l\'enregistrement</string>
     <string name="liveview_recording_live_copy_only">Enregistrement d\'une copie en direct seulement. La relecture n\'a pas pu démarrer : %1$s</string>
     <string name="liveview_recording_report">Signaler</string>
-    <string name="liveview_car_screen_new_code_done">Nouveau code Browser View. Ouvrez la nouvelle adresse dans le navigateur de la voiture.</string>
     <string name="liveview_share_live_stream">Partager la diffusion</string>
 
     <!-- Why Browser View's VPN address is off (CarScreenVpn). -->

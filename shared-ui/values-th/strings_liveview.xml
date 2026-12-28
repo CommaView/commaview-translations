@@ -30,4 +30,15 @@
     <string name="liveview_components_add_comma">เพิ่ม comma</string>
     <string name="liveview_snackbar_dismiss">ปิด</string>
     <string name="liveview_window_checking_beta">กำลังตรวจสอบสิทธิ์ Beta</string>
+    <string name="liveview_car_screen_registering">กำลังลงทะเบียนรหัส… %1$d วินาที</string>
+    <string name="liveview_car_screen_issuing">กำลังขอใบรับรองความปลอดภัย… %1$d วินาที</string>
+    <string name="liveview_car_screen_ready">ลิงก์ที่ปลอดภัยพร้อมใช้งาน</string>
+    <string name="liveview_car_screen_certificate_unavailable">ไม่สามารถรับใบรับรองที่เชื่อถือได้ โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</string>
+    <string name="liveview_car_screen_link_unavailable">ลงทะเบียนรหัสไม่ได้ โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</string>
+    <string name="liveview_car_screen_restart_required">เริ่ม Browser View ใหม่เพื่อเปิดใช้ลิงก์ที่ปลอดภัย รหัสจะยังคงเดิมและผู้ที่กำลังรับชมจะถูกตัดการเชื่อมต่อ</string>
+    <string name="liveview_car_screen_restart">เริ่ม Browser View ใหม่</string>
+    <string name="liveview_car_screen_retry">ลองใช้ลิงก์ที่ปลอดภัยอีกครั้ง</string>
+    <string name="liveview_car_screen_open_caption">เปิดในเบราว์เซอร์</string>
+    <string name="liveview_car_screen_best_caption">ที่อยู่สำหรับเชื่อมต่อโดยตรงนี้ใช้ใบรับรองที่ลงนามด้วยตนเอง หากเบราว์เซอร์บล็อก ให้ใช้ภาพพื้นฐาน</string>
+    <string name="liveview_car_screen_new_code_done">รหัส Browser View เปลี่ยนแล้ว เปิดที่อยู่ใหม่ในเบราว์เซอร์</string>
 </resources>

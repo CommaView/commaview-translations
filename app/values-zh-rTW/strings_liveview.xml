@@ -159,7 +159,6 @@
     <string name="liveview_car_screen_start_with_live_view_subtitle">每次開啟 Live View 時都會啟動 Browser View；VPN 位址開啟時也會一併使用</string>
     <string name="liveview_car_screen_show_addresses">車上沒有網路？顯示位址</string>
     <string name="liveview_car_screen_hide_addresses">隱藏位址</string>
-    <string name="liveview_car_screen_best_caption">最佳畫質：瀏覽器會先顯示警告，接受後即可繼續。Tesla 的瀏覽器無法略過此警告</string>
     <string name="liveview_car_screen_basic_caption">基本畫質：任何瀏覽器（包括 Tesla 的）都不會顯示警告，但畫質較低</string>
     <string name="liveview_car_screen_tesla_open_caption">在車上的瀏覽器（包括 Tesla 的）中開啟</string>
     <string name="liveview_car_screen_other_open_caption">其他瀏覽器可開啟</string>
@@ -169,7 +168,6 @@
     <string name="liveview_car_screen_off_caption">在連上%1$s Wi-Fi 或熱點的車上網頁瀏覽器中，顯示 Live View 的畫面（開啟「車內鏡頭」時也包括車內鏡頭）</string>
     <string name="liveview_car_screen_privacy_caption">Browser View 會為%1$s分配一個隨機的 commaview.app 名稱和公開憑證，該憑證會列在公開記錄中；這個名稱會一直歸%2$s所有。執行期間，它會傳送代碼、連接埠和私人位址，讓 commaview.app/&lt;code&gt; 能找到它；這些資料會在最後一次執行 30 天後刪除。</string>
     <string name="liveview_car_screen_privacy_policy">隱私權政策</string>
-    <string name="liveview_car_screen_open_caption">在車上的瀏覽器中開啟</string>
     <string name="liveview_car_screen_no_network_caption">開啟%1$s的熱點並讓車輛連上，或讓%1$s連上車輛的 Wi-Fi</string>
     <string name="liveview_car_screen_address_clip_label">Browser View 位址</string>
     <string name="liveview_car_screen_address_copied">已複製位址</string>
@@ -294,7 +292,6 @@
     <string name="liveview_recording_unable_to_start">無法開始錄影</string>
     <string name="liveview_recording_live_copy_only">只錄製即時副本。回放無法開始：%1$s</string>
     <string name="liveview_recording_report">回報</string>
-    <string name="liveview_car_screen_new_code_done">已產生新的 Browser View 代碼。請在車上的瀏覽器中開啟新位址。</string>
     <string name="liveview_share_live_stream">分享直播</string>
 
     <!-- Why Browser View's VPN address is off (CarScreenVpn). -->

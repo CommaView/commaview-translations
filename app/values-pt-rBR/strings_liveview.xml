@@ -138,7 +138,6 @@
     <string name="liveview_car_screen_start_with_live_view_subtitle">O Browser View inicia sempre que o Live View abre, com o endereço VPN quando estiver ativado</string>
     <string name="liveview_car_screen_show_addresses">Sem internet no carro? Mostrar endereços</string>
     <string name="liveview_car_screen_hide_addresses">Ocultar endereços</string>
-    <string name="liveview_car_screen_best_caption">Melhor imagem: o navegador avisa antes; aceite para continuar. O navegador de um Tesla não deixa passar</string>
     <string name="liveview_car_screen_basic_caption">Imagem básica: sem aviso em nenhum navegador, inclusive o de um Tesla, mas com qualidade menor</string>
     <string name="liveview_car_screen_tesla_open_caption">No navegador do carro, inclusive de um Tesla, abra</string>
     <string name="liveview_car_screen_other_open_caption">Outros navegadores podem abrir</string>
@@ -148,7 +147,6 @@
     <string name="liveview_car_screen_off_caption">Mostra o que o Live View mostra, inclusive a câmera do motorista com Câm. int. ativada, no navegador de um carro no Wi-Fi ou ponto de acesso d%1$s</string>
     <string name="liveview_car_screen_privacy_caption">O Browser View dá a %1$s um nome aleatório em commaview.app com um certificado público, que aparece em registros públicos; o nome fica com %2$s. Enquanto está ativo, ele envia o código, as portas e o endereço privado para que commaview.app/&lt;code&gt; o encontre; eles são apagados 30 dias depois do último uso.</string>
     <string name="liveview_car_screen_privacy_policy">Política de privacidade</string>
-    <string name="liveview_car_screen_open_caption">No navegador do carro, abra</string>
     <string name="liveview_car_screen_no_network_caption">Ative o ponto de acesso d%1$s e conecte o carro a ele, ou conecte %1$s ao Wi-Fi do carro</string>
     <string name="liveview_car_screen_address_clip_label">Endereço do Browser View</string>
     <string name="liveview_car_screen_address_copied">Endereço copiado</string>
@@ -263,7 +261,6 @@
     <string name="liveview_recording_unable_to_start">Não foi possível iniciar a gravação</string>
     <string name="liveview_recording_live_copy_only">Gravando só uma cópia ao vivo. A reprodução não pôde iniciar: %1$s</string>
     <string name="liveview_recording_report">Relatar</string>
-    <string name="liveview_car_screen_new_code_done">Novo código do Browser View. Abra o novo endereço no navegador do carro.</string>
     <string name="liveview_share_live_stream">Compartilhar transmissão</string>
     <string name="liveview_vpn_android_didnt_start">O Android não iniciou a VPN</string>
     <string name="liveview_vpn_android_refused">O Android não permitiu que o CommaView configurasse a VPN</string>

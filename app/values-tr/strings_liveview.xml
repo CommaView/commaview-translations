@@ -160,7 +160,6 @@
     <string name="liveview_car_screen_start_with_live_view_subtitle">Browser View, Live View her açıldığında başlar; açıksa VPN adresiyle</string>
     <string name="liveview_car_screen_show_addresses">Araçta internet yok mu? Adresleri göster</string>
     <string name="liveview_car_screen_hide_addresses">Adresleri gizle</string>
-    <string name="liveview_car_screen_best_caption">En iyi görüntü: tarayıcı önce uyarır, devam etmek için kabul edin. Tesla\'nın tarayıcısı geçmenize izin vermez</string>
     <string name="liveview_car_screen_basic_caption">Temel görüntü: hiçbir tarayıcıda (Tesla dahil) uyarı yok, ama kalite daha düşük</string>
     <string name="liveview_car_screen_tesla_open_caption">Aracın tarayıcısında (Tesla dahil) açın</string>
     <string name="liveview_car_screen_other_open_caption">Diğer tarayıcılar açabilir</string>
@@ -170,7 +169,6 @@
     <string name="liveview_car_screen_off_caption">Live View\'un gösterdiğini (Sürücü kamerası açıkken sürücü kamerasını da), %1$sdaki Wi‑Fi\'a veya hotspot\'a bağlı bir aracın web tarayıcısında gösterin</string>
     <string name="liveview_car_screen_privacy_caption">Browser View, %1$sa commaview.app altında, herkese açık bir sertifikası olan rastgele bir ad verir; sertifika herkese açık kayıtlarda yer alır ve ad %2$sda kalır. Çalışırken commaview.app/&lt;code&gt; onu bulabilsin diye kodunu, bağlantı noktalarını ve özel adresini gönderir; bunlar Browser View son çalıştıktan 30 gün sonra silinir.</string>
     <string name="liveview_car_screen_privacy_policy">Gizlilik politikası</string>
-    <string name="liveview_car_screen_open_caption">Aracın tarayıcısında açın</string>
     <string name="liveview_car_screen_no_network_caption">Hotspot\'u %1$sda açıp aracı ona bağlayın veya %1$sdan aracın Wi‑Fi\'ına bağlanın</string>
     <string name="liveview_car_screen_address_clip_label">Browser View adresi</string>
     <string name="liveview_car_screen_address_copied">Adres kopyalandı</string>
@@ -299,7 +297,6 @@
     <string name="liveview_recording_unable_to_start">Kayıt başlatılamadı</string>
     <string name="liveview_recording_live_copy_only">Yalnızca canlı kopya kaydediliyor. Tekrar oynatma başlatılamadı: %1$s</string>
     <string name="liveview_recording_report">Bildir</string>
-    <string name="liveview_car_screen_new_code_done">Yeni Browser View kodu. Yeni adresi aracın tarayıcısında açın.</string>
     <string name="liveview_share_live_stream">Canlı yayını paylaş</string>
 
     <!-- Why Browser View's VPN address is off (CarScreenVpn). -->
