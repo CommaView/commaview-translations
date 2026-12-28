@@ -31,4 +31,15 @@
     <string name="liveview_components_add_comma">comma 추가</string>
     <string name="liveview_snackbar_dismiss">닫기</string>
     <string name="liveview_window_checking_beta">베타 이용 권한 확인 중</string>
+    <string name="liveview_car_screen_registering">코드 등록 중… %1$d초</string>
+    <string name="liveview_car_screen_issuing">보안 인증서 요청 중… %1$d초</string>
+    <string name="liveview_car_screen_ready">보안 링크 준비 완료</string>
+    <string name="liveview_car_screen_certificate_unavailable">신뢰할 수 있는 인증서를 받지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.</string>
+    <string name="liveview_car_screen_link_unavailable">코드를 등록하지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.</string>
+    <string name="liveview_car_screen_restart_required">보안 링크를 활성화하려면 Browser View를 다시 시작하세요. 코드는 그대로 유지되며 현재 시청 중인 브라우저의 연결이 끊어집니다.</string>
+    <string name="liveview_car_screen_restart">Browser View 다시 시작</string>
+    <string name="liveview_car_screen_retry">보안 링크 다시 시도</string>
+    <string name="liveview_car_screen_open_caption">브라우저에서 열기</string>
+    <string name="liveview_car_screen_best_caption">이 직접 연결 주소는 자체 서명 인증서를 사용합니다. 브라우저에서 차단하면 기본 화질을 사용하세요.</string>
+    <string name="liveview_car_screen_new_code_done">Browser View 코드가 변경되었습니다. 브라우저에서 새 주소를 여세요.</string>
 </resources>

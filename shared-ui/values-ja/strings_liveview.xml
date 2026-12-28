@@ -30,4 +30,15 @@
     <string name="liveview_components_add_comma">comma を追加</string>
     <string name="liveview_snackbar_dismiss">閉じる</string>
     <string name="liveview_window_checking_beta">Beta アクセスを確認中</string>
+    <string name="liveview_car_screen_registering">コードを登録中… %1$d 秒</string>
+    <string name="liveview_car_screen_issuing">セキュリティ証明書を申請中… %1$d 秒</string>
+    <string name="liveview_car_screen_ready">安全なリンクを使用できます</string>
+    <string name="liveview_car_screen_certificate_unavailable">信頼できる証明書を取得できませんでした。インターネット接続を確認して、もう一度お試しください。</string>
+    <string name="liveview_car_screen_link_unavailable">コードを登録できませんでした。インターネット接続を確認して、もう一度お試しください。</string>
+    <string name="liveview_car_screen_restart_required">安全なリンクを有効にするには、Browser View を再起動してください。コードは変わりませんが、現在視聴中のブラウザは切断されます。</string>
+    <string name="liveview_car_screen_restart">Browser View を再起動</string>
+    <string name="liveview_car_screen_retry">安全なリンクを再試行</string>
+    <string name="liveview_car_screen_open_caption">ブラウザで開く</string>
+    <string name="liveview_car_screen_best_caption">この直接接続用アドレスでは自己署名証明書を使用します。ブラウザでブロックされた場合は標準画質を使用してください。</string>
+    <string name="liveview_car_screen_new_code_done">Browser View のコードが変わりました。新しいアドレスをブラウザで開いてください。</string>
 </resources>

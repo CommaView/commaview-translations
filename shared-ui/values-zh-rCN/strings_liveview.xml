@@ -30,4 +30,15 @@
     <string name="liveview_components_add_comma">添加 comma</string>
     <string name="liveview_snackbar_dismiss">关闭</string>
     <string name="liveview_window_checking_beta">正在检查 Beta 访问权限</string>
+    <string name="liveview_car_screen_registering">正在注册代码… %1$d 秒</string>
+    <string name="liveview_car_screen_issuing">正在申请安全证书… %1$d 秒</string>
+    <string name="liveview_car_screen_ready">安全链接已就绪</string>
+    <string name="liveview_car_screen_certificate_unavailable">无法获取受信任的证书。请检查网络连接后重试。</string>
+    <string name="liveview_car_screen_link_unavailable">无法注册代码。请检查网络连接后重试。</string>
+    <string name="liveview_car_screen_restart_required">请重新启动 Browser View 以启用安全链接。代码将保持不变，当前观看者的连接会断开。</string>
+    <string name="liveview_car_screen_restart">重新启动 Browser View</string>
+    <string name="liveview_car_screen_retry">重试安全链接</string>
+    <string name="liveview_car_screen_open_caption">在浏览器中打开</string>
+    <string name="liveview_car_screen_best_caption">此直连地址使用自签名证书。如果浏览器阻止访问，请使用基本画质。</string>
+    <string name="liveview_car_screen_new_code_done">Browser View 代码已更新。请在浏览器中打开新地址。</string>
 </resources>

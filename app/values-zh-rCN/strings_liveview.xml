@@ -159,7 +159,6 @@
     <string name="liveview_car_screen_start_with_live_view_subtitle">每次打开 Live View 时都会启动 Browser View；VPN 地址开启时也会一并使用</string>
     <string name="liveview_car_screen_show_addresses">车上没有网络？显示地址</string>
     <string name="liveview_car_screen_hide_addresses">隐藏地址</string>
-    <string name="liveview_car_screen_best_caption">最佳画质：浏览器会先显示警告，接受后即可继续。Tesla 的浏览器无法跳过此警告</string>
     <string name="liveview_car_screen_basic_caption">基本画质：任何浏览器（包括 Tesla 的）都不会显示警告，但画质较低</string>
     <string name="liveview_car_screen_tesla_open_caption">在车上的浏览器（包括 Tesla 的）中打开</string>
     <string name="liveview_car_screen_other_open_caption">其他浏览器可打开</string>
@@ -169,7 +168,6 @@
     <string name="liveview_car_screen_off_caption">在连接%1$s的 Wi‑Fi 或热点的车上网页浏览器中，显示 Live View 的画面（开启“车内摄像头”时也包括车内摄像头）</string>
     <string name="liveview_car_screen_privacy_caption">Browser View 会为%1$s分配一个随机的 commaview.app 名称和公开证书，该证书会列在公开日志中；这个名称会一直归%2$s所有。运行期间，它会发送代码、端口和私有地址，以便 commaview.app/&lt;code&gt; 找到它；这些信息会在最后一次运行 30 天后删除。</string>
     <string name="liveview_car_screen_privacy_policy">隐私政策</string>
-    <string name="liveview_car_screen_open_caption">在车上的浏览器中打开</string>
     <string name="liveview_car_screen_no_network_caption">开启%1$s的热点并让车辆连接，或让%1$s连接车辆的 Wi‑Fi</string>
     <string name="liveview_car_screen_address_clip_label">Browser View 地址</string>
     <string name="liveview_car_screen_address_copied">已复制地址</string>
@@ -293,7 +291,6 @@
     <string name="liveview_recording_unable_to_start">无法开始录制</string>
     <string name="liveview_recording_live_copy_only">仅录制实时副本。回放无法开始：%1$s</string>
     <string name="liveview_recording_report">反馈</string>
-    <string name="liveview_car_screen_new_code_done">已生成新的 Browser View 代码。请在车上的浏览器中打开新地址。</string>
     <string name="liveview_share_live_stream">分享直播</string>
 
     <!-- Why Browser View's VPN address is off (CarScreenVpn). -->

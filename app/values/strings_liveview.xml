@@ -159,7 +159,6 @@
     <string name="liveview_car_screen_start_with_live_view_subtitle">Browser View starts each time Live View opens, with the VPN address when it\'s on</string>
     <string name="liveview_car_screen_show_addresses">No internet in the car? Show addresses</string>
     <string name="liveview_car_screen_hide_addresses">Hide addresses</string>
-    <string name="liveview_car_screen_best_caption">Best picture: the browser warns first, accept it to go on. A Tesla\'s browser won\'t let you past it</string>
     <string name="liveview_car_screen_basic_caption">Basic picture: no warning in any browser, a Tesla\'s too, but lower quality</string>
     <string name="liveview_car_screen_tesla_open_caption">In the car’s browser, a Tesla’s too, open</string>
     <string name="liveview_car_screen_other_open_caption">Other browsers can open</string>
@@ -169,7 +168,6 @@
     <string name="liveview_car_screen_off_caption">Show what Live View shows, the driver camera too while Driver cam is on, in a car’s web browser on %1$s’s Wi-Fi or hotspot</string>
     <string name="liveview_car_screen_privacy_caption">Browser View gives %1$s a random commaview.app name with a public certificate, listed in public logs; the name is kept with %2$s. While it runs it sends its code, ports and private address so commaview.app/&lt;code&gt; finds it; they’re deleted 30 days after it last ran.</string>
     <string name="liveview_car_screen_privacy_policy">Privacy policy</string>
-    <string name="liveview_car_screen_open_caption">In the car’s browser, open</string>
     <string name="liveview_car_screen_no_network_caption">Turn on %1$s’s hotspot and join the car to it, or join %1$s to the car’s Wi-Fi</string>
     <string name="liveview_car_screen_address_clip_label">Browser View address</string>
     <string name="liveview_car_screen_address_copied">Address copied</string>
@@ -298,7 +296,6 @@
     <string name="liveview_recording_unable_to_start">Unable to start recording</string>
     <string name="liveview_recording_live_copy_only">Recording a live copy only. The replay couldn\'t start: %1$s</string>
     <string name="liveview_recording_report">Report</string>
-    <string name="liveview_car_screen_new_code_done">New Browser View code. Open the new address in the car’s browser.</string>
     <string name="liveview_share_live_stream">Share live stream</string>
 
     <!-- Why Browser View's VPN address is off (CarScreenVpn). -->
