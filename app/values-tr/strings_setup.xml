@@ -126,10 +126,6 @@
     <string name="setup_key_copied">SSH anahtarı kopyalandı. GitHub açılıyor…</string>
     <string name="setup_ssh_key_prose">CommaView açık anahtarını kopyalar, sonra GitHub\'ın SSH anahtarı sayfasını açar. Anahtarı Key alanına yapıştırın, herhangi bir başlık verin ve Add SSH key ile kaydedin. Anahtar, %1$sdan comma\'nızda ve SSH üzerinden GitHub\'da oturum açılmasını sağlar; özel kısmı %1$sda şifreli olarak kalır.</string>
     <string name="setup_use_own_key">Kendi SSH anahtarımı kullan</string>
-    <string name="setup_comma_ssh_title">comma\'nızda: Ayarlar → Developer → SSH Keys</string>
-    <string name="setup_comma_ssh_username">Kendi GitHub kullanıcı adınızı girin</string>
-    <string name="setup_comma_ssh_wait">comma\'nın GitHub anahtarlarınızı almasını bekleyin</string>
-    <string name="setup_comma_ssh_turn_on">SSH\'yi açın</string>
     <string name="setup_looking_for_commas">Bu Wi‑Fi ağında CommaView çalıştıran comma\'lar aranıyor…</string>
     <string name="setup_select_discovered">Bu ağda bulunan bir comma seçin. comma\'nız yoksa IP\'sini manuel olarak girin.</string>
     <string name="setup_not_listed">comma\'m listede yok</string>

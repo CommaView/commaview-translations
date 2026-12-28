@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_comma_ssh_title">在您的 comma 上：设置 → Developer → SSH Keys</string>
+    <string name="setup_comma_ssh_turn_on">开启 SSH</string>
+    <string name="setup_comma_ssh_username">输入您自己的 GitHub 用户名</string>
+    <string name="setup_comma_ssh_wait">等待 comma 获取您的 GitHub 密钥</string>
+</resources>

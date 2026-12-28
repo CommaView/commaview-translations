@@ -125,10 +125,6 @@
     <string name="setup_key_copied">SSH key copied. Opening GitHub…</string>
     <string name="setup_ssh_key_prose">CommaView copies its public key, then opens GitHub’s SSH key page. Paste it into the Key field, give it any title, then save with Add SSH key. The key lets %1$s sign in to your comma, and to GitHub over SSH; its private half stays sealed on %1$s.</string>
     <string name="setup_use_own_key">Use my own SSH key</string>
-    <string name="setup_comma_ssh_title">On your comma: Settings → Developer → SSH Keys</string>
-    <string name="setup_comma_ssh_username">Enter your own GitHub username</string>
-    <string name="setup_comma_ssh_wait">Wait for the comma to fetch your GitHub keys</string>
-    <string name="setup_comma_ssh_turn_on">Turn on SSH</string>
     <string name="setup_looking_for_commas">Looking for commas that run CommaView on this Wi‑Fi network…</string>
     <string name="setup_select_discovered">Select a discovered comma on this network. If your comma is missing, enter its IP manually.</string>
     <string name="setup_not_listed">My comma is not listed</string>

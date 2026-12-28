@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_comma_ssh_title">comma'nızda: Ayarlar → Developer → SSH Keys</string>
+    <string name="setup_comma_ssh_turn_on">SSH'yi açın</string>
+    <string name="setup_comma_ssh_username">Kendi GitHub kullanıcı adınızı girin</string>
+    <string name="setup_comma_ssh_wait">comma'nın GitHub anahtarlarınızı almasını bekleyin</string>
+</resources>

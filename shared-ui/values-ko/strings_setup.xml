@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_comma_ssh_title">comma에서: 설정 → Developer → SSH Keys</string>
+    <string name="setup_comma_ssh_turn_on">SSH 켜기</string>
+    <string name="setup_comma_ssh_username">본인의 GitHub 사용자 이름 입력</string>
+    <string name="setup_comma_ssh_wait">comma가 GitHub 키를 가져올 때까지 기다리기</string>
+</resources>

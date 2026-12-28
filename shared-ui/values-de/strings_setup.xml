@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_comma_ssh_title">Am comma: Einstellungen → Developer → SSH Keys</string>
+    <string name="setup_comma_ssh_turn_on">SSH aktivieren</string>
+    <string name="setup_comma_ssh_username">Ihren eigenen GitHub-Benutzernamen eingeben</string>
+    <string name="setup_comma_ssh_wait">Warten, bis das comma Ihre GitHub-Schlüssel geladen hat</string>
+</resources>

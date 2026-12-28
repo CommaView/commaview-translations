@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_comma_ssh_title">บน comma: การตั้งค่า → Developer → SSH Keys</string>
+    <string name="setup_comma_ssh_turn_on">เปิด SSH</string>
+    <string name="setup_comma_ssh_username">ป้อนชื่อผู้ใช้ GitHub ของคุณเอง</string>
+    <string name="setup_comma_ssh_wait">รอให้ comma ดึงคีย์ GitHub ของคุณ</string>
+</resources>
