@@ -11,7 +11,7 @@ needs:
   - title: "Wired CarPlay or Android Auto"
     text: "Factory wired CarPlay or wired Android Auto, through a USB port that carries data. Check the box takes what your car has."
   - title: "A box that runs real Android"
-    text: "Android 8 or later with Google Play. Make sure you can sign in with the Google account listed on my.commaview.com. [Which box to buy](/blog/android-ai-box-commaview)."
+    text: "Android 8 or later with Google Play. [Which box to buy](/blog/android-ai-box-commaview)."
   - title: "CommaView on your phone"
     text: "Set your comma up from your phone first, then pair the box. [Set up CommaView](/guides/setup)."
 howItWorks:
@@ -74,7 +74,7 @@ steps:
 check: "Check for **Live**, moving video and the full control rail."
 fixes:
   - q: "The box can’t install CommaView"
-    a: "CommaView comes from Google Play, so the box needs Google Play, signed in with the Google account my.commaview.com names. A box without Google Play, or with a closed system and a fixed list of apps, can’t install it for now."
+    a: "The box needs Google Play. A box without Google Play, or with a closed system and a fixed list of apps, can’t install it for now."
   - q: "The box can’t find the comma"
     a: "Check both are on the same network, and that the box hasn’t dropped its Wi‑Fi for wireless CarPlay. [Enter the comma’s IP address](/guides/connect-in-the-car#step-address)"
   - q: "The picture stutters or won’t play"

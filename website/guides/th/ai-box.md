@@ -11,7 +11,7 @@ needs:
   - title: "CarPlay หรือ Android Auto แบบมีสาย"
     text: "CarPlay หรือ Android Auto แบบมีสายจากโรงงาน ผ่านพอร์ต USB ที่รับส่งข้อมูลได้ ตรวจว่ากล่องรองรับแบบที่รถคุณมี"
   - title: "กล่องที่ใช้ Android เต็มรูปแบบ"
-    text: "Android 8 ขึ้นไปที่มี Google Play ตรวจสอบว่าคุณลงชื่อเข้าใช้ด้วยบัญชี Google ที่ระบุใน my.commaview.com ได้ [ควรซื้อกล่องไหน](/blog/android-ai-box-commaview)"
+    text: "Android 8 ขึ้นไปที่มี Google Play [ควรซื้อกล่องไหน](/blog/android-ai-box-commaview)"
   - title: "CommaView บนโทรศัพท์"
     text: "ตั้งค่า comma จากโทรศัพท์ก่อน แล้วจึงจับคู่กล่อง [ตั้งค่า CommaView](/th/guides/setup)"
 howItWorks:
@@ -74,7 +74,7 @@ steps:
 check: "ตรวจว่ามีคำว่า **สด** วิดีโอเล่นอยู่ และเห็นแถบควบคุมครบทั้งแถบ"
 fixes:
   - q: "กล่องติดตั้ง CommaView ไม่ได้"
-    a: "CommaView มาจาก Google Play กล่องจึงต้องมี Google Play ที่ลงชื่อเข้าใช้ด้วยบัญชี Google ที่ my.commaview.com ระบุ กล่องที่ไม่มี Google Play หรือระบบปิดและมีรายการแอปตายตัว ยังติดตั้งไม่ได้ในตอนนี้"
+    a: "กล่องต้องมี Google Play กล่องที่ไม่มี Google Play หรือระบบปิดและมีรายการแอปตายตัว ยังติดตั้งไม่ได้ในตอนนี้"
   - q: "กล่องหา comma ไม่เจอ"
     a: "ตรวจว่าทั้งคู่อยู่ในเครือข่ายเดียวกัน และกล่องไม่ได้ตัด Wi‑Fi เพื่อใช้ CarPlay ไร้สาย [ป้อนที่อยู่ IP ของ comma](/th/guides/connect-in-the-car#step-address)"
   - q: "ภาพกระตุกหรือเล่นไม่ได้"

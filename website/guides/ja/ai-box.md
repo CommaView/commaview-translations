@@ -11,7 +11,7 @@ needs:
   - title: "有線の CarPlay または Android Auto"
     text: "純正の有線 CarPlay か有線 Android Auto で、データを通す USB ポートがあること。ボックスが車の方式に対応しているか確認してください。"
   - title: "本物の Android が動くボックス"
-    text: "Google Play が使える Android 8 以降。my.commaview.com に表示される Google アカウントでログインできることを確認してください。 [どのボックスを買うか](/ja/blog/android-ai-box-commaview)。"
+    text: "Google Play が使える Android 8 以降。 [どのボックスを買うか](/ja/blog/android-ai-box-commaview)。"
   - title: "スマートフォンの CommaView"
     text: "先にスマートフォンから comma をセットアップし、その後でボックスをペアリングします。[CommaView をセットアップ](/ja/guides/setup)。"
 howItWorks:
@@ -74,7 +74,7 @@ steps:
 check: "**ライブ** と表示され、映像が動き、操作バー全体が見えることを確認します。"
 fixes:
   - q: "ボックスに CommaView をインストールできない"
-    a: "CommaView は Google Play から入手するため、ボックスには my.commaview.com に表示された Google アカウントでログインした Google Play が必要です。Google Play のないボックスや、システムが閉じていてアプリの一覧が固定されたボックスには、今のところインストールできません。"
+    a: "ボックスには Google Play が必要です。Google Play のないボックスや、システムが閉じていてアプリの一覧が固定されたボックスには、今のところインストールできません。"
   - q: "ボックスが comma を見つけられない"
     a: "両方が同じネットワークにあること、ボックスがワイヤレス CarPlay のために Wi‑Fi を切っていないことを確認してください。[comma の IP アドレスを入力する](/ja/guides/connect-in-the-car#step-address)"
   - q: "映像がカクつく、または再生されない"

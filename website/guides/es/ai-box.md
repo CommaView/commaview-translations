@@ -11,7 +11,7 @@ needs:
   - title: "CarPlay o Android Auto con cable"
     text: "CarPlay con cable o Android Auto con cable de fábrica, a través de un puerto USB que transmita datos. Comprueba que la AI box admite lo que tiene tu coche."
   - title: "Una AI box con Android de verdad"
-    text: "Android 8 o posterior con Google Play. Comprueba que puedes iniciar sesión con la cuenta de Google que figura en my.commaview.com. [Qué AI box comprar](/blog/android-ai-box-commaview)."
+    text: "Android 8 o posterior con Google Play. [Qué AI box comprar](/blog/android-ai-box-commaview)."
   - title: "CommaView en tu teléfono"
     text: "Configura primero tu comma desde tu teléfono y luego empareja la AI box. [Configurar CommaView](/es/guides/setup)."
 howItWorks:
@@ -74,7 +74,7 @@ steps:
 check: "Comprueba que aparece **En vivo**, que el vídeo se mueve y que se ve toda la barra de controles."
 fixes:
   - q: "La AI box no puede instalar CommaView"
-    a: "CommaView llega desde Google Play, así que la AI box necesita Google Play, con la sesión iniciada en la cuenta de Google que indica my.commaview.com. Una AI box sin Google Play, o con un sistema cerrado y una lista fija de apps, no puede instalarla por ahora."
+    a: "La AI box necesita Google Play. Una AI box sin Google Play, o con un sistema cerrado y una lista fija de apps, no puede instalarla por ahora."
   - q: "La AI box no encuentra el comma"
     a: "Comprueba que ambos están en la misma red y que la AI box no ha soltado su Wi‑Fi por el CarPlay inalámbrico. [Introducir la dirección IP del comma](/es/guides/connect-in-the-car#step-address)"
   - q: "La imagen se entrecorta o no se reproduce"

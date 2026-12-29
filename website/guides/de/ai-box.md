@@ -11,7 +11,7 @@ needs:
   - title: "Kabelgebundenes CarPlay oder Android Auto"
     text: "Kabelgebundenes CarPlay oder Android Auto ab Werk, über einen USB-Anschluss, der Daten überträgt. Prüfen Sie, ob die Box das unterstützt, was Ihr Auto hat."
   - title: "Eine Box mit echtem Android"
-    text: "Android 8 oder neuer mit Google Play. Sie müssen sich mit dem auf my.commaview.com angegebenen Google-Konto anmelden können. [Welche Box Sie kaufen sollten](/blog/android-ai-box-commaview)."
+    text: "Android 8 oder neuer mit Google Play. [Welche Box Sie kaufen sollten](/blog/android-ai-box-commaview)."
   - title: "CommaView auf Ihrem Handy"
     text: "Richten Sie Ihr comma zuerst von Ihrem Handy aus ein und koppeln Sie dann die Box. [CommaView einrichten](/de/guides/setup)."
 howItWorks:
@@ -74,7 +74,7 @@ steps:
 check: "Prüfen Sie, ob **Live** erscheint, das Bild läuft und die ganze Bedienleiste sichtbar ist."
 fixes:
   - q: "Die Box kann CommaView nicht installieren"
-    a: "CommaView kommt über Google Play, deshalb braucht die Box Google Play, angemeldet mit dem Google-Konto, das my.commaview.com nennt. Eine Box ohne Google Play oder mit geschlossenem System und fester App-Liste kann es vorerst nicht installieren."
+    a: "Die Box braucht Google Play. Eine Box ohne Google Play oder mit geschlossenem System und fester App-Liste kann es vorerst nicht installieren."
   - q: "Die Box findet das comma nicht"
     a: "Prüfen Sie, ob beide im selben Netz sind und ob die Box ihr WLAN nicht für kabelloses CarPlay aufgegeben hat. [IP-Adresse des comma eingeben](/de/guides/connect-in-the-car#step-address)"
   - q: "Das Bild ruckelt oder läuft nicht"

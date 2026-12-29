@@ -11,7 +11,7 @@ needs:
   - title: "유선 CarPlay 또는 Android Auto"
     text: "데이터를 전달하는 USB 포트를 통한 순정 유선 CarPlay나 유선 Android Auto. 박스가 차량의 방식을 지원하는지 확인하세요."
   - title: "진짜 Android가 실행되는 박스"
-    text: "Google Play를 지원하는 Android 8 이상이 필요합니다. my.commaview.com에 표시된 Google 계정으로 로그인할 수 있는지 확인하세요. [어떤 박스를 살까](/ko/blog/android-ai-box-commaview)."
+    text: "Google Play를 지원하는 Android 8 이상이 필요합니다. [어떤 박스를 살까](/ko/blog/android-ai-box-commaview)."
   - title: "휴대폰의 CommaView"
     text: "먼저 휴대폰으로 comma를 설정한 다음 박스를 페어링하세요. [CommaView 설정하기](/ko/guides/setup)."
 howItWorks:
@@ -74,7 +74,7 @@ steps:
 check: "**실시간** 표시가 뜨고 영상이 재생되며 조작 막대가 잘리지 않는지 확인하세요."
 fixes:
   - q: "박스에 CommaView를 설치할 수 없습니다"
-    a: "CommaView는 Google Play에서 받으므로, 박스에 my.commaview.com에 나온 Google 계정으로 로그인한 Google Play가 있어야 합니다. Google Play가 없거나, 시스템이 폐쇄되어 앱 목록이 고정된 박스에는 지금은 설치할 수 없습니다."
+    a: "박스에 Google Play가 있어야 합니다. Google Play가 없거나, 시스템이 폐쇄되어 앱 목록이 고정된 박스에는 지금은 설치할 수 없습니다."
   - q: "박스가 comma를 찾지 못합니다"
     a: "둘 다 같은 네트워크에 있는지, 박스가 무선 CarPlay 때문에 Wi‑Fi를 끊지 않았는지 확인하세요. [comma의 IP 주소 입력하기](/ko/guides/connect-in-the-car#step-address)"
   - q: "화면이 끊기거나 재생되지 않습니다"
