@@ -31,10 +31,8 @@ steps:
     body: |
       초대받은 이메일 주소로 [my.commaview.com](https://my.commaview.com)에 로그인합니다. **Get the app**에 CommaView를 어디서 받는지 나옵니다. Android는 **Google Play**, iPhone과 iPad는 **TestFlight**입니다.
 
-      - **Android에서는** **Get it on Google Play**를 누르세요. Google Play는 Google 계정으로 테스터를 초대합니다. 페이지에 나온 계정을 쓰거나, 계정에 아직 Google 주소가 없다면 추가하세요. 그다음 Google Play에서 CommaView를 설치하면, 업데이트도 Google Play가 해 줍니다.
-      - **iPhone이나 iPad에서는** Apple의 TestFlight 앱을 설치하고, Apple이 이메일로 보내는 초대를 연 다음 TestFlight에서 CommaView를 설치하세요.
-
-      초대에는 시간이 조금 걸릴 수 있습니다. 참여가 완료되면 페이지에 표시됩니다.
+      - **Android에서는** **Get it on Google Play**를 누르세요. 업데이트를 미리 써 보려면 **Join Open Beta**를 누르세요.
+      - **iPhone이나 iPad에서는** Apple의 TestFlight 앱을 설치하고, Apple이 이메일로 보내는 초대를 연 다음 TestFlight에서 CommaView를 설치하세요. 초대에는 시간이 조금 걸릴 수 있습니다. 참여가 완료되면 페이지에 표시됩니다.
 
       안내문을 읽고, 비공식 소프트웨어이며 안전한 사용은 본인 책임임을 이해했다고 체크한 다음 **이해했습니다 — 계속**을 누르세요.
 

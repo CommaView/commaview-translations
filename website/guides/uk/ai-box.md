@@ -11,7 +11,7 @@ needs:
   - title: "Дротовий CarPlay чи Android Auto"
     text: "Заводський дротовий CarPlay чи дротовий Android Auto через USB-порт, що передає дані. Перевірте, що бокс підтримує те, що є у вашому авто."
   - title: "Бокс зі справжнім Android"
-    text: "Android 8 або новіший із Google Play. Переконайтеся, що можете ввійти в обліковий запис Google, указаний на my.commaview.com. [Який бокс купити](/blog/android-ai-box-commaview)."
+    text: "Android 8 або новіший із Google Play. [Який бокс купити](/blog/android-ai-box-commaview)."
   - title: "CommaView на телефоні"
     text: "Спершу налаштуйте comma з телефона, а потім сполучіть бокс. [Налаштуйте CommaView](/uk/guides/setup)."
 howItWorks:
@@ -74,7 +74,7 @@ steps:
 check: "Перевірте, чи є напис **Наживо**, чи відтворюється відео й чи видно всю панель керування."
 fixes:
   - q: "Бокс не може встановити CommaView"
-    a: "CommaView надходить із Google Play, тож боксу потрібен Google Play, у який увійшли з обліковим записом Google, який називає my.commaview.com. Бокс без Google Play чи із закритою системою й фіксованим списком застосунків поки що не може його встановити."
+    a: "На боксі має бути Google Play. Бокс без Google Play чи із закритою системою й фіксованим списком застосунків поки що не може його встановити."
   - q: "Бокс не знаходить comma"
     a: "Перевірте, що обидва в одній мережі і що бокс не відключився від Wi‑Fi заради бездротового CarPlay. [Ввести IP-адресу comma](/uk/guides/connect-in-the-car#step-address)"
   - q: "Зображення смикається або не відтворюється"

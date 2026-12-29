@@ -31,10 +31,8 @@ steps:
     body: |
       Melden Sie sich unter [my.commaview.com](https://my.commaview.com) mit der E-Mail-Adresse an, an die Ihre Einladung ging. **Get the app** zeigt, woher CommaView für Sie kommt: **Google Play** auf Android, **TestFlight** auf iPhone und iPad.
 
-      - **Auf Android** tippen Sie auf **Get it on Google Play**. Google Play lädt Tester über ihr Google-Konto ein: Nutzen Sie das Konto, das die Seite nennt, oder fügen Sie eines hinzu, wenn Ihr Konto noch keine Google-Adresse hat. Installieren Sie CommaView dann über Google Play, das es aktuell hält.
-      - **Auf iPhone oder iPad** installieren Sie Apples App TestFlight, öffnen die Einladung, die Apple Ihnen per E-Mail schickt, und installieren CommaView über TestFlight.
-
-      Eine Einladung kann etwas dauern; die Seite sagt, wann Sie dabei sind.
+      - **Auf Android** tippen Sie auf **Get it on Google Play**. Tippen Sie nur auf **Join Open Beta**, wenn Sie Updates vorab testen möchten.
+      - **Auf iPhone oder iPad** installieren Sie Apples App TestFlight, öffnen die Einladung, die Apple Ihnen per E-Mail schickt, und installieren CommaView über TestFlight. Eine Einladung kann etwas dauern; die Seite sagt, wann Sie dabei sind.
 
       Lesen Sie den Hinweis, bestätigen Sie, dass Sie verstehen, dass es inoffizielle Software ist und Sie für den sicheren Gebrauch verantwortlich sind, und tippen Sie auf **Verstanden – weiter**.
 

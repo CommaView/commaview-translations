@@ -31,10 +31,8 @@ steps:
     body: |
       用收到邀請的電子郵件地址登入 [my.commaview.com](https://my.commaview.com)。**Get the app** 會顯示您從哪裡取得 CommaView：Android 上是 **Google Play**，iPhone 和 iPad 上是 **TestFlight**。
 
-      - **在 Android 上**，輕觸 **Get it on Google Play**。Google Play 透過 Google 帳號邀請測試人員：請使用頁面上顯示的那個帳號；如果您的帳號還沒有 Google 地址，請新增一個。接著從 Google Play 安裝 CommaView，它會讓 App 保持最新。
-      - **在 iPhone 或 iPad 上**，安裝 Apple 的 TestFlight App，開啟 Apple 以電子郵件寄給您的邀請，然後從 TestFlight 安裝 CommaView。
-
-      邀請可能需要一點時間才會送達；您加入後，頁面會顯示出來。
+      - **在 Android 上**，輕觸 **Get it on Google Play**。只有想搶先試用更新時，才需要輕觸 **Join Open Beta**。
+      - **在 iPhone 或 iPad 上**，安裝 Apple 的 TestFlight App，開啟 Apple 以電子郵件寄給您的邀請，然後從 TestFlight 安裝 CommaView。邀請可能需要一點時間才會送達；您加入後，頁面會顯示出來。
 
       閱讀注意事項，勾選表示您了解這是非官方軟體、並由您負責安全使用，然後輕觸 **我了解 — 繼續**。
 

@@ -31,10 +31,8 @@ steps:
     body: |
       Entre em [my.commaview.com](https://my.commaview.com) com o e-mail que recebeu seu convite. **Get the app** mostra de onde o CommaView vem para você: **Google Play** no Android, **TestFlight** no iPhone e no iPad.
 
-      - **No Android**, toque em **Get it on Google Play**. O Google Play convida testadores pela Conta do Google: use a que a página indica, ou adicione uma se a sua conta ainda não tem um endereço do Google. Depois instale o CommaView pelo Google Play, que o mantém atualizado.
-      - **No iPhone ou iPad**, instale o app TestFlight da Apple, abra o convite que a Apple envia por e-mail e instale o CommaView pelo TestFlight.
-
-      Um convite pode levar um tempinho; a página avisa quando você estiver dentro.
+      - **No Android**, toque em **Get it on Google Play**. Toque em **Join Open Beta** apenas se quiser testar atualizações antecipadamente.
+      - **No iPhone ou iPad**, instale o app TestFlight da Apple, abra o convite que a Apple envia por e-mail e instale o CommaView pelo TestFlight. Um convite pode levar um tempinho; a página avisa quando você estiver dentro.
 
       Leia o aviso, marque que você entende que é um software não oficial e que é responsável pelo uso seguro, e toque em **Entendo — continuar**.
 

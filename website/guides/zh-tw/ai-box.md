@@ -11,7 +11,7 @@ needs:
   - title: "有線 CarPlay 或 Android Auto"
     text: "原廠有線 CarPlay 或有線 Android Auto，而且 USB 孔能傳輸資料。請確認盒子支援您車上的系統。"
   - title: "執行真正 Android 的盒子"
-    text: "需要支援 Google Play 的 Android 8 以上版本。請確認您能使用 my.commaview.com 列出的 Google 帳戶登入。 [該買哪一款盒子](/blog/android-ai-box-commaview)。"
+    text: "需要支援 Google Play 的 Android 8 以上版本。 [該買哪一款盒子](/blog/android-ai-box-commaview)。"
   - title: "手機上的 CommaView"
     text: "先用手機設定好您的 comma，再配對盒子。[設定 CommaView](/zh-tw/guides/setup)。"
 howItWorks:
@@ -74,7 +74,7 @@ steps:
 check: "確認螢幕上顯示 **即時**，影片正在播放，控制列完整可見。"
 fixes:
   - q: "盒子無法安裝 CommaView"
-    a: "CommaView 來自 Google Play，所以盒子需要有 Google Play，並登入 my.commaview.com 上顯示的那個 Google 帳號。沒有 Google Play，或是系統封閉、只能使用固定 App 清單的盒子，目前無法安裝。"
+    a: "盒子需要支援 Google Play。沒有 Google Play，或是系統封閉、只能使用固定 App 清單的盒子，目前無法安裝。"
   - q: "盒子找不到 comma"
     a: "請確認兩者在同一個網路中，而且盒子沒有為了無線 CarPlay 而斷開 Wi‑Fi。[輸入 comma 的 IP 位址](/zh-tw/guides/connect-in-the-car#step-address)"
   - q: "畫面卡頓或無法播放"

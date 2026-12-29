@@ -11,7 +11,7 @@ needs:
   - title: "Kablolu CarPlay veya Android Auto"
     text: "Veri taşıyan bir USB bağlantı noktası üzerinden fabrikadan kablolu CarPlay veya kablolu Android Auto. Kutunun aracınızdakini desteklediğini kontrol edin."
   - title: "Gerçek Android çalıştıran bir kutu"
-    text: "Google Play yüklü Android 8 veya üstü gerekir. my.commaview.com’da belirtilen Google hesabıyla oturum açabildiğinizden emin olun. [Hangi kutuyu almalı](/blog/android-ai-box-commaview)."
+    text: "Google Play yüklü Android 8 veya üstü gerekir. [Hangi kutuyu almalı](/blog/android-ai-box-commaview)."
   - title: "Telefonunuzda CommaView"
     text: "Önce comma'nızı telefonunuzdan kurun, sonra kutuyu eşleştirin. [CommaView'u kurun](/tr/guides/setup)."
 howItWorks:
@@ -74,7 +74,7 @@ steps:
 check: "**Canlı** yazısının göründüğünü, videonun oynadığını ve kontrol çubuğunun tamamının ekrana sığdığını kontrol edin."
 fixes:
   - q: "Kutu CommaView'u yükleyemiyor"
-    a: "CommaView Google Play'den gelir; bu yüzden kutuda, my.commaview.com'un adını verdiği Google hesabıyla giriş yapılmış Google Play olmalı. Google Play'i olmayan ya da kapalı sistemli ve sabit uygulama listeli bir kutu onu şimdilik yükleyemez."
+    a: "Kutuda Google Play olmalı. Google Play'i olmayan ya da kapalı sistemli ve sabit uygulama listeli bir kutu onu şimdilik yükleyemez."
   - q: "Kutu comma'yı bulamıyor"
     a: "İkisinin aynı ağda olduğunu ve kutunun kablosuz CarPlay için Wi‑Fi'ını kesmediğini kontrol edin. [comma’nın IP adresini girin](/tr/guides/connect-in-the-car#step-address)"
   - q: "Görüntü takılıyor veya oynamıyor"

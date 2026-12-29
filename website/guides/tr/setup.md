@@ -31,10 +31,8 @@ steps:
     body: |
       Davetinizin geldiği e-postayla [my.commaview.com](https://my.commaview.com) adresinde giriş yapın. **Get the app**, CommaView'u sizin için nereden alacağınızı gösterir: Android'de **Google Play**, iPhone ve iPad'de **TestFlight**.
 
-      - **Android'de** **Get it on Google Play**'e dokunun. Google Play test kullanıcılarını Google hesaplarıyla davet eder: sayfanın adını verdiği hesabı kullanın ya da hesabınızın henüz Google adresi yoksa bir tane ekleyin. Ardından CommaView'u, onu güncel tutan Google Play'den yükleyin.
-      - **iPhone veya iPad'de** Apple'ın TestFlight uygulamasını yükleyin, Apple'ın size e-postayla gönderdiği daveti açın ve CommaView'u TestFlight'tan yükleyin.
-
-      Bir davetin gelmesi biraz sürebilir; sayfa, ne zaman katıldığınızı söyler.
+      - **Android'de** **Get it on Google Play**'e dokunun. Güncellemeleri önceden denemek istiyorsanız **Join Open Beta**'ya dokunun.
+      - **iPhone veya iPad'de** Apple'ın TestFlight uygulamasını yükleyin, Apple'ın size e-postayla gönderdiği daveti açın ve CommaView'u TestFlight'tan yükleyin. Bir davetin gelmesi biraz sürebilir; sayfa, ne zaman katıldığınızı söyler.
 
       Bildirimi okuyun, bunun resmî olmayan bir yazılım olduğunu ve güvenli kullanımdan sizin sorumlu olduğunuzu anladığınızı işaretleyin ve **Anladım — devam et**'e dokunun.
 

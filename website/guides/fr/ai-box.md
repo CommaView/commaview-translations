@@ -11,7 +11,7 @@ needs:
   - title: "CarPlay ou Android Auto filaire"
     text: "CarPlay ou Android Auto filaire d'origine, par un port USB qui transporte des données. Vérifiez que le boîtier prend en charge ce qu'a votre voiture."
   - title: "Un boîtier avec un vrai Android"
-    text: "Android 8 ou ultérieur avec Google Play. Vérifiez que vous pouvez vous connecter avec le compte Google indiqué sur my.commaview.com. [Quel boîtier acheter](/blog/android-ai-box-commaview)."
+    text: "Android 8 ou ultérieur avec Google Play. [Quel boîtier acheter](/blog/android-ai-box-commaview)."
   - title: "CommaView sur votre téléphone"
     text: "Configurez d'abord votre comma depuis votre téléphone, puis associez le boîtier. [Installer CommaView](/fr/guides/setup)."
 howItWorks:
@@ -74,7 +74,7 @@ steps:
 check: "Vérifiez que **Direct** apparaît, que la vidéo défile et que la barre de commandes est entièrement visible."
 fixes:
   - q: "Le boîtier ne peut pas installer CommaView"
-    a: "CommaView vient de Google Play : le boîtier a donc besoin de Google Play, connecté avec le compte Google qu'indique my.commaview.com. Un boîtier sans Google Play, ou au système fermé avec une liste d'applications fixe, ne peut pas l'installer pour l'instant."
+    a: "Le boîtier doit disposer de Google Play. Un boîtier sans Google Play, ou au système fermé avec une liste d'applications fixe, ne peut pas l'installer pour l'instant."
   - q: "Le boîtier ne trouve pas le comma"
     a: "Vérifiez que les deux sont sur le même réseau, et que le boîtier n'a pas abandonné son Wi‑Fi pour le CarPlay sans fil. [Saisir l’adresse IP du comma](/fr/guides/connect-in-the-car#step-address)"
   - q: "L'image saccade ou ne s'affiche pas"
